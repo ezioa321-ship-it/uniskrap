@@ -177,3 +177,68 @@ export function eligibility(rec, iso2) {
   if (rec.international_eligible === "yes") return { status: "maybe", text: "Open to international applicants; confirm country rules with the provider" };
   return { status: "unknown", text: "Eligibility not stated or not verified" };
 }
+
+// Requirement-by-requirement check of one record against the profile. Never a score:
+// each row says which published requirement, what the profile says, and one of four outcomes.
+export const OUTCOME = {
+  meets: "Meets stated requirement", fails: "Does not meet stated requirement",
+  missing: "Information missing", manual: "Manual confirmation needed",
+};
+const firstNum = s => { const m = String(s ?? "").match(/\d+(?:\.\d+)?/); return m ? parseFloat(m[0]) : NaN; };
+const months = s => { const n = firstNum(s); return /year|yr/i.test(s) ? n * 12 : n; };  // "2 years" → 24, "18 months" → 18
+
+function checkOne(q, p, year) {
+  const row = (outcome, yours, note = "") => ({ outcome, yours, note });
+  const need = q.min_value || "";
+  switch (q.kind) {
+    case "english_test": {
+      if (!p.englishTest || p.englishScore == null) return row("missing", "No English test score in your profile");
+      const yours = `${p.englishTest} ${p.englishScore}`;
+      if (!q.name.toUpperCase().includes(p.englishTest.toUpperCase())) return row("manual", yours, "The requirement names a different test; check whether yours is accepted.");
+      if (isNaN(firstNum(need))) return row("manual", yours, "No minimum score published here.");
+      return row(p.englishScore >= firstNum(need) ? "meets" : "fails", yours);
+    }
+    case "age_limit": {
+      if (!p.birthYear) return row("missing", "No birth year in your profile");
+      const part = need.split(/[,;]/).find(x => (p.target === "doctoral" ? /ph\.?d|doctor/i : /master/i).test(x)) || need;
+      const limit = firstNum(part), age = year - p.birthYear;
+      const yours = `about ${age} (born ${p.birthYear})`;
+      if (isNaN(limit)) return row("manual", yours);
+      if (Math.abs(age - limit) <= 1) return row("manual", yours, "Close to the limit: your exact birth date and the cut-off date matter.");
+      return row(age < limit ? "meets" : "fails", yours);
+    }
+    case "min_grade": {
+      if (p.gpa == null || !p.gpaScale) return row("missing", "No grade in your profile");
+      const yours = `${p.gpa} / ${p.gpaScale}`, m = need.match(/(\d+(?:\.\d+)?)\s*(?:\/|out of)\s*(\d+(?:\.\d+)?)/i);
+      const ratio = m ? m[1] / m[2] : /%/.test(need) ? firstNum(need) / 100 : NaN;
+      if (isNaN(ratio)) return row("manual", yours, "Grading systems differ; the provider decides how your grade converts.");
+      return row(p.gpa / p.gpaScale >= ratio ? "meets" : "fails", yours, "Compared as a share of the scale; the provider may convert grades differently.");
+    }
+    case "work_experience": case "research_experience": {
+      const have = q.kind === "work_experience" ? p.workMonths : p.researchMonths, what = q.kind === "work_experience" ? "work" : "research";
+      const yours = `${have || 0} months of ${what} experience`;
+      if (!have) return row("missing", `No ${what} experience in your profile`);
+      if (isNaN(firstNum(need))) return row("manual", yours, "No minimum length published here; check what counts.");
+      return row(have >= months(need) ? "meets" : "fails", yours);
+    }
+    case "prior_degree":
+      return p.highestDegree ? row("manual", `Highest degree: ${p.highestDegree}${p.degreeTitle ? ` (${p.degreeTitle})` : ""}`) : row("missing", "No completed degree in your profile");
+    default:
+      return row("manual", "Not checked automatically");
+  }
+}
+
+export function checkRequirements(rec, p, nat = eligibility(rec, p?.iso2), year = new Date().getFullYear()) {
+  p ||= {};
+  const rows = [{
+    requirement: "Nationality / country of citizenship", published: nat.text,
+    ...(nat.status === "yes" ? { outcome: "meets" } : nat.status === "no" ? { outcome: "fails" } : { outcome: p.iso2 ? "manual" : "missing" }),
+    yours: p.iso2 || "Not set", note: "",
+  }];
+  for (const q of rec.requirements || []) {
+    if (q.level === "not_required") continue;
+    rows.push({ requirement: q.name, published: [q.min_value && `minimum ${q.min_value}`, q.details].filter(Boolean).join(" — "),
+      evidence: q.evidence, optional: q.level === "optional", ...checkOne(q, p, year) });
+  }
+  return rows;
+}

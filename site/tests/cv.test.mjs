@@ -95,3 +95,21 @@ test("GPA without a scale is guessed and flagged", () => {
   const p = parseCV("M.Sc. in Microbiology, University of Dhaka\nCGPA 3.71", subjects);
   assert.deepEqual([p.gpa, p.gpaScale, p.gpaScaleGuessed], [3.71, 4, true]);
 });
+
+test("requirement checks give evidence-backed outcomes, never a score", async () => {
+  const { checkRequirements } = await import("../cv.js");
+  const rec = { eligible_nationalities: ["BD"], requirements: [
+    { kind: "english_test", name: "IELTS Academic", level: "required", min_value: "6.5" },
+    { kind: "age_limit", name: "Age limit", level: "required", min_value: "up to 29 (master's), up to 35 (PhD)" },
+    { kind: "work_experience", name: "Work experience", level: "required", min_value: "3 years" },
+    { kind: "other", name: "Leadership", level: "required" },
+    { kind: "document", name: "CV", level: "not_required" }] };
+  const p = { iso2: "BD", target: "masters", englishTest: "IELTS", englishScore: 7, birthYear: 2000, workMonths: 24 };
+  const out = checkRequirements(rec, p, undefined, 2026).map(r => r.outcome);
+  assert.deepEqual(out, ["meets", "meets", "meets", "fails", "manual"]);
+  const empty = checkRequirements(rec, {}, undefined, 2026).map(r => r.outcome);
+  assert.deepEqual(empty, ["missing", "missing", "missing", "missing", "manual"]);
+  // PhD target uses the PhD limit (35): 36 is too close to call, 41 is over.
+  assert.equal(checkRequirements(rec, { ...p, target: "doctoral", birthYear: 1990 }, undefined, 2026)[2].outcome, "manual");
+  assert.equal(checkRequirements(rec, { ...p, target: "doctoral", birthYear: 1985 }, undefined, 2026)[2].outcome, "fails");
+});
