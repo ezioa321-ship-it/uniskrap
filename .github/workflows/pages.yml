@@ -3,6 +3,10 @@ name: Deploy site
 on:
   push:
     paths: ["site/**", ".github/workflows/pages.yml"]
+  # Bot commits (GITHUB_TOKEN) never trigger push workflows, so redeploy after each data run too.
+  workflow_run:
+    workflows: ["Crawl universities", "Refresh university list"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: read
