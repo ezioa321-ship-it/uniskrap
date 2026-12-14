@@ -89,5 +89,401 @@
     "computer-science"
    ]
   }
+ },
+ {
+  "meta": {
+   "id": "si-scholarship-global-professionals-2027",
+   "lead_id": null,
+   "verification_status": "partially_verified",
+   "extracted_by": "claude",
+   "extracted_at": "2026-12-14",
+   "last_checked": "2026-12-14",
+   "reviewer_notes": "Eligible-country list taken from the two 'Applicants from' groups on the page (6 + 28 = the 34 eligible countries the page states). Applicants also need admission to an eligible Swedish master's programme."
+  },
+  "record": {
+   "record_type": "scholarship",
+   "name": "SI Scholarship for Global Professionals",
+   "provider_name": "Swedish Institute (SI)",
+   "provider_category": "government",
+   "host_country": "SE",
+   "degree_levels": [
+    "masters"
+   ],
+   "official_source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "intake_year": 2027,
+   "application_status": {
+    "status": "upcoming",
+    "evidence": {
+     "source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+     "excerpt": "Submit your SI Scholarship application here between 8-24 February 2027. The application portal closes at 14:59 CET on the final day."
+    }
+   },
+   "deadlines": [
+    {
+     "deadline_type": "scholarship",
+     "status": "confirmed",
+     "value": "2027-02-24",
+     "timezone": "Europe/Stockholm",
+     "label_published": "Application portal closes at 14:59 CET",
+     "evidence": {
+      "source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+      "excerpt": "Submit your SI Scholarship application here between 8-24 February 2027. The application portal closes at 14:59 CET on the final day."
+     }
+    }
+   ],
+   "funding": {
+    "funding_type": "fully_funded",
+    "certainty": "competitive",
+    "separate_application": "yes",
+    "summary": "Tuition fees covered, SEK 12,000 per month living allowance, SEK 15,000 travel grant.",
+    "evidence": {
+     "source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+     "excerpt": "A monthly allowance of SEK 12,000 to cover your living expenses throughout the study period."
+    }
+   },
+   "benefits": [
+    {
+     "benefit_type": "tuition",
+     "coverage": "full",
+     "evidence": {
+      "source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+      "excerpt": "Be liable to pay tuition fees at University Admissions (SI will cover the fees if you are awarded the scholarship);"
+     }
+    },
+    {
+     "benefit_type": "stipend",
+     "money": {
+      "status": "confirmed",
+      "amount": "12000",
+      "currency": "SEK",
+      "period": "per_month",
+      "evidence": {
+       "source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+       "excerpt": "A monthly allowance of SEK 12,000 to cover your living expenses throughout the study period."
+      }
+     },
+     "evidence": {
+      "source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+      "excerpt": "A monthly allowance of SEK 12,000 to cover your living expenses throughout the study period."
+     }
+    },
+    {
+     "benefit_type": "travel",
+     "money": {
+      "status": "confirmed",
+      "amount": "15000",
+      "currency": "SEK",
+      "period": "one_time",
+      "evidence": {
+       "source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+       "excerpt": "A travel grant of SEK 15,000 (*10,000 for scholars from Armenia, Azerbaijan, Belarus, Georgia, Moldova and Ukraine)."
+      }
+     },
+     "details": "SEK 10,000 for scholars from Armenia, Azerbaijan, Belarus, Georgia, Moldova and Ukraine",
+     "evidence": {
+      "source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+      "excerpt": "A travel grant of SEK 15,000 (*10,000 for scholars from Armenia, Azerbaijan, Belarus, Georgia, Moldova and Ukraine)."
+     }
+    }
+   ],
+   "requirements": [
+    {
+     "kind": "work_experience",
+     "name": "Demonstrated work experience",
+     "level": "required",
+     "evidence": {
+      "source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+      "excerpt": "Have demonstrated work experience;"
+     }
+    },
+    {
+     "kind": "other",
+     "name": "Demonstrated leadership experience",
+     "level": "required",
+     "evidence": {
+      "source_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+      "excerpt": "Have demonstrated leadership experience from a current or previous employer, entrepreneurship or from civil society engagement."
+     }
+    }
+   ],
+   "eligible_nationalities": [
+    "AM",
+    "AZ",
+    "BY",
+    "GE",
+    "MD",
+    "UA",
+    "BD",
+    "BO",
+    "BR",
+    "CO",
+    "EC",
+    "EG",
+    "ET",
+    "GT",
+    "ID",
+    "IQ",
+    "JO",
+    "KE",
+    "LR",
+    "MY",
+    "MX",
+    "MA",
+    "NG",
+    "PE",
+    "PH",
+    "RW",
+    "SN",
+    "ZA",
+    "TZ",
+    "TH",
+    "UG",
+    "UZ",
+    "VN",
+    "ZM"
+   ],
+   "international_eligible": "yes",
+   "separate_application": "yes",
+   "confidence": 0.85
+  }
+ },
+ {
+  "meta": {
+   "id": "eiffel-excellence-scholarship-2027",
+   "lead_id": null,
+   "verification_status": "partially_verified",
+   "extracted_by": "claude",
+   "extracted_at": "2026-12-14",
+   "last_checked": "2026-12-14",
+   "reviewer_notes": "Students cannot apply directly: the French institution where they applied submits the nomination. Funding amounts were not on this page."
+  },
+  "record": {
+   "record_type": "scholarship",
+   "name": "France Excellence Eiffel Scholarship Program",
+   "provider_name": "French Ministry for Europe and Foreign Affairs (managed by Campus France)",
+   "provider_category": "government",
+   "host_country": "FR",
+   "degree_levels": [
+    "masters",
+    "doctoral"
+   ],
+   "official_source_url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+   "intake_year": 2027,
+   "application_status": {
+    "status": "open",
+    "evidence": {
+     "source_url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+     "excerpt": "Call for application 2027 is open."
+    }
+   },
+   "deadlines": [
+    {
+     "deadline_type": "scholarship",
+     "status": "confirmed",
+     "value": "2027-01-06",
+     "applies_to": "Nominations submitted by French institutions to Campus France",
+     "evidence": {
+      "source_url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+      "excerpt": "Deadline for the reception of applications by Campus France: January 6, 2027 included."
+     }
+    }
+   ],
+   "requirements": [
+    {
+     "kind": "age_limit",
+     "name": "Age limit",
+     "level": "required",
+     "min_value": "up to 29 (master's), up to 35 (PhD)",
+     "evidence": {
+      "source_url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+      "excerpt": "It gives opportunity to the future foreign decision-makers of the private and public sectors, in priority areas of study, and encourages applicants from foreign countries up to 29 years old at master’s level, and applicants up to 35 years old at PhD level."
+     }
+    },
+    {
+     "kind": "other",
+     "name": "Nomination by a French higher education institution",
+     "level": "required",
+     "evidence": {
+      "source_url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+      "excerpt": "Only applications submitted by French higher education institutions are accepted."
+     }
+    }
+   ],
+   "international_eligible": "yes",
+   "admission_required_first": "yes",
+   "separate_application": "no",
+   "confidence": 0.8
+  }
+ },
+ {
+  "meta": {
+   "id": "nl-scholarship-2027-28",
+   "lead_id": null,
+   "verification_status": "partially_verified",
+   "extracted_by": "claude",
+   "extracted_at": "2026-12-14",
+   "last_checked": "2026-12-14",
+   "reviewer_notes": "Deadlines are set by each participating institution; check the institution's page."
+  },
+  "record": {
+   "record_type": "scholarship",
+   "name": "NL Scholarship",
+   "provider_name": "Participating Dutch higher education institutions (Study in NL)",
+   "provider_category": "other",
+   "host_country": "NL",
+   "degree_levels": [
+    "masters"
+   ],
+   "official_source_url": "https://www.studyinholland.nl/finances/scholarships/highlighted-scholarships/holland-scholarship",
+   "intake_year": 2027,
+   "application_status": {
+    "status": "open",
+    "evidence": {
+     "source_url": "https://www.studyinholland.nl/finances/scholarships/highlighted-scholarships/holland-scholarship",
+     "excerpt": "The application period for the 2027-2028 academic year is currently open."
+    }
+   },
+   "deadlines": [
+    {
+     "deadline_type": "scholarship",
+     "status": "not_specified",
+     "applies_to": "Set per institution",
+     "evidence": {
+      "source_url": "https://www.studyinholland.nl/finances/scholarships/highlighted-scholarships/holland-scholarship",
+      "excerpt": "Check the institution's website for the specific deadlines for the 2027-2028 application rounds."
+     }
+    }
+   ],
+   "funding": {
+    "funding_type": "partially_funded",
+    "certainty": "competitive",
+    "summary": "EUR 5,000 once, in the first year.",
+    "evidence": {
+     "source_url": "https://www.studyinholland.nl/finances/scholarships/highlighted-scholarships/holland-scholarship",
+     "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies."
+    }
+   },
+   "benefits": [
+    {
+     "benefit_type": "other",
+     "money": {
+      "status": "confirmed",
+      "amount": "5000",
+      "currency": "EUR",
+      "period": "one_time",
+      "evidence": {
+       "source_url": "https://www.studyinholland.nl/finances/scholarships/highlighted-scholarships/holland-scholarship",
+       "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies."
+      }
+     },
+     "details": "Paid in the first year of studies",
+     "evidence": {
+      "source_url": "https://www.studyinholland.nl/finances/scholarships/highlighted-scholarships/holland-scholarship",
+      "excerpt": "The scholarship amounts to € 5,000. You will receive this in the first year of your studies."
+     }
+    }
+   ],
+   "requirements": [
+    {
+     "kind": "other",
+     "name": "Non-EEA nationality",
+     "level": "required",
+     "evidence": {
+      "source_url": "https://www.studyinholland.nl/finances/scholarships/highlighted-scholarships/holland-scholarship",
+      "excerpt": "Your nationality is non-EEA."
+     }
+    }
+   ],
+   "international_eligible": "yes",
+   "confidence": 0.85
+  }
+ },
+ {
+  "meta": {
+   "id": "commonwealth-masters-2027-28",
+   "lead_id": null,
+   "verification_status": "partially_verified",
+   "extracted_by": "claude",
+   "extracted_at": "2026-12-14",
+   "last_checked": "2026-12-14",
+   "reviewer_notes": "Closed for 2027/28. Only tuition and airfare were captured; other allowances not extracted."
+  },
+  "record": {
+   "record_type": "scholarship",
+   "name": "Commonwealth Master’s Scholarships",
+   "provider_name": "Commonwealth Scholarship Commission in the UK (CSC)",
+   "provider_category": "government",
+   "host_country": "GB",
+   "degree_levels": [
+    "masters"
+   ],
+   "official_source_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "intake_year": 2027,
+   "application_status": {
+    "status": "closed",
+    "evidence": {
+     "source_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+     "excerpt": "Applications for Commonwealth Master’s Scholarships for the 2027/28 academic year are now closed."
+    }
+   },
+   "benefits": [
+    {
+     "benefit_type": "tuition",
+     "coverage": "full",
+     "evidence": {
+      "source_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+      "excerpt": "Approved tuition fees: full fees are covered by agreement between the CSC and the UK university, and Scholars are not liable to pay for any part of the tuition fee."
+     }
+    },
+    {
+     "benefit_type": "travel",
+     "details": "Return airfare from home country",
+     "evidence": {
+      "source_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+      "excerpt": "Approved airfare from the Scholar’s home country to the UK and return at the end of the award (the CSC will not reimburse the cost of fares for dependants, nor the cost of journeys made before the award is confirmed)."
+     }
+    }
+   ],
+   "confidence": 0.8
+  }
+ },
+ {
+  "meta": {
+   "id": "stipendium-hungaricum-2027-28",
+   "lead_id": null,
+   "verification_status": "needs_review",
+   "extracted_by": "claude",
+   "extracted_at": "2026-12-14",
+   "last_checked": "2026-12-14",
+   "reviewer_notes": "The 2027/28 call for applications is published, but its deadline is in the application guide (PDF), which has not been extracted. Status left unconfirmed."
+  },
+  "record": {
+   "record_type": "scholarship",
+   "name": "Stipendium Hungaricum Scholarship",
+   "provider_name": "Stipendium Hungaricum programme",
+   "provider_category": "government",
+   "host_country": "HU",
+   "official_source_url": "https://stipendiumhungaricum.hu/",
+   "intake_year": 2027,
+   "benefits": [
+    {
+     "benefit_type": "tuition",
+     "coverage": "full",
+     "evidence": {
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "excerpt": "As a Stipendium Hungaricum scholarship holder you will be able to focus on your academic advancement, as all your tuition fees will be covered, and your accommodation costs will be supported as well."
+     }
+    },
+    {
+     "benefit_type": "accommodation",
+     "details": "Accommodation costs supported",
+     "evidence": {
+      "source_url": "https://stipendiumhungaricum.hu/",
+      "excerpt": "As a Stipendium Hungaricum scholarship holder you will be able to focus on your academic advancement, as all your tuition fees will be covered, and your accommodation costs will be supported as well."
+     }
+    }
+   ],
+   "confidence": 0.6
+  }
  }
 ]

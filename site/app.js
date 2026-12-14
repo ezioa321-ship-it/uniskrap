@@ -7,6 +7,7 @@ const ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;
 const h = s => String(s ?? "").replace(/[&<>"']/g, c => ESC[c]);           // all scraped text goes through h()
 const url = u => h(/^https?:\/\//i.test(u || "") ? u : "#");             // only http(s) links
 const day = s => (s || "").slice(0, 10);
+const daysTo = d => Math.round((Date.parse(d) - Date.parse(today)) / 864e5);
 const today = new Date().toISOString().slice(0, 10);
 const store = {
   get: (k, d) => { try { return JSON.parse(localStorage.getItem("ggo." + k)) ?? d; } catch { return d; } },
@@ -57,6 +58,7 @@ function fromRecord({ meta, record: r }) {
     deadline: next ? next.value + (next.status === "estimated" ? " (estimated)" : "") : "Not announced",
     funding: r.funding ? label(r.funding.funding_type) : "", verification: meta.verification_status,
     checked: meta.last_checked, url: r.official_source_url, is2027: r.intake_year === 2027,
+    days: next && next.value >= today ? daysTo(next.value) : null, fully: r.funding?.funding_type === "fully_funded",
   };
 }
 function fromLead(l) {
@@ -96,17 +98,22 @@ function leadDetail(o) {
     ${l.snippets.map(s => `<blockquote>“${h(s)}”</blockquote>`).join("") || `<p class="muted small">No dated sentences found on the page.</p>`}
     <p class="small muted">First seen ${h(day(l.first_seen))} · last checked ${h(day(l.last_checked))} · page last changed ${h(day(l.last_changed))}</p>`;
 }
+const STATUS = { open: ["Open now", "b-ok"], rolling: ["Rolling", "b-ok"], upcoming: ["Upcoming", "b-info"], closed: ["Closed", "b-bad"] };
+const countdown = o => o.days == null ? "" : badge(o.days === 0 ? "Closes today" : `${o.days} days left`,
+  o.days <= 14 ? "b-bad" : o.days <= 45 ? "b-warn" : "b-ok");
+// Records first; among them the soonest open deadline, then by title.
+const byUrgency = (a, b) => (a.src === b.src ? 0 : a.src === "record" ? -1 : 1) || ((a.days ?? 1e9) - (b.days ?? 1e9))
+  || (a.status === "closed") - (b.status === "closed") || (b.is2027 - a.is2027) || a.title.localeCompare(b.title);
 function card(o) {
   const [vt, vc] = VER[o.verification] || [o.verification, "b-muted"];
   const saved = !!S.saved[o.key];
-  return `<article class="card">
+  return `<article class="card t-${h(o.type)}">
     <h3><a href="${url(o.url)}" target="_blank" rel="noopener">${h(o.title)}</a></h3>
     <div class="meta">
-      ${badge(TYPE[o.type] || o.type, "b-info")} ${badge(vt, vc)}
+      ${badge(TYPE[o.type] || o.type, "b-info")} ${STATUS[o.status] ? badge(...STATUS[o.status]) : ""} ${countdown(o)} ${badge(vt, vc)}
       <span>${h(o.org)}</span><span>${h(cname(o.country))}</span>
       ${o.degrees?.length ? `<span>${h(o.degrees.map(label).join(", "))}</span>` : ""}
       ${o.intake ? `<span>Intake: ${h(o.intake)}</span>` : ""}
-      ${o.status ? `<span>Status: ${h(label(o.status))}</span>` : ""}
       <span>Deadline: ${h(o.deadline)}</span>
       ${o.funding ? `<span>Funding: ${h(o.funding)}</span>` : ""}
       <span>Checked ${h(o.checked)}</span>
@@ -155,31 +162,38 @@ function dashboard() {
   const s = S.stats, recs = S.records.map(fromRecord);
   const tile = (n, t) => `<div class="tile"><b>${h(typeof n === "number" ? n.toLocaleString("en") : n ?? 0)}</b><span>${h(t)}</span></div>`;
   const pct = s.domains_crawlable ? Math.round(100 * (s.domains_crawled || 0) / s.domains_crawlable) : 0;
-  main.innerHTML = `<h1>Graduate opportunities, with evidence</h1>
-    <p class="muted">Master's and PhD admissions, funded positions and scholarships, discovered from official university websites.
-    Every number below is counted from the data files${s.generated_at ? `, updated ${h(day(s.generated_at))}` : ""}.</p>
+  const schol = recs.filter(o => o.type === "scholarship").sort(byUrgency);
+  const QUICK = [["Open now", { open: true }], ["Closing in 60 days", { soon: true }], ["Fully funded", { funded: true }],
+                 ["2027 intake", { y2027: true }], ["Eligible for me", { elig: true }]];
+  main.innerHTML = `<section class="hero">
+      <h1>Find your 2027 Master's or PhD, and the money to pay for it</h1>
+      <p>Scholarships, admissions and funded positions from official sources, with the evidence quoted.</p>
+      <form id="hs" role="search"><input name="q" type="search" placeholder="Try “food safety”, “Sweden”, “PhD scholarship”…" aria-label="Search opportunities">
+        <button>Search</button></form>
+      <div class="chips">${QUICK.map(([t], i) => `<button type="button" class="chip" data-i="${i}">${t}</button>`).join("")}
+        <a class="chip" href="#/cv">Match my CV →</a></div>
+    </section>
+    <h2>Scholarship deadlines</h2>
+    ${schol.length ? schol.map(card).join("") : `<div class="empty">No scholarships extracted yet.</div>`}
+    <h2>Coverage so far</h2>
+    <p class="muted small">Counted from the data files${s.generated_at ? `, updated ${h(day(s.generated_at))}` : ""}.</p>
     <div class="tiles">
       ${tile(s.universities, "universities indexed")}${tile(s.countries, "countries")}
-      ${tile(`${s.domains_crawled || 0} (${pct}%)`, "university sites crawled so far")}
+      ${tile(`${(s.domains_crawled || 0).toLocaleString("en")} (${pct}%)`, "sites crawled so far")}
       ${tile(s.leads, "pages found (unverified leads)")}${tile(s.leads_2027, "leads mentioning 2027")}
-      ${tile(s.records, "extracted opportunity records")}
-      ${tile(s.records_by_verification?.needs_review, "records needing review")}
-    </div>
-    ${!s.leads ? `<div class="empty">Nothing has been crawled yet. The scheduled crawler adds university sites in batches.</div>` : ""}
-    <h2>Latest extracted records</h2>
-    ${recs.length ? recs.sort((a, b) => b.checked.localeCompare(a.checked)).slice(0, 5).map(card).join("")
-                  : `<div class="empty">No records extracted yet.</div>`}
-    <h2>Start here</h2>
-    <p><a href="#/cv">Upload your CV</a> for a suggested university range and matching programmes, or
-    <a href="#/opportunities">browse everything</a>.</p>`;
-  bindSave(recs);
+      ${tile(s.records, "checked opportunity records")}
+    </div>`;
+  const go = filter => { (S.oppFilter ??= {})[undefined] = filter; location.hash = "#/opportunities"; };
+  main.querySelector("#hs").onsubmit = e => { e.preventDefault(); go({ q: e.target.q.value }); };
+  main.querySelectorAll("button.chip").forEach(b => b.onclick = () => go({ ...QUICK[b.dataset.i][1] }));
+  bindSave(schol);
 }
 
 async function opportunities(preset = {}) {
   main.innerHTML = `<p class="muted">Loading opportunities…</p>`;
   const items = [...S.records.map(fromRecord), ...(await loadLeads()).map(fromLead)];
   const f = { q: "", src: "", type: preset.type || "", country: "", degree: preset.degree || "", subject: "",
-              y2027: false, elig: false, ...(S.oppFilter?.[preset.title] || {}) };
+              y2027: false, elig: false, open: false, soon: false, funded: false, ...(S.oppFilter?.[preset.title] || {}) };
   const title = preset.title || "All opportunities";
   main.innerHTML = `<h1>${h(title)}</h1>
     <form class="filters" id="f">
@@ -189,7 +203,8 @@ async function opportunities(preset = {}) {
       <label>Country<select name="country">${countryOptions(items.map(o => o.country), f.country)}</select></label>
       <label>Degree<select name="degree">${options([["", "Any degree"], ["masters", "Master's"], ["doctoral", "PhD / doctoral"]], f.degree)}</select></label>
       <label>Subject<select name="subject">${options([["", "Any subject"], ...S.subjects.map(s => [s.slug, s.name])], f.subject)}</select></label>
-      <label class="check"><input type="checkbox" name="y2027"${f.y2027 ? " checked" : ""}> 2027 intake only</label>
+      <div class="chips">${[["open", "Open now"], ["soon", "Closing in 60 days"], ["funded", "Fully funded"], ["y2027", "2027 intake"]]
+        .map(([k, t]) => `<label class="chip"><input type="checkbox" name="${k}"${f[k] ? " checked" : ""}>${t}</label>`).join("")}</div>
       <label class="check"><input type="checkbox" name="elig"${f.elig ? " checked" : ""}> Eligible for my nationality${S.profile?.iso2 ? ` (${h(cname(S.profile.iso2))})` : " (set in CV Match)"}</label>
     </form>
     <div class="bar"><span id="count" class="muted"></span>
@@ -199,14 +214,15 @@ async function opportunities(preset = {}) {
   let shown = 50, rows = [];
   const render = () => {
     const fd = new FormData(form);
-    Object.assign(f, Object.fromEntries(fd), { y2027: fd.has("y2027"), elig: fd.has("elig") });
+    Object.assign(f, Object.fromEntries(fd), Object.fromEntries(["y2027", "elig", "open", "soon", "funded"].map(k => [k, fd.has(k)])));
     (S.oppFilter ??= {})[preset.title] = { ...f };
     const q = f.q.trim().toLowerCase();
     rows = items.filter(o => (!f.src || o.src === f.src) && (!f.type || o.type === f.type) && (!f.country || o.country === f.country)
       && (!f.degree || o.degrees?.includes(f.degree)) && (!f.subject || o.subjects?.includes(f.subject)) && (!f.y2027 || o.is2027)
+      && (!f.open || ["open", "rolling"].includes(o.status)) && (!f.soon || (o.days != null && o.days <= 60)) && (!f.funded || o.fully)
       && (!f.elig || (o.src === "record" && ["yes", "maybe"].includes(eligibility(o.rec, S.profile?.iso2).status)))
-      && (!q || `${o.title} ${o.org} ${o.lead?.snippets?.join(" ") || ""}`.toLowerCase().includes(q)));
-    rows.sort((a, b) => (a.src === b.src ? 0 : a.src === "record" ? -1 : 1) || (b.is2027 - a.is2027) || a.title.localeCompare(b.title));
+      && (!q || `${o.title} ${o.org} ${cname(o.country)} ${(o.subjects || []).map(x => S.subjectName[x]).join(" ")} ${o.lead?.snippets?.join(" ") || ""}`.toLowerCase().includes(q)));
+    rows.sort(byUrgency);
     main.querySelector("#count").textContent = `${rows.length} result${rows.length === 1 ? "" : "s"}`;
     main.querySelector("#list").innerHTML = rows.length
       ? rows.slice(0, shown).map(card).join("") + (rows.length > shown ? `<button type="button" id="more">Show more</button>` : "")

@@ -50,3 +50,31 @@ th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--lin
 .band { font-size: 1.5em; font-weight: 700; }
 .notice { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--warn); border-radius: var(--radius); padding: 10px 14px; margin: 10px 0; }
 .empty { text-align: center; padding: 30px; color: var(--muted); background: var(--card); border: 1px dashed var(--line); border-radius: var(--radius); }
+
+/* ---- livelier look ---- */
+.top { background: linear-gradient(90deg, #1f4e8c, #2f6fbf); border: 0; }
+.top .brand, .top .brand span, .top nav a { color: #fff; } .top .brand span { opacity: .8; }
+.top nav a.active, .top nav a:hover { background: rgba(255,255,255,.18); color: #fff; }
+.hero { background: linear-gradient(135deg, #1f4e8c, #3a86d4 60%, #36b3a3); color: #fff; border-radius: 16px; padding: 28px 24px; margin-bottom: 8px; }
+.hero h1 { font-size: clamp(1.4em, 4vw, 2.1em); margin: 0 0 6px; } .hero p { margin: 0 0 16px; opacity: .92; }
+.hero form { display: flex; gap: 8px; max-width: 640px; }
+.hero input { flex: 1; padding: 12px 14px; border: 0; font-size: 1.05em; color: #1d2433; background: #fff; }
+.hero button { background: #ffb020; border-color: #ffb020; color: #1d2433; font-weight: 700; padding: 0 20px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; grid-column: 1 / -1; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 99px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); font-size: .92em; cursor: pointer; text-decoration: none; transition: all .15s; }
+.chip:hover { border-color: var(--brand); color: var(--brand); transform: translateY(-1px); }
+.chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chip:has(input:checked) { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+.chip:has(input:focus-visible) { outline: 3px solid var(--info); outline-offset: 2px; }
+.hero .chip { background: rgba(255,255,255,.15); border-color: rgba(255,255,255,.4); color: #fff; }
+.hero .chip:hover { background: #fff; color: #1f4e8c; }
+.card { border-left: 4px solid var(--line); transition: transform .15s, box-shadow .15s; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(20,40,80,.10); }
+.card.t-scholarship { border-left-color: #36b3a3; } .card.t-admission { border-left-color: #3a86d4; } .card.t-research_position { border-left-color: #8a5cd6; }
+.badge.b-ok { background: color-mix(in srgb, var(--ok) 12%, transparent); } .badge.b-bad { background: color-mix(in srgb, var(--bad) 12%, transparent); }
+.badge.b-warn { background: color-mix(in srgb, var(--warn) 14%, transparent); }
+.tile { transition: transform .15s; } .tile:hover { transform: translateY(-2px); } .tile b { color: var(--brand); }
+@media (max-width: 600px) { .hero { padding: 20px 16px; } .hero form { flex-direction: column; } .hero button { padding: 10px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+main:focus-visible { outline: none; }  /* router moves focus here for screen readers; no visible ring needed */

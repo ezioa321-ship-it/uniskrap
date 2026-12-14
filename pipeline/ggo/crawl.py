@@ -171,7 +171,10 @@ def pick(unis: list[dict], state: dict, batch: int, only: set[str] | None) -> li
 
 
 async def crawl(batch: int, only: set[str] | None, concurrency: int) -> None:
-    unis = load_json(DATA / "universities.json", [])
+    # Scholarship providers (government portals etc.) crawl like universities, ahead of them (rank 0).
+    providers = [{**p, "domain": urlsplit(p["homepage"]).hostname.removeprefix("www."), "research_rank": 0}
+                 for p in load_json(DATA / "providers.json", [])]
+    unis = providers + load_json(DATA / "universities.json", [])
     state = load_json(STATE, {})
     subjects = load_subjects()
     todo = pick(unis, state, batch, only)
