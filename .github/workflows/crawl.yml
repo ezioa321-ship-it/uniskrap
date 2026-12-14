@@ -1,25 +1,28 @@
 name: Crawl universities
 on:
   schedule:
-    - cron: "17 */6 * * *"   # every 6 hours; each run takes the least recently crawled sites
+    - cron: "17 */2 * * *"   # every 2 hours; each run takes the least recently crawled sites
   workflow_dispatch:
     inputs:
       batch:
         description: "Universities per run"
-        default: "150"
+        default: "1000"
+      concurrency:
+        description: "Sites crawled in parallel (each site still gets 1 request / 3 s)"
+        default: "40"
 permissions:
   contents: write
 concurrency: data-writes
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip, cache-dependency-path: pipeline/pyproject.toml }
       - run: pip install -e pipeline
-      - run: python -m ggo.crawl --batch "${{ inputs.batch || 150 }}"
+      - run: python -m ggo.crawl --batch "${{ inputs.batch || 1000 }}" --concurrency "${{ inputs.concurrency || 40 }}"
         env:
           GGO_BOT_CONTACT: ${{ vars.GGO_BOT_CONTACT }}
       - run: python -m ggo.records sync
