@@ -21,6 +21,8 @@ const OLD_STATUS = { "Ready to apply": "Application started", Applied: "Submitte
 const S = { saved: store.get("saved", {}), profile: store.get("profile", null), compare: store.get("compare", []),
             viewed: store.get("viewed", []), byKey: {}, filters: {}, scroll: {} };
 for (const s of Object.values(S.saved)) s.status = OLD_STATUS[s.status] || s.status;
+// Profiles from before v2 saved a blank experience field as 0; v2 keeps blank (unknown) apart from 0 (none).
+if (S.profile && !S.profile.v) for (const k of ["researchMonths", "workMonths", "publications"]) if (!S.profile[k]) S.profile[k] = null;
 
 async function json(path) {
   const r = await fetch(path);
@@ -295,8 +297,8 @@ async function explore(id) {
   const f = { q: "", mode: "all", src: "", type: "", country: "", degree: "", subject: "", status: "", funding: "", intake: "", contract: "",
               elig: "", dated: "", sort: "relevance", shown: 30, ...(S.filters[id] || {}) };
   main.innerHTML = `<h1>${h(P.title)}</h1><p class="muted small">${h(P.intro)}</p>${skeleton(4)}`;
-  const my = nav, items = (await allItems()).filter(o => !P.type || o.type === P.type);
-  if (stale(my)) return;
+  const loadTok = nav, items = (await allItems()).filter(o => !P.type || o.type === P.type);
+  if (stale(loadTok)) return;
   const p = S.profile, M = p ? matcher(p) : null;
   const sel = (name, lbl, pairs) => `<label>${lbl}<select name="${name}">${options(pairs, f[name])}</select></label>`;
   main.innerHTML = `<h1>${h(P.title)}</h1><p class="muted small">${h(P.intro)}</p>
@@ -352,7 +354,7 @@ async function explore(id) {
       : `<div class="empty">No results. ${act ? "Try removing a filter, or " : ""}${q ? "try a shorter search term." : ""}${f.mode === "matches" ? " Widen the subjects or countries in your profile." : ""}</div>`;
     main.querySelector("#more")?.addEventListener("click", () => { f.shown += 30; S.filters[id].shown = f.shown; render(); });
   };
-  const later = debounce(() => { f.shown = 30; render(); });
+  const my = nav, later = debounce(() => { if (!stale(my)) { f.shown = 30; render(); } });
   form.oninput = later;
   form.onsubmit = e => e.preventDefault();
   main.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => {
@@ -556,7 +558,7 @@ async function universities() {
     main.querySelector("#more").hidden = rows.length <= f.shown;
   };
   main.querySelector("#rows").onclick = e => { const a = e.target.closest("[data-uni]"); if (a) S.filters.explore = { q: a.dataset.uni, country: a.dataset.cc }; };
-  form.oninput = debounce(() => { f.shown = 50; render(); });
+  form.oninput = debounce(() => { if (!stale(my)) { f.shown = 50; render(); } });
   form.onsubmit = e => e.preventDefault();
   main.querySelector("#more").onclick = () => { f.shown += 50; render(); };
   render();
@@ -665,9 +667,9 @@ async function profileView() {
       intake: t("intake"), fundingNeed: t("fundingNeed"), countries: fd.getAll("countries"), subjects: fd.getAll("subjects") };
     const bad = [...prof.querySelectorAll("input")].filter(i => !i.checkValidity()).map(i => i.closest("label")?.firstChild?.textContent?.trim());
     if (np.gpa != null && np.gpaScale != null && np.gpa > np.gpaScale) bad.push("Grade is higher than the grading scale");
-    main.querySelector("#valid").textContent = bad.length ? "Please check: " + bad.join(", ") + ". Other fields were saved." : "";
+    prof.querySelector("#valid").textContent = bad.length ? "Please check: " + bad.join(", ") + ". Other fields were saved." : "";
     for (const i of prof.querySelectorAll("input")) if (!i.checkValidity()) np[i.name] = null;  // never keep out-of-range values
-    S.profile = np; store.set("profile", np);
+    np.v = 2; S.profile = np; store.set("profile", np);  // saved even if the user already left the page
     renderProfileResults(np, unis);
   };
   prof.oninput = debounce(e => e?.target?.id !== "cfilter" && update(), 250);
@@ -831,11 +833,31 @@ function applications() {
         added++;
       }
       store.set("saved", S.saved);
-      toast(`Restored ${added} application${added === 1 ? "" : "s"}. The profile in the backup was not changed here.`);
+      const prof = cleanProfile(data.profile);
+      if (prof) { S.profile = prof; store.set("profile", prof); }
+      toast(`Restored ${added} application${added === 1 ? "" : "s"}${prof ? " and your profile" : ""}.`);
       applications();
     } catch (err) { toast("Could not restore: " + err.message); }
   };
   render();
+}
+
+// Restore only known profile fields with the right types (the backup file is untrusted input).
+function cleanProfile(x) {
+  if (!x || typeof x !== "object") return null;
+  const num = v => typeof v === "number" && isFinite(v) && v >= 0 && v < 1e4 ? v : null;
+  const str = (v, re) => typeof v === "string" && re.test(v) ? v : null;
+  const text = v => typeof v === "string" ? v.slice(0, 120) : null;
+  return {
+    v: 2, target: ["masters", "doctoral"].includes(x.target) ? x.target : "masters", iso2: str(x.iso2, /^[A-Z]{2}$/), residence: str(x.residence, /^[A-Z]{2}$/),
+    birthYear: num(x.birthYear), highestDegree: ["bachelors", "masters", "doctoral"].includes(x.highestDegree) ? x.highestDegree : null,
+    degreeTitle: text(x.degreeTitle), degreeSubject: text(x.degreeSubject), institution: text(x.institution), gradYear: num(x.gradYear),
+    gpa: num(x.gpa), gpaScale: num(x.gpaScale), englishTest: ["IELTS", "TOEFL", "PTE", "Duolingo"].includes(x.englishTest) ? x.englishTest : null,
+    englishScore: num(x.englishScore), englishDate: str(x.englishDate, /^\d{4}-\d{2}-\d{2}$/), gre: num(x.gre), publications: num(x.publications),
+    researchMonths: num(x.researchMonths), workMonths: num(x.workMonths), intake: str(x.intake, /^\d{4}$/), fundingNeed: x.fundingNeed === "full" ? "full" : null,
+    countries: Array.isArray(x.countries) ? x.countries.filter(c => /^[A-Z]{2}$/.test(c)) : [],
+    subjects: Array.isArray(x.subjects) ? x.subjects.filter(c => S.subjectName[c]) : [],
+  };
 }
 
 // ------------------------------------------------------------ preparation centre

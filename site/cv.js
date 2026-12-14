@@ -185,14 +185,24 @@ export const OUTCOME = {
   missing: "Information missing", manual: "Manual confirmation needed",
 };
 const firstNum = s => { const m = String(s ?? "").match(/\d+(?:\.\d+)?/); return m ? parseFloat(m[0]) : NaN; };
-// The first number with its own unit: "2 years" → 24, "24 months (2 years)" → 24, "18" → 18.
-const months = s => { const m = String(s).match(/(\d+(?:\.\d+)?)\s*(years?|yrs?|months?)?/i); return !m ? NaN : /^y/i.test(m[2] || "") ? m[1] * 12 : +m[1]; };
-// Minimum for the applicant's own test: the number right after its name, else the only number when no other test is named.
-const TESTS = /IELTS|TOEFL|PTE|Duolingo|Cambridge|C1 Advanced/gi;
-function minFor(test, need) {
-  const own = need.match(new RegExp(test + "[^0-9]{0,25}(\\d+(?:\\.\\d+)?)", "i"));
-  if (own) return +own[1];
-  return (need.match(TESTS) || []).some(t => t.toUpperCase() !== test.toUpperCase()) ? NaN : firstNum(need);
+// Minimum length in months: the first number (or lower end of a range) with its unit.
+// "2 years" → 24, "24 months (2 years)" → 24, "3+ years" → 36, "two (2) years" → 24, "2–3 years" → 24, "18" → 18.
+function months(s) {
+  const m = String(s).match(/(\d+(?:\.\d+)?)[^a-z\d]*?(?:(?:to|–|-)\s*\d+(?:\.\d+)?\s*)?\+?\)?\s*(years?|yrs?|months?)/i);
+  if (m) return /^y/i.test(m[2]) ? m[1] * 12 : +m[1];
+  return /year|month/i.test(s) ? NaN : firstNum(s);
+}
+// Minimum for the applicant's own test: the number right after its name (in the minimum, then in the name);
+// otherwise the only number, but only when no other test is named anywhere.
+const TESTS = /\b(?:IELTS|TOEFL|PTE|Duolingo|Cambridge)\b/gi;
+const names = (s, test) => new RegExp(`\\b${test}\\b`, "i").test(s);
+function minFor(test, name, need) {
+  for (const s of [need, name]) {
+    const own = s.match(new RegExp(`\\b${test}\\b[^0-9]{0,25}(\\d+(?:\\.\\d+)?)`, "i"));
+    if (own) return +own[1];
+  }
+  const others = `${name} ${need}`.match(TESTS) || [];
+  return others.some(t => t.toUpperCase() !== test.toUpperCase()) ? NaN : firstNum(need);
 }
 
 function checkOne(q, p, year) {
@@ -202,26 +212,35 @@ function checkOne(q, p, year) {
     case "english_test": {
       if (!p.englishTest || p.englishScore == null) return row("missing", "No English test score in your profile");
       const yours = `${p.englishTest} ${p.englishScore}`;
-      if (!`${q.name} ${need}`.toUpperCase().includes(p.englishTest.toUpperCase())) return row("manual", yours, "The requirement names a different test; check whether yours is accepted.");
-      const min = minFor(p.englishTest, need);
+      if (!names(`${q.name} ${need}`, p.englishTest)) return row("manual", yours, "The requirement names a different test; check whether yours is accepted.");
+      const min = minFor(p.englishTest, q.name, need);
       if (isNaN(min)) return row("manual", yours, "No minimum published for your test here.");
       return row(p.englishScore >= min ? "meets" : "fails", yours);
     }
     case "age_limit": {
       if (!p.birthYear) return row("missing", "No birth year in your profile");
       const part = need.split(/[,;]/).find(x => (p.target === "doctoral" ? /ph\.?d|doctor/i : /master/i).test(x)) || need;
-      const limit = firstNum(part), age = year - p.birthYear;
-      const yours = `about ${age} (born ${p.birthYear})`;
+      const age = year - p.birthYear, yours = `about ${age} (born ${p.birthYear})`;
+      const born = part.match(/\b(19|20)\d{2}\b/);  // "born on or after April 2, 1992"
+      if (born) {
+        const y = +born[0], dir = /after|later/i.test(part) ? 1 : /before|earlier/i.test(part) ? -1 : 0;
+        if (!dir || p.birthYear === y) return row("manual", yours, "The limit is a birth date: check your exact date of birth against it.");
+        return row((p.birthYear - y) * dir > 0 ? "meets" : "fails", yours);
+      }
+      const limit = firstNum(part);
       if (isNaN(limit)) return row("manual", yours);
       if (Math.abs(age - limit) <= 1) return row("manual", yours, "Close to the limit: your exact birth date and the cut-off date matter.");
       return row(age < limit ? "meets" : "fails", yours);
     }
     case "min_grade": {
       if (p.gpa == null || !p.gpaScale) return row("missing", "No grade in your profile");
-      const yours = `${p.gpa} / ${p.gpaScale}`, m = need.match(/(\d+(?:\.\d+)?)\s*(?:\/|out of)\s*(\d+(?:\.\d+)?)/i);
-      const ratio = m ? m[1] / m[2] : /%/.test(need) ? firstNum(need) / 100 : NaN;
-      if (isNaN(ratio)) return row("manual", yours, "Grading systems differ; the provider decides how your grade converts.");
-      return row(p.gpa / p.gpaScale >= ratio ? "meets" : "fails", yours, "Compared as a share of the scale; the provider may convert grades differently.");
+      // Compare only on the same scale (x / 4 with a 4-point grade, % with a 100-point grade); anything else is the provider's conversion.
+      const yours = `${p.gpa} / ${p.gpaScale}`;
+      const same = [...need.matchAll(/(\d+(?:\.\d+)?)\s*(?:\/|out of)\s*(\d+(?:\.\d+)?)/gi)].find(m => +m[2] === p.gpaScale);
+      const pct = p.gpaScale === 100 && need.match(/(\d+(?:\.\d+)?)\s*%/);
+      const min = same ? +same[1] : pct ? +pct[1] : NaN;
+      if (isNaN(min)) return row("manual", yours, "Published on a different grading scale; the provider decides how your grade converts.");
+      return row(p.gpa >= min ? "meets" : "fails", yours);
     }
     case "work_experience": case "research_experience": {
       const have = q.kind === "work_experience" ? p.workMonths : p.researchMonths, what = q.kind === "work_experience" ? "work" : "research";
