@@ -59,7 +59,7 @@ function fundingKinds(r) {
   const k = new Set(), ft = r.funding?.funding_type;
   if (ft && ft !== "unknown") k.add(ft === "stipend_only" ? "stipend" : ft);
   for (const b of r.benefits || []) {
-    if (b.benefit_type === "tuition" && ["full", "partial", "fixed_amount"].includes(b.coverage)) k.add("tuition_waiver");
+    if (b.benefit_type === "tuition") { if (b.coverage === "full") k.add("tuition_waiver"); else if (["partial", "fixed_amount"].includes(b.coverage)) k.add("partially_funded"); }
     if (b.benefit_type === "stipend") k.add(r.employment_contract === "yes" ? "salary" : "stipend");
   }
   if (r.employment_contract === "yes") k.add("salary");
@@ -240,7 +240,7 @@ async function dashboard() {
   const viewed = S.viewed.map(k => S.byKey[k] || S.saved[k]).filter(Boolean).slice(0, 5);
   const QUICK = [["Master's / MS", "programmes", { degree: "masters" }], ["PhD positions", "research", {}], ["Fully funded", "funding", { funding: "fully_funded" }],
     ["Open now", "explore", { status: "open" }], ["2027 intake", "explore", { intake: "2027" }], ["Has a confirmed deadline", "explore", { sort: "deadline", dated: "1" }]];
-  const pct = Math.round(profileFilled(p) * 100);
+  const pct = Math.round(profileFilled(p) * 100), my = nav;
   main.innerHTML = `<h1>My Study Planner</h1>
     <form id="hs" role="search" class="search-lg"><input name="q" type="search" list="suggest" autocomplete="off"
         placeholder="Programme, subject, university, country, scholarship or research topic" aria-label="Search all opportunities">
@@ -276,7 +276,7 @@ async function dashboard() {
   const recs = [...S.records].sort((a, b) => b.added.localeCompare(a.added)).slice(0, 4);
   const leads = (await loadLeads()).filter(o => o.is2027).sort((a, b) => (b.lead.first_seen || "").localeCompare(a.lead.first_seen || "")).slice(0, 4);
   const box = main.querySelector("#recent");
-  if (box) box.innerHTML = [...recs, ...leads].map(o => card(o, `<div class="small muted">Added ${h(o.added)}</div>`)).join("") || `<div class="empty">No data yet.</div>`;
+  if (box && !stale(my)) box.innerHTML = [...recs, ...leads].map(o => card(o, `<div class="small muted">Added ${h(o.added)}</div>`)).join("") || `<div class="empty">No data yet.</div>`;
 }
 function suggestList() {
   const names = [...S.subjects.map(s => s.name), ...countryPairs(S.records.map(o => o.country).concat(Object.keys(S.stats.leads_by_country || {}))).map(c => c[1]),
@@ -295,7 +295,8 @@ async function explore(id) {
   const f = { q: "", mode: "all", src: "", type: "", country: "", degree: "", subject: "", status: "", funding: "", intake: "", contract: "",
               elig: "", dated: "", sort: "relevance", shown: 30, ...(S.filters[id] || {}) };
   main.innerHTML = `<h1>${h(P.title)}</h1><p class="muted small">${h(P.intro)}</p>${skeleton(4)}`;
-  const items = (await allItems()).filter(o => !P.type || o.type === P.type);
+  const my = nav, items = (await allItems()).filter(o => !P.type || o.type === P.type);
+  if (stale(my)) return;
   const p = S.profile, M = p ? matcher(p) : null;
   const sel = (name, lbl, pairs) => `<label>${lbl}<select name="${name}">${options(pairs, f[name])}</select></label>`;
   main.innerHTML = `<h1>${h(P.title)}</h1><p class="muted small">${h(P.intro)}</p>
@@ -388,7 +389,9 @@ function fundingTable(r) {
 }
 async function detail(key) {
   main.innerHTML = skeleton(3);
+  const my = nav;
   if (key.startsWith("l:")) await loadLeads();
+  if (stale(my)) return;
   const o = S.byKey[key], s = S.saved[key];
   if (!o) {
     main.innerHTML = `<h1>${h(s?.title || "Not found")}</h1><div class="empty">This item is no longer in the data (the page may have moved or been removed).
@@ -421,7 +424,7 @@ async function detail(key) {
       ${row("Verification", h(VER.unverified_discovery[2]))}</tbody></table>`;
   } else {
     const dl = r.deadlines || [], req = r.requirements || [];
-    const checks = checkRequirements(r, p).filter((x, i) => i === 0 || req[i - 1]?.kind !== "document");
+    const checks = checkRequirements(r, p);
     const docs = req.filter(q => q.kind === "document");
     const contract = { yes: "Salaried employment contract", no: "Studentship / scholarship (not employment)" }[r.employment_contract];
     body = `<h2>Overview</h2><table class="kv-table"><tbody>
@@ -473,7 +476,9 @@ async function detail(key) {
 
 async function compare() {
   main.innerHTML = skeleton(2);
+  const my = nav;
   if (S.compare.some(k => k.startsWith("l:"))) await loadLeads();
+  if (stale(my)) return;
   const list = S.compare.map(k => S.byKey[k]).filter(Boolean);
   if (list.length < 2) {
     main.innerHTML = `<h1>Compare</h1><div class="empty">Tick “Compare” on 2 to 4 opportunities, then come back here. ${list.length ? `(${list.length} selected)` : ""}</div>`;
@@ -514,7 +519,8 @@ const linkCell = l => l ? `${ext(l.href, l.name)} <span class="small muted">${l.
 
 async function universities() {
   main.innerHTML = `<h1>University Explorer</h1>${skeleton(3)}`;
-  const unis = await loadUnis();
+  const my = nav, unis = await loadUnis();
+  if (stale(my)) return;
   const f = { q: "", country: "", lo: "", hi: "", shown: 50, ...(S.filters.universities || {}) };
   main.innerHTML = `<h1>University Explorer</h1>
     <p class="muted small">All ${h(unis.length.toLocaleString("en"))} higher-education institutions in OpenAlex (open data). <b>Research rank</b> orders them by
@@ -531,6 +537,7 @@ async function universities() {
     <p><button type="button" id="more">Show more</button></p>`;
   const leadCount = {};
   (await loadLeads()).forEach(o => leadCount[o.lead.uni] = (leadCount[o.lead.uni] || 0) + 1);
+  if (stale(my)) return;
   const form = main.querySelector("#f");
   let rows = [];
   const render = () => {
@@ -572,7 +579,8 @@ async function pdfText(file) {
 
 async function profileView() {
   main.innerHTML = `<h1>Profile &amp; Eligibility</h1>${skeleton(3)}`;
-  const unis = await loadUnis();
+  const my = nav, unis = await loadUnis();
+  if (stale(my)) return;
   const ccs = countryPairs(unis.map(u => u.country));
   const p = { target: "masters", countries: [], subjects: [], ...(S.profile || {}) };
   const yr = new Date().getFullYear();
@@ -633,6 +641,7 @@ async function profileView() {
       const nat = (parsed.nationality || "").toLowerCase().slice(0, 4);  // "Bangladeshi" → Bangladesh, "Indian" → India
       parsed.iso2 = nat.length === 4 ? ccs.find(([, n]) => n.toLowerCase().startsWith(nat))?.[0] ?? null : null;
       const guessed = parsed.gpaScaleGuessed;
+      for (const k of ["researchMonths", "workMonths", "publications"]) if (!parsed[k]) parsed[k] = null;  // "none found" is not "none"
       for (const k of ["nationality", "gpaScaleGuessed"]) delete parsed[k];
       fill(parsed);
       msg.textContent = (text.trim().length < 200 ? "Very little text found (a scanned PDF?). " : "Done. ")
@@ -652,7 +661,7 @@ async function profileView() {
     const np = { target: fd.get("target"), iso2: t("iso2"), residence: t("residence"), birthYear: n("birthYear"),
       highestDegree: t("highestDegree"), degreeTitle: t("degreeTitle"), degreeSubject: t("degreeSubject"), institution: t("institution"), gradYear: n("gradYear"),
       gpa: n("gpa"), gpaScale: n("gpaScale"), englishTest: t("englishTest"), englishScore: n("englishScore"), englishDate: t("englishDate"),
-      gre: n("gre"), publications: n("publications") || 0, researchMonths: n("researchMonths") || 0, workMonths: n("workMonths") || 0,
+      gre: n("gre"), publications: n("publications"), researchMonths: n("researchMonths"), workMonths: n("workMonths"),  // blank = unknown, 0 = none
       intake: t("intake"), fundingNeed: t("fundingNeed"), countries: fd.getAll("countries"), subjects: fd.getAll("subjects") };
     const bad = [...prof.querySelectorAll("input")].filter(i => !i.checkValidity()).map(i => i.closest("label")?.firstChild?.textContent?.trim());
     if (np.gpa != null && np.gpaScale != null && np.gpa > np.gpaScale) bad.push("Grade is higher than the grading scale");
@@ -667,9 +676,9 @@ async function profileView() {
 
 let matchRun = 0;
 async function renderProfileResults(p, unis) {
-  const run = ++matchRun;  // ignore results of older, slower calls
+  const run = ++matchRun, my = nav;  // ignore results of older, slower calls and of pages already left
   const items = await allItems();
-  if (run !== matchRun) return;
+  if (run !== matchRun || stale(my)) return;
   const M = matcher(p), all = items.filter(M.ok).sort((x, y) => M.rel(y) - M.rel(x) || byUrgency(x, y));
   const perUni = {};
   all.forEach(o => o.lead && (perUni[o.lead.uni] = (perUni[o.lead.uni] || 0) + 1));
@@ -905,7 +914,10 @@ const ROUTES = {
 };
 const ALIAS = { opportunities: "explore", scholarships: "funding", phd: "research", cv: "profile", deadlines: "calendar", saved: "applications", about: "sources" };
 let current = "";
+let nav = 0;  // bumped on every navigation; views drop their output when it has moved on
+const stale = my => my !== nav;
 async function route() {
+  nav++;
   S.scroll[current] = window.scrollY;
   const path = location.hash.replace(/^#\/?/, "");
   let [name, ...rest] = path.split("/");

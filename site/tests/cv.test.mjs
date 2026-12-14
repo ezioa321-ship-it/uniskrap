@@ -113,3 +113,19 @@ test("requirement checks give evidence-backed outcomes, never a score", async ()
   assert.equal(checkRequirements(rec, { ...p, target: "doctoral", birthYear: 1990 }, undefined, 2026)[2].outcome, "manual");
   assert.equal(checkRequirements(rec, { ...p, target: "doctoral", birthYear: 1985 }, undefined, 2026)[2].outcome, "fails");
 });
+
+test("requirement checks: per-test minimums, units, documents and blank vs zero", async () => {
+  const { checkRequirements } = await import("../cv.js");
+  const out = (reqs, p) => checkRequirements({ requirements: reqs }, p, undefined, 2026).slice(1).map(r => `${r.requirement}:${r.outcome}`);
+  const eng = [{ kind: "english_test", name: "English proficiency", level: "required", min_value: "IELTS 6.5 / TOEFL iBT 90" }];
+  assert.deepEqual(out(eng, { englishTest: "TOEFL", englishScore: 70 }), ["English proficiency:fails"]);
+  assert.deepEqual(out(eng, { englishTest: "TOEFL", englishScore: 95 }), ["English proficiency:meets"]);
+  assert.deepEqual(out(eng, { englishTest: "PTE", englishScore: 70 }), ["English proficiency:manual"]);
+  const work = [{ kind: "work_experience", name: "Work", level: "required", min_value: "24 months (2 years)" }];
+  assert.deepEqual(out(work, { workMonths: 30 }), ["Work:meets"]);
+  assert.deepEqual(out(work, { workMonths: 0 }), ["Work:fails"]);
+  assert.deepEqual(out(work, {}), ["Work:missing"]);
+  const docs = [{ kind: "document", name: "Portfolio", level: "not_required" }, { kind: "english_test", name: "IELTS", level: "required", min_value: "6.5" },
+    { kind: "document", name: "CV", level: "required" }];
+  assert.deepEqual(out(docs, { englishTest: "IELTS", englishScore: 7 }), ["IELTS:meets"]);
+});

@@ -185,7 +185,15 @@ export const OUTCOME = {
   missing: "Information missing", manual: "Manual confirmation needed",
 };
 const firstNum = s => { const m = String(s ?? "").match(/\d+(?:\.\d+)?/); return m ? parseFloat(m[0]) : NaN; };
-const months = s => { const n = firstNum(s); return /year|yr/i.test(s) ? n * 12 : n; };  // "2 years" → 24, "18 months" → 18
+// The first number with its own unit: "2 years" → 24, "24 months (2 years)" → 24, "18" → 18.
+const months = s => { const m = String(s).match(/(\d+(?:\.\d+)?)\s*(years?|yrs?|months?)?/i); return !m ? NaN : /^y/i.test(m[2] || "") ? m[1] * 12 : +m[1]; };
+// Minimum for the applicant's own test: the number right after its name, else the only number when no other test is named.
+const TESTS = /IELTS|TOEFL|PTE|Duolingo|Cambridge|C1 Advanced/gi;
+function minFor(test, need) {
+  const own = need.match(new RegExp(test + "[^0-9]{0,25}(\\d+(?:\\.\\d+)?)", "i"));
+  if (own) return +own[1];
+  return (need.match(TESTS) || []).some(t => t.toUpperCase() !== test.toUpperCase()) ? NaN : firstNum(need);
+}
 
 function checkOne(q, p, year) {
   const row = (outcome, yours, note = "") => ({ outcome, yours, note });
@@ -194,9 +202,10 @@ function checkOne(q, p, year) {
     case "english_test": {
       if (!p.englishTest || p.englishScore == null) return row("missing", "No English test score in your profile");
       const yours = `${p.englishTest} ${p.englishScore}`;
-      if (!q.name.toUpperCase().includes(p.englishTest.toUpperCase())) return row("manual", yours, "The requirement names a different test; check whether yours is accepted.");
-      if (isNaN(firstNum(need))) return row("manual", yours, "No minimum score published here.");
-      return row(p.englishScore >= firstNum(need) ? "meets" : "fails", yours);
+      if (!`${q.name} ${need}`.toUpperCase().includes(p.englishTest.toUpperCase())) return row("manual", yours, "The requirement names a different test; check whether yours is accepted.");
+      const min = minFor(p.englishTest, need);
+      if (isNaN(min)) return row("manual", yours, "No minimum published for your test here.");
+      return row(p.englishScore >= min ? "meets" : "fails", yours);
     }
     case "age_limit": {
       if (!p.birthYear) return row("missing", "No birth year in your profile");
@@ -216,9 +225,9 @@ function checkOne(q, p, year) {
     }
     case "work_experience": case "research_experience": {
       const have = q.kind === "work_experience" ? p.workMonths : p.researchMonths, what = q.kind === "work_experience" ? "work" : "research";
-      const yours = `${have || 0} months of ${what} experience`;
-      if (!have) return row("missing", `No ${what} experience in your profile`);
-      if (isNaN(firstNum(need))) return row("manual", yours, "No minimum length published here; check what counts.");
+      if (have == null) return row("missing", `No ${what} experience entered in your profile`);
+      const yours = `${have} months of ${what} experience`;
+      if (isNaN(months(need))) return have ? row("manual", yours, "No minimum length published here; check what counts.") : row("fails", yours);
       return row(have >= months(need) ? "meets" : "fails", yours);
     }
     case "prior_degree":
@@ -236,7 +245,7 @@ export function checkRequirements(rec, p, nat = eligibility(rec, p?.iso2), year 
     yours: p.iso2 || "Not set", note: "",
   }];
   for (const q of rec.requirements || []) {
-    if (q.level === "not_required") continue;
+    if (q.level === "not_required" || q.kind === "document") continue;  // documents are listed separately, not checked
     rows.push({ requirement: q.name, published: [q.min_value && `minimum ${q.min_value}`, q.details].filter(Boolean).join(" — "),
       evidence: q.evidence, optional: q.level === "optional", ...checkOne(q, p, year) });
   }
