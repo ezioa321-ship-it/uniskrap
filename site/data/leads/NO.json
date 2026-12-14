@@ -1,5 +1,201 @@
 [
 {
+"id": "3bc66f77fd23",
+"url": "https://www.bi.no/en/programmes-and-individual-courses/admissions/tuition-fees/tuition-fee-master-of-science",
+"title": "Tuition fees Master | BI",
+"uni": "I181046868",
+"uni_name": "BI Norwegian Business School",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Tuition fees for the 2027-28 academic year"
+],
+"hash": "8a4d5fd501e9670d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "8e15b0521945",
+"url": "https://www.bi.no/en/programmes-and-individual-courses/admissions/tuition-fees/tuition-fees-executive",
+"title": "Tuition fees Executive | BI",
+"uni": "I181046868",
+"uni_name": "BI Norwegian Business School",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "48659c952e5c2949",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "7b52e2b0ccfc",
+"url": "https://www.bi.no/en/programmes-and-individual-courses/phd/scholarships-and-funding",
+"title": "Scholarships | BI",
+"uni": "I181046868",
+"uni_name": "BI Norwegian Business School",
+"country": "NO",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "698e3dfb7fe9631f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "fc313bbcb3a8",
+"url": "https://www.bi.no/en/programmes-and-individual-courses/scholarships/reitan-master-scholarship",
+"title": "Reitan Retail Master Scholarship | BI",
+"uni": "I181046868",
+"uni_name": "BI Norwegian Business School",
+"country": "NO",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Deadline",
+"Application deadline is March 1",
+"Scholarships not accepted by the deadline will be withdrawn/cancelled and awarded to another candidate."
+],
+"hash": "579a1df5e5c321f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "78e91919e0a6",
+"url": "https://www.oslomet.no/en/study/admission/admission-master",
+"title": "Admission to international master's degree programmes",
+"uni": "I184531372",
+"uni_name": "OsloMet – Oslo Metropolitan University",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"You have to submit all required documents within the deadline.",
+"The application portal opens on 15 October for the deadline 1 November, and on 1 January for the March and April deadlines.",
+"Your application will be considered invalid if you have not uploaded any supporting documents within the deadline."
+],
+"hash": "f8a2a6d1cccf0319",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "ffd150615a7d",
+"url": "https://www.oslomet.no/en/study/sam/phd-sam/phd-application-admission",
+"title": "Application process for PhD programme and PhD courses in Social Sciences",
+"uni": "I184531372",
+"uni_name": "OsloMet – Oslo Metropolitan University",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "d25f8f9fcba9c8c4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "72557bf5334f",
+"url": "https://www.oslomet.no/programplaner-emneplaner/program/PENG/2027/V%C3%85R",
+"title": "PhD Programme in Engineering Science",
+"uni": "I184531372",
+"uni_name": "OsloMet – Oslo Metropolitan University",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"humanities",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Gjelder fraVår 2027",
+"ProgramhistorikkProgramhistorikkVår 2027"
+],
+"hash": "3dd7589a8fd35044",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "0df4b1060945",
+"url": "https://www.oslomet.no/programplaner-emneplaner/program/PINS/2027/V%C3%85R",
+"title": "PhD Programme in Innovation for Sustainability",
+"uni": "I184531372",
+"uni_name": "OsloMet – Oslo Metropolitan University",
+"country": "NO",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"environment",
+"humanities",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Gjelder fraVår 2027",
+"ProgramhistorikkProgramhistorikkVår 2027"
+],
+"hash": "b3f7c5407e64e20f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
 "id": "16339bd26b8f",
 "url": "https://www.hf.uio.no/iln/studier/master/masterstipend/Masterstipend-dramatisk%20litteratur.html",
 "title": "Masterstipend - dramatisk litteratur\n       - Institutt for lingvistiske og nordiske studier",
@@ -166,5 +362,259 @@
 "first_seen": "2026-12-14T08:46:29+00:00",
 "last_checked": "2026-12-14T08:46:29+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "0c5610f59925",
+"url": "https://www.uia.no/english/studies/how-to-apply/academic-basis-for-admission-to-master-programmes.html",
+"title": "Academic basis for admission to master's programmes\n       - University of Agder",
+"uni": "I200650556",
+"uni_name": "University of Agder",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"humanities",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "2bc3802d1c6f3305",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "15a81a828dd1",
+"url": "https://www.uia.no/english/studies/how-to-apply/tuition-fees/index.html",
+"title": "Tuition fees\n       - University of Agder",
+"uni": "I200650556",
+"uni_name": "University of Agder",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Please see current rates for the 2027/2028 academic year.",
+"The rates for 2027/2028 apply to all paying students, regardless of whether they are currently in their first, second, or third year of study",
+"The University of Agder does not offer any scholarships for 2027/2028",
+"Deadline for students with admission in February is 10 March"
+],
+"hash": "1e7782cfd2c3f23d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "e6e1bdb4a295",
+"url": "https://www.ntnu.edu/phd",
+"title": "PhD - NTNU",
+"uni": "I204778367",
+"uni_name": "Norwegian University of Science and Technology",
+"country": "NO",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "e5bc3c5118ca9915",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "08e405f5a8e1",
+"url": "https://www.ntnu.edu/studies/financing-and-scholarships",
+"title": "Studies - Financing and scholarships - NTNU",
+"uni": "I204778367",
+"uni_name": "Norwegian University of Science and Technology",
+"country": "NO",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "85916b1365f33336",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "35306fca584a",
+"url": "https://www.ntnu.edu/studies/international/master",
+"title": "Master's programmes in English - NTNU",
+"uni": "I204778367",
+"uni_name": "Norwegian University of Science and Technology",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"Start of studies 2026/2027: August 10th",
+"Tentative overview of master's programmes that will be available in the admission process for the academic year 2027-2028:",
+"¹ This programme may have different application procedures and/or deadlines than referred to in the application deadline guide",
+"Application deadline guide"
+],
+"hash": "4ea9b20409ad9278",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "f6ec54589c8f",
+"url": "https://www.nih.no/english/research/phd-program/about-phd/rules-and-regulations/phd-regulations-2019.html",
+"title": "Standard regulations for PhD before 2020 - Norwegian School of Sport Sciences",
+"uni": "I76283144",
+"uni_name": "Norwegian School of Sport Sciences",
+"country": "NO",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities",
+"food-safety"
+],
+"intake_2027": false,
+"snippets": [
+"The deadline for submitting a revised project description is 14 days.",
+"The start date will be the same as the date when the candidate’s funding begins.",
+"The maximum time permitted to complete a doctoral program is eight years from the start date, excluding legally established leaves and required duties.",
+"An application must be submitted as soon as the candidate realizes that it will be impossible to take the examination within the deadline and no later than nine months after the program has begun."
+],
+"hash": "a69c1e57d32b493a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "433a65215c8a",
+"url": "https://www.nih.no/english/research/phd-program/about-phd/rules-and-regulations/phd-regulations-2020.html",
+"title": "Standard regulations for PhD 2020  - Norwegian School of Sport Sciences",
+"uni": "I76283144",
+"uni_name": "Norwegian School of Sport Sciences",
+"country": "NO",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities",
+"food-safety"
+],
+"intake_2027": false,
+"snippets": [
+"The deadline for submitting a revised project description is 14 days.",
+"The start date will be the same as the date when the candidate’s funding begins.",
+"The maximum time permitted to complete a doctoral program is eight years from the start date, excluding legally established leaves and required duties.",
+"If the institution allows minor revisions to the thesis, a deadline normally not exceeding three (3) months will be set for completing such revisions."
+],
+"hash": "cd1cc8447c395221",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "640b15e87320",
+"url": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-to-masters-studies/application-procedure--masters-studies",
+"title": "Application procedure – master’s studies | NHHNHH",
+"uni": "I931913249",
+"uni_name": "Norwegian School of Economics",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"The information on this page is currently being updated and will be available before the application portal opens on 1 January 2027.",
+"From the autumn semester of 2027, NHH offers two master’s programmes taught in English:",
+"The deadline for presenting a valid test result is 15 February.",
+"You may change the order of priority before the application deadline, but not after."
+],
+"hash": "76b44a41ec7f0221",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "c6999d9cf94d",
+"url": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-to-masters-studies/documentation-requirements---masters-studies",
+"title": "Documentation requirements - master's studies | NHHNHH",
+"uni": "I931913249",
+"uni_name": "Norwegian School of Economics",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"The information on this page is currently being updated and will be available before the application portal opens on 1 January 2027.",
+"Within the application deadline, you must have completed the following two steps:",
+"Test scores must be no more than five years old at the time of the application deadline.",
+"Test scores must be no more than two years old at the time of the application deadline."
+],
+"hash": "5c98e9d0d9099770",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "3837aa7c76ed",
+"url": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-to-masters-studies/documentation-requirements---masters-studies/fraudulent-documents",
+"title": "Fraudulent documents | NHHNHH",
+"uni": "I931913249",
+"uni_name": "Norwegian School of Economics",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The deadline to appeal is three weeks from the date you received the rejection."
+],
+"hash": "fa151f5029ba3048",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-14T09:14:20+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]
