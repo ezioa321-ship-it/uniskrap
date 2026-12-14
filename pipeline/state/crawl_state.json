@@ -1,0 +1,95 @@
+{
+"buet.ac.bd": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:17:04+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"du.ac.bd": {
+"candidates": 10,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:17:04+00:00",
+"leads": 4,
+"requests": 11,
+"status": "ok"
+},
+"ku.dk": {
+"candidates": 3,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:17:04+00:00",
+"leads": 0,
+"requests": 10,
+"status": "ok"
+},
+"kyoto-u.ac.jp": {
+"candidates": 3,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:17:04+00:00",
+"leads": 1,
+"requests": 6,
+"status": "ok"
+},
+"ox.ac.uk": {
+"failures": 1,
+"last_crawled": "2026-12-14T08:15:42+00:00",
+"requests": 1,
+"status": "robots_disallow"
+},
+"snu.ac.kr": {
+"candidates": 29,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:17:04+00:00",
+"leads": 0,
+"requests": 11,
+"status": "ok"
+},
+"tum.de": {
+"candidates": 87,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:17:49+00:00",
+"leads": 7,
+"requests": 10,
+"status": "ok"
+},
+"ubc.ca": {
+"candidates": 3,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:17:04+00:00",
+"leads": 2,
+"requests": 6,
+"status": "ok"
+},
+"unimelb.edu.au": {
+"failures": 1,
+"last_crawled": "2026-12-14T08:17:04+00:00",
+"requests": 1,
+"status": "robots_disallow"
+},
+"uu.se": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:17:04+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"wur.nl": {
+"candidates": 186,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:17:04+00:00",
+"leads": 6,
+"requests": 14,
+"status": "ok"
+}
+}

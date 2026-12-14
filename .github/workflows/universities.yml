@@ -1,0 +1,25 @@
+name: Refresh university list
+on:
+  schedule:
+    - cron: "41 3 2 * *"   # monthly, from OpenAlex (free, CC0)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: data-writes
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -e pipeline
+      - run: python -m ggo.universities && python -m ggo.records sync
+      - run: |
+          git config user.name "ggo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh university list from OpenAlex"
+          git pull --rebase -X theirs && git push

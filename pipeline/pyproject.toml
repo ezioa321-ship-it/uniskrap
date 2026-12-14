@@ -1,0 +1,19 @@
+[project]
+name = "ggo"
+version = "0.2.0"
+description = "Global Graduate Opportunities: zero-cost discovery pipeline"
+requires-python = ">=3.12"
+dependencies = ["pydantic>=2.7", "httpx>=0.27"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["ggo*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,93 @@
+[
+ {
+  "meta": {
+   "id": "tum-linde-mdsi-master-stipendium-2027",
+   "lead_id": "49d416206446",
+   "verification_status": "partially_verified",
+   "extracted_by": "claude",
+   "extracted_at": "2026-12-14",
+   "last_checked": "2026-12-14",
+   "reviewer_notes": "Status 'open' inferred from the future deadline and the active application form on the page. Only for students already enrolled (since summer semester 2026) in five TUM data-science Master's programmes."
+  },
+  "record": {
+   "record_type": "scholarship",
+   "name": "Linde / MDSI Master Stipendium",
+   "provider_name": "Linde and Munich Data Science Institute (MDSI), Technical University of Munich",
+   "provider_category": "company",
+   "host_country": "DE",
+   "degree_levels": [
+    "masters"
+   ],
+   "official_source_url": "https://www.tum.de/studium/studienfinanzierung/stipendien/tum-stipendien/linde-master-stipendium",
+   "intake_year": 2027,
+   "application_status": {
+    "status": "open",
+    "evidence": {
+     "source_url": "https://www.tum.de/studium/studienfinanzierung/stipendien/tum-stipendien/linde-master-stipendium",
+     "excerpt": "Die Bewerbungsfrist für die nächste Stipendienvergabe ist der 31. Januar 2027."
+    }
+   },
+   "deadlines": [
+    {
+     "deadline_type": "scholarship",
+     "status": "confirmed",
+     "value": "2027-01-31",
+     "evidence": {
+      "source_url": "https://www.tum.de/studium/studienfinanzierung/stipendien/tum-stipendien/linde-master-stipendium",
+      "excerpt": "Die Bewerbungsfrist für die nächste Stipendienvergabe ist der 31. Januar 2027."
+     },
+     "timezone": "Europe/Berlin"
+    }
+   ],
+   "funding": {
+    "funding_type": "stipend_only",
+    "certainty": "competitive",
+    "separate_application": "yes",
+    "summary": "EUR 1,000 per month for at most 12 months; tuition not covered by this award.",
+    "evidence": {
+     "source_url": "https://www.tum.de/studium/studienfinanzierung/stipendien/tum-stipendien/linde-master-stipendium",
+     "excerpt": "Das Linde / MDSI Master Stipendium beträgt 1000 € monatlich und wird für höchstens zwölf Monate gewährt."
+    }
+   },
+   "benefits": [
+    {
+     "benefit_type": "stipend",
+     "money": {
+      "status": "confirmed",
+      "amount": "1000",
+      "currency": "EUR",
+      "period": "per_month",
+      "evidence": {
+       "source_url": "https://www.tum.de/studium/studienfinanzierung/stipendien/tum-stipendien/linde-master-stipendium",
+       "excerpt": "Das Linde / MDSI Master Stipendium beträgt 1000 € monatlich und wird für höchstens zwölf Monate gewährt."
+      }
+     },
+     "details": "höchstens zwölf Monate (at most twelve months)",
+     "evidence": {
+      "source_url": "https://www.tum.de/studium/studienfinanzierung/stipendien/tum-stipendien/linde-master-stipendium",
+      "excerpt": "Das Linde / MDSI Master Stipendium beträgt 1000 € monatlich und wird für höchstens zwölf Monate gewährt."
+     }
+    }
+   ],
+   "requirements": [
+    {
+     "kind": "prior_degree",
+     "name": "Current enrolment in an eligible TUM Master's programme",
+     "level": "required",
+     "details": "AI in Biomedicine, AI in Society, Data Engineering and Analytics, Information Engineering, Mathematics in Data Science; enrolled since summer semester 2026 or earlier.",
+     "evidence": {
+      "source_url": "https://www.tum.de/studium/studienfinanzierung/stipendien/tum-stipendien/linde-master-stipendium",
+      "excerpt": "Bewerberinnen und Bewerber müssen mindestens seit dem Sommersemester 2026 oder früher in einem dieser Masterstudiengänge eingeschrieben, das Wintersemester 2026/27 also mindestens ihr zweites Masterstudiensemester sein."
+     }
+    }
+   ],
+   "international_eligible": "yes",
+   "separate_application": "yes",
+   "admission_required_first": "yes",
+   "confidence": 0.85,
+   "subjects": [
+    "computer-science"
+   ]
+  }
+ }
+]

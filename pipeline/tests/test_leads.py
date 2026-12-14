@@ -1,0 +1,60 @@
+from ggo.crawl import canonical, merge, same_site
+from ggo.leads import classify, load_subjects, parse_html, url_score
+
+SUBJECTS = load_subjects()
+PAGE = """<html><head><title>MSc Food Safety - Admissions</title><script>var x="2027 PhD";</script></head>
+<body><nav>Home Admissions</nav><h1>MSc Food Safety</h1>
+<p>Applications for the master's programme starting in September 2027 open on 1 October 2026.</p>
+<p>Application deadline: 15.<span>\n</span>März 2027 for international applicants.</p>
+<p>Our food safety and food microbiology labs are world class. Food safety matters.</p>
+<a href="/apply">Apply now</a></body></html>"""
+
+
+def test_parse_html_strips_script_and_nav():
+    p = parse_html(PAGE)
+    assert p.title.startswith("MSc Food Safety")
+    assert "var x" not in p.text and "Home Admissions" not in p.text
+    assert p.links == ["/apply"]
+
+
+def test_classify_admission_page():
+    p = parse_html(PAGE)
+    lead = classify("https://u.example/msc-food-safety", p.title, p.text, SUBJECTS)
+    assert lead["kind"] == "admission" and lead["degrees"] == ["masters"]
+    assert lead["intake_2027"] and lead["subjects"][0] == "food-safety"
+    assert any("15. März 2027" in s for s in lead["snippets"])  # date not split mid-sentence or across elements
+    assert all(s in p.text.replace("15.\n", "15. ") for s in lead["snippets"])  # evidence is verbatim
+
+
+def test_irrelevant_and_out_of_scope_pages_dropped():
+    assert classify("https://u.example/news", "Campus news", "The cafeteria reopened.", SUBJECTS) is None
+    text = "PhD holders may apply. Fellowship stipend. Fellowship funding. Doctoral degree required."
+    assert classify("https://u.example/x", "Postdoc fellowship", text, SUBJECTS) is None
+
+
+def test_non_english_scholarship():
+    text = "Das Stipendium für Masterstudierende. Bewerbung bis 31. Mai 2027. Stipendien für Master."
+    lead = classify("https://u.example/stipendien", "Master-Stipendium", text, SUBJECTS)
+    assert lead["kind"] == "scholarship" and lead["intake_2027"]
+
+
+def test_url_helpers():
+    assert url_score("https://u.example/graduate/phd-scholarship-2027") > url_score("https://u.example/graduate")
+    assert url_score("https://u.example/scholarship.pdf.jpg") == 0
+    assert canonical("HTTPS://U.Example/a/b/#frag") == "https://u.example/a/b"
+    assert same_site("https://grad.u.example/x", "u.example")
+    assert not same_site("https://u.example.evil.com/x", "u.example")
+
+
+def test_merge_tracks_changes():
+    other = {"id": "o", "url": "o", "uni": "I2", "hash": "x"}
+    first = merge([other], [{"id": "a", "url": "u", "uni": "I1", "hash": "h1"}, {"id": "b", "url": "v", "uni": "I1", "hash": "h"}], "I1", "t1")
+    same = merge(first, [{"id": "a", "url": "u", "uni": "I1", "hash": "h1"}], "I1", "t2")
+    assert [lead["id"] for lead in same] == ["a", "o"]  # b vanished from I1; other universities untouched
+    same = [lead for lead in same if lead["id"] == "a"]
+    assert same[0]["first_seen"] == "t1" and same[0]["last_checked"] == "t2" and same[0]["last_changed"] == "t1"
+    same[0]["extracted"] = True
+    changed = merge(same, [{"id": "a", "url": "u", "uni": "I1", "hash": "h2"}], "I1", "t3")
+    assert merge(changed, [], "I1", "t4") == []
+    assert merge(same, [], "I1", "t4") == same  # extracted leads are kept
+    assert changed[0]["last_changed"] == "t3" and changed[0]["extracted"] is False

@@ -1,43 +1,52 @@
 # Global Graduate Opportunities (GGO)
 
-Discovers, extracts, verifies and tracks Master's/PhD admissions, funded research positions
-and scholarships (2027 intake onward). Architecture, ERD, roadmap and open questions are in [docs/PLAN.md](docs/PLAN.md).
+A zero-cost tool for finding Master's/PhD admissions, funded positions and scholarships (2027 intake onward)
+at every university OpenAlex knows (~32k), with verbatim evidence and honest verification labels.
+It runs entirely on free GitHub features. Design and status: [docs/PLAN.md](docs/PLAN.md).
 
-**Current stage:** foundation + source registry (no crawling yet: the database holds no opportunities,
-and nothing has been crawled or verified).
+- `pipeline/`: Python: university import, polite crawler, rule classifier, record validator
+- `site/`: static website (GitHub Pages); CV matching runs in the browser
+- `.claude/commands/extract-leads.md`: Claude Code command that turns leads into validated records
 
 ## Run locally
 
-Requires Python 3.12+ and PostgreSQL 16 (or Docker).
-
 ```bash
-docker compose up -d db
+pip install -e 'pipeline[dev]'
 ```
 
 ```bash
-cd backend && pip install -e '.[dev]'
+python -m ggo.crawl --batch 20
 ```
 
 ```bash
-alembic upgrade head && python -m ggo.seed
+python -m ggo.records sync
 ```
 
 ```bash
-GGO_ADMIN_TOKEN=change-me uvicorn ggo.api.main:app --reload
+python -m http.server -d site 8000
 ```
 
-API docs: http://localhost:8000/docs. Admin endpoints (`/api/admin/*`) need `Authorization: Bearer $GGO_ADMIN_TOKEN`
-and are disabled when the variable is unset.
+Then open http://localhost:8000. Refresh the university list with `python -m ggo.universities`. It takes about 2 minutes.
 
-| Variable | Default |
-|---|---|
-| `GGO_DATABASE_URL` | `postgresql+psycopg://ggo:ggo@localhost:5432/ggo` |
-| `GGO_ADMIN_TOKEN` | empty (admin disabled) |
+## Extract records with Claude (no API key)
 
-## Test
+In a Claude Code session on this repo, run `/extract-leads 10`. Claude reads the next leads' official pages, writes
+schema-checked records into `site/data/records.json`, validates them and commits.
 
-Tests run the real Alembic migration against a separate database (default `ggo_test`, same credentials):
+## Tests
 
 ```bash
-cd backend && python -m pytest
+cd pipeline && pytest -q
 ```
+
+```bash
+node --test site/tests/*.test.mjs
+```
+
+## Going live (free)
+
+1. Make the repository public. On GitHub's free plan, Pages only serves public repos.
+2. Settings → Pages → Source: **GitHub Actions**. The `Deploy site` workflow publishes `site/` on every push.
+3. The `Crawl universities` workflow runs every 6 hours by itself. Use "Run workflow" to start one now.
+
+Optional: set a repository variable or secret `GGO_BOT_CONTACT` (e.g. a project URL) to identify the crawler to site owners.
