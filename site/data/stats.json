@@ -1,31 +1,45 @@
 {
- "generated_at": "2026-12-14T08:20:16+00:00",
+ "generated_at": "2026-12-14T08:46:29+00:00",
  "universities": 31818,
  "countries": 200,
- "domains_crawled": 11,
+ "domains_crawled": 161,
  "domains_crawlable": 30618,
  "crawl_status": {
-  "ok": 9,
-  "robots_disallow": 2
+  "ok": 154,
+  "robots_disallow": 7
  },
- "last_crawl": "2026-12-14T08:17:49+00:00",
- "leads": 21,
+ "last_crawl": "2026-12-14T08:46:29+00:00",
+ "leads": 433,
  "leads_by_kind": {
-  "admission": 18,
-  "scholarship": 3
+  "scholarship": 158,
+  "admission": 260,
+  "research_position": 15
  },
- "leads_2027": 4,
+ "leads_2027": 153,
  "leads_by_country": {
-  "AU": 0,
+  "AU": 14,
   "BD": 4,
-  "CA": 2,
-  "DE": 7,
+  "BE": 4,
+  "BR": 0,
+  "CA": 26,
+  "CH": 6,
+  "CN": 4,
+  "DE": 19,
   "DK": 0,
-  "GB": 0,
-  "JP": 1,
+  "ES": 0,
+  "FI": 8,
+  "FR": 0,
+  "GB": 72,
+  "HK": 1,
+  "IL": 4,
+  "IT": 17,
+  "JP": 3,
   "KR": 0,
-  "NL": 7,
-  "SE": 0
+  "NL": 18,
+  "NO": 7,
+  "SE": 9,
+  "SG": 10,
+  "US": 207
  },
  "records": 1,
  "records_by_type": {

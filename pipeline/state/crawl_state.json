@@ -1,4 +1,112 @@
 {
+"adelaide.edu.au": {
+"candidates": 702,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 11,
+"status": "ok"
+},
+"anu.edu.au": {
+"candidates": 29,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 3,
+"requests": 14,
+"status": "ok"
+},
+"arizona.edu": {
+"candidates": 128,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 6,
+"requests": 10,
+"status": "ok"
+},
+"asu.edu": {
+"candidates": 1,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 3,
+"status": "ok"
+},
+"au.dk": {
+"candidates": 3,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 6,
+"status": "ok"
+},
+"bcm.edu": {
+"candidates": 837,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 14,
+"status": "ok"
+},
+"berkeley.edu": {
+"candidates": 6,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 10,
+"status": "ok"
+},
+"birmingham.ac.uk": {
+"candidates": 328,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 5,
+"requests": 13,
+"status": "ok"
+},
+"bloomington.iu.edu": {
+"candidates": 140,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 10,
+"status": "ok"
+},
+"bristol.ac.uk": {
+"candidates": 3203,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 6,
+"requests": 15,
+"status": "ok"
+},
+"brown.edu": {
+"candidates": 109,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 3,
+"requests": 10,
+"status": "ok"
+},
+"bu.edu": {
+"candidates": 41,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 14,
+"status": "ok"
+},
 "buet.ac.bd": {
 "candidates": 0,
 "discovery": "homepage",
@@ -6,6 +114,111 @@
 "last_crawled": "2026-12-14T08:17:04+00:00",
 "leads": 0,
 "requests": 3,
+"status": "ok"
+},
+"caltech.edu": {
+"candidates": 1,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 3,
+"status": "ok"
+},
+"cam.ac.uk": {
+"candidates": 85,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 5,
+"requests": 12,
+"status": "ok"
+},
+"cardiff.ac.uk": {
+"failures": 1,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"requests": 1,
+"status": "robots_disallow"
+},
+"case.edu": {
+"candidates": 43,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 12,
+"status": "ok"
+},
+"cmu.edu": {
+"candidates": 2,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 4,
+"status": "ok"
+},
+"colorado.edu": {
+"candidates": 205,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 10,
+"status": "ok"
+},
+"colostate.edu": {
+"candidates": 10,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 7,
+"requests": 12,
+"status": "ok"
+},
+"columbia.edu": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"cornell.edu": {
+"candidates": 1,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 3,
+"status": "ok"
+},
+"cuanschutz.edu": {
+"candidates": 0,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 7,
+"status": "ok"
+},
+"cuhk.edu.hk": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"dtu.dk": {
+"candidates": 48,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 15,
 "status": "ok"
 },
 "du.ac.bd": {
@@ -17,6 +230,183 @@
 "requests": 11,
 "status": "ok"
 },
+"duke.edu": {
+"candidates": 1,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 5,
+"status": "ok"
+},
+"ed.ac.uk": {
+"candidates": 642,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 14,
+"status": "ok"
+},
+"einsteinmed.edu": {
+"failures": 1,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"requests": 1,
+"status": "robots_disallow"
+},
+"emory.edu": {
+"candidates": 8,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 5,
+"requests": 10,
+"status": "ok"
+},
+"english.tau.ac.il": {
+"candidates": 1,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 4,
+"status": "ok"
+},
+"epfl.ch": {
+"candidates": 1368,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 5,
+"requests": 10,
+"status": "ok"
+},
+"ethz.ch": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"gatech.edu": {
+"candidates": 67,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 3,
+"requests": 12,
+"status": "ok"
+},
+"gla.ac.uk": {
+"candidates": 12,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 11,
+"status": "ok"
+},
+"gu.se": {
+"candidates": 489,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 3,
+"requests": 14,
+"status": "ok"
+},
+"harvard.edu": {
+"candidates": 4,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 11,
+"status": "ok"
+},
+"helsinki.fi": {
+"candidates": 552,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 14,
+"status": "ok"
+},
+"hku.hk": {
+"candidates": 15,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 14,
+"status": "ok"
+},
+"icahn.mssm.edu": {
+"candidates": 8,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 7,
+"requests": 11,
+"status": "ok"
+},
+"illinois.edu": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"imperial.ac.uk": {
+"candidates": 2873,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 7,
+"requests": 12,
+"status": "ok"
+},
+"iu.edu": {
+"candidates": 28,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 10,
+"status": "ok"
+},
+"jhu.edu": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"kcl.ac.uk": {
+"candidates": 1177,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 5,
+"requests": 12,
+"status": "ok"
+},
+"ki.se": {
+"candidates": 299,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 15,
+"status": "ok"
+},
 "ku.dk": {
 "candidates": 3,
 "discovery": "homepage",
@@ -24,6 +414,15 @@
 "last_crawled": "2026-12-14T08:17:04+00:00",
 "leads": 0,
 "requests": 10,
+"status": "ok"
+},
+"kuleuven.be": {
+"candidates": 2,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 5,
 "status": "ok"
 },
 "kyoto-u.ac.jp": {
@@ -35,11 +434,305 @@
 "requests": 6,
 "status": "ok"
 },
+"leeds.ac.uk": {
+"candidates": 489,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 10,
+"status": "ok"
+},
+"liverpool.ac.uk": {
+"candidates": 16,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 6,
+"requests": 11,
+"status": "ok"
+},
+"lmu.de": {
+"candidates": 890,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 6,
+"requests": 15,
+"status": "ok"
+},
+"lshtm.ac.uk": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"lu.se": {
+"candidates": 114,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 12,
+"status": "ok"
+},
+"manchester.ac.uk": {
+"candidates": 33,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 11,
+"status": "ok"
+},
+"mcgill.ca": {
+"candidates": 756,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 3,
+"requests": 15,
+"status": "ok"
+},
+"mcmaster.ca": {
+"candidates": 1008,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 14,
+"status": "ok"
+},
+"monash.edu": {
+"failures": 1,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"requests": 1,
+"status": "robots_disallow"
+},
+"msu.edu": {
+"candidates": 16,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 11,
+"status": "ok"
+},
+"ncl.ac.uk": {
+"candidates": 4,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 6,
+"status": "ok"
+},
+"new.huji.ac.il": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"northwestern.edu": {
+"candidates": 10,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 11,
+"status": "ok"
+},
+"nottingham.ac.uk": {
+"candidates": 776,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 10,
+"status": "ok"
+},
+"ntu.edu.sg": {
+"candidates": 33,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 7,
+"requests": 11,
+"status": "ok"
+},
+"nus.edu.sg": {
+"candidates": 4,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 3,
+"requests": 7,
+"status": "ok"
+},
+"nyu.edu": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"ohsu.edu": {
+"candidates": 930,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 3,
+"requests": 14,
+"status": "ok"
+},
+"osaka-u.ac.jp": {
+"candidates": 2928,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 10,
+"status": "ok"
+},
+"osu.edu": {
+"candidates": 211,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 5,
+"requests": 15,
+"status": "ok"
+},
 "ox.ac.uk": {
 "failures": 1,
 "last_crawled": "2026-12-14T08:15:42+00:00",
 "requests": 1,
 "status": "robots_disallow"
+},
+"pitt.edu": {
+"candidates": 1,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 3,
+"status": "ok"
+},
+"pku.edu.cn": {
+"candidates": 1,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 4,
+"status": "ok"
+},
+"princeton.edu": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"psu.edu": {
+"candidates": 90,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 5,
+"requests": 10,
+"status": "ok"
+},
+"purdue.edu": {
+"candidates": 1647,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 11,
+"status": "ok"
+},
+"qmul.ac.uk": {
+"candidates": 2089,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 3,
+"requests": 10,
+"status": "ok"
+},
+"rochester.edu": {
+"candidates": 3,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 6,
+"status": "ok"
+},
+"rockefeller.edu": {
+"candidates": 2,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 9,
+"status": "ok"
+},
+"ru.nl": {
+"candidates": 1031,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 15,
+"status": "ok"
+},
+"rug.nl": {
+"candidates": 2655,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 6,
+"requests": 12,
+"status": "ok"
+},
+"rutgers.edu": {
+"candidates": 13,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 15,
+"status": "ok"
+},
+"sheffield.ac.uk": {
+"candidates": 2994,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 7,
+"requests": 12,
+"status": "ok"
+},
+"sjtu.edu.cn": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
 },
 "snu.ac.kr": {
 "candidates": 29,
@@ -48,6 +741,78 @@
 "last_crawled": "2026-12-14T08:17:04+00:00",
 "leads": 0,
 "requests": 11,
+"status": "ok"
+},
+"southampton.ac.uk": {
+"candidates": 6049,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 13,
+"status": "ok"
+},
+"stanford.edu": {
+"candidates": 1,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 3,
+"status": "ok"
+},
+"stonybrook.edu": {
+"candidates": 1361,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 10,
+"status": "ok"
+},
+"su.se": {
+"candidates": 527,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 13,
+"status": "ok"
+},
+"sydney.edu.au": {
+"candidates": 715,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 14,
+"status": "ok"
+},
+"tamu.edu": {
+"candidates": 9,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 10,
+"status": "ok"
+},
+"tsinghua.edu.cn": {
+"candidates": 1,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 4,
+"status": "ok"
+},
+"tufts.edu": {
+"candidates": 10,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 10,
 "status": "ok"
 },
 "tum.de": {
@@ -59,6 +824,48 @@
 "requests": 10,
 "status": "ok"
 },
+"twin-cities.umn.edu": {
+"candidates": 103,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 12,
+"status": "ok"
+},
+"u-psud.fr": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"u-tokyo.ac.jp": {
+"candidates": 2,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 5,
+"status": "ok"
+},
+"uab.edu": {
+"candidates": 19,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 6,
+"requests": 11,
+"status": "ok"
+},
+"ualberta.ca": {
+"failures": 1,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"requests": 1,
+"status": "robots_disallow"
+},
 "ubc.ca": {
 "candidates": 3,
 "discovery": "homepage",
@@ -68,11 +875,377 @@
 "requests": 6,
 "status": "ok"
 },
+"uc.edu": {
+"candidates": 389,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 14,
+"status": "ok"
+},
+"ucalgary.ca": {
+"candidates": 41,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 5,
+"requests": 11,
+"status": "ok"
+},
+"ucas.ac.cn": {
+"candidates": 2,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 5,
+"status": "ok"
+},
+"ucdavis.edu": {
+"candidates": 107,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 14,
+"status": "ok"
+},
+"uchicago.edu": {
+"failures": 1,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"requests": 1,
+"status": "robots_disallow"
+},
+"uci.edu": {
+"candidates": 3,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 5,
+"status": "ok"
+},
+"ucl.ac.uk": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 5,
+"status": "ok"
+},
+"ucla.edu": {
+"candidates": 5,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 7,
+"status": "ok"
+},
+"ucsb.edu": {
+"candidates": 11,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 6,
+"requests": 10,
+"status": "ok"
+},
+"ucsc.edu": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"ucsd.edu": {
+"candidates": 0,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 2,
+"status": "ok"
+},
+"ucsf.edu": {
+"candidates": 3,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 9,
+"status": "ok"
+},
+"ufl.edu": {
+"candidates": 1,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 4,
+"status": "ok"
+},
+"uga.edu": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"ugent.be": {
+"candidates": 1703,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 10,
+"status": "ok"
+},
+"uic.edu": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"uio.no": {
+"candidates": 2111,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 7,
+"requests": 14,
+"status": "ok"
+},
+"uiowa.edu": {
+"candidates": 9,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 6,
+"requests": 10,
+"status": "ok"
+},
+"umass.edu": {
+"candidates": 915,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 15,
+"status": "ok"
+},
+"umd.edu": {
+"candidates": 1,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 7,
+"status": "ok"
+},
+"umich.edu": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"umontreal.ca": {
+"candidates": 11,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 7,
+"requests": 11,
+"status": "ok"
+},
+"unc.edu": {
+"candidates": 188,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 14,
+"status": "ok"
+},
+"uni-bonn.de": {
+"candidates": 876,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 14,
+"status": "ok"
+},
+"uni-freiburg.de": {
+"candidates": 158,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 14,
+"status": "ok"
+},
+"uni-heidelberg.de": {
+"candidates": 183,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 15,
+"status": "ok"
+},
+"unibe.ch": {
+"candidates": 2,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 5,
+"status": "ok"
+},
+"unibo.it": {
+"candidates": 2,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 4,
+"status": "ok"
+},
+"unige.ch": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
 "unimelb.edu.au": {
 "failures": 1,
 "last_crawled": "2026-12-14T08:17:04+00:00",
 "requests": 1,
 "status": "robots_disallow"
+},
+"unimi.it": {
+"candidates": 2580,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 15,
+"status": "ok"
+},
+"unipd.it": {
+"candidates": 5,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 11,
+"status": "ok"
+},
+"uniroma1.it": {
+"candidates": 2604,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 7,
+"requests": 12,
+"status": "ok"
+},
+"unsw.edu.au": {
+"candidates": 208,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 12,
+"status": "ok"
+},
+"uottawa.ca": {
+"candidates": 1023,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 8,
+"requests": 15,
+"status": "ok"
+},
+"upenn.edu": {
+"candidates": 3,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 5,
+"status": "ok"
+},
+"uq.edu.au": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"usc.edu": {
+"candidates": 29,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 5,
+"requests": 14,
+"status": "ok"
+},
+"utah.edu": {
+"candidates": 9,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 6,
+"requests": 11,
+"status": "ok"
+},
+"utexas.edu": {
+"candidates": 1,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"utoronto.ca": {
+"candidates": 2,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 4,
+"status": "ok"
+},
+"uu.nl": {
+"candidates": 340,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 14,
+"status": "ok"
 },
 "uu.se": {
 "candidates": 0,
@@ -83,6 +1256,141 @@
 "requests": 3,
 "status": "ok"
 },
+"uva.nl": {
+"candidates": 4395,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 13,
+"status": "ok"
+},
+"uwa.edu.au": {
+"candidates": 80,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 6,
+"requests": 12,
+"status": "ok"
+},
+"uwo.ca": {
+"candidates": 6,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 9,
+"status": "ok"
+},
+"uzh.ch": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"vanderbilt.edu": {
+"candidates": 5,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 5,
+"requests": 8,
+"status": "ok"
+},
+"virginia.edu": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"vu.nl": {
+"candidates": 1241,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 10,
+"status": "ok"
+},
+"warwick.ac.uk": {
+"candidates": 61,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 14,
+"status": "ok"
+},
+"washington.edu": {
+"candidates": 3,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 6,
+"status": "ok"
+},
+"web.mit.edu": {
+"candidates": 1,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 4,
+"status": "ok"
+},
+"web.ub.edu": {
+"candidates": 0,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 3,
+"status": "ok"
+},
+"weill.cornell.edu": {
+"candidates": 5,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 1,
+"requests": 7,
+"status": "ok"
+},
+"weizmann.ac.il": {
+"candidates": 10,
+"discovery": "homepage",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 3,
+"requests": 11,
+"status": "ok"
+},
+"welcome.miami.edu": {
+"candidates": 2,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 4,
+"status": "ok"
+},
+"wisc.edu": {
+"candidates": 2,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 2,
+"requests": 4,
+"status": "ok"
+},
 "wur.nl": {
 "candidates": 186,
 "discovery": "sitemap",
@@ -90,6 +1398,33 @@
 "last_crawled": "2026-12-14T08:17:04+00:00",
 "leads": 6,
 "requests": 14,
+"status": "ok"
+},
+"wustl.edu": {
+"candidates": 0,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 6,
+"status": "ok"
+},
+"www5.usp.br": {
+"candidates": 4,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 0,
+"requests": 11,
+"status": "ok"
+},
+"yale.edu": {
+"candidates": 30,
+"discovery": "sitemap",
+"failures": 0,
+"last_crawled": "2026-12-14T08:46:29+00:00",
+"leads": 4,
+"requests": 10,
 "status": "ok"
 }
 }
