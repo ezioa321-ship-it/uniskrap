@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:14:21+00:00",
+ "generated_at": "2026-12-14T09:14:39+00:00",
  "universities": 31818,
  "countries": 200,
  "domains_crawled": 1651,
@@ -107,11 +107,12 @@
   "ZA": 26,
   "ZW": 6
  },
- "records": 1,
+ "records": 6,
  "records_by_type": {
-  "scholarship": 1
+  "scholarship": 6
  },
  "records_by_verification": {
-  "partially_verified": 1
+  "partially_verified": 5,
+  "needs_review": 1
  }
 }
