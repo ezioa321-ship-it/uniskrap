@@ -189,12 +189,16 @@ const firstNum = s => { const m = String(s ?? "").match(/\d+(?:\.\d+)?/); return
 // "2 years" → 24, "24 months (2 years)" → 24, "3+ years" → 36, "two (2) years" → 24, "2–3 years" → 24, "18" → 18.
 function months(s) {
   const m = String(s).match(/(\d+(?:\.\d+)?)[^a-z\d]*?(?:(?:to|–|-)\s*\d+(?:\.\d+)?\s*)?\+?\)?\s*(years?|yrs?|months?)/i);
-  if (m) return /^y/i.test(m[2]) ? m[1] * 12 : +m[1];
+  if (m) {
+    const extra = /^y/i.test(m[2]) && String(s).slice(m.index + m[0].length).match(/^\s*(?:and\s*)?(\d+)\s*months?/i);  // "1 year and 6 months"
+    return /^y/i.test(m[2]) ? m[1] * 12 + (extra ? +extra[1] : 0) : +m[1];
+  }
   return /year|month/i.test(s) ? NaN : firstNum(s);
 }
 // Minimum for the applicant's own test: the number right after its name (in the minimum, then in the name);
 // otherwise the only number, but only when no other test is named anywhere.
 const TESTS = /\b(?:IELTS|TOEFL|PTE|Duolingo|Cambridge)\b/gi;
+const TOP = { IELTS: 9, TOEFL: 120, PTE: 90, DUOLINGO: 160 };  // above this the number belongs to another format (e.g. TOEFL PBT)
 const names = (s, test) => new RegExp(`\\b${test}\\b`, "i").test(s);
 function minFor(test, name, need) {
   for (const s of [need, name]) {
@@ -214,8 +218,10 @@ function checkOne(q, p, year) {
       const yours = `${p.englishTest} ${p.englishScore}`;
       if (!names(`${q.name} ${need}`, p.englishTest)) return row("manual", yours, "The requirement names a different test; check whether yours is accepted.");
       const min = minFor(p.englishTest, q.name, need);
-      if (isNaN(min)) return row("manual", yours, "No minimum published for your test here.");
-      return row(p.englishScore >= min ? "meets" : "fails", yours);
+      if (isNaN(min) || min > (TOP[p.englishTest.toUpperCase()] ?? Infinity)) return row("manual", yours, "No minimum published for your test format here.");
+      if (p.englishScore < min) return row("fails", yours);
+      return q.sub_scores || /band|each|section|sub-?score|component|skill/i.test(`${q.name} ${need} ${q.details || ""}`)
+        ? row("manual", yours, "Your overall score meets the minimum; check the section / band minimums too.") : row("meets", yours);
     }
     case "age_limit": {
       if (!p.birthYear) return row("missing", "No birth year in your profile");
@@ -227,17 +233,19 @@ function checkOne(q, p, year) {
         if (!dir || p.birthYear === y) return row("manual", yours, "The limit is a birth date: check your exact date of birth against it.");
         return row((p.birthYear - y) * dir > 0 ? "meets" : "fails", yours);
       }
-      const limit = firstNum(part);
-      if (isNaN(limit)) return row("manual", yours);
-      if (Math.abs(age - limit) <= 1) return row("manual", yours, "Close to the limit: your exact birth date and the cut-off date matter.");
-      return row(age < limit ? "meets" : "fails", yours);
+      const n = (part.match(/\d+/g) || []).map(Number), close = "Close to the limit: your exact birth date and the cut-off date matter.";
+      if (!n.length) return row("manual", yours);
+      const [lo, hi] = n.length >= 2 && /between|–|-|\bto\b/i.test(part) ? [n[0], n[1]]          // "between 18 and 35"
+        : /at least|minimum|\bmin\b|over|above|older/i.test(part) ? [n[0], Infinity] : [-Infinity, n[0]];  // "at least 21" / "up to 29"
+      if (Math.abs(age - lo) <= 1 || Math.abs(age - hi) <= 1) return row("manual", yours, close);
+      return row(age > lo && age < hi ? "meets" : "fails", yours);
     }
     case "min_grade": {
       if (p.gpa == null || !p.gpaScale) return row("missing", "No grade in your profile");
       // Compare only on the same scale (x / 4 with a 4-point grade, % with a 100-point grade); anything else is the provider's conversion.
       const yours = `${p.gpa} / ${p.gpaScale}`;
       const same = [...need.matchAll(/(\d+(?:\.\d+)?)\s*(?:\/|out of)\s*(\d+(?:\.\d+)?)/gi)].find(m => +m[2] === p.gpaScale);
-      const pct = p.gpaScale === 100 && need.match(/(\d+(?:\.\d+)?)\s*%/);
+      const pct = p.gpaScale === 100 && !/top|rank|percentile|best/i.test(need) && need.match(/(\d+(?:\.\d+)?)\s*%/);  // "top 10%" is a rank
       const min = same ? +same[1] : pct ? +pct[1] : NaN;
       if (isNaN(min)) return row("manual", yours, "Published on a different grading scale; the provider decides how your grade converts.");
       return row(p.gpa >= min ? "meets" : "fails", yours);

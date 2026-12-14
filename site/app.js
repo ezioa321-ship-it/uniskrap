@@ -640,8 +640,10 @@ async function profileView() {
       if (file) { msg.textContent = "Reading file…"; text = file.type === "application/pdf" || /\.pdf$/i.test(file.name) ? await pdfText(file) : await file.text(); }
       if (!text.trim()) { msg.textContent = "Choose a file or paste text first."; return; }
       const parsed = parseCV(text, S.subjects);
-      const nat = (parsed.nationality || "").toLowerCase().slice(0, 4);  // "Bangladeshi" → Bangladesh, "Indian" → India
-      parsed.iso2 = nat.length === 4 ? ccs.find(([, n]) => n.toLowerCase().startsWith(nat))?.[0] ?? null : null;
+      // "Bangladeshi" → Bangladesh, "Nigerian" → Nigeria (not Niger): the country sharing the longest start with the word.
+      const nat = (parsed.nationality || "").toLowerCase(), common = n => { let i = 0; while (i < n.length && n[i] === nat[i]) i++; return i; };
+      const best = nat.length >= 4 ? ccs.map(([c, n]) => [c, common(n.toLowerCase())]).filter(x => x[1] >= 4).sort((a, b) => b[1] - a[1])[0] : null;
+      parsed.iso2 = best?.[0] ?? null;
       const guessed = parsed.gpaScaleGuessed;
       for (const k of ["researchMonths", "workMonths", "publications"]) if (!parsed[k]) parsed[k] = null;  // "none found" is not "none"
       for (const k of ["nationality", "gpaScaleGuessed"]) delete parsed[k];
