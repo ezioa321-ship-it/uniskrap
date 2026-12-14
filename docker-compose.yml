@@ -1,0 +1,12 @@
+# Local development database only. Production config lives with the deployment.
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: ggo
+      POSTGRES_PASSWORD: ggo
+      POSTGRES_DB: ggo
+    ports: ["5432:5432"]
+    volumes: [ggo-db:/var/lib/postgresql/data]
+volumes:
+  ggo-db:
