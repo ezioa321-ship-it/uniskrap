@@ -302,7 +302,7 @@ async function cvView() {
     The result is a rough self-assessment guide, <b>not a probability of admission</b>.</div>
     <div class="grid2">
       <div class="card"><h2>1. Your CV</h2>
-        <label>PDF or text file <input type="file" id="file" accept=".pdf,.txt,application/pdf,text/plain"></label>
+        <label>PDF or text file <input type="file" id="file" accept=".pdf,.txt,.docx,application/pdf,text/plain"></label>
         <p class="small muted">Or paste the text:</p><textarea id="text" rows="7" style="width:100%"></textarea>
         <p><button type="button" id="read">Read CV</button> <span id="msg" class="small muted" role="status"></span></p>
       </div>
@@ -318,10 +318,13 @@ async function cvView() {
         <label>Publications<input name="publications" type="number" min="0" value="${h(p.publications ?? 0)}"></label>
         <label>Research experience (months)<input name="researchMonths" type="number" min="0" value="${h(p.researchMonths ?? 0)}"></label>
         <label>Work experience (months)<input name="workMonths" type="number" min="0" value="${h(p.workMonths ?? 0)}"></label>
-        <label>Preferred countries (Ctrl/Cmd-click)<select name="countries" multiple size="5">${ccs.map(c => [c, cname(c)]).sort((a, b) => a[1].localeCompare(b[1]))
-          .map(([c, n]) => `<option value="${h(c)}"${p.countries?.includes(c) ? " selected" : ""}>${h(n)}</option>`).join("")}</select></label>
-        <label>Subjects (Ctrl/Cmd-click)<select name="subjects" multiple size="5">${S.subjects.map(s => `<option value="${h(s.slug)}"${p.subjects?.includes(s.slug) ? " selected" : ""}>${h(s.name)}</option>`).join("")}</select></label>
-      </div></form>
+      </div>
+        <fieldset class="pick"><legend>Subjects</legend><div class="chips">${S.subjects.map(s => `<label class="chip"><input type="checkbox" name="subjects" value="${h(s.slug)}"${p.subjects?.includes(s.slug) ? " checked" : ""}>${h(s.name)}</label>`).join("")}</div></fieldset>
+        <fieldset class="pick"><legend>Preferred countries <span class="muted small">(none ticked = anywhere)</span></legend>
+          <input type="search" id="cfilter" placeholder="Filter countries…" aria-label="Filter countries">
+          <div class="chips scroll">${ccs.map(c => [c, cname(c)]).sort((a, b) => a[1].localeCompare(b[1]))
+            .map(([c, n]) => `<label class="chip"><input type="checkbox" name="countries" value="${h(c)}"${p.countries?.includes(c) ? " checked" : ""}>${h(n)}</label>`).join("")}</div></fieldset>
+      </form>
     </div>
     <div id="result"></div>`;
   const prof = main.querySelector("#prof"), msg = main.querySelector("#msg");
@@ -329,22 +332,32 @@ async function cvView() {
     for (const [k, v] of Object.entries(parsed)) {
       const el = prof.elements[k];
       if (!el || v === null || v === undefined) continue;
-      if (el.multiple) [...el.options].forEach(o => o.selected = v.includes(o.value)); else el.value = v;
+      if (Array.isArray(v)) prof.querySelectorAll(`[name="${k}"]`).forEach(c => c.checked = v.includes(c.value)); else el.value = v;
     }
   };
-  main.querySelector("#read").onclick = async () => {
+  const read = async () => {
     const file = main.querySelector("#file").files[0];
     let text = main.querySelector("#text").value;
     try {
+      if (file && /\.docx?$/i.test(file.name)) { msg.textContent = "Word files can't be read here: save the CV as PDF, or paste its text."; return; }
       if (file) { msg.textContent = "Reading file…"; text = file.type === "application/pdf" || /\.pdf$/i.test(file.name) ? await pdfText(file) : await file.text(); }
       if (!text.trim()) { msg.textContent = "Choose a file or paste text first."; return; }
       const parsed = parseCV(text, S.subjects);
-      if (/bangladesh/i.test(parsed.nationality || "")) parsed.iso2 = "BD";
-      delete parsed.nationality;
+      const nat = (parsed.nationality || "").toLowerCase().slice(0, 4);  // "Bangladeshi" → Bangladesh, "Indian" → India
+      parsed.iso2 = nat.length === 4 ? ccs.find(c => cname(c).toLowerCase().startsWith(nat)) ?? null : null;
+      const guessed = parsed.gpaScaleGuessed;
+      for (const k of ["nationality", "gpaScaleGuessed"]) delete parsed[k];
       fill(parsed);
-      msg.textContent = "Done. Check every field: automatic reading makes mistakes.";
+      msg.textContent = (text.trim().length < 200 ? "Very little text found (a scanned PDF?). " : "Done. ")
+        + (guessed ? `GPA scale guessed as ${parsed.gpaScale}: correct it if wrong. ` : "") + "Check every field: automatic reading makes mistakes.";
       update();
     } catch (e) { msg.textContent = "Could not read this file: " + e.message; }
+  };
+  main.querySelector("#read").onclick = read;
+  main.querySelector("#file").onchange = read;
+  main.querySelector("#cfilter").oninput = e => {
+    const q = e.target.value.toLowerCase();
+    prof.querySelectorAll('[name="countries"]').forEach(c => c.parentElement.hidden = !c.parentElement.textContent.toLowerCase().includes(q));
   };
   const update = async () => {
     const fd = new FormData(prof), n = k => fd.get(k) === "" ? null : +fd.get(k);
@@ -355,26 +368,50 @@ async function cvView() {
     store.set("profile", S.profile);
     renderMatch(S.profile, unis);
   };
-  prof.oninput = update;
+  prof.oninput = e => e.target.id !== "cfilter" && update();
   if (S.profile) update();
 }
 
+let matchRun = 0;
+function englishCheck(o, p) {
+  const req = (o.rec?.requirements || []).find(q => q.kind === "english_test" && q.min_value && q.name.toUpperCase().includes(p.englishTest || "?"));
+  if (!req || p.englishScore == null) return null;
+  return p.englishScore >= parseFloat(req.min_value) ? `${p.englishTest} ${p.englishScore} meets ${req.min_value}` : `needs ${p.englishTest} ${req.min_value}`;
+}
 async function renderMatch(p, unis) {
+  const run = ++matchRun;  // ignore results of older, slower calls
   const a = assess(p, p.target);
   const inCountries = x => !p.countries.length || p.countries.includes(x.country);
   const uniList = band => {
     const [lo, hi] = band.rank;
-    const list = unis.filter(u => u.research_rank >= lo && u.research_rank <= hi && inCountries(u)).slice(0, 12);
+    // universities with opportunities matching this profile first, then by research rank
+    const list = unis.filter(u => u.research_rank >= lo && u.research_rank <= hi && inCountries(u))
+      .sort((x, y) => (perUni[y.id] || 0) - (perUni[x.id] || 0) || x.research_rank - y.research_rank).slice(0, 12);
     return list.length ? `<ul>${list.map(u => `<li><a href="${url(u.homepage)}" target="_blank" rel="noopener">${h(u.name)}</a>
+      ${perUni[u.id] ? badge(`${perUni[u.id]} matching`, "b-ok") : ""}
       <span class="small muted">${h(cname(u.country))} · research rank ${h(u.research_rank)} · ${rankLinks(u)}</span></li>`).join("")}</ul>`
       : `<p class="muted small">No universities in this range for your chosen countries.</p>`;
   };
   const items = [...S.records.map(fromRecord), ...(await loadLeads()).map(fromLead)];
-  const matches = items.filter(o => o.degrees?.includes(p.target) && inCountries(o)
-      && (!p.subjects.length || o.subjects?.some(s => p.subjects.includes(s))))
-    .sort((x, y) => (x.src === y.src ? 0 : x.src === "record" ? -1 : 1) || (y.is2027 - x.is2027)).slice(0, 20);
-  const why = o => [o.subjects?.filter(s => p.subjects.includes(s)).map(s => S.subjectName[s]).join(", "),
-    label(p.target), p.countries.length ? cname(o.country) : ""].filter(Boolean).join(" · ");
+  if (run !== matchRun) return;
+  // A record with no subject list is open to all subjects; a lead with none is simply unknown.
+  const subjectOk = o => !p.subjects.length || o.subjects?.some(s => p.subjects.includes(s)) || (o.src === "record" && !o.subjects?.length);
+  // Leads are tagged from whole pages, so trust the title: drop pages titled for the other level, rank subject-named titles up.
+  const LEVEL = { masters: /\bmaster|\bm\.?sc\b|\bmphil\b|\bmba\b|\bllm\b/i, doctoral: /\bph\.?d\b|\bdoctor/i };
+  const other = LEVEL[p.target === "masters" ? "doctoral" : "masters"], kw = S.subjects.filter(s => p.subjects.includes(s.slug)).flatMap(s => s.keywords);
+  const rel = o => o.src === "record" ? 3 : (LEVEL[p.target].test(o.title ?? "") ? 1 : 0) + (kw.some(k => (o.title ?? "").toLowerCase().includes(k)) ? 1 : 0);
+  const all = items.filter(o => o.degrees?.includes(p.target) && inCountries(o) && subjectOk(o) && o.status !== "closed"
+    && (o.src === "record" ? eligibility(o.rec, p.iso2).status !== "no" : !(other.test(o.title ?? "") && !LEVEL[p.target].test(o.title ?? ""))))
+    .sort((x, y) => rel(y) - rel(x) || byUrgency(x, y));
+  const matches = all.slice(0, 20);
+  const perUni = {};
+  all.forEach(o => o.lead && (perUni[o.lead.uni] = (perUni[o.lead.uni] || 0) + 1));
+  const why = o => {
+    const subj = o.subjects?.filter(s => p.subjects.includes(s)).map(s => S.subjectName[s]).join(", ");
+    const elig = o.src === "record" ? eligibility(o.rec, p.iso2) : null, eng = englishCheck(o, p);
+    return [subj || (o.src === "record" && !o.subjects?.length ? "open to all subjects" : ""), label(p.target),
+      p.countries.length ? cname(o.country) : "", elig && elig.status !== "unknown" ? elig.text : "", eng].filter(Boolean).join(" · ");
+  };
   main.querySelector("#result").innerHTML = `
     <h2>3. Suggested range</h2>
     <div class="card"><div class="band">Target: QS / US News ~${h(a.band.label)}</div>
@@ -391,8 +428,9 @@ async function renderMatch(p, unis) {
     </div>
     <h2>Safer (~${h(a.safe.label)})</h2>${uniList(a.safe)}
     <h2>Matching opportunities</h2>
-    ${matches.length ? matches.map(o => card(o).replace("<details>", `<p class="small">Matched on: ${h(why(o))}. Requirements not yet checked against your profile: confirm on the official page.</p><details>`)).join("")
-                     : `<div class="empty">No matching opportunities in the data yet. Try fewer subject or country filters.</div>`}`;
+    ${matches.length ? matches.map(o => card(o).replace("<details>", `<p class="small">Matched on: ${h(why(o))}. Other requirements are not checked against your profile: confirm on the official page.</p><details>`)).join("")
+                     : `<div class="empty">No matching opportunities in the data yet. Try fewer subject or country filters.</div>`}
+    ${all.length > 20 ? `<p><a href="#/opportunities">${all.length - 20} more matches: browse all opportunities</a></p>` : ""}`;
   bindSave(matches);
 }
 

@@ -56,3 +56,42 @@ test("eligibility uses published lists only", () => {
   assert.equal(eligibility({ international_eligible: "yes" }, "BD").status, "maybe");
   assert.equal(eligibility({}, "BD").status, "unknown");
 });
+
+const BD = `CAREER OBJECTIVE
+Motivated graduate seeking a fully funded PhD position in food safety.
+EDUCATION
+B.Sc. (Hons) in Food Engineering and Tea Technology, Shahjalal University of Science and Technology
+CGPA: 3.45 (out of 4.00), 2017 - 2022
+HSC, Dhaka College, GPA 5.00 out of 5.00, 2016
+SSC, GPA 5.00/5.00, 2014
+EXPERIENCE
+Research Assistant, Department of Food Engineering, 03/2022 - 02/2024
+Quality Control Officer, PRAN Foods Ltd., 01/2023 - Present
+Teaching Assistant, SUST, Jan 2022 - Jun 2022
+Quality Control Officer (part-time), PRAN Foods Ltd., 06/2023 - 12/2023
+IELTS Academic: Overall 6.5 (L 7.0, R 6.5, W 6.0, S 6.5)`;
+
+test("Bangladeshi CV: CGPA not SSC/HSC, goal is not a degree, MM/YYYY ranges, overlaps counted once", () => {
+  const p = parseCV(BD, subjects, new Date("2026-12-14"));
+  assert.deepEqual([p.gpa, p.gpaScale, p.gpaScaleGuessed], [3.45, 4, false]);
+  assert.equal(p.highestDegree, "bachelors");
+  assert.equal(p.researchMonths, 23);
+  assert.equal(p.workMonths, 47 + 5);  // overlapping part-time job adds nothing
+  assert.deepEqual(p.subjects, ["food-science", "food-safety"]);  // not "engineering"
+});
+
+test("Indian CV: M.Tech percentage beats B.Tech CGPA, study years are not work, skills words are not subjects", () => {
+  const p = parseCV(`Education: M.Tech Biotechnology, IIT Delhi (2019-2021) - 78.5%
+B.Tech Biotechnology, 2015-2019, CGPA 8.4/10
+Nationality: Indian
+Skills: management, design of experiments, law of mass action`, subjects);
+  assert.deepEqual([p.gpa, p.gpaScale, p.highestDegree, p.workMonths], [78.5, 100, "masters", 0]);
+  assert.deepEqual(p.subjects, ["biotechnology"]);
+  assert.equal(p.nationality, "Indian");
+  assert.equal(assess(p).reasons[0], "GPA 78.5/100 (79% of scale): +34");  // percentage table, not GPA ratio
+});
+
+test("GPA without a scale is guessed and flagged", () => {
+  const p = parseCV("M.Sc. in Microbiology, University of Dhaka\nCGPA 3.71", subjects);
+  assert.deepEqual([p.gpa, p.gpaScale, p.gpaScaleGuessed], [3.71, 4, true]);
+});

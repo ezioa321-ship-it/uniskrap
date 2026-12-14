@@ -78,3 +78,7 @@ th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--lin
 @media (max-width: 600px) { .hero { padding: 20px 16px; } .hero form { flex-direction: column; } .hero button { padding: 10px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 main:focus-visible { outline: none; }  /* router moves focus here for screen readers; no visible ring needed */
+fieldset.pick { border: 1px solid var(--line); border-radius: var(--radius); margin: 12px 0 0; padding: 8px 12px 12px; }
+fieldset.pick legend { color: var(--muted); font-size: .85em; padding: 0 4px; }
+fieldset.pick .chips { margin-top: 6px; } .chips.scroll { max-height: 170px; overflow-y: auto; padding: 2px; }
+fieldset.pick .chip { font-size: .85em; padding: 4px 10px; }
