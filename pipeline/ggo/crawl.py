@@ -69,7 +69,7 @@ class DomainCrawler:
                         break
                 r._content = body
                 return r
-        except (httpx.HTTPError, UnicodeError):
+        except (httpx.HTTPError, httpx.InvalidURL, ValueError, UnicodeError):  # bad/odd URLs = failed fetch
             return None
 
     async def load_robots(self) -> None:
@@ -86,7 +86,7 @@ class DomainCrawler:
         return self.robots.can_fetch(UA, url)
 
     async def sitemap_urls(self) -> list[str]:
-        queue = list(self.robots.site_maps() or [self.base + "/sitemap.xml"])[:3]
+        queue = [urljoin(self.base + "/", sm) for sm in (self.robots.site_maps() or ["/sitemap.xml"])][:3]
         urls, fetched = [], 0
         while queue and fetched < 6:
             sm = queue.pop(0)
@@ -102,7 +102,7 @@ class DomainCrawler:
                     body = gzip.decompress(body)
                 except (OSError, EOFError):
                     continue
-            locs = [m.decode("utf-8", "ignore") for m in LOC.findall(body)]
+            locs = [urljoin(sm, m.decode("utf-8", "ignore")) for m in LOC.findall(body)]  # some sites use relative locs
             if b"<sitemapindex" in body[:2000]:
                 queue += sorted(locs, key=url_score, reverse=True)[:4]  # follow the most relevant children
             else:
@@ -185,6 +185,8 @@ async def crawl(batch: int, only: set[str] | None, concurrency: int) -> None:
                 leads, info = await asyncio.wait_for(dc.run(), timeout=240)
             except TimeoutError:
                 leads, info = [], {"status": "timeout"}
+            except Exception as e:  # one broken site must never sink the whole batch
+                leads, info = [], {"status": "error", "error": repr(e)[:200]}
             info["requests"] = dc.requests
             results[uni["domain"]] = (uni, leads, info)
 

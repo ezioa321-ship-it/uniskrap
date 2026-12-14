@@ -58,3 +58,34 @@ def test_merge_tracks_changes():
     assert merge(changed, [], "I1", "t4") == []
     assert merge(same, [], "I1", "t4") == same  # extracted leads are kept
     assert changed[0]["last_changed"] == "t3" and changed[0]["extracted"] is False
+
+
+def test_crawler_survives_relative_sitemaps_and_broken_sites(monkeypatch, tmp_path):
+    """Regression: uio.no lists '/sitemap-….xml' in robots.txt, which used to crash the whole batch."""
+    import asyncio
+
+    import httpx
+
+    from ggo import crawl
+
+    def handler(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(200, text="Sitemap: /sm.xml\n")
+        if req.url.path == "/sm.xml":
+            return httpx.Response(200, text="<urlset><url><loc>/graduate/phd-scholarship</loc></url></urlset>")
+        if req.url.path == "/graduate/phd-scholarship":
+            return httpx.Response(200, headers={"content-type": "text/html"}, text=(
+                "<title>PhD scholarship</title><p>PhD scholarships for doctoral students.</p>"
+                "<p>Scholarship deadline: 1 March 2027.</p>"))
+        return httpx.Response(404)
+
+    uni = {"id": "I1", "name": "Demo", "country": "XX", "homepage": "https://demo.example", "domain": "demo.example"}
+
+    async def run():
+        async with httpx.AsyncClient(transport=httpx.MockTransport(handler), follow_redirects=True) as c:
+            return await crawl.DomainCrawler(c, uni, crawl.load_subjects()).run()
+
+    monkeypatch.setattr(crawl, "DELAY", 0)
+    leads, info = asyncio.run(run())
+    assert info["status"] == "ok" and leads[0]["url"] == "https://demo.example/graduate/phd-scholarship"
+    assert leads[0]["kind"] == "scholarship" and leads[0]["intake_2027"]
