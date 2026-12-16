@@ -392,6 +392,26 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "2c3177fa9546",
+"url": "https://adu.edu.et/admission",
+"title": "Admission",
+"uni": "I3132429795",
+"uni_name": "Adigrat University",
+"country": "ET",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "865467e0e8ca425d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
 "id": "3e7488ab21be",
 "url": "https://wu.edu.et/admissions",
 "title": "Admissions – Wollo University Email",
@@ -495,6 +515,56 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "83eb52ea2de6",
+"url": "https://wldu.edu.et/apply-to-kingster",
+"title": "Apply To Kingster – Woldia University",
+"uni": "I4210159645",
+"uni_name": "Woldia University",
+"country": "ET",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Deadline"
+],
+"hash": "8b733647abec583d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "6afef38bb331",
+"url": "https://wldu.edu.et/phd",
+"title": "Phd – Woldia University",
+"uni": "I4210159645",
+"uni_name": "Woldia University",
+"country": "ET",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"agriculture",
+"engineering",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "b429457b92c1b8ed",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "9c37cccc4f18",

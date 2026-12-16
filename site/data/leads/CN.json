@@ -1,5 +1,45 @@
 [
 {
+"id": "98248917e58c",
+"url": "https://graduate.bfsu.edu.cn/",
+"title": "研究生院",
+"uni": "I109173049",
+"uni_name": "Beijing Foreign Studies University",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "1a6d5f2eb3745d97",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "d051e544a59e",
+"url": "https://graduate.bfsu.edu.cn/zsxx.htm",
+"title": "招生信息-研究生院",
+"uni": "I109173049",
+"uni_name": "Beijing Foreign Studies University",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "c980d90b7562c3d6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
 "id": "2b472ced3b9b",
 "url": "https://apply.shu.edu.cn/",
 "title": "https://apply.shu.edu.cn/",
@@ -26,6 +66,26 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-14T09:14:20+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "51333cf98590",
+"url": "https://shisu.edu.cn/admissions/index.html",
+"title": "SISU | 上海外国语大学_招生就业",
+"uni": "I11406153",
+"uni_name": "Shanghai International Studies University",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "c0468743ebbe440b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "2a8b431e09a4",
@@ -496,6 +556,26 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "1e50f300083b",
+"url": "https://www.sxufe.edu.cn/",
+"title": "山西财经大学",
+"uni": "I170751988",
+"uni_name": "Shanxi University of Finance and Economics",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "f32482cacfc33183",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
 "id": "bf7607580fbe",
 "url": "https://en.lntu.edu.cn/Study_LNTU/Admission.htm",
 "title": "Admission-Liaoning Technical University",
@@ -687,6 +767,81 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "fa2a5c0bb379",
+"url": "https://english.ckgsb.edu.cn/new/apply-for-the-ckgsb-jang-bogo-scholarship-2",
+"title": "Apply for the CKGSB Jang BoGo Scholarship  - CKGSB",
+"uni": "I2592186",
+"uni_name": "Cheung Kong Graduate School of Business",
+"country": "CN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "3821c269ef8cd6c5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "0c82d2fc4b13",
+"url": "https://english.ckgsb.edu.cn/new/ckgsb-full-tuition-philanthropy-scholarship",
+"title": "CKGSB Full-Tuition Philanthropy Scholarship  - CKGSB",
+"uni": "I2592186",
+"uni_name": "Cheung Kong Graduate School of Business",
+"country": "CN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Application Deadline",
+"All documents should be submitted before 31 August 2018.",
+"Those who miss the deadline can try again for the next intake."
+],
+"hash": "20206fe52595c898",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "65bab9a189ff",
+"url": "https://english.ckgsb.edu.cn/new/ckgsb-mba-seoul-scholarship-and-admission-session",
+"title": "CKGSB MBA Seoul Scholarship and Admission Session  - CKGSB",
+"uni": "I2592186",
+"uni_name": "Cheung Kong Graduate School of Business",
+"country": "CN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Join one of the top business schools in Asia, Cheung Kong Graduate School of Business (CKGSB), for the last scholarship and admissions information session in Seoul before the final 2013 CKGSB Jang Bogo Scholarship deadline."
+],
+"hash": "8806a44da2477fcb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "a67998829a43",
@@ -908,6 +1063,66 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "5fa439845ce3",
+"url": "http://admission.wku.edu.cn/",
+"title": "首页 | 温肯招生网",
+"uni": "I4210153668",
+"uni_name": "Wenzhou-Kean University",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "99c2fd5c253924d3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "42d92789be21",
+"url": "https://admission.wku.edu.cn/",
+"title": "首页 | 温肯招生网",
+"uni": "I4210153668",
+"uni_name": "Wenzhou-Kean University",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "99c2fd5c253924d3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "fa98d8068562",
+"url": "https://admission.wku.edu.cn/en/china-hong-kongmacao-and-taiwan",
+"title": "China-Hong Kong,Macao and Taiwan | 温肯招生网",
+"uni": "I4210153668",
+"uni_name": "Wenzhou-Kean University",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "2eb46071acd6023d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
 "id": "2ea7411d1c4a",
 "url": "https://env.dukekunshan.edu.cn/admissions/how-to-apply",
 "title": "How to Apply – Master of Environmental Policy | Duke Kunshan University",
@@ -1043,6 +1258,26 @@
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
+"id": "52d5dba818f3",
+"url": "https://www.eitech.edu.cn/graduate_admissions/list.htm",
+"title": "博士招生",
+"uni": "I4394709157",
+"uni_name": "Eastern Institute of Technology, Ningbo",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "977326f0838b285c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
 "id": "d0ea5d432aef",
 "url": "https://www.hkust-gz.edu.cn/2025/08/14/graduates-of-hkustgzs-msc-dcai-program-pioneer-success",
 "title": "Graduates of HKUST(GZ)’s MSc DCAI program pioneer success – The Hong Kong University of Science and Technology (Guangzhou)",
@@ -1089,6 +1324,26 @@
 "first_seen": "2026-12-15T07:55:36+00:00",
 "last_checked": "2026-12-15T07:55:36+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "e4c818c56ae3",
+"url": "https://icare.hust.edu.cn/English/master_programme.htm",
+"title": "master programme",
+"uni": "I4405272547",
+"uni_name": "China-EU Institute for Clean and Renewable Energy",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "691b10ac76e154f0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "620c01e09090",
@@ -1568,6 +1823,53 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-14T09:14:20+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "f7d5e1982431",
+"url": "https://en.bsu.edu.cn/Admissions/Graduate/index.htm",
+"title": "Beijing Sport University",
+"uni": "I87710204",
+"uni_name": "Beijing Sport University",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "feda2c9311705d85",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "dc183907e938",
+"url": "https://en.bsu.edu.cn/Admissions/Undergraduate/index.htm",
+"title": "Beijing Sport University",
+"uni": "I87710204",
+"uni_name": "Beijing Sport University",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"humanities",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "613302b29629429f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "420dc43ac2e6",

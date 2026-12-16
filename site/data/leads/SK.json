@@ -42,6 +42,57 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "8e4ce0d6a7f5",
+"url": "https://www.unipo.sk/en/faculty-of-arts/institutes/IESW-new/admission/doctoral",
+"title": "Doctoral studies | University of Presov",
+"uni": "I173161963",
+"uni_name": "University of Prešov",
+"country": "SK",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities",
+"social-sciences",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "4fa83fc4495f70cf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "7a5cbaf452c1",
+"url": "https://www.unipo.sk/en/faculty-of-arts/institutes/IESW-new/admission/master",
+"title": "Master´s studies | University of Presov",
+"uni": "I173161963",
+"uni_name": "University of Prešov",
+"country": "SK",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"humanities",
+"business",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "7ca21402efa43da0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
 "id": "7bca5edd9d92",
 "url": "https://www.ukf.sk/oznamy/rocne-stipendium-v-bavorsku-2027-2028",
 "title": "Ročné štipendium v Bavorsku 2027/2028 | UKF",
@@ -110,6 +161,143 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-16T03:57:48+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "679a99ed0616",
+"url": "https://www.uvlf.sk/en/informations-for-phd-applicants/admission-procedure",
+"title": "Admission procedure | INFORMATIONS FOR PHD APPLICANTS | The University of Veterinary Medicine and Pharmacy in KošiceFacilitating accessibilityShades of greyHigh ContrastNegative contrastLight backgroundUnderlined linksReadable fontReset",
+"uni": "I3132579651",
+"uni_name": "University of Veterinary Medicine in Košice",
+"country": "SK",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"The admission procedure at the University of Veterinary Medicine and Pharmacy in Košice for study in the third level of higher education in daily and external form in the academic year 2026/2027.",
+"List of PhD theses for full-time and part-time form of PhD study in academic year 2026/2027",
+"5. Deadline for application form:"
+],
+"hash": "691c83b87be83a60",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "fe51c4f62cf8",
+"url": "http://www.ucm.sk/en/second-round-admissions.html",
+"title": "Second round of admissions - UCM",
+"uni": "I4210157357",
+"uni_name": "University of Ss. Cyril and Methodius in Trnava",
+"country": "SK",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Deadline for submission of applications in Round II."
+],
+"hash": "0be20ba20d4b83e3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "8725efe8a578",
+"url": "http://www.ucm.sk/en/study-ucm/study-english-language/bachelors-masters-studies/admission-procedure",
+"title": "How it all works - Admission procedure - UCM",
+"uni": "I4210157357",
+"uni_name": "University of Ss. Cyril and Methodius in Trnava",
+"country": "SK",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"We normally have one application deadline:",
+"After this deadline, if all places are not filled, we announce a second round of admissions, which has a deadline for applications:"
+],
+"hash": "fe7d6ab0ded734c9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "58f18d2fb09a",
+"url": "http://www.ucm.sk/en/study-ucm/study-english-language/bachelors-masters-studies/admission-procedure/preparation-entrance-exam.html",
+"title": "PREPARATION FOR THE ENTRANCE EXAM - UCM",
+"uni": "I4210157357",
+"uni_name": "University of Ss. Cyril and Methodius in Trnava",
+"country": "SK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "ea10b22b3f9c848e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "bccfdd8903cb",
+"url": "http://www.ucm.sk/en/study-ucm/study-english-language/doctoral-studies/admission-procedure-phd.html",
+"title": "Admission procedure (PhD.) - UCM",
+"uni": "I4210157357",
+"uni_name": "University of Ss. Cyril and Methodius in Trnava",
+"country": "SK",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "f1359af63416462d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "faab4095b3cd",
+"url": "http://www.ucm.sk/sk/studuj-ucm/ziskaj-stipendium",
+"title": "Získaj štipendium - UCM",
+"uni": "I4210157357",
+"uni_name": "University of Ss. Cyril and Methodius in Trnava",
+"country": "SK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "ee63b671829de22b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "1c163291b702",

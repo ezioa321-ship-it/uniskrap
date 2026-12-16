@@ -66,5 +66,47 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-14T09:14:20+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "fe534b78da40",
+"url": "https://www.um.edu.uy/admisiones-becas",
+"title": "Admisiones y Becas | UM",
+"uni": "I71302355",
+"uni_name": "Universidad de Montevideo",
+"country": "UY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Admisiones 2027: inscripciones abiertas"
+],
+"hash": "b3a9f7a088900452",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "f41e93fd2177",
+"url": "https://www.um.edu.uy/becas",
+"title": "Becas internacionales | UM",
+"uni": "I71302355",
+"uni_name": "Universidad de Montevideo",
+"country": "UY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "e6aa302cdf0ed310",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-16T23:18:43+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
 }
 ]
