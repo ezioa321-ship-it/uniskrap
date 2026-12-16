@@ -22,6 +22,46 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "3bd30741344b",
+"url": "https://www.buu.ac.th/buu-admission",
+"title": "การสมัครเข้าศึกษา - มหาวิทยาลัยบูรพา",
+"uni": "I129488602",
+"uni_name": "Burapha University",
+"country": "TH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "63bcd1bb4a939286",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "887defd02cd6",
+"url": "https://www.buu.ac.th/en/admission-application",
+"title": "admission application - มหาวิทยาลัยบูรพา",
+"uni": "I129488602",
+"uni_name": "Burapha University",
+"country": "TH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "8531520d0f01fb2a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
 "id": "60721a41147e",
 "url": "https://en.mfu.ac.th/admission/admission-guide.html",
 "title": "Online Application | Mae Fah Luang University",
@@ -289,5 +329,27 @@
 "first_seen": "2026-12-15T07:55:36+00:00",
 "last_checked": "2026-12-15T07:55:36+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "ec4e3fa63432",
+"url": "https://graduate.su.ac.th/",
+"title": "Graduate Affairs, Silpakorn University",
+"uni": "I86677382",
+"uni_name": "Silpakorn University",
+"country": "TH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"academic year will be open from 24 December 2026 – 19 Febuary 2027"
+],
+"hash": "fbcab0c37b606650",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
 }
 ]

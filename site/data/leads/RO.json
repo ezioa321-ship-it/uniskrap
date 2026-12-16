@@ -21,6 +21,26 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "0b181a3693fb",
+"url": "https://admitere.uoradea.ro/ro/admission",
+"title": "International admission - Admitere la Universitatea din Oradea",
+"uni": "I162871001",
+"uni_name": "University of Oradea",
+"country": "RO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "0edd2c91ea8170b3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
 "id": "61843280871b",
 "url": "https://umfcluj.ro/en/study-programmes/doctorate-phd-school/admission/admission-regulation",
 "title": "Admission Regulation - UMF Cluj",
@@ -172,5 +192,83 @@
 "first_seen": "2026-12-15T07:55:36+00:00",
 "last_checked": "2026-12-15T07:55:36+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "4d1445d3dc43",
+"url": "https://umfst.ro/facultatea-de-medicina-dentara/admission-2026",
+"title": "Admission 2026 - Medicină Dentară",
+"uni": "I3125032317",
+"uni_name": "Universitatea de Medicină, Farmacie, Științe și Tehnologie „George Emil Palade” din Târgu Mureș",
+"country": "RO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2026-2027",
+"The tuition fee for the 2026-2027 academic year is: 10 000 EUR."
+],
+"hash": "d57a7fc191f53138",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "d12da3084e8b",
+"url": "https://umfst.ro/medicina-engleza/en/admission-2026",
+"title": "Medicină Engleză - Admitere 2026",
+"uni": "I3125032317",
+"uni_name": "Universitatea de Medicină, Farmacie, Științe și Tehnologie „George Emil Palade” din Târgu Mureș",
+"country": "RO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2026-2027: Medicine in English",
+"Admission 2026-2027: Medicine in French",
+"Admission 2026-2027: Master’s Programme Multimodal Imaging Techniques in Medicine",
+"Admission 2026-2027: Master’s Programme Advanced Medical-Pharmaceutical Scientific Research"
+],
+"hash": "087ba1e383e305ab",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "c8dc7338a7ca",
+"url": "https://www.imar.ro/en/doctoral-school/dsmsi",
+"title": "Doctoral School of Mathematical Sciences and Informatics - IMAR",
+"uni": "I4405262991",
+"uni_name": "IMAR - Institutul de Matematică „Simion Stoilow” al Academiei Române",
+"country": "RO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2026-2027: Bibliography and Calendar"
+],
+"hash": "1457831070e9201c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
 }
 ]

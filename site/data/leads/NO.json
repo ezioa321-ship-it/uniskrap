@@ -579,6 +579,151 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "1fd2fd55baed",
+"url": "https://www.kristiania.no/en/research/phd/admission-and-funding",
+"title": "Admission and funding",
+"uni": "I2800207870",
+"uni_name": "Høyskolen Kristiania",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Both the PGC and the DDC can decide that the project proposal needs to be revised and resubmitted within a deadline.",
+"Application deadline: 11.08.2026",
+"Application deadline: 25.10.2026",
+"Application deadline: 12.09.2026"
+],
+"hash": "d672fc32730e73b9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "f4bd34a57127",
+"url": "https://www.kristiania.no/en/research/phd/available-phd-fellowship-positions",
+"title": "Available PhD Fellowship positions",
+"uni": "I2800207870",
+"uni_name": "Høyskolen Kristiania",
+"country": "NO",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "716584d02ccaa26d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "0b7736c0bb91",
+"url": "https://www.kristiania.no/en/research/phd/during-your-phd",
+"title": "During your PhD",
+"uni": "I2800207870",
+"uni_name": "Høyskolen Kristiania",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Application deadline: 11.08.2026",
+"Application deadline: 25.10.2026",
+"Application deadline: 12.09.2026",
+"Application deadline: 17.10.2026"
+],
+"hash": "dac7650420ffc8c8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "b010f65523d2",
+"url": "https://www.kristiania.no/en/research/phd/phd-projects",
+"title": "PhD Projects",
+"uni": "I2800207870",
+"uni_name": "Høyskolen Kristiania",
+"country": "NO",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"computer-science",
+"environment",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"research fellowship period is 3 years and the (latest) starting date is August 1. 2023.",
+"Application deadline: 15 February 2023. Qualified candidates will continuously be screened until the position is filled."
+],
+"hash": "f4ca865f7a242d92",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "051c3d208d07",
+"url": "https://www.kristiania.no/en/research/phd/phd-thesis",
+"title": "PhD Thesis",
+"uni": "I2800207870",
+"uni_name": "Høyskolen Kristiania",
+"country": "NO",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "c06b971185fdc8d1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "0f1f6da82dce",
+"url": "https://www.kristiania.no/en/research/phd/templates-for-admission-to-phd-studies",
+"title": "Templates related to PhD studies",
+"uni": "I2800207870",
+"uni_name": "Høyskolen Kristiania",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "3fa24b27be13c8ec",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
 "id": "d56bf52450bf",
 "url": "https://www.usn.no/forskning/doktorgradsutdanning/stipendiatsiden",
 "title": "Stipendiatsiden - Universitetet i Sørøst-Norge",
@@ -689,6 +834,27 @@
 "first_seen": "2026-12-15T07:55:36+00:00",
 "last_checked": "2026-12-15T07:55:36+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "3a4eefa959d5",
+"url": "https://www.inn.no/english/research/doctoral-degree/organization-and-regulations-for-the-phd-programme/supplementary-provisions-for-admission-phd.html",
+"title": "Supplementary provisions for admission to the PhD program at INN\n       - University of Inland Norway",
+"uni": "I4210116649",
+"uni_name": "University of Inland Norway",
+"country": "NO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "1761397868f7f686",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "f6ec54589c8f",

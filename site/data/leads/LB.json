@@ -1,5 +1,72 @@
 [
 {
+"id": "d8ad055ec915",
+"url": "http://www.balamand.edu.lb/ProspectiveStudents/AdmissionsCriteria/Pages/AdmissionsFOM.aspx",
+"title": "University of Balamand | \r\n\tAdmissions FOM",
+"uni": "I168913471",
+"uni_name": "University of Balamand",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"To apply to the Faculty of Medicine & Medical Sciences for the academic year 2027-2028, applicants must follow the guidelines listed below:",
+"For applicants who would receive an answer by March 19, 2027:",
+"- Apply by January 29, 2027. Include an official transcript covering the freshman (if applicable), sophomore, junior years and the first semester of the senior year.",
+"The deadline for receipt of MCAT scores is February 26, 2027."
+],
+"hash": "09d32860599e3dbf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "868b1e601e42",
+"url": "http://www.balamand.edu.lb/ProspectiveStudents/Pages/GraduateAdmissions.aspx",
+"title": "University of Balamand | \r\n\tGraduate Admissions",
+"uni": "I168913471",
+"uni_name": "University of Balamand",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "fdcda9d6437968ff",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "36e8f4cb376b",
+"url": "https://forms.balamand.edu.lb/TuitionCalculator",
+"title": "UOB Tuition Calculator",
+"uni": "I168913471",
+"uni_name": "University of Balamand",
+"country": "LB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "d5e08d9513a4474b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
 "id": "d4419f8e1495",
 "url": "https://usj.edu.lb/fr/admission/admis-doctorat",
 "title": "Admission en Doctorat - admission | Université Saint-Joseph de Beyrouth",
@@ -105,6 +172,130 @@
 "first_seen": "2026-12-15T07:55:36+00:00",
 "last_checked": "2026-12-15T07:55:36+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "f2ea88f7979c",
+"url": "https://www.usek.edu.lb/apply",
+"title": "University Admissions in Lebanon | Holy Spirit University of Kaslik (USEK)",
+"uni": "I189998669",
+"uni_name": "Holy Spirit University of Kaslik",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "8d882b5442013073",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "ee6ebdf3f21f",
+"url": "https://www.bau.edu.lb/Admissions/GraduateStudents",
+"title": "Graduate Students | Beirut Arab University",
+"uni": "I36314861",
+"uni_name": "Beirut Arab University",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Admission Dates - Spring 2026-2027:",
+"Deadline: Friday, January 15th, 2027",
+"Programs Offered for the 2026/2027 Academic Year"
+],
+"hash": "a22a67ccfc1b061b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "6d025191dff4",
+"url": "https://www.bau.edu.lb/UnderGraduate/Tuition-Fees",
+"title": "Tuition Fees | Beirut Arab University",
+"uni": "I36314861",
+"uni_name": "Beirut Arab University",
+"country": "LB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"medicine",
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "1e5381c16cf2e8cf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "0f0044c7cc1c",
+"url": "https://www.bau.edu.lb/Undergraduate/Tuition-Fees",
+"title": "Tuition Fees | Beirut Arab University",
+"uni": "I36314861",
+"uni_name": "Beirut Arab University",
+"country": "LB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"medicine",
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ab4ea5fae51faaea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "860b47729276",
+"url": "https://www.bau.edu.lb/registration/Announcement/Financial-Aid-Application-Academic-Year-2026-2027",
+"title": "Financial Aid Application Academic Year 2026 2027 | Beirut Arab University",
+"uni": "I36314861",
+"uni_name": "Beirut Arab University",
+"country": "LB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Financial Aid Application Academic Year 2026 2027",
+"Financial Aid Application – Academic Year 2026/2027",
+"We are pleased to announce that the university’s online financial aid application for undergraduate level for the 2026/2027 academic year will open on November 3, 2026, and remain accessible until December 4, 2026.",
+"Your previous financial aid percentage will be automatically applied for the 2026/2027 academic year, provided your GPA has not decreased."
+],
+"hash": "e07b4d61c0341daa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-16T03:57:48+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "c8b407f85f4a",
