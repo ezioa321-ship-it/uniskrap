@@ -125,6 +125,28 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "99a92451b004",
+"url": "https://www.rcog.org.uk/for-the-public/about-your-doctor",
+"title": "About your doctor | RCOG",
+"uni": "I113194307",
+"uni_name": "Royal College of Obstetricians and Gynaecologists",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f7de40fe87d57607",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
 "id": "0a4359328194",
 "url": "https://www.canterbury.ac.uk/study-here/courses/postgraduate/advanced-clinical-practice?year=june-2027",
 "title": "Home | CCCU",
@@ -607,6 +629,143 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-14T09:14:20+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "a9a7c701f4da",
+"url": "https://www.uos.ac.uk/life-at-suffolk/funding-your-studies/uk-postgraduate-fees-and-funding/ma-social-work-funding",
+"title": "MA Social Work Funding | University of Suffolk",
+"uni": "I127165138",
+"uni_name": "University of Suffolk",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"The tuition fee for the MA Social Work for students starting in 2026/27 is £9,990 for the first year of study.",
+"2027/28 tuition fees are to be confirmed, but could differ from current fees."
+],
+"hash": "9c14d46b78aad1bd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "3ee609f8ad70",
+"url": "https://www.uos.ac.uk/life-at-suffolk/funding-your-studies/uk-postgraduate-fees-and-funding/postgraduate-scholarships",
+"title": "Postgraduate Scholarships | University of Suffolk",
+"uni": "I127165138",
+"uni_name": "University of Suffolk",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "1ab9e2f173b07966",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "51233bd97d15",
+"url": "https://www.uos.ac.uk/life-at-suffolk/funding-your-studies/uk-postgraduate-fees-and-funding/postgraduate-scholarships/uk-smba-scholarship",
+"title": "UK SMBA Scholarship | University of Suffolk",
+"uni": "I127165138",
+"uni_name": "University of Suffolk",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"SMBA Tuition Fee Award Terms and Conditions 2025 to 2027 entry"
+],
+"hash": "95aa4c8c7a200277",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "565f28d18973",
+"url": "https://www.uos.ac.uk/research-and-knowledge-exchange/phd-study-and-the-suffolk-doctoral-college/applying-for-a-phd",
+"title": "Applying for a PhD | University of Suffolk",
+"uni": "I127165138",
+"uni_name": "University of Suffolk",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "773f1973361b4390",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "c85e46024567",
+"url": "https://www.uos.ac.uk/research-and-knowledge-exchange/phd-study-and-the-suffolk-doctoral-college/applying-for-a-phd/application-process",
+"title": "Application Process | University of Suffolk",
+"uni": "I127165138",
+"uni_name": "University of Suffolk",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "af75f29c14143977",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "0da26442bd67",
+"url": "https://www.uos.ac.uk/research-and-knowledge-exchange/phd-study-and-the-suffolk-doctoral-college/phd-funding-and-scholarships",
+"title": "PhD Funding and Scholarships | University of Suffolk",
+"uni": "I127165138",
+"uni_name": "University of Suffolk",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"education"
+],
+"intake_2027": true,
+"snippets": [
+"Postgraduate Research Tuition Fees for 2026/2027",
+"A Doctoral Loan of up to £31,122 (2026/2027) is available to help eligible students with the tuition fees and/or living costs of your postgraduate doctoral study."
+],
+"hash": "eb6253711ca0a867",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "ef531624c793",
@@ -1463,6 +1622,121 @@
 "first_seen": "2026-12-14T08:46:29+00:00",
 "last_checked": "2026-12-14T08:46:29+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "b760eaea20d3",
+"url": "https://www.rcn.org.uk/scotland/Get-involved/ScotlandNurseOfTheYear2027/AdultNursingAward",
+"title": "Adult Nursing Award - Nurse of the Year Awards 2027 | Royal College of Nursing Scotland | Royal College of Nursing",
+"uni": "I152130510",
+"uni_name": "Royal College of Nursing",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Friday 19 February 2027",
+"Monday 22 February 2027",
+"Tuesday 23 February 2027",
+"Thursday 25 February 2027"
+],
+"hash": "3766157f721e3d46",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "76ede552c28b",
+"url": "https://www.solent.ac.uk/conferences/european-association-for-sociology-in-sport-2027-conference/phd-workshop-coordinators",
+"title": "EASS - PhD workshop coordinators",
+"uni": "I156118397",
+"uni_name": "Southampton Solent University",
+"country": "GB",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "83bfd6e6f347edf5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "b861317cfd12",
+"url": "https://www.solent.ac.uk/discover/undergraduate/solent-i-see-sees-me-apply-2027",
+"title": "The Solent I see, sees me.",
+"uni": "I156118397",
+"uni_name": "Southampton Solent University",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Thinking about applying to Solent for 2027? You’re in the right place.",
+"Solent will be taking applications for 2027 right up until the 2 July 2027, after this you will need to make your application through Clearing."
+],
+"hash": "d1c6512caff17bed",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "8c5ecd000279",
+"url": "https://www.solent.ac.uk/finance/funding-your-studies/postgraduate-funding",
+"title": "Postgraduate funding",
+"uni": "I156118397",
+"uni_name": "Southampton Solent University",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "92680f34cd0cd198",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "848450a4c6db",
+"url": "https://www.solent.ac.uk/how-to-apply/postgraduate-applications/applying-for-a-postgraduate-course",
+"title": "Applying for a postgraduate course",
+"uni": "I156118397",
+"uni_name": "Southampton Solent University",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "4ae54be20bdf93e9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "caab1cdaece4",
@@ -4935,6 +5209,123 @@
 "first_seen": "2026-12-14T08:46:29+00:00",
 "last_checked": "2026-12-14T08:46:29+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "281d1a78c744",
+"url": "https://www.royce.ac.uk/funding",
+"title": "Funding Opportunities - Henry Royce InstituteThe Henry Royce InstituteThe Henry Royce InstituteThe Henry Royce Institute",
+"uni": "I3130352432",
+"uni_name": "Henry Royce Institute",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "660d93842dc53eba",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "4acdf2183f7a",
+"url": "https://www.royce.ac.uk/funding/matcelerate-health-grants/matcelerate-health-funding-round-3",
+"title": "MATcelerate HEALTH Funding - Round 3 - Henry Royce InstituteThe Henry Royce InstituteThe Henry Royce InstituteThe Henry Royce Institute",
+"uni": "I3130352432",
+"uni_name": "Henry Royce Institute",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Start on 01 April 2027 and finish by 1 October 2027 (6 months)",
+"After the application deadline, all applications received will be assessed against the eligibility criteria listed in Section 2 of the guidance document.",
+"Applications open",
+"Applications close"
+],
+"hash": "e6a708ed5c7e4a89",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "717d6524e284",
+"url": "https://www.royce.ac.uk/funding/matcelerate-resources",
+"title": "Historic MATcelerate Resources - Henry Royce InstituteThe Henry Royce InstituteThe Henry Royce InstituteThe Henry Royce Institute",
+"uni": "I3130352432",
+"uni_name": "Henry Royce Institute",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "d25e18bd7d511593",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "b1c56e7f7162",
+"url": "https://www.royce.ac.uk/funding/ukhyres-sprint-1",
+"title": "UK-HyRES and Henry Royce Institute SPRINT Funding Call - Henry Royce InstituteThe Henry Royce InstituteThe Henry Royce InstituteThe Henry Royce Institute",
+"uni": "I3130352432",
+"uni_name": "Henry Royce Institute",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The application window for this programme will open 15 January 2026 and close 23 February 2026.",
+"Anticipated start date of successful proposals – Projects should start between 20th April 2026 and 1st June 2026",
+"20 April 2026 – 01 June 2026 – Anticipated start date of successful proposals"
+],
+"hash": "401f0f6b447fa4f7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "f868e1311ff5",
+"url": "https://www.royce.ac.uk/students/internship-scheme/2027-internship-scheme",
+"title": "2027 Internship Scheme - Henry Royce InstituteThe Henry Royce InstituteThe Henry Royce InstituteThe Henry Royce Institute",
+"uni": "I3130352432",
+"uni_name": "Henry Royce Institute",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"This page outlines information for the 2027 edition of the Royce Undergraduate Internship Scheme",
+"Applications for the 2027 Undergraduate Internship Scheme will close on 18 January 2027",
+"Home / Student Engagement / Undergraduate Internship Scheme / 2027 Internship Scheme",
+"Applications can be submitted by late-stage PhD students, PDRAs, early-career academics, technical staff, and professional services staff working in materials science and engineering at a UK university."
+],
+"hash": "770e70332446702f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "32d0ab6e66b7",
@@ -9059,6 +9450,52 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "4ff273416b5c",
+"url": "https://www.rcgp.org.uk/about/awards/fellowship-awards-committee",
+"title": "Fellowship and awards committeeRoyal College of General Practitioners",
+"uni": "I7780909",
+"uni_name": "Royal College of General Practitioners",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "9e65f97b1f99594e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "412e3b0b0962",
+"url": "https://www.rcgp.org.uk/membership/fellowship",
+"title": "RCGP FellowshipRoyal College of General Practitioners",
+"uni": "I7780909",
+"uni_name": "Royal College of General Practitioners",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f461f1c1c8fe77cc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
 "id": "c28051ddf55e",
 "url": "https://www.gla.ac.uk/postgraduate",
 "title": "University of Glasgow - Postgraduate study\tsearchSearch iconClose menu iconMenu icon bar 1Menu icon bar 2Menu icon bar 3",
@@ -9809,6 +10246,116 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "c621d26af3f0",
+"url": "https://lister-institute.org.uk/research-prizes/how-to-apply",
+"title": "Lister Institute | Research Prizes | How to Apply",
+"uni": "I87208433",
+"uni_name": "Lister Institute of Preventive Medicine",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The 2028 Lister Research Prizes will open in July 2027."
+],
+"hash": "7003db1ccf64f278",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "8c658de9727f",
+"url": "https://lister-institute.org.uk/summer-studentships/about",
+"title": "Lister Institute | Summer Studentships | About",
+"uni": "I87208433",
+"uni_name": "Lister Institute of Preventive Medicine",
+"country": "GB",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "fe2c413f1b89a354",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "be95d94b80e8",
+"url": "https://lister-institute.org.uk/summer-studentships/frequently-asked-questions",
+"title": "Lister Institute | Summer Studentships | Frequently Asked Questions",
+"uni": "I87208433",
+"uni_name": "Lister Institute of Preventive Medicine",
+"country": "GB",
+"kind": "research_position",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Applications must be submitted by the host (Lister Fellow).",
+"The Deadline for application is 31st May.",
+"What is the deadline?",
+"Student details will need to be provided before the deadline of 31st May."
+],
+"hash": "5a052aeef604223b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "3caf60017854",
+"url": "https://lister-institute.org.uk/summer-studentships/how-to-apply",
+"title": "Lister Institute | Summer Studentships | How to Apply",
+"uni": "I87208433",
+"uni_name": "Lister Institute of Preventive Medicine",
+"country": "GB",
+"kind": "research_position",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The next round of Summer Studentships will open in February 2027"
+],
+"hash": "99fa8aa04bb1f8b6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "01d06f35a76a",
+"url": "https://lister-institute.org.uk/summer-studentships/terms-and-conditions-eligibility-criteria",
+"title": "Lister Institute | Summer Studentships | Terms and Conditions & Eligibility Criteria",
+"uni": "I87208433",
+"uni_name": "Lister Institute of Preventive Medicine",
+"country": "GB",
+"kind": "research_position",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "b0ce707a7a2c1244",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
 "id": "94fb7175ccb9",
 "url": "https://www.tees.ac.uk/sections/international/fees-funding.cfm",
 "title": "Fees, funding & scholarships | International | Teesside University",
@@ -10371,6 +10918,127 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "71c485bbdccd",
+"url": "https://www.bathspa.ac.uk/how-to-apply/after-you-apply/postgraduate-applicants",
+"title": "Postgraduate applicants – Bath Spa University",
+"uni": "I91047523",
+"uni_name": "Bath Spa University",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "2358182068041f2b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "58d0734038ea",
+"url": "https://www.bathspa.ac.uk/how-to-apply/undergraduate/how-to-apply-through-ucas",
+"title": "How to apply through UCAS – Bath Spa University",
+"uni": "I91047523",
+"uni_name": "Bath Spa University",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"If you apply before the deadline, you’ll receive equal consideration, regardless of how early or late you apply.",
+"Your school or college may give you an earlier deadline to ensure you have time to arrange for your academic reference, write your personal statement and submit your application on time.",
+"If you applied after the deadline and you receive an 'unsuccessful' decision, even though you meet the entry requirements, it is likely that it’s because the course is full."
+],
+"hash": "ddd9a8484b8d0071",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "e51ccfb431d8",
+"url": "https://www.bathspa.ac.uk/students/student-finance/funding/postgraduate-funding",
+"title": "Postgraduate funding – Bath Spa University",
+"uni": "I91047523",
+"uni_name": "Bath Spa University",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"The deadline for submitting your funding application to the ESRC is 12 noon (GMT) Friday 9 January 2026, and the deadline for submitting your PhD application to Bath Spa University is Monday 19 January 2026."
+],
+"hash": "ae864b3e37cf7a55",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "ad25afa5235f",
+"url": "https://www.bathspa.ac.uk/students/student-finance/funding/undergraduate-funding/lifelong-learning-entitlement",
+"title": "Lifelong Learning Entitlement – Bath Spa University",
+"uni": "I91047523",
+"uni_name": "Bath Spa University",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"From January 2027, funding for study in England is changing.",
+"\"learners who already have funding in place through the current HE student finance system for a course they started before 1 January 2027, will continue to get funding for that course through the current system.\"",
+"Learners with less than £1,587.50 (based on academic year 2026 to 2027 fee rates) left of their tuition fee loan entitlement balance will only be entitled to maintenance loans if they use their remaining balance to pay for a course they are seeking maintenance loan support for.",
+"In circumstances where a student has less than £1,587.50 (based on the 2026 to 2027 fee rates) left of their tuition fee loan entitlement, they may have to self-fund the tuition fee costs of the course year that exceed their remaining balance."
+],
+"hash": "bc0f4e5640c18555",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "3fac22c5eeb0",
+"url": "https://www.bathspa.ac.uk/students/student-finance/scholarships-and-bursaries/postgraduate-alumni-scholarship",
+"title": "Postgraduate Alumni Scholarship – Bath Spa University",
+"uni": "I91047523",
+"uni_name": "Bath Spa University",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "2601d8906779b482",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
 "id": "87cf96565127",
 "url": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/english-schools-foundation-scholarship-2027",
 "title": "The English Schools Foundation Scholarship 2027 | International students | The University of Sheffield",
@@ -10736,6 +11404,118 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "de89222f5873",
+"url": "https://www.buckingham.ac.uk/admissions/applyonline",
+"title": "How to apply | University of Buckingham",
+"uni": "I92864154",
+"uni_name": "University of Buckingham",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Our UCAS code is B90. UCAS applications open in May the year prior, with late applications allowed until July.",
+"January 2027 entry: Application deadlines",
+"*January 2027 Medicine MB ChB application deadline TBC",
+"Our accelerated degrees mean you can start in January or September and get out into the workforce faster."
+],
+"hash": "63928cae8fed3505",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "55c0db72295c",
+"url": "https://www.buckingham.ac.uk/admissions/applyonline/how-to-apply-postgraduate-study",
+"title": "How to apply - postgraduate study | University of Buckingham",
+"uni": "I92864154",
+"uni_name": "University of Buckingham",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"January 2027 entry: Application deadlines",
+"*January 2027 Medicine MB ChB application deadline TBC"
+],
+"hash": "fff9f9e48925d8fc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "fc53851ffbad",
+"url": "https://www.buckingham.ac.uk/admissions/applyonline/info",
+"title": "Online application form essential information | University of Buckingham",
+"uni": "I92864154",
+"uni_name": "University of Buckingham",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "115a1d21d01306f2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "ddf1854ff3a0",
+"url": "https://www.buckingham.ac.uk/admissions/external/funding",
+"title": "External Funding | University of Buckingham",
+"uni": "I92864154",
+"uni_name": "University of Buckingham",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "5f9a2f9eecb2d4b1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "620b3270835a",
+"url": "https://www.buckingham.ac.uk/study/fees-and-funding/scholarships",
+"title": "Scholarships and Bursaries | University of Buckingham",
+"uni": "I92864154",
+"uni_name": "University of Buckingham",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Ensure your course application is submitted before applying for a bursary or scholarship."
+],
+"hash": "a32b18b136b81b21",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
 "id": "50507eec9912",
 "url": "https://www.westminster.ac.uk/economics-courses/2027-28/january/full-time/economics-msc",
 "title": "Economics MSc - Courses | University of Westminster, London",
@@ -10871,6 +11651,99 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-14T09:14:20+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "955ad7d186a4",
+"url": "https://www.cumbria.ac.uk/events-calendar/2026/international-applicant-advice-session-10-march-2027.php",
+"title": "Events at the University of Cumbria 2026 - International Applicant Advice Session 10 March 2027",
+"uni": "I96698942",
+"uni_name": "University of Cumbria",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"International Applicant Advice Session 10 March 2027"
+],
+"hash": "f7c5cf643b4f158b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "1a8d72d9caf1",
+"url": "https://www.cumbria.ac.uk/events-calendar/2026/international-applicant-advice-session-19-may-2027.php",
+"title": "Events at the University of Cumbria 2026 - International Applicant Advice Session 19 May 2027",
+"uni": "I96698942",
+"uni_name": "University of Cumbria",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"International Applicant Advice Session 19 May 2027"
+],
+"hash": "9a8166beab89a22c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "f6ae4ba8740b",
+"url": "https://www.cumbria.ac.uk/events-calendar/2026/international-applicant-advice-session-5-may-2027.php",
+"title": "Events at the University of Cumbria 2026 - International Applicant Advice Session 5 May 2027",
+"uni": "I96698942",
+"uni_name": "University of Cumbria",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"International Applicant Advice Session 5 May 2027"
+],
+"hash": "7bc5b1836aa8c376",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "e511884cf7b1",
+"url": "https://www.cumbria.ac.uk/study/courses/postgraduate/doctor-of-philosophy-phd",
+"title": "PhD Doctor of Philosophy - University of Cumbria",
+"uni": "I96698942",
+"uni_name": "University of Cumbria",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities",
+"business",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"{\"available\": \"entirely\", \"availability\": {\"status\": {\"Recruiting Status 26/27\":\"RP 26/27\",\"Recruiting Status 27/28\":\"RP 27/28\",\"Recruiting Status 25/26\":\"RP 25/26\"}, \"dates\": [{\"name\":\"March 2026\",\"month\":\"March\",\"year\":2026},{\"name\":\"March 2027\",\"month\":\"March\",\"year\":2027},{\"name\":\"March 2025\",\"m"
+],
+"hash": "cba374ef8adb7f40",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-16T15:37:50+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "e1b4f82916ff",
