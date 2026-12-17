@@ -42,6 +42,30 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "d77350a1db11",
+"url": "https://admission.tuit.uz/",
+"title": "TUIT | admission",
+"uni": "I21256249",
+"uni_name": "Tashkent University of Information Technology",
+"country": "UZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2026/2027 o'quv yili uchun qabul",
+"2026/2027 o'quv yili uchun",
+"UNIVERSITY2026/2027 o'quv yili uchun"
+],
+"hash": "1fd983d4e531ff52",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "7d4fb0d734d3",
 "url": "https://centralasian.uz/admissionregulations",
 "title": "Admission Requirements & Entrance Exams | CAU Tashkent",
@@ -666,5 +690,134 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "f562461d501c",
+"url": "https://www.wiut.uz/apply",
+"title": "ADMISSIONS",
+"uni": "I61600748",
+"uni_name": "Westminster International University in Tashkent",
+"country": "UZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ae40cac785b79f89",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "3d7889deafdf",
+"url": "https://www.wiut.uz/postgraduate",
+"title": "Postgraduate",
+"uni": "I61600748",
+"uni_name": "Westminster International University in Tashkent",
+"country": "UZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"law",
+"public-health"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "075537f63893a26b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "9ab82f23e8ce",
+"url": "https://www.wiut.uz/postgraduate-apply",
+"title": "Postgraduate",
+"uni": "I61600748",
+"uni_name": "Westminster International University in Tashkent",
+"country": "UZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Application Deadline: Monday, August 2, 2027",
+"*We recommend giving yourself plenty of time to complete your application before the application deadline.",
+"The application deadline for postgraduate courses is 2 August 2027.",
+"If your application is not completed before the deadline, you will not receive a rejection letter until we review all applications."
+],
+"hash": "e390a227567a9f6e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "92f34f98451a",
+"url": "https://www.wiut.uz/scholarship",
+"title": "Scholarship - WIUT",
+"uni": "I61600748",
+"uni_name": "Westminster International University in Tashkent",
+"country": "UZ",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Upload a valid IELTS certificate through the Admissions Portal by 15 July 2027."
+],
+"hash": "7f4b5eaf89d8000c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e540cfdcc139",
+"url": "https://www.wiut.uz/tuition-fees",
+"title": "Tuition fees",
+"uni": "I61600748",
+"uni_name": "Westminster International University in Tashkent",
+"country": "UZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"law"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "18ec086ac5ad93b8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 }
 ]

@@ -1,5 +1,47 @@
 [
 {
+"id": "5824e7ef3c69",
+"url": "https://hneu.edu.ua/masters-degree-documents-for-admission",
+"title": "Master's degree: Documents for admission",
+"uni": "I122725048",
+"uni_name": "Simon Kuznets Kharkiv National University of Economics",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "bcc8fa341b807449",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b273ef9e2ed7",
+"url": "https://hneu.edu.ua/postgraduate-studies-terms-of-admission",
+"title": "Postgraduate studies: Terms of admission",
+"uni": "I122725048",
+"uni_name": "Simon Kuznets Kharkiv National University of Economics",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "a6ff65532a8a9b6e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "2e34354dcfb3",
 "url": "https://www.chnu.edu.ua/en/for-the-applicants/general-information-on-admission/admissions-committee/admissions-committee-employees",
 "title": "Admissions Committee Employees - Yuriy Fedkovych Chernivtsi National University",
@@ -327,6 +369,31 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "67563a421bb1",
+"url": "https://hnpu.edu.ua/admissions/winter-admission",
+"title": "Зимовий вступ",
+"uni": "I4210092214",
+"uni_name": "H.S. Skovoroda Kharkiv National Pedagogical University",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Подання заяв: 28.12.2026 – 28.01.2027Навчання: 01.02.2027 – 30.05.2027, дистанційно",
+"Подати заявку можна з 28.12.2026 до 28.01.2027 року (включно).",
+"Навчання триватиме 4 місяці з 01.02.2027 до 30.05.2027 року в дистанційному форматі.",
+"Сковороди з 28.12.2026 до 28.01.2027"
+],
+"hash": "804b9c5e711fc9e6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "4a717df1245f",
 "url": "https://nuwm.edu.ua/admission/mahistratura",
 "title": "Магістратура - Національний університет водного господарства та природокористування",
@@ -463,6 +530,161 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-17T13:28:20+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "605e0a54974f",
+"url": "https://in.tntu.edu.ua/admission.html",
+"title": "Admission",
+"uni": "I4210147056",
+"uni_name": "Ternopil Ivan Pului National Technical University",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "6910ffce4a5be871",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "abe360d40a4e",
+"url": "https://in.tntu.edu.ua/admission/degree-programmes.html",
+"title": "Degree Programmes",
+"uni": "I4210147056",
+"uni_name": "Ternopil Ivan Pului National Technical University",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"computer-science",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "69467212b69e7f1e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e27b6c07e267",
+"url": "https://in.tntu.edu.ua/admission/ternopil.html",
+"title": "Ternopil",
+"uni": "I4210147056",
+"uni_name": "Ternopil Ivan Pului National Technical University",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "3b83c740e8267637",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "da9874c64994",
+"url": "https://in.tntu.edu.ua/admission/tuition-fees.html",
+"title": "Tuition Fees",
+"uni": "I4210147056",
+"uni_name": "Ternopil Ivan Pului National Technical University",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2026/2027 tuition fees"
+],
+"hash": "11a7dc254684c0ad",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "6d548ad56445",
+"url": "https://in.tntu.edu.ua/admission/ukraine.html",
+"title": "Ukraine",
+"uni": "I4210147056",
+"uni_name": "Ternopil Ivan Pului National Technical University",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f1053cd4c15b3a77",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "0dc3a2486e31",
+"url": "https://in.tntu.edu.ua/admission/why-us.html",
+"title": "Why Us?",
+"uni": "I4210147056",
+"uni_name": "Ternopil Ivan Pului National Technical University",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "5fe6726ed42683c6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "31b16e1f8899",
+"url": "https://nuczu.edu.ua/admissions",
+"title": "Вступнику | НУЦЗ України",
+"uni": "I4210155744",
+"uni_name": "National University of Civil Protection of Ukraine",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "58435a0d34767ced",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "315c0b2c9b9a",

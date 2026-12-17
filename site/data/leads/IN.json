@@ -22,6 +22,133 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "748044bcce2a",
+"url": "https://nitsikkim.ac.in/admissions/btechAdmissions.php",
+"title": "B.Tech Admissions",
+"uni": "I101326570",
+"uni_name": "National Institute of Technology Sikkim",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "5739ba0057c19e30",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "42d1aa1957d0",
+"url": "https://nitsikkim.ac.in/admissions/mscAdmissions.php",
+"title": "M. Sc. Admissions",
+"uni": "I101326570",
+"uni_name": "National Institute of Technology Sikkim",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "d91995cf0a3c3270",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "337533b42e7f",
+"url": "https://nitsikkim.ac.in/admissions/mtechAdmissions.php",
+"title": "M.Tech Admissions",
+"uni": "I101326570",
+"uni_name": "National Institute of Technology Sikkim",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "faaeeaf343dce21d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "8b650489c8c3",
+"url": "https://nitsikkim.ac.in/admissions/phdAdmissions.php",
+"title": "PhD Admissions",
+"uni": "I101326570",
+"uni_name": "National Institute of Technology Sikkim",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"programme for the Academic Year 2026-2027, Even Semester"
+],
+"hash": "eb720fc021205165",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b563c00c25e5",
+"url": "https://nitsikkim.ac.in/students/scholarship.php",
+"title": "Scholarships",
+"uni": "I101326570",
+"uni_name": "National Institute of Technology Sikkim",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "545c4ec7e7967997",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "f9da2c95f928",
 "url": "https://www.cuchd.in/blogs/qs-asia-rankings-2027.php",
 "title": "QS Asia University Rankings 2027 | India’s Top Universities & Key Insights",
@@ -271,6 +398,186 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-16T03:57:48+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "fc69faf66b59",
+"url": "https://dbuniversity.ac.in/admissions_new_graduate",
+"title": "Graduate Admission | Assam Don Bosco University",
+"uni": "I10767319",
+"uni_name": "Assam Don Bosco University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "5785369c163f056d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "c1f1b4c444b5",
+"url": "https://dbuniversity.ac.in/admissions_postgraduate",
+"title": "Postgraduate Admission | Assam Don Bosco University",
+"uni": "I10767319",
+"uni_name": "Assam Don Bosco University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "271e4b0e43b7dbee",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ceb50b2df669",
+"url": "https://dbuniversity.ac.in/postgraduate_MSc_Botany",
+"title": "MSc in Botany Admission 2026 | Assam Don Bosco University, Guwahati",
+"uni": "I10767319",
+"uni_name": "Assam Don Bosco University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"life-sciences",
+"microbiology",
+"physical-sciences",
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "50d69a3a8f30297f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "c73068df5344",
+"url": "https://dbuniversity.ac.in/postgraduate_MSc_Chemistry",
+"title": "MSc in Chemistry Admission 2026 | Assam Don Bosco University, Guwahati",
+"uni": "I10767319",
+"uni_name": "Assam Don Bosco University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "b3bf8bd30751a708",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "77dd9b7a0d57",
+"url": "https://dbuniversity.ac.in/postgraduate_MSc_Physics",
+"title": "MSc in Physics Admission 2026 | Assam Don Bosco University, Guwahati",
+"uni": "I10767319",
+"uni_name": "Assam Don Bosco University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "49b12785fcf5804d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b84fdb230c91",
+"url": "https://dbuniversity.ac.in/postgraduate_MSc_Zoology",
+"title": "MSc in Zoology Admission 2026 | Assam Don Bosco University, Guwahati",
+"uni": "I10767319",
+"uni_name": "Assam Don Bosco University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"life-sciences",
+"business",
+"environment",
+"microbiology"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "43c042cd51c44e7c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "da748dc599e0",
+"url": "https://web.dbuniversity.ac.in/phd-admissions-2021-open",
+"title": "Assam Don Bosco University",
+"uni": "I10767319",
+"uni_name": "Assam Don Bosco University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "2a36079417965da2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "a3a9fad1b62c",
+"url": "https://web.dbuniversity.ac.in/phd-admissions-2022-open",
+"title": "Assam Don Bosco University",
+"uni": "I10767319",
+"uni_name": "Assam Don Bosco University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "6585df12b5c2127e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "82536b340324",
@@ -1832,6 +2139,51 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "1f0bf2328bbd",
+"url": "https://www.vnmkv.ac.in/PGAdmissions.php",
+"title": "PG Admissions - VNMKV Parbhani",
+"uni": "I120386524",
+"uni_name": "Marathwada Agricultural University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"biotechnology",
+"life-sciences",
+"agriculture"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "f3fa57e01c1bfebb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "4a14d2f77b3b",
+"url": "https://www.vnmkv.ac.in/PhdAdmissions.php",
+"title": "Ph.D. Admissions - VNMKV Parbhani",
+"uni": "I120386524",
+"uni_name": "Marathwada Agricultural University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "03d57950eb0605db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "37bd0d2a0aae",
 "url": "https://nitt.edu/admissions",
 "title": "NIT Trichy - Admissions",
@@ -1956,6 +2308,146 @@
 "first_seen": "2026-12-15T07:55:36+00:00",
 "last_checked": "2026-12-15T07:55:36+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "6ce4a7e09bd7",
+"url": "https://fergusson.edu/admission-helpdesk",
+"title": "Admission Helpdesk | Fergusson College (Autonomous), Pune",
+"uni": "I126227178",
+"uni_name": "Fergusson College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"social-sciences",
+"environment",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "27ad65090b75b007",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "7df02d7bd305",
+"url": "https://fergusson.edu/admission-notice",
+"title": "Admission Notices | Fergusson College (Autonomous), Pune",
+"uni": "I126227178",
+"uni_name": "Fergusson College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business",
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"in (CHEMISTRY) Admission for 2026-2027",
+"Steps to Apply for Entrance Examination 2026-2027"
+],
+"hash": "31129ef0bd0a2445",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "000112a61863",
+"url": "https://fergusson.edu/admission-notices",
+"title": "Admission Notices - Deccan Education Society's Fergusson College",
+"uni": "I126227178",
+"uni_name": "Fergusson College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"business",
+"social-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f4023aa4fdc6af36",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "61eda73b7e88",
+"url": "https://fergusson.edu/admission-procedure",
+"title": "Admission Procedure - Deccan Education Society's Fergusson College",
+"uni": "I126227178",
+"uni_name": "Fergusson College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "6df413f29ea13aa3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d1d9f237d2d0",
+"url": "https://fergusson.edu/doctoral-programmes",
+"title": "Doctoral Programmes | Fergusson College, Pune – PhD & Advanced Research",
+"uni": "I126227178",
+"uni_name": "Fergusson College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "3eb06af42271f3d1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "2be79ef641ad",
+"url": "https://fergusson.edu/how-to-apply",
+"title": "How to apply - Deccan Education Society's Fergusson College",
+"uni": "I126227178",
+"uni_name": "Fergusson College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ddb88edfed40da38",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "0deb316fe0c1",
@@ -7864,6 +8356,214 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "c665995c55d2",
+"url": "https://iutripura.edu.in/admissions/admission-calendar",
+"title": "Admission Calendar | ICFAI Agartala Tripura Important Dates",
+"uni": "I173462786",
+"uni_name": "ICFAI University, Tripura",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"social-sciences",
+"business",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "dac03e971ff79726",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "5cab15d5f1ba",
+"url": "https://iutripura.edu.in/admissions/international-admissions",
+"title": "International Admissions | ICFAI University Tripura Agartala",
+"uni": "I173462786",
+"uni_name": "ICFAI University, Tripura",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"business",
+"medicine",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "3d789d3d990c1174",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "1db57e25feba",
+"url": "https://iutripura.edu.in/admissions/notice-for-part-time-phd",
+"title": "Part-Time PhD Notice | ICFAI University Tripura Agartala",
+"uni": "I173462786",
+"uni_name": "ICFAI University, Tripura",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"social-sciences",
+"business",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "3550e43541e597a4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "f857d2dda8eb",
+"url": "https://iutripura.edu.in/admissions/online-fees-payment",
+"title": "Online Fees Payment | ICFAI University Tripura Agartala",
+"uni": "I173462786",
+"uni_name": "ICFAI University, Tripura",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"social-sciences",
+"business",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "8a469021ba2f9da8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b177b345db35",
+"url": "https://iutripura.edu.in/admissions/online-registration",
+"title": "Online Registration | ICFAI University Tripura Agartala Admissions",
+"uni": "I173462786",
+"uni_name": "ICFAI University, Tripura",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"social-sciences",
+"business",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "bab525637f708c77",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "988f91d3c87c",
+"url": "https://iutripura.edu.in/apply-online",
+"title": "Apply Online | ICFAI University Tripura Admission 2026 | Top Private University in Agartala",
+"uni": "I173462786",
+"uni_name": "ICFAI University, Tripura",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"social-sciences",
+"business",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "cf1831f9a5b43cfa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d7e736a06af1",
+"url": "https://iutripura.edu.in/centre-for-doctoral-programs",
+"title": "Centre for Doctoral Programs (CDP) | Ph.D. Programs | ICFAI University Tripura",
+"uni": "I173462786",
+"uni_name": "ICFAI University, Tripura",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"business",
+"physical-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "b59b5dd99f18cce7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e9202abf3893",
+"url": "https://iutripura.edu.in/programs/doctoralprograms/phd",
+"title": "Ph.D Program|Doctoral Programs in Tripura|top best university in Agartala",
+"uni": "I173462786",
+"uni_name": "ICFAI University, Tripura",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"social-sciences",
+"business",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ecf9c43106203494",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "fc2a926910c5",
 "url": "https://bmsce.ac.in/home/About-BMSCE",
 "title": "B.M.S. College of Engineering, Bengaluru",
@@ -9549,6 +10249,237 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "d94fd3b65e32",
+"url": "https://www.shobhituniversity.ac.in/admission-flow.php",
+"title": "Admission Flow | Shobhit University",
+"uni": "I191247993",
+"uni_name": "Shobhit University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"life-sciences",
+"computer-science",
+"agriculture"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2027-28"
+],
+"hash": "35b9db01f2c785d7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "81803043c41c",
+"url": "https://www.shobhituniversity.ac.in/blogs/gate-2027-robotics-automation-preparation-careers",
+"title": "GATE 2027 and Robotics & Automation: Exam Updates, Preparation, and Career Opportunities",
+"uni": "I191247993",
+"uni_name": "Shobhit University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business",
+"computer-science",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"GATE 2027 and Robotics & Automation: Exam Updates, Preparation, and Career Opportunities",
+"For engineering graduates interested in this field, GATE 2027 introduces a dedicated Robotics and Automation (RA) paper.",
+"GATE 2027: Latest Exam Updates and Important Dates",
+"The Graduate Aptitude Test in Engineering (GATE) 2027 is being organised by the Indian Institute of Technology Madras (IIT Madras)."
+],
+"hash": "afc6f42023b659ba",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e8104bebb4ec",
+"url": "https://www.shobhituniversity.ac.in/blogs/mastering-digital-waves-and-global-trails",
+"title": "Mastering Digital Waves and Global Trails: Shobhit Blog",
+"uni": "I191247993",
+"uni_name": "Shobhit University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"computer-science",
+"agriculture",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "1b35246398c3fcb0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ea484695561b",
+"url": "https://www.shobhituniversity.ac.in/blogs/mba-admission-2027-guide",
+"title": "MBA Admission 2027: Eligibility, Entrance Exams, Admission Process and Important Dates",
+"uni": "I191247993",
+"uni_name": "Shobhit University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"computer-science",
+"agriculture",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"MBA Admission 2027 A Complete Guide to Eligibility, Entrance Exams and the Admission Processes",
+"Planning to pursue a Master of Business Administration (MBA) in 2027? With thousands of students aspiring to enter the field of management, choosing the right institution and understanding the admission requirements are important first steps.",
+"This guide explains the key aspects of MBA admission in 2027, including eligibility, major entrance examinations, application procedures and important considerations for selecting the right management institute.",
+"Overview of MBA Admission 2027"
+],
+"hash": "30f39f7f94e7833f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "818ae9a71f06",
+"url": "https://www.shobhituniversity.ac.in/programmes/research/phd.php",
+"title": "Top Ph.D. Program | Shobhit University | Apply Now",
+"uni": "I191247993",
+"uni_name": "Shobhit University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"computer-science",
+"agriculture",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2027-28"
+],
+"hash": "7eba9cc51ae8ee2d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "f82a5f1fa230",
+"url": "https://www.shobhituniversity.ac.in/programmes/sbas/msc.php",
+"title": "Top M.Sc. Program | Shobhit University | Apply Now",
+"uni": "I191247993",
+"uni_name": "Shobhit University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"computer-science",
+"biotechnology"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2027-28"
+],
+"hash": "9849412c7fdebf9b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "026db694081a",
+"url": "https://www.shobhituniversity.ac.in/saarc-student-scholarship.php",
+"title": "SAARC Student Scholarship | Shobhit University",
+"uni": "I191247993",
+"uni_name": "Shobhit University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"life-sciences",
+"computer-science",
+"agriculture"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2027-28"
+],
+"hash": "9c1ae05691097ff5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "228fe7d72268",
+"url": "https://www.shobhituniversity.ac.in/university-scholarship.php",
+"title": "University Scholarship | Shobhit University",
+"uni": "I191247993",
+"uni_name": "Shobhit University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"agriculture",
+"life-sciences",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2027-28",
+"University Scholarship Policy 2027-28",
+"There are limited Scholarships available based on SUNET 2027",
+"12. North East Special Empowerment Scholarship 2027-28 | 20% of Tuition Fee"
+],
+"hash": "096595787aea9564",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "e942e9e67ecc",
 "url": "https://itmuniversity.ac.in/admission/faq",
 "title": "Top Ranked University in Gwalior, M.P. | ITM University",
@@ -10163,6 +11094,200 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "bc1af0a8f46e",
+"url": "https://www.invertisuniversity.ac.in/admission/admission-enquiry",
+"title": "Admission Enquiry 2026 | Apply to Invertis University",
+"uni": "I19688894",
+"uni_name": "Invertis University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "deb6051cea077db9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "6ae70ca04a6a",
+"url": "https://www.invertisuniversity.ac.in/admission/admission-feedback",
+"title": "Submit Your Admissions Feedback 2026- 27 | Invertis University",
+"uni": "I19688894",
+"uni_name": "Invertis University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "2f9dc0e1239efa20",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "a1ade35f957b",
+"url": "https://www.invertisuniversity.ac.in/admission/scholarship",
+"title": "Scholarship | Invertis University",
+"uni": "I19688894",
+"uni_name": "Invertis University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "e3204f54fc8f180a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "9e7d2dbbdfbf",
+"url": "https://www.invertisuniversity.ac.in/doctoral-programmes/phd-agronomy",
+"title": "Best Colleges for Ph.D Agronomy - Admission 2026, Placement, Fee",
+"uni": "I19688894",
+"uni_name": "Invertis University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"agriculture",
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "5cdd560426681090",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "2c10372c5952",
+"url": "https://www.invertisuniversity.ac.in/doctoral-programmes/phd-cse",
+"title": "Phd In CSE | Invertis University",
+"uni": "I19688894",
+"uni_name": "Invertis University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "3fef1bc723d287a1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "7243eb675ba9",
+"url": "https://www.invertisuniversity.ac.in/doctoral-programmes/phd-in-law",
+"title": "Phd In Law | Invertis University",
+"uni": "I19688894",
+"uni_name": "Invertis University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law",
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "453fc20b6bb30b3c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "5df8d62ee3ca",
+"url": "https://www.invertisuniversity.ac.in/doctoral-programmes/phd-pharmacy",
+"title": "Phd In Pharmacy - Course, College, Fee, Eligibility & Scope",
+"uni": "I19688894",
+"uni_name": "Invertis University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"engineering",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "49e98aa71dea81fc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e8862382768a",
+"url": "https://www.invertisuniversity.ac.in/doctoral-programmes/phd-physics",
+"title": "Phd In Physics | Invertis University",
+"uni": "I19688894",
+"uni_name": "Invertis University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "44d96ca2141a6a8b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "63d859f17450",
@@ -14359,6 +15484,28 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "7ca571c7e5b1",
+"url": "https://ggsmch.org/stipend-details",
+"title": "Stipend Details – GGS Medical College And Hospital",
+"uni": "I2800404181",
+"uni_name": "Guru Gobind Singh Medical College and Hospital",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "9e5c16e22c200637",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "ea299880fa2c",
 "url": "https://bausabour.ac.in/admission.aspx",
 "title": "Admission",
@@ -15185,6 +16332,144 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "85bda263c076",
+"url": "https://admission.iimtrichy.ac.in/phd",
+"title": "Application Form",
+"uni": "I2802990396",
+"uni_name": "Indian Institute of Management Tiruchirappalli",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "246d67b796bb0f7e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "dcd0f9c41817",
+"url": "https://www.iimtrichy.ac.in/admissions",
+"title": "Home",
+"uni": "I2802990396",
+"uni_name": "Indian Institute of Management Tiruchirappalli",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "d1cddfa785d28305",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "81e63e9cca80",
+"url": "https://www.iimtrichy.ac.in/announcements/OTIz/IIM_Tiruchirappalli_coordinates_the_Joint_Admission_Process_2027",
+"title": "Announcements | IIM Tiruchirappalli",
+"uni": "I2802990396",
+"uni_name": "Indian Institute of Management Tiruchirappalli",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"IIM Tiruchirappalli coordinates the Joint Admission Process 2027",
+"Warm greetings, and a very warm welcome to the Joint Admission Process (JAP) 2027! We are delighted that you have chosen to take this important step toward your management education, and we look forward to being part of your journey.",
+"Wishing you all the success in JAP 2027 and beyond!",
+"Joint Admission Process (JAP) 2027"
+],
+"hash": "5f79069cdfea14e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ef478cfe3a6e",
+"url": "https://jayadevacardiology.com/admission_notification_sjicr/Admission to B.Sc AHS course 2019-12 Final Selection List.PDF",
+"title": "Jayadeva Institute of Cardiovascular Sciences and Research, Bangalore",
+"uni": "I2803020280",
+"uni_name": "Sri Jayadeva Institute of Cardiovascular Sciences and Research",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "64812c5e24468d70",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "823ca9e2fce7",
+"url": "https://jayadevacardiology.com/admission_notification_sjicr/Corrigendum to B.Sc AHS course admission 2019-20.PDF",
+"title": "Jayadeva Institute of Cardiovascular Sciences and Research, Bangalore",
+"uni": "I2803020280",
+"uni_name": "Sri Jayadeva Institute of Cardiovascular Sciences and Research",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "64812c5e24468d70",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "def834391576",
+"url": "https://jayadevacardiology.com/admission_notification_sjicr/Important Notification -B.Sc AHS Course Admission 2019-20.PDF",
+"title": "Jayadeva Institute of Cardiovascular Sciences and Research, Bangalore",
+"uni": "I2803020280",
+"uni_name": "Sri Jayadeva Institute of Cardiovascular Sciences and Research",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "64812c5e24468d70",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "d859bd763a62",
 "url": "https://www.rguhs.ac.in/admission.html",
 "title": "Admission | RGUHS",
@@ -15839,6 +17124,46 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "1fbc149c93d2",
+"url": "https://tnjfu.ac.in/pgadmissions-mfscmtechphd",
+"title": "M.F.Sc. / M.Tech. / Ph.D. Admission 2021-22 | TNJFU",
+"uni": "I304343950",
+"uni_name": "Tamil Nadu Dr. J Jayalalitha Fisheries University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "424393ff98a2a0cc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "12718e0a6cdc",
+"url": "https://tnjfu.ac.in/phdadmissions",
+"title": "Ph.D. Admission 2022-23 | TNJFU",
+"uni": "I304343950",
+"uni_name": "Tamil Nadu Dr. J Jayalalitha Fisheries University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "3836304122a1093d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "3b1002410852",
 "url": "https://www.bennett.edu.in/admission/admission-process",
 "title": "How to get admission in Bennett University - Contact us for Admission process",
@@ -16004,6 +17329,176 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "74c0f530acb6",
+"url": "https://odl.srisriuniversity.edu.in/apply",
+"title": "apply – Centre for Distance and Online Education (CDOE) – Sri Sri University",
+"uni": "I3129903175",
+"uni_name": "Sri Sri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "776393c97a45f5ba",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "3d7351edc66f",
+"url": "https://srisriuniversity.edu.in/admission-process",
+"title": "Admission Process - Sri Sri University",
+"uni": "I3129903175",
+"uni_name": "Sri Sri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"computer-science",
+"humanities",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Orion 2027 – The SSU Hackathon",
+"SSU HACKATHON 2027"
+],
+"hash": "4c1ab5167ef6b5db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e33739575f5a",
+"url": "https://srisriuniversity.edu.in/courses/msc-agronomy",
+"title": "M.Sc. (Ag.) Agronomy - Sri Sri University",
+"uni": "I3129903175",
+"uni_name": "Sri Sri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"agriculture",
+"business",
+"computer-science",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"The expert faculty and diverse research opportunities gave me a head start in my career.”",
+"Orion 2027 – The SSU Hackathon",
+"SSU HACKATHON 2027"
+],
+"hash": "8aa81334f150e71a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "cf0d96a844a0",
+"url": "https://srisriuniversity.edu.in/courses/msc-osteopathy",
+"title": "M.Sc. Osteopathy - Sri Sri University",
+"uni": "I3129903175",
+"uni_name": "Sri Sri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"computer-science",
+"humanities",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Orion 2027 – The SSU Hackathon",
+"SSU HACKATHON 2027"
+],
+"hash": "b4fdb78fa14b8663",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "7228e662a34b",
+"url": "https://srisriuniversity.edu.in/orion-2027-the-ssu-hackathon",
+"title": "ORION 2027 – THE SSU HACKATHON - Sri Sri UniversityORION 2027 | The SSU Hackathon",
+"uni": "I3129903175",
+"uni_name": "Sri Sri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"About ORION 2027",
+"ORION 2027 connects students, faculty mentors, external experts, R&D professionals and startup founders through a staged journey: identify meaningful problems, design solutions, develop prototypes, review progress and present impact at the Grand Finale.",
+"A structured 9-phase journey from ecosystem building to the ORION 2027 Grand Finale.",
+"15 Nov 2026–15 Jan 2027"
+],
+"hash": "084b7b7cf13d4693",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "960ad88b4c94",
+"url": "https://srisriuniversity.edu.in/phd",
+"title": "Research & Development Cell (Ph.D.) - Sri Sri University",
+"uni": "I3129903175",
+"uni_name": "Sri Sri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities",
+"business",
+"computer-science",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Orion 2027 – The SSU Hackathon",
+"SSU HACKATHON 2027"
+],
+"hash": "26f9662ba95651c1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "acfb2cbfcd92",
@@ -16693,6 +18188,51 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "0886743a83fc",
+"url": "https://adeshuniversity.ac.in/Admission.aspx",
+"title": "Admissions | Adesh University, Bathinda",
+"uni": "I3131177233",
+"uni_name": "Adesh University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "8c80694526355057",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "1839e7f98b69",
+"url": "https://adeshuniversity.ac.in/Admission_Course.aspx",
+"title": "Admission Courses | Adesh University, Bathinda",
+"uni": "I3131177233",
+"uni_name": "Adesh University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "86fe82e421c94cda",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "529f344c0e9a",
@@ -18305,6 +19845,173 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-17T13:28:20+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "a9bac53e1a6e",
+"url": "https://www.dcpune.ac.in/PhdGR.html",
+"title": "Deccan College",
+"uni": "I352274",
+"uni_name": "Deccan College Post Graduate and Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "c493655fba04a99c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "40c0a35d9f85",
+"url": "https://www.dcpune.ac.in/PhdIC.html",
+"title": "Deccan College",
+"uni": "I352274",
+"uni_name": "Deccan College Post Graduate and Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "0d02a80dd91de0c6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "0e16ef05bb03",
+"url": "https://www.dcpune.ac.in/Phddur.html",
+"title": "Deccan College",
+"uni": "I352274",
+"uni_name": "Deccan College Post Graduate and Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "36cf0eb5bfc9b7bf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "13904609530a",
+"url": "https://www.dcpune.ac.in/Phdet.html",
+"title": "Deccan College",
+"uni": "I352274",
+"uni_name": "Deccan College Post Graduate and Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"thesis submitted by a Ph.D."
+],
+"hash": "aba2530028f156c0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "aa71d4dbe96f",
+"url": "https://www.dcpune.ac.in/Phdjrf.html",
+"title": "Deccan College",
+"uni": "I352274",
+"uni_name": "Deccan College Post Graduate and Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "58073881c84cbe42",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "85ba4ec97efd",
+"url": "https://www.dcpune.ac.in/Phdrac.html",
+"title": "Deccan College",
+"uni": "I352274",
+"uni_name": "Deccan College Post Graduate and Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "8854618f462007c6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "920b9192a30a",
+"url": "https://www.dcpune.ac.in/Phdsofs.html",
+"title": "Deccan College",
+"uni": "I352274",
+"uni_name": "Deccan College Post Graduate and Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "f01fdcf1a7445c40",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e12a28922781",
+"url": "https://www.dcpune.ac.in/Phdugc.html",
+"title": "Deccan College",
+"uni": "I352274",
+"uni_name": "Deccan College Post Graduate and Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "d0dd2f112c617004",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "3a3175acf8a2",
@@ -20390,6 +22097,134 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "2531de9942c9",
+"url": "https://iitgoa.ac.in/admissions",
+"title": "Admissions – Indian Institute Of Technology Goa",
+"uni": "I4210112052",
+"uni_name": "Indian Institute of Technology Goa",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "3d5388d9330943cc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "5073668ed287",
+"url": "https://iitgoa.ac.in/phd-admissions",
+"title": "Ph.D. Admissions – Indian Institute Of Technology Goa",
+"uni": "I4210112052",
+"uni_name": "Indian Institute of Technology Goa",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "7a6cd21571628338",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "f9b0b1325f3a",
+"url": "https://iitgoa.ac.in/phd-admissions2",
+"title": "Ph.D. Admissions2 – Indian Institute Of Technology Goa",
+"uni": "I4210112052",
+"uni_name": "Indian Institute of Technology Goa",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "5ba6fdcb40799d5c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "6d72c252d5a3",
+"url": "https://iitgoa.ac.in/phd-cme",
+"title": "Ph.D. – Indian Institute Of Technology Goa",
+"uni": "I4210112052",
+"uni_name": "Indian Institute of Technology Goa",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "46c9e19c826b2a3e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "8253e3197018",
+"url": "https://iitgoa.ac.in/pmrf-and-asean-phd-fellowships",
+"title": "PMRF and ASEAN PhD Fellowships – Indian Institute Of Technology Goa",
+"uni": "I4210112052",
+"uni_name": "Indian Institute of Technology Goa",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "18937b413ca7a3be",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "3f59bb83c254",
+"url": "https://iitgoa.ac.in/sms-phd-graduates",
+"title": "PhD Graduates – Indian Institute Of Technology Goa",
+"uni": "I4210112052",
+"uni_name": "Indian Institute of Technology Goa",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "ed82794a7e022ef1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "1e26aa4ef73a",
 "url": "https://www.krmangalam.edu.in/admission/faq",
 "title": "Admission FAQs | K.R. Mangalam University, Gurugram",
@@ -20529,6 +22364,118 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-17T06:13:13+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "d433c83e62d6",
+"url": "https://sbvu.ac.in/admissionfellowshipcourses",
+"title": "Admission to Fellowship Courses – Sri Balaji Vidyapeeth",
+"uni": "I4210115345",
+"uni_name": "Sri Balaji Vidyapeeth University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"public-health",
+"microbiology",
+"nutrition"
+],
+"intake_2027": true,
+"snippets": [
+"Announcement of Admissions to Academic Year 2026-2027"
+],
+"hash": "0c9184f8ef63bcbf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "90c80de0dfcc",
+"url": "https://sbvu.ac.in/admissionmscmedical",
+"title": "Admission to M.Sc Medical – Sri Balaji Vidyapeeth",
+"uni": "I4210115345",
+"uni_name": "Sri Balaji Vidyapeeth University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"life-sciences",
+"microbiology",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Announcement of Admissions to Academic Year 2026-2027"
+],
+"hash": "f8d2fa4ec10340e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d6dd4066cb92",
+"url": "https://sbvu.ac.in/admissionphd",
+"title": "Admission To PhD – Sri Balaji Vidyapeeth",
+"uni": "I4210115345",
+"uni_name": "Sri Balaji Vidyapeeth University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"life-sciences",
+"humanities",
+"microbiology"
+],
+"intake_2027": true,
+"snippets": [
+"Announcement of Admissions to Academic Year 2026-2027, BATCH-I",
+"Admissions – 2026 – 2027 – Batch I",
+"Admission Instructions , 2026-2027 (Batch – I)",
+"Admission 2026-2027 Batch-I :"
+],
+"hash": "de5bc39caf6ec84e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "f106ac51f780",
+"url": "https://sbvu.ac.in/mgmari/admissionmscmedicalbiotechnologyandbioinformatics",
+"title": "Admission to M.Sc Medical Biotechnology and Bioinformatics – Sri Balaji Vidyapeeth",
+"uni": "I4210115345",
+"uni_name": "Sri Balaji Vidyapeeth University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"biotechnology",
+"microbiology",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Announcement of Admissions to Academic Year 2026-2027"
+],
+"hash": "59efe89a6a41dd80",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "d8b50582e107",
@@ -20821,6 +22768,200 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "c327201e6911",
+"url": "https://www.medicaps.ac.in/admission-overview",
+"title": "Admissions Overview | Join Medicaps University Today",
+"uni": "I4210119567",
+"uni_name": "Medi-Caps University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"life-sciences",
+"business",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "c94c8fb69e336e32",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "135bb31eda2b",
+"url": "https://www.medicaps.ac.in/program/msc-agronomy",
+"title": "MSc Agronomy | Master of Science in Agriculture",
+"uni": "I4210119567",
+"uni_name": "Medi-Caps University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "c3ca57cee76824b4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "7e9ff845091f",
+"url": "https://www.medicaps.ac.in/program/msc-chemistry",
+"title": "M.Sc. in Chemistry | Medicaps University",
+"uni": "I4210119567",
+"uni_name": "Medi-Caps University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "1fd714fdccf031a7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b6a14ea00a44",
+"url": "https://www.medicaps.ac.in/program/msc-physics",
+"title": "M.Sc. in Physics | Medicaps University",
+"uni": "I4210119567",
+"uni_name": "Medi-Caps University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "918aa0b260bb7853",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "4aa8d2425c00",
+"url": "https://www.medicaps.ac.in/program/phd-chemistry",
+"title": "PhD in Chemistry ? Advanced research program | Medicaps University",
+"uni": "I4210119567",
+"uni_name": "Medi-Caps University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "e601ee9af8a8d400",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "30bda6aff60f",
+"url": "https://www.medicaps.ac.in/programs/doctoral",
+"title": "Doctoral Programs | Medicaps University",
+"uni": "I4210119567",
+"uni_name": "Medi-Caps University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business",
+"medicine",
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d03bd0a4491aebf4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "2a7857ce3618",
+"url": "https://www.medicaps.ac.in/programs/postgraduate",
+"title": "Postgraduate Programs | Medicaps University",
+"uni": "I4210119567",
+"uni_name": "Medi-Caps University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science",
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "469c136fc477b5f0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "733ab9159071",
+"url": "https://www.medicaps.ac.in/scholarship",
+"title": "Medicaps University | Top Researchers of the University",
+"uni": "I4210119567",
+"uni_name": "Medi-Caps University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "9b4d7a983808e7e1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "985c5e5cb03d",
 "url": "https://vskub.ac.in/phd-program",
 "title": "Vijayanagara Sri Krishnadevaraya University |   PhD Program",
@@ -21042,6 +23183,111 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-17T13:28:20+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "d85eb653e41b",
+"url": "https://poornima.edu.in/admissions/phd/architecture",
+"title": "PHD Architecture | Best University in Jaipur | Poornima",
+"uni": "I4210126659",
+"uni_name": "Poornima University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"IS-2027-2031, Ramchandrapura, P.O."
+],
+"hash": "a3a89f198454e779",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "bec0daf1f93d",
+"url": "https://poornima.edu.in/admissions/phd/public-health",
+"title": "Public Health | Best Engineering University in Jaipur | PU",
+"uni": "I4210126659",
+"uni_name": "Poornima University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"public-health",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"January / February 2027",
+"IS-2027-2031, Ramchandrapura, P.O."
+],
+"hash": "9de71a181828c21c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "79f20b621e89",
+"url": "https://poornima.edu.in/admissions/phd/yoga-education",
+"title": "Yoga Education | Best Engineering University in Jaipur | PU",
+"uni": "I4210126659",
+"uni_name": "Poornima University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"January / February 2027",
+"IS-2027-2031, Ramchandrapura, P.O."
+],
+"hash": "140b604a14f3538a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "393c8d8b44bd",
+"url": "https://poornima.edu.in/scholarship/girls-scholarship",
+"title": "5% Additional Scholarship for Girls",
+"uni": "I4210126659",
+"uni_name": "Poornima University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"IS-2027-2031, Ramchandrapura, P.O."
+],
+"hash": "2a8c9768d1fad5dd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "a2cbf5d04081",
@@ -21358,6 +23604,29 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-16T03:57:48+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "fff86ed8e115",
+"url": "https://www.gdchahmd.org/BDS MDS Course/UG-,-PG-Admission/5728",
+"title": "Admission - Welcome to Government Dental College & Hospital. - Government Dental College & Hospital,  Ahmeda",
+"uni": "I4210130008",
+"uni_name": "Government Dental College and Hospital",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "301741dc5bdfa427",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "0edb55f5ec1e",
@@ -21938,6 +24207,74 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "9c778bd17fde",
+"url": "https://www.rcub.ac.in/admission-pg.php",
+"title": "ಕಿತ್ತೂರು ರಾಣಿ ಚನ್ನಮ್ಮ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಬೆಳಗಾವಿ - ಅಧಿಕೃತ ಜಾಲತಾಣ",
+"uni": "I4210133707",
+"uni_name": "Rani Channamma University, Belagavi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "4226789dd5e3c2fe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "99d2f7923ef8",
+"url": "https://www.rcub.ac.in/admission_updates.php",
+"title": "ಕಿತ್ತೂರು ರಾಣಿ ಚನ್ನಮ್ಮ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಬೆಳಗಾವಿ - ಅಧಿಕೃತ ಜಾಲತಾಣ",
+"uni": "I4210133707",
+"uni_name": "Rani Channamma University, Belagavi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "8152142fc540695d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "128a59409929",
+"url": "https://www.rcub.ac.in/en/admission-pg.php",
+"title": "Kitturu Rani Channamma University, Belagavi - Official Website",
+"uni": "I4210133707",
+"uni_name": "Rani Channamma University, Belagavi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Regarding the extension of the deadline for submitting applications for Postgraduate (PG) admissions for the academic year 2026-27. 20-07-2026"
+],
+"hash": "745ef9c5d690f9ba",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "8735f0a7d2c8",
@@ -23065,6 +25402,35 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "c235c01d63e1",
+"url": "https://www.igu.ac.in/igu-admission",
+"title": "IGU",
+"uni": "I4210142013",
+"uni_name": "Indira Gandhi University, Meerpur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"business",
+"social-sciences",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Provisional 1st Merit List of B.Pharmacy LEET Admission (Academic Session: 2026-2027)",
+"Noification regarding to extend the closing date for submission online application"
+],
+"hash": "6976f8addb315385",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "abde4b11cd6d",
 "url": "https://cujammu.ac.in/en/phd",
 "title": "Ph.D. Admissions 2025-26",
@@ -24097,6 +26463,196 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-17T13:28:20+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "0227d7ad4a46",
+"url": "https://www.iimv.ac.in/programs/doctoral-program-phd/admission/admission-process-criteria",
+"title": "https://www.iimv.ac.in/programs/doctoral-program-phd/admission/admission-process-criteria",
+"uni": "I4210156205",
+"uni_name": "Indian Institute of Management Visakhapatnam",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"The deadline for submission of the marks sheet and the Certificate is December 31, 2026. Please note that those candidates who have applied based on their master’s degree will have to meet the 55% marks stipulation, and those who have applied based on their bachelor's degree (10+2+4 pattern) will ha"
+],
+"hash": "153a5026c652c1b5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b718af201d1d",
+"url": "https://www.iimv.ac.in/programs/doctoral-program-phd/admission/faqs",
+"title": "https://www.iimv.ac.in/programs/doctoral-program-phd/admission/faqs",
+"uni": "I4210156205",
+"uni_name": "Indian Institute of Management Visakhapatnam",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "aafb56763f251615",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "6b7909600600",
+"url": "https://www.iimv.ac.in/programs/doctoral-program-phd/admission/important-dates",
+"title": "https://www.iimv.ac.in/programs/doctoral-program-phd/admission/important-dates",
+"uni": "I4210156205",
+"uni_name": "Indian Institute of Management Visakhapatnam",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "9378b7cfe238849c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "7ff66a04e2ee",
+"url": "https://www.iimv.ac.in/programs/doctoral-program-phd/structure-of-phd-program",
+"title": "https://www.iimv.ac.in/programs/doctoral-program-phd/structure-of-phd-program",
+"uni": "I4210156205",
+"uni_name": "Indian Institute of Management Visakhapatnam",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "78c8489211ae70bc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b0e21341a5d1",
+"url": "https://www.iimv.ac.in/programs/executive-phd-program-exec-phd/admission/admissions-process-criteria",
+"title": "https://www.iimv.ac.in/programs/executive-phd-program-exec-phd/admission/admissions-process-criteria",
+"uni": "I4210156205",
+"uni_name": "Indian Institute of Management Visakhapatnam",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"A minimum 10 years of full-time work experience in managerial, executive, or professional roles following graduation is mandatory as on Closing date of application."
+],
+"hash": "89d127c53641df88",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "53776a50719f",
+"url": "https://www.iimv.ac.in/programs/executive-phd-program-exec-phd/admission/exphd-adm-app-form",
+"title": "https://www.iimv.ac.in/programs/executive-phd-program-exec-phd/admission/exphd-adm-app-form",
+"uni": "I4210156205",
+"uni_name": "Indian Institute of Management Visakhapatnam",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "e87eeeb5f4e7e645",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "535628c81450",
+"url": "https://www.iimv.ac.in/programs/executive-phd-program-exec-phd/exphd-faqs",
+"title": "https://www.iimv.ac.in/programs/executive-phd-program-exec-phd/exphd-faqs",
+"uni": "I4210156205",
+"uni_name": "Indian Institute of Management Visakhapatnam",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "c5154ecc5a9db5a3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "3b9e31d60ec8",
+"url": "https://www.iimv.ac.in/programs/pgp/admissions/financial-aid-and-scholarships",
+"title": "https://www.iimv.ac.in/programs/pgp/admissions/financial-aid-and-scholarships",
+"uni": "I4210156205",
+"uni_name": "Indian Institute of Management Visakhapatnam",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "c4a159e147eb8d95",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "9acbfed6fc48",
@@ -25185,6 +27741,196 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "9338f5eb1517",
+"url": "https://www.vaagdevi.edu.in/admission",
+"title": "admission - Vaagdevi College of Engineering",
+"uni": "I4387152492",
+"uni_name": "Vaagdevi College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "3fea8a64c9946af3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ed0a6f2cc222",
+"url": "https://www.vaagdevi.edu.in/admission-committ",
+"title": "Admission Committee - Vaagdevi College of Engineering",
+"uni": "I4387152492",
+"uni_name": "Vaagdevi College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "78c5b39a7570cd4b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "8226590ee8f6",
+"url": "https://www.vaagdevi.edu.in/admission-page",
+"title": "admission-page - Vaagdevi College of EngineeringHeader ComponentAdmissions 2026 — Vaagdevi College of EngineeringFooter Component – Vaagdevi College",
+"uni": "I4387152492",
+"uni_name": "Vaagdevi College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "c874bb1ba398766e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "eb8c4d038b38",
+"url": "https://www.vaagdevi.edu.in/admission-procedure",
+"title": "Admission Procedure - Vaagdevi College of Engineering",
+"uni": "I4387152492",
+"uni_name": "Vaagdevi College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "c1d5362127aff809",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "27f66dc1d8c4",
+"url": "https://www.vaagdevi.edu.in/admission-process",
+"title": "Top MBA Colleges in Telangana | Colleges in Warangal | VCEW",
+"uni": "I4387152492",
+"uni_name": "Vaagdevi College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "150dac726db3142c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "660536d19de0",
+"url": "https://www.vaagdevi.edu.in/admission-tab",
+"title": "ADMISSION TAB - Vaagdevi College of Engineering",
+"uni": "I4387152492",
+"uni_name": "Vaagdevi College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "204002c9c8a40eea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d62e9dd3db94",
+"url": "https://www.vaagdevi.edu.in/scholarship-sectio",
+"title": "Scholarship Section - Vaagdevi College of Engineering",
+"uni": "I4387152492",
+"uni_name": "Vaagdevi College of Engineering",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "16315659ccc5b200",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "1983b7c052e0",
+"url": "https://www.vaagdevi.edu.in/scholarships",
+"title": "B. Tech Colleges in Warangal | M. Tech Colleges in Warangal",
+"uni": "I4387152492",
+"uni_name": "Vaagdevi College of Engineering",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ed973cb17980d193",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "cfda147a9eec",
 "url": "https://sdmuniversity.edu.in//academics/admissions/process",
 "title": "Shri Dharmasthala Manjunatheshwara University",
@@ -25281,6 +28027,83 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-17T06:13:13+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "08e247fb8812",
+"url": "https://www.vupune.ac.in/academics/msc-statistics-ds-course-college-institute-admission-pune",
+"title": "M.Sc. in Statistics & Data Science | AI/ML Focus | Admissions 2025-26",
+"uni": "I4387152961",
+"uni_name": "Vishwakarma University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"computer-science",
+"business",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "654e6fb14a2e51f5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "c30d187966c6",
+"url": "https://www.vupune.ac.in/academicss/phd-programmes",
+"title": "Ph. D Programmes | Doctor Of Philosophy | Vishwakarma University Pune",
+"uni": "I4387152961",
+"uni_name": "Vishwakarma University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities",
+"business",
+"medicine",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Final Deadline for Ph.D."
+],
+"hash": "32ea0746ae1db4c5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "fa716edd320b",
+"url": "https://www.vupune.ac.in/secure-provisional-admission",
+"title": "Secure Provisional Admission | VU Pune",
+"uni": "I4387152961",
+"uni_name": "Vishwakarma University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Applications Opening Soon 2027"
+],
+"hash": "720f3679a9901bca",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "186063a66dc4",
@@ -25674,6 +28497,214 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "2577c6b065ba",
+"url": "https://mvjce.edu.in/admissions/admission-procedure",
+"title": "Engineering Admissions in Bangalore 2026 | MVJCE",
+"uni": "I4387154743",
+"uni_name": "MVJ College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "da42675c05d7a8de",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "272f60c5d7b8",
+"url": "https://mvjce.edu.in/admissions/scholarships",
+"title": "Scholarships - MVJ",
+"uni": "I4387154743",
+"uni_name": "MVJ College of Engineering",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"physical-sciences",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "7e330a880b219e80",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "abb9c6115b63",
+"url": "https://mvjce.edu.in/programmes/phd-programme/chemistry-phd",
+"title": "Chemistry (Ph.D) - MVJ",
+"uni": "I4387154743",
+"uni_name": "MVJ College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"engineering",
+"computer-science",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d739e0d2a5b6fce4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "bb6884aae9ff",
+"url": "https://mvjce.edu.in/programmes/phd-programme/chemistry-phd/research-and-development",
+"title": "Research and Development - MVJ",
+"uni": "I4387154743",
+"uni_name": "MVJ College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"engineering",
+"computer-science",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d21015874233af61",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "60e28ded7233",
+"url": "https://mvjce.edu.in/programmes/phd-programme/civil-engineering-phd",
+"title": "Civil Engineering (Ph.D) - MVJ",
+"uni": "I4387154743",
+"uni_name": "MVJ College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"physical-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "0bdefa70da45f17e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "6e0d3b0a9ffa",
+"url": "https://mvjce.edu.in/programmes/phd-programme/electrical-electronics-engineering-phd",
+"title": "Electrical & Electronics Engineering PhD - MVJ",
+"uni": "I4387154743",
+"uni_name": "MVJ College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"physical-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "efc8eef13af3f91d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "75eb74ff1576",
+"url": "https://mvjce.edu.in/programmes/phd-programme/electronics-communication-engineering-phd",
+"title": "Electronics & Communication Engineering (Ph.D) - MVJ",
+"uni": "I4387154743",
+"uni_name": "MVJ College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"physical-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "3d49f96f5661dfac",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "92d81657e1fc",
+"url": "https://mvjce.edu.in/programmes/phd-programme/mechanical-engineering-phd",
+"title": "Mechanical Engineering (Ph.D) - MVJ",
+"uni": "I4387154743",
+"uni_name": "MVJ College of Engineering",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"physical-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d64b0538c6b6a421",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "5aec2b70796b",
 "url": "https://www.drngpit.ac.in/apply-now",
 "title": "Apply Now | Dr. N.G.P. Institute of Technology",
@@ -25804,6 +28835,58 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-17T06:13:13+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e52b3964abb0",
+"url": "https://gcetly.ac.in/admissionprocess.php",
+"title": "Admissions & Fee - Government College of Engineering - Tirunelveli",
+"uni": "I4390039373",
+"uni_name": "Government College of Engineering, Tirunelveli",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Register online via the TNEA portal when applications open (usually May-June).",
+"UG Applications Open: Usually May"
+],
+"hash": "9ee1142b9dfee8b2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "2ad71ce11f9e",
+"url": "https://gcetly.ac.in/admissionprospectus.php",
+"title": "Admission Prospectus - Government College of Engineering - Tirunelveli",
+"uni": "I4390039373",
+"uni_name": "Government College of Engineering, Tirunelveli",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Academic Year 2026 - 2027",
+"Fee Structure 2026 - 2027"
+],
+"hash": "8a1e6af216c1c438",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "a33fa4788a7c",
@@ -26223,6 +29306,32 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "48172f7bfbf0",
+"url": "https://www.outr.ac.in/admission",
+"title": "OUTR | Odisha University of Technology and Research, Bhubaneswar",
+"uni": "I4400600923",
+"uni_name": "Odisha University of Technology and Research",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Fee Structure 2026-2027",
+"Information Brochure 2026 2027"
+],
+"hash": "a4209aa071219c30",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "ae7e87816e54",
 "url": "https://admission.mau.ac.in/",
 "title": "MAU Admission | Apply Online - Maharaja Agrasen University",
@@ -26574,6 +29683,131 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "f88602c6fe01",
+"url": "https://iimsambalpur.ac.in/admissions",
+"title": "Admissions | Indian Institute of Management Sambalpur",
+"uni": "I4403928386",
+"uni_name": "Indian Institute of Management Sambalpur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "9ee692e99a9316e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "91872dbdb260",
+"url": "https://iimsambalpur.ac.in/notices/mba-2026-28-admissions-policy",
+"title": "MBA 2026-28 Admissions Policy | Indian Institute of Management Sambalpur",
+"uni": "I4403928386",
+"uni_name": "Indian Institute of Management Sambalpur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "d9a2b86e967f390b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "9eca7cfd1821",
+"url": "https://iimsambalpur.ac.in/notices/result-list-of-provisionally-shortlisted-candidates-for-phd-full-time-admission-2026",
+"title": "Result : List of Provisionally Shortlisted Candidates for PhD (Full-time) Admission 2026 | Indian Institute of Management Sambalpur",
+"uni": "I4403928386",
+"uni_name": "Indian Institute of Management Sambalpur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "9f0dd6371aaf865b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "1caec4f00b22",
+"url": "https://iimsambalpur.ac.in/programmes/phd-management",
+"title": "PhD in Management | Indian Institute of Management Sambalpur",
+"uni": "I4403928386",
+"uni_name": "Indian Institute of Management Sambalpur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"PhD in Management Programme Admission 2027 (Batch 2027–31) is offered in the following areas of specialization:",
+"Such candidates, if selected, will be allowed to join the programme provisionally only if they complete all the requirements on or before 30th June 2027.",
+"Candidates must not be more than 40 years of age as on 30th June 2027.",
+"Common Admission Test (CAT): CAT 2024, 2025 and 2026 are valid for 2027 PhD Admission at IIM Sambalpur."
+],
+"hash": "b2fd632206dc9df0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "18b7fed87635",
+"url": "https://iimsambalpur.ac.in/programmes/phd-working-professionals",
+"title": "PhD in Management for Working Professionals | Indian Institute of Management Sambalpur",
+"uni": "I4403928386",
+"uni_name": "Indian Institute of Management Sambalpur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Areas of Specialization (2027 Admission)",
+"PhD in Management for Working Professionals Admission 2027 is offered in the following area of specialization:",
+"Minimum 5 years of full-time managerial/executive/professional work experience as on 31st March 2027.",
+"CAT 2024, 2025 & 2026 is valid for 2027 PhD Admission at IIM Sambalpur."
+],
+"hash": "20026d2811748d50",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "c7b4936e9d0d",
 "url": "https://srmeaswari.ac.in/doctorate-fellowship",
 "title": "Doctorate Fellowship - Easwari Engineering College (SRM Group), ChennaiNiaa Easwari",
@@ -26647,6 +29881,95 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "86918d4d622c",
+"url": "https://rlbcau.ac.in/admission/admission-enquiry-pg",
+"title": "Admission Enquiry PG - Rani Lakshmi Bai Central Agricultural University, Jhansi",
+"uni": "I4405253351",
+"uni_name": "Rani Lakshmi Bai Central Agricultural University, Jhansi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "9c5bf2de6764b598",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "dda0189445b7",
+"url": "https://rlbcau.ac.in/admission/admission-procedure-pg",
+"title": "Admission Procedure PG - Rani Lakshmi Bai Central Agricultural University, Jhansi",
+"uni": "I4405253351",
+"uni_name": "Rani Lakshmi Bai Central Agricultural University, Jhansi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "20b180f7ef6ebfd1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "88b141d6578d",
+"url": "https://rlbcau.ac.in/admission/admission-procedure-ug",
+"title": "Admission Procedure UG - Rani Lakshmi Bai Central Agricultural University, Jhansi",
+"uni": "I4405253351",
+"uni_name": "Rani Lakshmi Bai Central Agricultural University, Jhansi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "c741c5865841a657",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "2ace6a4e6ae2",
+"url": "https://rlbcau.ac.in/category/admission",
+"title": "Admission Archives - Rani Lakshmi Bai Central Agricultural University, Jhansi",
+"uni": "I4405253351",
+"uni_name": "Rani Lakshmi Bai Central Agricultural University, Jhansi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "8819040bba6e8f90",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "987f81f1338e",
@@ -27200,6 +30523,151 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "d7fc6670698c",
+"url": "https://www.iimj.ac.in/mba-admission-policy.php",
+"title": "Home | Official Website of IIM Jammu| Indian Institute of Management Jammu",
+"uni": "I4405255249",
+"uni_name": "Indian Institute of Management Jammu",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "1edddd21ad95e2e5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "44f2ce9d7e44",
+"url": "https://www.iimj.ac.in/phd-admission-policy.php",
+"title": "Home | Official Website of IIM Jammu| Indian Institute of Management Jammu",
+"uni": "I4405255249",
+"uni_name": "Indian Institute of Management Jammu",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"education"
+],
+"intake_2027": true,
+"snippets": [
+"EMBA brochure 2025-2027",
+"Scores of any of these examinations, including CAT taken during the last three years (three years from the standard test date and should be valid on the deadline of submission of the application form) will be considered valid."
+],
+"hash": "ed0380f662a56272",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "6432b0b65dff",
+"url": "https://www.iimj.ac.in/programs/admission_policy.php",
+"title": "Home | Official Website of IIM Jammu| Indian Institute of Management Jammu",
+"uni": "I4405255249",
+"uni_name": "Indian Institute of Management Jammu",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"education"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "fdeddf559a4a3bcf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "0a588f22216c",
+"url": "https://www.iimj.ac.in/programs/doctoral-program.php",
+"title": "Home | Official Website of IIM Jammu| Indian Institute of Management Jammu",
+"uni": "I4405255249",
+"uni_name": "Indian Institute of Management Jammu",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"education"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "f5bd717122720dd3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "9656b2c21589",
+"url": "https://www.iimj.ac.in/programs/emba/admission_process.php",
+"title": "Home | Official Website of IIM Jammu| Indian Institute of Management Jammu",
+"uni": "I4405255249",
+"uni_name": "Indian Institute of Management Jammu",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"education"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "1a2dde0f4114e8a2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ab4379892ca5",
+"url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+"title": "Home | Official Website of IIM Jammu| Indian Institute of Management Jammu",
+"uni": "I4405255249",
+"uni_name": "Indian Institute of Management Jammu",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"education"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "f42bae6976468df4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "b6c6c5652aa4",
 "url": "https://admission.iust.ac.in/",
 "title": "Admissions - IUST",
@@ -27401,6 +30869,182 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "9d778686c594",
+"url": "https://www.akgec.ac.in/admission-form-links",
+"title": "Registration Form for Admission - AJAY KUMAR GARG ENGINEERING COLLEGE",
+"uni": "I4405257060",
+"uni_name": "Ajay Kumar Garg Engineering College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "21bf1850b94b2e3f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "936a699d3623",
+"url": "https://www.akgec.ac.in/admissions2023",
+"title": "Admissions 2023-24 - AJAY KUMAR GARG ENGINEERING COLLEGE",
+"uni": "I4405257060",
+"uni_name": "Ajay Kumar Garg Engineering College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f4927ee0b480946d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ee33e3fb970f",
+"url": "https://www.akgec.ac.in/mtech-scholarship",
+"title": "M-Tech Scholarship - AJAY KUMAR GARG ENGINEERING COLLEGE",
+"uni": "I4405257060",
+"uni_name": "Ajay Kumar Garg Engineering College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ed0bff4d096b6fba",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "af6c0751397f",
+"url": "https://www.akgec.ac.in/scholarship",
+"title": "Scholarship - AJAY KUMAR GARG ENGINEERING COLLEGE",
+"uni": "I4405257060",
+"uni_name": "Ajay Kumar Garg Engineering College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "518612fce4a0f9af",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "f231aeba356c",
+"url": "https://www.akgec.ac.in/up-govt-scholarship-2017-18",
+"title": "Up Govt Scholarship 2017-18 - AJAY KUMAR GARG ENGINEERING COLLEGE",
+"uni": "I4405257060",
+"uni_name": "Ajay Kumar Garg Engineering College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "997eeb4804587326",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "220995815a37",
+"url": "https://www.akgec.ac.in/up-govt-scholarship-2018-19",
+"title": "Up Govt Scholarship 2018-19 - AJAY KUMAR GARG ENGINEERING COLLEGE",
+"uni": "I4405257060",
+"uni_name": "Ajay Kumar Garg Engineering College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "8e7b45bc9bc2855d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e8d9d1c3ecb4",
+"url": "https://www.akgec.ac.in/up-govt-scholarship-2019-20",
+"title": "Up Govt Scholarship 2019-20 - AJAY KUMAR GARG ENGINEERING COLLEGE",
+"uni": "I4405257060",
+"uni_name": "Ajay Kumar Garg Engineering College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "a289d12c4dc39dc4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "04e91fb89745",
+"url": "https://www.akgec.ac.in/up-govt-scholarship-2020-21",
+"title": "Up Govt Scholarship 2020-21 - AJAY KUMAR GARG ENGINEERING COLLEGE",
+"uni": "I4405257060",
+"uni_name": "Ajay Kumar Garg Engineering College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "056bbe631b9882af",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "46efb7d88925",
 "url": "https://www.sonatech.ac.in/facilities/student-scholarship",
 "title": "Facilities - Scholarship Schemes | Sona College of Technology",
@@ -27470,6 +31114,133 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-17T06:13:13+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "daf3e4788ba2",
+"url": "http://hgu.ac.in/admission-procedure",
+"title": "Welcome To Maharaja Agrasen Himalayan Garhwal University",
+"uni": "I4405258392",
+"uni_name": "Maharaja Agrasen Himalayan Garhwal University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "2635dc2993e69770",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "c62b81eee3e0",
+"url": "http://hgu.ac.in/admission_notice",
+"title": "Welcome To Maharaja Agrasen Himalayan Garhwal University",
+"uni": "I4405258392",
+"uni_name": "Maharaja Agrasen Himalayan Garhwal University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "e23e102b6b8abd9e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e37f54e9f160",
+"url": "http://hgu.ac.in/admissions",
+"title": "Welcome To Maharaja Agrasen Himalayan Garhwal University",
+"uni": "I4405258392",
+"uni_name": "Maharaja Agrasen Himalayan Garhwal University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "6682d19ffcdeca12",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b8ab63e0dbd1",
+"url": "http://hgu.ac.in/scholarship",
+"title": "Welcome To Maharaja Agrasen Himalayan Garhwal University",
+"uni": "I4405258392",
+"uni_name": "Maharaja Agrasen Himalayan Garhwal University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "9517279362d1dbce",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "a98580735c86",
+"url": "https://pec.paavai.edu.in/admissions",
+"title": "Admissions - Paavai Engineering College",
+"uni": "I4405258486",
+"uni_name": "Paavai Engineering College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "a7fc56ebeae16bd9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "63f1824e55e6",
+"url": "https://pec.paavai.edu.in/paavai-students-secure-100-scholarships-for-masters-degrees-abroad",
+"title": "Paavai Students Secure 100% Scholarships for Master's Degrees Abroad - Paavai Engineering College",
+"uni": "I4405258486",
+"uni_name": "Paavai Engineering College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"2026 -2027, Events"
+],
+"hash": "e01ee6879ec14b22",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "9985498299d2",
@@ -27734,6 +31505,49 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-17T06:13:13+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "a11e7d2e583d",
+"url": "https://iiitkalyani.ac.in/admissions-",
+"title": "IIIT Kalyani",
+"uni": "I4405259730",
+"uni_name": "Indian Institute of Information Technology Kalyani",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "b3b37a7fc3e93bd9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e888aafb1fa2",
+"url": "https://iiitkalyani.ac.in/m-tech-admission-in-vlsi-details",
+"title": "IIIT Kalyani",
+"uni": "I4405259730",
+"uni_name": "Indian Institute of Information Technology Kalyani",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "3c910fa775ab47ee",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "7017be52d699",
@@ -29089,6 +32903,48 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "327aeeb87ef3",
+"url": "https://iimtu.edu.in/admissions-distance",
+"title": "IIMTU Admission 2026 - Top Private University in Meerut, India",
+"uni": "I4405262983",
+"uni_name": "IIMT University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "beaae858c59cdcde",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "73d412c740ac",
+"url": "https://iimtu.edu.in/page/phd-forms",
+"title": "IIMT University Ph.D. Forms | Important Ph.D. Admission FormsFacebookInstagramXYouTubeWhatsAppFacebookInstagramXYouTubeWhatsApp",
+"uni": "I4405262983",
+"uni_name": "IIMT University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "74d1c251c8348f6b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "1e994f42eeb8",
 "url": "https://www.vnrvjiet.ac.in/admissions/phd",
 "title": "VNRVJIET — NAAC A++ Engineering College, Hyderabad",
@@ -29486,6 +33342,185 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "19f74beb7b90",
+"url": "https://coeruniversity.ac.in/admissions/scholarship",
+"title": "COER University",
+"uni": "I4405265151",
+"uni_name": "COER University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "bebc061fe3aa5546",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "a1f55efdc68b",
+"url": "https://coeruniversity.ac.in/course/master-of-science-msc-in-agriculture",
+"title": "COER University",
+"uni": "I4405265151",
+"uni_name": "COER University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"agriculture",
+"medicine",
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "199319cdc6a73779",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "3651737564b6",
+"url": "https://coeruniversity.ac.in/course/master-of-science-msc-in-forensic-chemistry",
+"title": "COER University",
+"uni": "I4405265151",
+"uni_name": "COER University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"environmental-health",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "af96ef7d4b72ed2c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "6e3f7a9c7f9d",
+"url": "https://coeruniversity.ac.in/course/master-of-science-msc-in-material-sciences",
+"title": "COER University",
+"uni": "I4405265151",
+"uni_name": "COER University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"humanities",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "1e0158c8799c8bea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d11579036fa4",
+"url": "https://coeruniversity.ac.in/course/master-of-science-msc-in-nanoscience",
+"title": "COER University",
+"uni": "I4405265151",
+"uni_name": "COER University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"humanities",
+"medicine",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "e2629ba01d8e0bfd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b26ea7cf6d30",
+"url": "https://coeruniversity.ac.in/course/master-of-science-msc-in-renewable-energy",
+"title": "COER University",
+"uni": "I4405265151",
+"uni_name": "COER University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "28277fe15572c2ea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "4e614be99ece",
+"url": "https://coeruniversity.ac.in/course/master-of-science-msc-in-statistics",
+"title": "COER University",
+"uni": "I4405265151",
+"uni_name": "COER University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"humanities",
+"business",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d7e482c8957a7851",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "5f24c4f173d8",
 "url": "https://medical.srmist.edu.in/admission",
 "title": "SRM Medical College Hospital And Research Centre, Kattankulathur",
@@ -29579,6 +33614,445 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-17T13:28:20+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "a145bb99d25d",
+"url": "https://www.chaitanya.edu.in/about/deans/dean-admissions",
+"title": "Dr. Ch. Prathyusha Reddy | Dean, Admissions | Chaitanya University, Hyderabad",
+"uni": "I4405266258",
+"uni_name": "Chaitanya",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "a268e35ac135a0a4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "540b56c09be7",
+"url": "https://www.chaitanya.edu.in/academics/programs/phd-physics",
+"title": "Ph.D. Physics | Programs | Chaitanya University, Hyderabad",
+"uni": "I4405266258",
+"uni_name": "Chaitanya",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "7b37b6e039112cb7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b15443e08132",
+"url": "https://www.chaitanya.edu.in/admissions",
+"title": "Admissions 2026-27 | Chaitanya University | Chaitanya University, Hyderabad",
+"uni": "I4405266258",
+"uni_name": "Chaitanya",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Deadline: April 8, 2026",
+"Deadline: May 11, 2026",
+"Deadline: June 14, 2026",
+"Deadline: May 11, 2026(+₹100)"
+],
+"hash": "c458de7df5d93457",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "723742855433",
+"url": "https://www.chaitanya.edu.in/admissions/cet-syllabus",
+"title": "CET Syllabus | Chaitanya University | Chaitanya University, Hyderabad",
+"uni": "I4405266258",
+"uni_name": "Chaitanya",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "6f144e50e98772de",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b99f43ca6c06",
+"url": "https://www.chaitanya.edu.in/admissions/how-to-apply",
+"title": "How to Apply | Admissions | Chaitanya University | Chaitanya University, Hyderabad",
+"uni": "I4405266258",
+"uni_name": "Chaitanya",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Submit your application before the deadline mentioned in the notification."
+],
+"hash": "f21f49dce4807b2a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "a0798aa32461",
+"url": "https://www.chaitanya.edu.in/admissions/phd-cet-syllabus",
+"title": "Ph.D Eligibility Test Syllabus | Chaitanya University | Chaitanya University, Hyderabad",
+"uni": "I4405266258",
+"uni_name": "Chaitanya",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"humanities",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "b6d7efb7f261c151",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "234d65d89756",
+"url": "https://www.chaitanya.edu.in/admissions/scholarships",
+"title": "Scholarships & Fee Concessions | Admissions | Chaitanya University | Chaitanya University, Hyderabad",
+"uni": "I4405266258",
+"uni_name": "Chaitanya",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "28b2fb8c49e8fc72",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "2948e225bbc9",
+"url": "https://www.chaitanya.edu.in/apply",
+"title": "Apply Online — UG, PG & PhD Admissions 2026 | Chaitanya (Deemed to be University) | Chaitanya University, Hyderabad",
+"uni": "I4405266258",
+"uni_name": "Chaitanya",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application deadline has passed."
+],
+"hash": "c7a1354d06b4be8b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ea5cbb42884e",
+"url": "https://www.brainwareuniversity.ac.in/apply-now.php",
+"title": "Brainware University Admission 2027 | Apply Now",
+"uni": "I4405266301",
+"uni_name": "Brainware University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"medicine",
+"engineering",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Admissions Open 2027",
+"Early Bird Offer 2027 | Exclusive Scholarships",
+"Admissions Open for 2027 | Official Admission Portal",
+"Explore the admission process, check eligibility and apply online for Admission 2027."
+],
+"hash": "5687cf3eb624cd67",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "7f284a2edb9e",
+"url": "https://www.brainwareuniversity.ac.in/doctoral-research",
+"title": "Ph.D programs/Doctoral Research",
+"uni": "I4405266301",
+"uni_name": "Brainware University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"law",
+"business",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "90595cbc92ce497f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "c0d169118df6",
+"url": "https://www.brainwareuniversity.ac.in/phd-programmes/phd-admission.php",
+"title": "Ph.D. programmes | Ph.D Admission | Brainware University",
+"uni": "I4405266301",
+"uni_name": "Brainware University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"engineering",
+"business",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Ph.D Courses, Eligibility and Admission 2026-2027"
+],
+"hash": "2128ed8f9d537b5d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "31454a44ff4d",
+"url": "https://www.brainwareuniversity.ac.in/phd-regulations.php",
+"title": "PH.D RULES & REGULATIONS",
+"uni": "I4405266301",
+"uni_name": "Brainware University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"committee shall prepare a list of six persons (not below the rank of a Professor), who are well known authorities on the subject for appointment as external examiners of a thesis by considering the list submitted by the Supervisor(s).",
+"A detailed technical evaluation report signed by the examiner must also be submitted by the all the examiners individually."
+],
+"hash": "9af30d38538bd66f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "36366d8a9f9b",
+"url": "https://www.brainwareuniversity.ac.in/scholarship-apply-form.php",
+"title": "Apply for Scholarship | Brainware University",
+"uni": "I4405266301",
+"uni_name": "Brainware University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"medicine",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "4785e494f691cd56",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "285672a34f52",
+"url": "https://www.tnu.in/admissions/admission-eligibility-criteria",
+"title": "Admission Eligibility Criteria - Top Private University in Kolkata",
+"uni": "I4405266546",
+"uni_name": "The Neotia University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"ELIGIBILITY CRITERIA OF THE OFFERED COURSES – THE NEOTIA UNIVERSITY – 2027-28",
+"implements in 2027-28)"
+],
+"hash": "b7ff012a24b326bb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "dc5642194e4f",
+"url": "https://www.tnu.in/admissions/admission-test",
+"title": "Admission Test - Top Private University in Kolkata",
+"uni": "I4405266546",
+"uni_name": "The Neotia University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "49cefd6bad452af4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "679f1aed4f7c",
+"url": "https://www.tnu.in/admissions/scholarships",
+"title": "Scholarships - Top Private University in Kolkata",
+"uni": "I4405266546",
+"uni_name": "The Neotia University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "aaa21051bb7b9d6b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "0771561590f3",
+"url": "https://www.tnu.in/admissions/scholarships/international-students",
+"title": "International Students - Top Private University in Kolkata",
+"uni": "I4405266546",
+"uni_name": "The Neotia University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "ea9f4f34899ca139",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "4e48b8ce3492",
+"url": "https://www.tnu.in/phd-admissions",
+"title": "PhD Admissions - Top Private University in Kolkata",
+"uni": "I4405266546",
+"uni_name": "The Neotia University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "909c059cb4a0f49d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "3e1cd3eba3fd",
@@ -30376,6 +34850,127 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "2f099b8420ca",
+"url": "https://sahyadri.edu.in/admission",
+"title": "Programs & Courses | Sahyadri College of Engineering & Management | Sahyadri College",
+"uni": "I4405272456",
+"uni_name": "Sahyadri College of Engineering & Management",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "1b6dcd9634de05f0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "6a2ee70e4fec",
+"url": "https://sahyadri.edu.in/admission-enquiry",
+"title": "Sahyadri College of Engineering & Management | Top Engineering College in Mangaluru",
+"uni": "I4405272456",
+"uni_name": "Sahyadri College of Engineering & Management",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "1e3b04ce5ce07728",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "96a020d3ec21",
+"url": "https://sahyadri.edu.in/admission-open",
+"title": "Sahyadri College of Engineering & Management | Top Engineering College in Mangaluru",
+"uni": "I4405272456",
+"uni_name": "Sahyadri College of Engineering & Management",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "81434cf6a04e3619",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "577cb9cf2b65",
+"url": "https://sahyadri.edu.in/admissions-faq",
+"title": "Sahyadri College of Engineering & Management | Top Engineering College in Mangaluru",
+"uni": "I4405272456",
+"uni_name": "Sahyadri College of Engineering & Management",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "e0fc7d8c26b24e81",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "95cbb218a4bd",
+"url": "https://sahyadri.edu.in/phd-and-ms-eng-research",
+"title": "Sahyadri College of Engineering & Management | Top Engineering College in Mangaluru",
+"uni": "I4405272456",
+"uni_name": "Sahyadri College of Engineering & Management",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ff6be399af5b4497",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "4c193b22947c",
 "url": "https://www.coeptech.ac.in/admissions/international-admissions/previous-year-international-admissions/10-supernumerary-quota-as-per-ugc-notification-ugc-f-no-1-2-2023ic-date-26-04-2024-admission-governed-by-coep-tech",
 "title": "10% Supernumerary Quota as per UGC Notification, F. No. 1-2/2023(IC), Date 26/04/2024 Governed by UGC – COEP Technological University (COEP Tech)",
@@ -30555,6 +35150,163 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "169d3294916f",
+"url": "https://www.ims-ghaziabad.ac.in/admissions/admission-procedure",
+"title": "PGDM Admission Procedure – Eligibility, Fees & Selection",
+"uni": "I4405274630",
+"uni_name": "IMS Ghaziabad",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"The exact deadline for submission of qualifying marksheets / degree certificate is communicated in the offer letter issued by the Admissions Office and is typically 31st December of the admission year."
+],
+"hash": "d87baeb7cebce73b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "59c9655df4f0",
+"url": "https://www.ims-ghaziabad.ac.in/admissions/b-school-ranking",
+"title": "B-School Rankings – AAA+ Rated, Top in UP & North India",
+"uni": "I4405274630",
+"uni_name": "IMS Ghaziabad",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "b60157c648f74b26",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d944056409e7",
+"url": "https://www.ims-ghaziabad.ac.in/admissions/fee-structure",
+"title": "PGDM Fee Structure 2026-28 – Total Fee & Payment Plan",
+"uni": "I4405274630",
+"uni_name": "IMS Ghaziabad",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Note: Hostel fees can be paid through online transfer/ Demand Draft/ Pay order drawn on any nationalized bank in favour of \"IMS Hostel\" payable at \"Delhi\" latest by May 31, 2027."
+],
+"hash": "a12ea7b5e5a7c6a9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e42c3c6e3307",
+"url": "https://www.ims-ghaziabad.ac.in/admissions/fpm-admission-procedure",
+"title": "FPM Admission Procedure – Eligibility & Application 2026",
+"uni": "I4405274630",
+"uni_name": "IMS Ghaziabad",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"For example, those applying for admission to the FPM batch starting in June 2024 must submit scores obtained in the period following June 2020."
+],
+"hash": "b2a135cf335640f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "f6ffffa39ab3",
+"url": "https://www.ims-ghaziabad.ac.in/admissions/scholarship",
+"title": "PGDM Scholarship Policy 2026-27 – Up to ₹75,000",
+"uni": "I4405274630",
+"uni_name": "IMS Ghaziabad",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Scholarship Policy for the Academic Session 2027-29"
+],
+"hash": "a0adaa345da74487",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "85e38d7467e5",
+"url": "https://www.scottishchurch.ac.in/admissions.php",
+"title": "Admissions - Scottish Church College | Kolkata",
+"uni": "I4405275758",
+"uni_name": "Scottish Church College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "7d1f04f20090e721",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "704bc66bfea8",
+"url": "https://www.scottishchurch.ac.in/scholarships.php",
+"title": "Scholarships - Scottish Church College | Kolkata",
+"uni": "I4405275758",
+"uni_name": "Scottish Church College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "f5c87dd85e2c2183",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "01b2178d6081",
@@ -30764,6 +35516,231 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "cd095af7a393",
+"url": "https://www.dsatm.edu.in/admission",
+"title": "Admissions",
+"uni": "I4405277151",
+"uni_name": "Dayananda Sagar Academy of Technology and Management",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "0db05fdcda6bea6b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "7fe1750ba70d",
+"url": "https://www.dsatm.edu.in/scholarship-section",
+"title": "Scholarship Section",
+"uni": "I4405277151",
+"uni_name": "Dayananda Sagar Academy of Technology and Management",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f0ec9a72d0b2a280",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "fddf48e91873",
+"url": "https://www.jeppiaarinstitute.org/admission-process",
+"title": "Admission  Process | JEPPIAAR INSTITUTE OF TECHNOLOGY",
+"uni": "I4405277505",
+"uni_name": "Jeppiaar Institute of Technology",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"computer-science",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "3c25d3b3a9e848b9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "3b800b35f059",
+"url": "https://rcciit.edu.in/admission-bca",
+"title": "RCCIIT",
+"uni": "I4405278573",
+"uni_name": "RCC Institute of Information Technology",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "37d7452b49ab7462",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "260126707716",
+"url": "https://rcciit.edu.in/admission-btech",
+"title": "RCCIIT Admission B-tech",
+"uni": "I4405278573",
+"uni_name": "RCC Institute of Information Technology",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"engineering",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "8d1a23daf7c215ab",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "4f744f1b33ef",
+"url": "https://rcciit.edu.in/admission-mtech",
+"title": "RCCIIT",
+"uni": "I4405278573",
+"uni_name": "RCC Institute of Information Technology",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"computer-science",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "319a2054ac25296a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e5357f226a42",
+"url": "https://rcciit.edu.in/archive/vacancy",
+"title": "Archive Vacancy",
+"uni": "I4405278573",
+"uni_name": "RCC Institute of Information Technology",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "79b35339c0fa7a5f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "5194925fa231",
+"url": "https://rcciit.edu.in/scholarship",
+"title": "RCCIIT",
+"uni": "I4405278573",
+"uni_name": "RCC Institute of Information Technology",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "885ddd89bd946c41",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "9c5967c4d90e",
+"url": "https://rcciit.edu.in/vacancies",
+"title": "RCCIIT - Vacancies",
+"uni": "I4405278573",
+"uni_name": "RCC Institute of Information Technology",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "ef8737f6c9d57071",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "607c6065aaf7",
+"url": "https://rcciit.edu.in/vacancy",
+"title": "vacancy - meta_title",
+"uni": "I4405278573",
+"uni_name": "RCC Institute of Information Technology",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "9daeed763ab1ab65",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "2c68c3b9835c",
 "url": "https://kjsim.somaiya.edu/en/admission/mba",
 "title": "MBA Admission| K J Somaiya Institute of Management",
@@ -30904,6 +35881,541 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "f876c38e250d",
+"url": "https://xaviers.edu/admissions/degree/post-graduate/msc",
+"title": "MSc – St. Xavier's College Mumbai Empowered Autonomous Institute",
+"uni": "I4405282102",
+"uni_name": "St. Xavier's College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "ac576a66d4563e60",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "7bd87f9b2f3b",
+"url": "https://xaviers.edu/admissions/degree/post-graduate/msc/big-data",
+"title": "Big Data – St. Xavier's College Mumbai Empowered Autonomous Institute",
+"uni": "I4405282102",
+"uni_name": "St. Xavier's College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "568dbb04bcfc53c3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "5001034fda60",
+"url": "https://xaviers.edu/admissions/degree/post-graduate/msc/biotech",
+"title": "Biotechnology – St. Xavier's College Mumbai Empowered Autonomous Institute",
+"uni": "I4405282102",
+"uni_name": "St. Xavier's College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"biotechnology"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "32bd6e070082b3e4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "572cdf006ab7",
+"url": "https://xaviers.edu/admissions/degree/post-graduate/msc/botany",
+"title": "Botany – St. Xavier's College Mumbai Empowered Autonomous Institute",
+"uni": "I4405282102",
+"uni_name": "St. Xavier's College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "089f6a97974811da",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "743165262ab9",
+"url": "https://xaviers.edu/admissions/degree/post-graduate/msc/geology",
+"title": "Geology – St. Xavier's College Mumbai Empowered Autonomous Institute",
+"uni": "I4405282102",
+"uni_name": "St. Xavier's College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"environment"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "ef50fe3f93ca75a8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d89d1d6a4c7a",
+"url": "https://xaviers.edu/admissions/degree/post-graduate/msc/life-science",
+"title": "Life Science – St. Xavier's College Mumbai Empowered Autonomous Institute",
+"uni": "I4405282102",
+"uni_name": "St. Xavier's College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "4edd925889b4bdbb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "8f235b1bd58c",
+"url": "https://xaviers.edu/admissions/degree/post-graduate/msc/physics",
+"title": "Physics – St. Xavier's College Mumbai Empowered Autonomous Institute",
+"uni": "I4405282102",
+"uni_name": "St. Xavier's College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "a85d37f17e5f9c15",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "4169f7cea0ce",
+"url": "https://www.spumandi.ac.in/admission-application-form",
+"title": "Sardar Patel University, Mandi, HP, INDIA",
+"uni": "I4405284406",
+"uni_name": "Sardar Patel University Mandi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "c5ad9421a6a31a2b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "178f822a1c1d",
+"url": "https://www.spumandi.ac.in/admission-online",
+"title": "Sardar Patel University, Mandi, HP, INDIA",
+"uni": "I4405284406",
+"uni_name": "Sardar Patel University Mandi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "b200afe28856f611",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d6ca4c8bad5c",
+"url": "https://acu.edu.in/b-e-iii-v-viii-semester-regular-and-i-to-viii-semester-backlog-examinations-december-2026-to-january-2027",
+"title": "B.E. III, V & VIII Semester (Regular) and I to VIII Semester (Backlog) Examinations – December 2026 to January 2027 – Adichunchanagiri University",
+"uni": "I4405285236",
+"uni_name": "Adichunchanagiri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"BE III, V & VIII Sem (Regular) and I to VIII (Backlog) Dec- 2026 _ Jan-2027 Examination_Notification"
+],
+"hash": "681da4a037345c0d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "8b009231ed0e",
+"url": "https://acu.edu.in/inviting-applications-for-post-doctoral-fellowships-pdf-and-doctor-of-philosophy-ph-d-program",
+"title": "Inviting Applications for Post – Doctoral Fellowships (PDF) and Doctor of Philosophy (Ph.D.) Program – Adichunchanagiri University",
+"uni": "I4405285236",
+"uni_name": "Adichunchanagiri University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ce81b89868c8c3bb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "a2ad800267b9",
+"url": "https://acu.edu.in/mbbs-phase-iii-part-ii-march-2027-examination-notification",
+"title": "MBBS Phase III (Part II) March 2027 Examination Notification – Adichunchanagiri University",
+"uni": "I4405285236",
+"uni_name": "Adichunchanagiri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"MBBS Phase III (Part II) Exam Notification March 2027 (1)"
+],
+"hash": "36aae40520819412",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "67b2e4068032",
+"url": "https://acu.edu.in/ns/doctoral",
+"title": "ASNS Doctoral Programs – Adichunchanagiri University",
+"uni": "I4405285236",
+"uni_name": "Adichunchanagiri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"life-sciences",
+"microbiology"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "c51f6321d9ee40aa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "bc91a3a054ec",
+"url": "https://acu.edu.in/phd",
+"title": "Ph.D Program – Adichunchanagiri University",
+"uni": "I4405285236",
+"uni_name": "Adichunchanagiri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"engineering",
+"humanities",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Publication Deadline — Failure to meet the minimum publication requirements within the maximum timeline."
+],
+"hash": "9771d2f417446568",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "7abcbc25e716",
+"url": "https://acu.edu.in/phdcws",
+"title": "Ph.D. Course Work Syllabus – Adichunchanagiri University",
+"uni": "I4405285236",
+"uni_name": "Adichunchanagiri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "0793899ce4291425",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "9490a31fe0fd",
+"url": "https://acu.edu.in/regulations-for-starting-d-litt-doctor-of-literature-and-d-sc-doctor-of-science-program-under-adichunchanagiri-university",
+"title": "Regulations for Starting D.Litt (Doctor of Literature and D.Sc (Doctor of Science) Program under Adichunchanagiri University – Adichunchanagiri University",
+"uni": "I4405285236",
+"uni_name": "Adichunchanagiri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "b7209f89d829423b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "806562af3adf",
+"url": "https://acu.edu.in/revised-notification-be-iii-v-viii-sem-regular-and-i-to-viii-backlog-dec-2026-jan-2027-examination",
+"title": "Revised Notification BE III, V & VIII Sem (Regular) and I to VIII (Backlog) Dec – 2026 – Jan-2027 Examination – Adichunchanagiri University",
+"uni": "I4405285236",
+"uni_name": "Adichunchanagiri University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Revised BE III, V & VIII Sem (Regular) and I to VIII (Backlog) Dec – 2026 Jan – 2027 Examination Notification"
+],
+"hash": "e6d75fc19ac1e057",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "f9d9ef90ccf8",
+"url": "https://www.sect.edu.in/admission-enquiry-form.php",
+"title": "Admission Enquiry Form | Sengunthar Engineering College (Autonomous), Tiruchengode",
+"uni": "I4405285548",
+"uni_name": "Sengunthar Engineering College (Autonomous)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Admissions open for 2026 – 2027 · TNEA Counselling Code 2617."
+],
+"hash": "26202dda270aba54",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "11c2bae502eb",
+"url": "https://www.sect.edu.in/admission-strategy.php",
+"title": "Admission Strategy | Sengunthar Engineering College (Autonomous), Tiruchengode",
+"uni": "I4405285548",
+"uni_name": "Sengunthar Engineering College (Autonomous)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "b9e882d3b329353d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "3c17b5d98137",
+"url": "https://www.sect.edu.in/admission.php",
+"title": "Admission Committee | Sengunthar Engineering College (Autonomous), Tiruchengode",
+"uni": "I4405285548",
+"uni_name": "Sengunthar Engineering College (Autonomous)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Admission Enquiry FormApply for 2026 – 2027 admissions"
+],
+"hash": "d5ef3e9d10e0f771",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "16fb631da2fb",
+"url": "https://www.sect.edu.in/master-of-business-administration.php",
+"title": "Master of Business Administration | Sengunthar Engineering College (Autonomous), Tiruchengode",
+"uni": "I4405285548",
+"uni_name": "Sengunthar Engineering College (Autonomous)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "7a0a13eb6996c39a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d89713715183",
+"url": "https://www.sect.edu.in/post-graduate-programmes.php",
+"title": "Post Graduate Programmes | Sengunthar Engineering College (Autonomous), Tiruchengode",
+"uni": "I4405285548",
+"uni_name": "Sengunthar Engineering College (Autonomous)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "118bc136c79eac17",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "68f38c6b4919",
+"url": "https://www.sect.edu.in/scholarships.php",
+"title": "Scholarships | Sengunthar Engineering College (Autonomous), Tiruchengode",
+"uni": "I4405285548",
+"uni_name": "Sengunthar Engineering College (Autonomous)",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "8d4a9951b880d333",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "5e8e84204d08",
+"url": "https://www.sect.edu.in/under-graduate-programmes.php",
+"title": "Under Graduate Programmes | Sengunthar Engineering College (Autonomous), Tiruchengode",
+"uni": "I4405285548",
+"uni_name": "Sengunthar Engineering College (Autonomous)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "876e8a702c8e56a5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "48b2669592a2",
 "url": "https://www.chitkarauniversity.edu.in/admissions",
 "title": "ADMISSIONS FOR THE ACADEMIC YEAR 2026–27 - Chitkara University Himachal",
@@ -31028,6 +36540,56 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "cb88ce42febc",
+"url": "https://psitpharmacy.ac.in/admission.php",
+"title": "PSIT Pharmacy",
+"uni": "I4405287327",
+"uni_name": "Pranveer Singh Institute of Technology (Pharmacy), Kanpur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Academic Session 2027-2028",
+"Tuition fee for the Academic Session 2027-2028",
+"SCHOLARSHIP SCHEME FOR MERITORIOUS STUDENTS (SESSION 2027-28)"
+],
+"hash": "b477141f9bfbda74",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "6ed4e0691310",
+"url": "https://psitpharmacy.ac.in/scholarship.php",
+"title": "PSIT Pharmacy",
+"uni": "I4405287327",
+"uni_name": "Pranveer Singh Institute of Technology (Pharmacy), Kanpur",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"SCHOLARSHIP SCHEME FOR MERITORIOUS STUDENTS (SESSION 2027-28)"
+],
+"hash": "9a5746be003a23bc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "7f0a5a18d3bf",
@@ -31933,6 +37495,110 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "c1683b0056b0",
+"url": "https://jodhpurnationaluniversity.com/admission",
+"title": "Jodhpur National University - First Private University in Western Rajasthan , Jodhpur National University,higher education,jodhpur,rajasthan,management college,education,institutes,jpc,general hospital, multipurpose hospital,private university ,western rajasthan,rajasthan,marwar,desert,india,Enginee",
+"uni": "I4724304",
+"uni_name": "Jodhpur National University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business",
+"law",
+"public-health"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "785a5bc56510fd3e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "313a7ed87605",
+"url": "https://jodhpurnationaluniversity.com/admissionquery",
+"title": "Jodhpur National University - First Private University in Western Rajasthan , Jodhpur National University,higher education,jodhpur,rajasthan,management college,education,institutes,jpc,general hospital, multipurpose hospital,private university ,western rajasthan,rajasthan,marwar,desert,india,Enginee",
+"uni": "I4724304",
+"uni_name": "Jodhpur National University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"law",
+"engineering",
+"public-health"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "1ef90db08adfea1e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d70a069602d8",
+"url": "https://jodhpurnationaluniversity.com/postgraduate",
+"title": "Jodhpur National University - First Private University in Western Rajasthan , Jodhpur National University,higher education,jodhpur,rajasthan,management college,education,institutes,jpc,general hospital, multipurpose hospital,private university ,western rajasthan,rajasthan,marwar,desert,india,Enginee",
+"uni": "I4724304",
+"uni_name": "Jodhpur National University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business",
+"law",
+"public-health"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "b133e3f9b96606cc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "6d2134a8e038",
+"url": "https://jodhpurnationaluniversity.com/scholarships",
+"title": "Jodhpur National University - First Private University in Western Rajasthan , Jodhpur National University,higher education,jodhpur,rajasthan,management college,education,institutes,jpc,general hospital, multipurpose hospital,private university ,western rajasthan,rajasthan,marwar,desert,india,Enginee",
+"uni": "I4724304",
+"uni_name": "Jodhpur National University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"law",
+"engineering",
+"public-health"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "374f53d0debd44a9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "1a6db26399fd",
 "url": "https://cutm.ac.in/admission-process",
 "title": "Admission Process - Centurion",
@@ -32326,6 +37992,218 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "37dbb54bb470",
+"url": "http://adtu.in/phd",
+"title": "AdtU PhD Programme",
+"uni": "I49068896",
+"uni_name": "Assam Down Town University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"agriculture",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Closing Date of Online Application",
+"Coursework Start Date",
+"Will start from February 2027 (1st week) Tentative",
+"Admission 2026-2027"
+],
+"hash": "f05d336a7a131970",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "5b6eac738c72",
+"url": "http://adtu.in/phd-programme.html",
+"title": "AdtU PhD informations",
+"uni": "I49068896",
+"uni_name": "Assam Down Town University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Admission 2026-2027"
+],
+"hash": "1d1cdd94e46c1778",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d61f36c1eced",
+"url": "http://adtu.in/programme/msc-biotechnology.html",
+"title": "Top-Rated MSc Biotechnology Institute",
+"uni": "I49068896",
+"uni_name": "Assam Down Town University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"biotechnology",
+"microbiology",
+"life-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2026-2027"
+],
+"hash": "c97f8ca378943357",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "931401ca16d7",
+"url": "http://adtu.in/programme/msc-botany.html",
+"title": "Top Programs for MSc Botany in Assam",
+"uni": "I49068896",
+"uni_name": "Assam Down Town University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"environment",
+"business",
+"agriculture",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2026-2027"
+],
+"hash": "863265860deb7876",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "1d8907c1b8dc",
+"url": "http://adtu.in/programme/msc-in-chemistry.html",
+"title": "Achieve Excellence: Chemistry Master's Degree",
+"uni": "I49068896",
+"uni_name": "Assam Down Town University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2026-2027"
+],
+"hash": "9e7a9bbd329bfb10",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "251e5e2780dc",
+"url": "http://adtu.in/programme/msc-in-physics.html",
+"title": "Top Programs for a Physics Master's in Guwahati",
+"uni": "I49068896",
+"uni_name": "Assam Down Town University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2026-2027"
+],
+"hash": "91e645a4c25bf9b2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "90aa36c8bb4d",
+"url": "http://adtu.in/programme/msc-microbiology.html",
+"title": "Explore Top MSc Microbiology Programs in Assam",
+"uni": "I49068896",
+"uni_name": "Assam Down Town University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"microbiology",
+"physical-sciences",
+"life-sciences",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2026-2027"
+],
+"hash": "37ee76f2a172febc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "6984f604a377",
+"url": "http://adtu.in/programme/msc-zoology.html",
+"title": "Best University for MSc Zoology, Assam",
+"uni": "I49068896",
+"uni_name": "Assam Down Town University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"life-sciences",
+"business",
+"physical-sciences",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2026-2027"
+],
+"hash": "28406d969ad825a8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
 "id": "d0df1b5c796e",
 "url": "https://www.aus.ac.in/ausadmission",
 "title": "Assam University",
@@ -32458,6 +38336,169 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-16T03:57:48+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "83aef7583019",
+"url": "http://www.mewaruniversity.org/pages/Admission_Form.aspx",
+"title": "Mewar University : Admission Form",
+"uni": "I49702814",
+"uni_name": "Mewar University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Ph.D Admissions Open Jan 2027 Batch"
+],
+"hash": "30ffa0085a524bee",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d329515a4b39",
+"url": "http://www.mewaruniversity.org/pages/Admission_Portal.aspx",
+"title": "Mewar University : Admission Portal",
+"uni": "I49702814",
+"uni_name": "Mewar University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Ph.D Admissions Open Jan 2027 Batch"
+],
+"hash": "9aa94910ffe36d8c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "8149fd4d9a61",
+"url": "http://www.mewaruniversity.org/pages/Apply_online.aspx",
+"title": "Mewar University : Apply online",
+"uni": "I49702814",
+"uni_name": "Mewar University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Ph.D Admissions Open Jan 2027 Batch"
+],
+"hash": "878f22cd820749ba",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "fd2afa2ced29",
+"url": "http://www.mewaruniversity.org/pages/PhD_Application_Form.aspx",
+"title": "Mewar University : Ph.D. Application Form",
+"uni": "I49702814",
+"uni_name": "Mewar University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Ph.D Admissions Open Jan 2027 Batch"
+],
+"hash": "322c09ec313519d1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "11fabc3750ac",
+"url": "http://www.mewaruniversity.org/pages/PhD_Manual_and_Guidelines.aspx",
+"title": "Mewar University : Ph.D. Manual and Guidelines",
+"uni": "I49702814",
+"uni_name": "Mewar University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Ph.D Admissions Open Jan 2027 Batch"
+],
+"hash": "cc552490deb36987",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "8e6eb2abf77f",
+"url": "http://www.mewaruniversity.org/pages/PhD_Notification.aspx",
+"title": "Mewar University : Ph.D. Notification",
+"uni": "I49702814",
+"uni_name": "Mewar University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Ph.D Admissions Open Jan 2027 Batch"
+],
+"hash": "453367b1ea2dd053",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "63ad7c6b6d1c",
+"url": "http://www.mewaruniversity.org/pages/Scholarships_and_Awards.aspx",
+"title": "Mewar University : Scholarships and Awards",
+"uni": "I49702814",
+"uni_name": "Mewar University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Ph.D Admissions Open Jan 2027 Batch"
+],
+"hash": "766ea1834cac7520",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "7ec7b5e4641f",
@@ -32978,6 +39019,50 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "c28e0e636204",
+"url": "https://mdsuajmer.ac.in/admission/new/fees_pay.php",
+"title": "Online Fees Payment",
+"uni": "I56287899",
+"uni_name": "Maharshi Dayanand Saraswati University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"nutrition",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "84f69e3babd9106d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "236e7def399d",
+"url": "https://mdsuajmer.ac.in/notifications.php?cat=admission&amp;catid=9",
+"title": "Notifications Maharshi Dayanand Saraswati University, Ajmer | Official Website | MDSU",
+"uni": "I56287899",
+"uni_name": "Maharshi Dayanand Saraswati University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "066af6511f330e3d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "79dda9912d9e",
@@ -38033,6 +44118,131 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "b6b4a9fe12c6",
+"url": "https://sxca.edu.in/admissions/financial-aid",
+"title": "Financial Aid - St. Xavier's College, Ahmedabad (Autonomous), Affiliated To Gujarat University",
+"uni": "I906608882",
+"uni_name": "St Xavier’s College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "8a3e59ca96e7bc3b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "eff785b9e702",
+"url": "https://sxca.edu.in/admissions/pg-admissions",
+"title": "PG Admissions - St. Xavier's College, Ahmedabad (Autonomous), Affiliated To Gujarat University",
+"uni": "I906608882",
+"uni_name": "St Xavier’s College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "37437ebadc771eda",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "aae7279c0f1b",
+"url": "https://sxca.edu.in/admissions/pg-admissions/pg-science",
+"title": "PG Science - St. Xavier's College, Ahmedabad (Autonomous), Affiliated To Gujarat University",
+"uni": "I906608882",
+"uni_name": "St Xavier’s College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "95d6c351b342fd7a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "c4d201ecd4ba",
+"url": "https://sxca.edu.in/admissions/tuition-fees",
+"title": "Tuition Fees - St. Xavier's College, Ahmedabad (Autonomous), Affiliated To Gujarat University",
+"uni": "I906608882",
+"uni_name": "St Xavier’s College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "4ce9149b944c5e2b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b47a1f14bb7e",
+"url": "https://sxca.edu.in/admissions/ug-admissions",
+"title": "UG Admissions - St. Xavier's College, Ahmedabad (Autonomous), Affiliated To Gujarat University",
+"uni": "I906608882",
+"uni_name": "St Xavier’s College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "613990fb190a005d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "7744ec6c6520",
+"url": "https://sxca.edu.in/scholarship-financial-aid",
+"title": "Scholarship/ Financial Aid - St. Xavier's College, Ahmedabad (Autonomous), Affiliated To Gujarat University",
+"uni": "I906608882",
+"uni_name": "St Xavier’s College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "e39c5d6e7ba95bbb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-17T19:15:41+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "496af08820f0",
