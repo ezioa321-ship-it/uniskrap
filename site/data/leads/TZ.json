@@ -280,6 +280,66 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "9ac3123a3394",
+"url": "https://must.ac.tz/admission/admission-info",
+"title": "Mbeya University of Science and Technology",
+"uni": "I3129830433",
+"uni_name": "Mbeya University of Science and Technology",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "3e05fd24af1dcb74",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "db0917ea78fd",
+"url": "https://must.ac.tz/admission/fee-structure",
+"title": "Mbeya University of Science and Technology",
+"uni": "I3129830433",
+"uni_name": "Mbeya University of Science and Technology",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "4b4fcf4e1d672fd5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "c6f5fabacdf8",
+"url": "https://must.ac.tz/directorates/academic-research-and-consultancy/undergraduate-studies-directorate",
+"title": "Mbeya University of Science and Technology",
+"uni": "I3129830433",
+"uni_name": "Mbeya University of Science and Technology",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "09b1d8c5cd9c2ca9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "67229543ed4b",
 "url": "https://makumira.ac.tz/admissions.php",
 "title": "Admissions | Tumaini University Makumira",
@@ -323,6 +383,118 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "e777e3e744f2",
+"url": "https://www.tari.go.tz/announcements/ADVERTISEMENT OF MASTERS AND PHD DEGREES SCHOLARSHIPS PROGRAM UNDER SHANDONG AGRICULTURAL UNIVERSITY.",
+"title": "TARI |",
+"uni": "I4405263296",
+"uni_name": "Tanzania Agriculture Research Institute",
+"country": "TZ",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "36b224c75a579abb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "777dde173afa",
+"url": "https://www.tari.go.tz/announcements/ADVERTISEMENT OF MASTERS DEGREE SCHOLARSHIPS PROGRAM UNDER AGRICULTURE AND FISHERIES DEVELOPMENT PROGRAM (AFDP).",
+"title": "TARI |",
+"uni": "I4405263296",
+"uni_name": "Tanzania Agriculture Research Institute",
+"country": "TZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d13e4b074d583685",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "75095289ee5c",
+"url": "https://www.tari.go.tz/announcements/ADVERTISEMENT OF MASTERS DEGREE SCHOLARSHIPS UNDER TANZANIA FOOD SYSTEMS RESILIENCE PROGRAM (TFSRP).",
+"title": "TARI |",
+"uni": "I4405263296",
+"uni_name": "Tanzania Agriculture Research Institute",
+"country": "TZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "cf15f7550aad9494",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "0deb148a0bef",
+"url": "https://www.tari.go.tz/announcements/ADVERTISEMENT OF PhD AND MASTERS DEGREE SCHOLARSHIPS UNDER TANZANIA FOOD SYSTEMS RESILIENCE PROGRAM (TFSRP)",
+"title": "TARI |",
+"uni": "I4405263296",
+"uni_name": "Tanzania Agriculture Research Institute",
+"country": "TZ",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "e8aec23ea881e865",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "dccc5c28bf03",
+"url": "https://www.tari.go.tz/announcements/RESULTS OF SELECTED PhDs AND MASTERS DEGREE SCHOLARSHIPS UNDER TANZANIA FOOD SYSTEMS RESILIENCE PROGRAM (TFSRP)",
+"title": "TARI |",
+"uni": "I4405263296",
+"uni_name": "Tanzania Agriculture Research Institute",
+"country": "TZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "557a35e6a7d54003",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "34e78d54f46d",

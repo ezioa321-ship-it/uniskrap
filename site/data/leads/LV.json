@@ -1,5 +1,109 @@
 [
 {
+"id": "bf9c21c277aa",
+"url": "https://admission.sseriga.edu/courses/browse",
+"title": "Browse programmes - SSE Riga",
+"uni": "I148805310",
+"uni_name": "Stockholm School of Economics in Riga",
+"country": "LV",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Fall semester 2027/28",
+"Application deadline",
+"6 Apr 2027, 23:59:59 Europe/Riga time",
+"Please note that applications submitted after the deadline will not be accepted."
+],
+"hash": "6f9f41963585cc98",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "eede5398e48f",
+"url": "https://www.sseriga.edu/education/bachelor/admission",
+"title": "How to Apply | Stockholm School of Economics in Riga",
+"uni": "I148805310",
+"uni_name": "Stockholm School of Economics in Riga",
+"country": "LV",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"The application deadline is April 6, 2027.",
+"A secondary school education completed in 2027 or earlier.",
+"Step 1: Submit the Online Application by April 6, 2027",
+"The online application must be submitted by the deadline: April 6, 2027."
+],
+"hash": "1a4d4ef68ce26758",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "96dab470eea1",
+"url": "https://www.sseriga.edu/education/bachelor/tuition-fee",
+"title": "Tuition Fee & Financial Aid | Stockholm School of Economics in Riga",
+"uni": "I148805310",
+"uni_name": "Stockholm School of Economics in Riga",
+"country": "LV",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"The annual tuition fee for students from EU, EEA, and EFTA countries starting their studies in the 2027/2028 academic year is EUR 5950, as these students automatically receive a Baltic–EU Student Scholarship of EUR 2400 per year for three years.",
+"Deadline: April 6, 2027",
+"Between 2020 and 2024, two-thirds of SSE Riga graduates repaid their study loans earlier than required, with the average repayment period being 5 years shorter than the bank's deadline."
+],
+"hash": "15cad746cfac4e98",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "0fca1baab2d8",
+"url": "https://www.sseriga.edu/sse-riga-welcomes-visiting-phd-fellows-stockholm-school-economics",
+"title": "SSE Riga welcomes visiting PhD fellows | Stockholm School of Economics in Riga",
+"uni": "I148805310",
+"uni_name": "Stockholm School of Economics in Riga",
+"country": "LV",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "9c86c7ab62682644",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "31dfa4c2fb75",
 "url": "https://du.lv/erasmus-2021-2027/erasmus-prakse",
 "title": "Erasmus+ prakse < Daugavpils Universitāte",
@@ -20,6 +124,125 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-17T06:13:13+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "13c3a31d787c",
+"url": "https://tsi.lv/apply-for-the-scholarship-studetgods",
+"title": "Apply for the Scholarship Studētgods!",
+"uni": "I24568809",
+"uni_name": "Transport and Telecommunication Institute",
+"country": "LV",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "23aa8c43b82b23dc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "09a2db34729b",
+"url": "https://tsi.lv/apply-for-the-studetgods-scholarship",
+"title": "Apply for the Studētgods Scholarship!",
+"uni": "I24568809",
+"uni_name": "Transport and Telecommunication Institute",
+"country": "LV",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ec636e05cf6cf08f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "2db4a2d58499",
+"url": "https://tsi.lv/hurry-apply-for-the-scholarship",
+"title": "Hurry & Apply for the Scholarship!",
+"uni": "I24568809",
+"uni_name": "Transport and Telecommunication Institute",
+"country": "LV",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [
+"Application deadline: March 30"
+],
+"hash": "6361cc05b3d82a67",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "a2809734c145",
+"url": "https://tsi.lv/ru/hurry-apply-for-the-scholarship",
+"title": "Hurry & Apply for the Scholarship!",
+"uni": "I24568809",
+"uni_name": "Transport and Telecommunication Institute",
+"country": "LV",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [
+"Application deadline: March 30"
+],
+"hash": "6361cc05b3d82a67",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "7d5a08967ace",
+"url": "https://tsi.lv/scholarship-for-masters-studies-apply-now",
+"title": "Scholarship for Master’s Studies - Apply Now!",
+"uni": "I24568809",
+"uni_name": "Transport and Telecommunication Institute",
+"country": "LV",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "20f962f866e56790",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "e5743e611e63",

@@ -500,6 +500,48 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "3fd8a83320a8",
+"url": "https://www.niagaracollege.ca/fees-financial-aid",
+"title": "Fees and Financial Aid | Niagara College",
+"uni": "I112532030",
+"uni_name": "Niagara College",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "df8c4e1abad0a1af",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "c48a33802e0a",
+"url": "https://www.niagaracollege.ca/graduate-certificates",
+"title": "Graduate Certificates | Niagara College",
+"uni": "I112532030",
+"uni_name": "Niagara College",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "2da778004cc23523",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "da55e8bb4595",
 "url": "https://www.ubishops.ca/graduate-research-at-bishops-canada-graduate-scholarships-masters-awardees",
 "title": "Graduate Research at Bishop's: Canada Graduate Scholarships – Master's Awardees | Bishop's UniversitySearchAccountExpandExpandExpandExpandExpandExpandToggle MenuSearchPreviousContinueContinueContinueContinueContinueContinueContinueExpandExpandExpandExpandExpand",
@@ -610,6 +652,172 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-16T03:57:48+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "43121e86ef2a",
+"url": "https://camosun.ca/admissions/how-apply/admission-requirement-course-alternatives",
+"title": "Admission Requirement Course Alternatives | Camosun College",
+"uni": "I128807351",
+"uni_name": "Camosun College",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"humanities",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "13f16aefeb808622",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "c211a36ce16d",
+"url": "https://camosun.ca/admissions/how-apply/after-you-apply",
+"title": "After You Apply | Camosun College",
+"uni": "I128807351",
+"uni_name": "Camosun College",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Conditionally Admissible - you are eligible to receive an Offer of Admission, but are required to successfully meet specified criteria by the deadline provided",
+"To accept your Offer of Admission, you will need to pay a non-refundable Registration Deposit by the deadline provided",
+"For most limited enrolment programs starting in September, Offers of Admission will begin in February of each year and will continue until the program is considered full",
+"For most open enrolment programs starting in September, Offers of Admission will begin in April and continue until applications close"
+],
+"hash": "421dc49ad113dfe9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "7e67d588b654",
+"url": "https://camosun.ca/admissions/how-apply/high-school-applicants-conditional-admission",
+"title": "High School Applicants Conditional Admission | Camosun College",
+"uni": "I128807351",
+"uni_name": "Camosun College",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"For most limited enrolment programs starting in September, offers of admission will begin in February of each year and will continue until the program is considered full.",
+"For most open enrolment programs starting in September, offers of admission will begin in April.",
+"To accept their Offer of Admission, students will need to pay a non-refundable registration deposit by the deadline provided.",
+"Course registration information will typically be communicated in June for programs starting in September."
+],
+"hash": "d47a11c090292e09",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "322139088500",
+"url": "https://camosun.ca/registration-records/financial-aid-awards/search-funding/arthur-rabin-scholarship",
+"title": "Arthur Rabin Scholarship | Camosun College",
+"uni": "I128807351",
+"uni_name": "Camosun College",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Awards open March 1, 2027"
+],
+"hash": "42237683c5f3d5cb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "74a29b6139e3",
+"url": "https://camosun.ca/registration-records/financial-aid-awards/search-funding/td-bank-scholarship",
+"title": "TD Bank Scholarship | Camosun College",
+"uni": "I128807351",
+"uni_name": "Camosun College",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Awards open March 1, 2027"
+],
+"hash": "5f1f3d383fbe99ad",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "5092aad3237c",
+"url": "https://camosun.ca/services/financial-aid-and-awards/funding-tips-and-tools/full-time-funding-tips",
+"title": "Full-time funding tips | Camosun College",
+"uni": "I128807351",
+"uni_name": "Camosun College",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application Deadline: six weeks before your study period end date"
+],
+"hash": "abb2d2e89cbc1355",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "f56776ec5b67",
+"url": "https://camosun.ca/services/financial-aid-and-awards/funding-tips-and-tools/part-time-funding-tips",
+"title": "Part-time funding tips | Camosun College",
+"uni": "I128807351",
+"uni_name": "Camosun College",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application Deadline: six weeks before your study period end date"
+],
+"hash": "50acbe2b343ab65a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "67bfea1ab491",
@@ -2333,6 +2541,104 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "e08516157d91",
+"url": "https://www.redeemer.ca/tuition-financial-aid/financial-aid",
+"title": "Financial Aid | Redeemer University",
+"uni": "I177485205",
+"uni_name": "Redeemer University",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"When is the deadline to apply for financial aid?",
+"For Fall intake, the deadline to apply for financial aid and the Christian Leadership Scholarship is February 28 (for maximum consideration).",
+"What if I have missed the priority funding application deadline?"
+],
+"hash": "343b04f0e10e5113",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "f51362578444",
+"url": "https://www.redeemer.ca/tuition-financial-aid/financial-aid/how-to-apply-for-student-awards",
+"title": "How to Apply for Student Awards | Redeemer University",
+"uni": "I177485205",
+"uni_name": "Redeemer University",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Priority Deadline: The priority application deadline for incoming first-year students is February 28. How to Apply:",
+"Apply for Financial Aid by your deadline",
+"Priority Deadline: The priority application deadline for returning students is March 31. How to Apply"
+],
+"hash": "2ddb2b1efac2c41d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "230d4f35a6e8",
+"url": "https://www.redeemer.ca/tuition-financial-aid/financial-aid/on-campus-employment",
+"title": "On-Campus Employment | Redeemer University",
+"uni": "I177485205",
+"uni_name": "Redeemer University",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "27dd90ebe914e111",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "2f82070617ab",
+"url": "https://www.redeemer.ca/tuition-financial-aid/financial-aid/student-awards",
+"title": "Student Awards | Redeemer University",
+"uni": "I177485205",
+"uni_name": "Redeemer University",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business",
+"medicine",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Students are required to apply by emailing financialaid@redeemer.ca by March 31 prior to the summer they plan to attend Au Sable.",
+"When is the deadline to apply for financial aid?",
+"For Fall intake, the deadline to apply for financial aid and the Christian Leadership Scholarship is February 28 (for maximum consideration).",
+"What if I have missed the priority funding application deadline?"
+],
+"hash": "b9fb4f2d8284c6f0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "fc9dfdc70881",
 "url": "https://www.douglascollege.ca/admissions/how-apply/how-apply-international",
 "title": "How to apply: International | Douglas College",
@@ -3452,6 +3758,215 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-14T09:14:20+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "c158240b3f73",
+"url": "https://www.nait.ca/nait/admissions/academic-schedule/dates-at-a-glance/fall-2027",
+"title": "Fall 2027 - NAIT",
+"uni": "I199932263",
+"uni_name": "Northern Alberta Institute of Technology",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"»Admissions » Academic Schedule » Fall 2027",
+"Applications open - international students only",
+"Domestic applications open",
+"Course enrolment opens for 2027/28 classes"
+],
+"hash": "ac78c86f947bb08c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "70bc127bfd49",
+"url": "https://www.nait.ca/nait/admissions/academic-schedule/dates-at-a-glance/spring-2027",
+"title": "Spring 2027 - NAIT",
+"uni": "I199932263",
+"uni_name": "Northern Alberta Institute of Technology",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"»Admissions » Academic Schedule » Spring 2027",
+"Applications open - international students only",
+"Domestic applications open"
+],
+"hash": "4f296e8e2cfa8deb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "5917aeb1ff84",
+"url": "https://www.nait.ca/nait/admissions/academic-schedule/dates-at-a-glance/winter-2027",
+"title": "Winter 2027 - NAIT",
+"uni": "I199932263",
+"uni_name": "Northern Alberta Institute of Technology",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Applications open - international students only",
+"Domestic applications open"
+],
+"hash": "c2bf39b6993c9a2f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "2dfebffa4f41",
+"url": "https://www.nait.ca/nait/admissions/applying-to-nait/admission-deferral",
+"title": "Admission Deferral - NAIT",
+"uni": "I199932263",
+"uni_name": "Northern Alberta Institute of Technology",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"medicine",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Deferral deadline",
+"You have until the deferral request deadline for your term start to submit a deferral:",
+"Deferral request deadline",
+"Requests from students facing unforeseen circumstances submitted after the deferral request deadline are reviewed and considered at the discretion of NAIT."
+],
+"hash": "f2292a8b7a13ea59",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "9da348adf5bb",
+"url": "https://www.nait.ca/nait/admissions/applying-to-nait/how-to-apply",
+"title": "How to Apply - NAIT",
+"uni": "I199932263",
+"uni_name": "Northern Alberta Institute of Technology",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "6384326b18ce2719",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "cf5688ab8122",
+"url": "https://www.nait.ca/nait/admissions/applying-to-nait/how-to-apply/continuing-education",
+"title": "How to Register - NAIT",
+"uni": "I199932263",
+"uni_name": "Northern Alberta Institute of Technology",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "16a351430afa94f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "3b60ecdc0a02",
+"url": "https://www.nait.ca/nait/admissions/applying-to-nait/how-to-apply/degrees-diplomas-certificates",
+"title": "Degrees, Diplomas and Certificates - NAIT",
+"uni": "I199932263",
+"uni_name": "Northern Alberta Institute of Technology",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Check when applications open",
+"NAIT’s domestic applications open on:",
+"All transcripts and educational documents must be submitted 60 days after submitting your application or by your program's start date, whichever comes sooner.",
+"Accept your offer by paying your non-refundable tuition deposit by the deadline indicated in your offer letter."
+],
+"hash": "1060c25a80c90178",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "0233face4428",
+"url": "https://www.nait.ca/nait/admissions/office-of-the-registrar/graduation/apply-to-graduate",
+"title": "Apply to Graduate - NAIT",
+"uni": "I199932263",
+"uni_name": "Northern Alberta Institute of Technology",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Apply to graduate during the application period for your expected graduation term, which is the term in which you expect to complete your final courses at NAIT.",
+"Be sure to submit your application before the deadline, as applications close before final grades are posted.",
+"If you miss the deadline to apply, you will need to wait until the next application period to apply to receive your credential and parchment.",
+"Application deadline"
+],
+"hash": "c829838119b118f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "92b06fdfcf89",
@@ -5978,6 +6493,80 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "a1f707e3d917",
+"url": "https://regal-aluminium.ca/en/available-funding",
+"title": "Available Funding - REGAL",
+"uni": "I4405260011",
+"uni_name": "Centre de recherche sur l'aluminium – REGAL",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Mario-Fafard Scholarship (2026-2027 OPEN)",
+"REGAL Student Funding (2026-2027 Funding CLOSED)",
+"For 2026-2027, new allocation rules have been put in place.",
+"The deadline to submit your application was April 2, 2026, by submitting the Application Form."
+],
+"hash": "d70d5aa8004a8346",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "d5fd0019a199",
+"url": "https://regal-aluminium.ca/en/graduate-studies",
+"title": "Graduate Studies and Training Opportunities - REGAL",
+"uni": "I4405260011",
+"uni_name": "Centre de recherche sur l'aluminium – REGAL",
+"country": "CA",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "2c9d914d8f5baf24",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "46b58e510aa3",
+"url": "https://regal-aluminium.ca/en/other-activities/conference-cbs2027",
+"title": "Event details - Annual Conference of the Canadian Biomaterials Society (CBS) - REGAL",
+"uni": "I4405260011",
+"uni_name": "Centre de recherche sur l'aluminium – REGAL",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The CBS 2027 Organizing Committee is pleased to invite researchers, clinicians, students, and trainees from Canada and around the world to participate in the upcoming Canadian Biomaterials Society (CBS) Annual Meeting.",
+"The conference will take place from May 25 to 28, 2027, at Université Laval, Québec City, Québec, Canada.",
+"Abstract submission deadline: January 25, 2027",
+"Notification of acceptance: Expected by mid-February 2027"
+],
+"hash": "fbdb891b4d4e8424",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "30b0ac915580",
 "url": "https://hbi.ucalgary.ca/CaPRI_Graduate_Scholarship",
 "title": "CaPRI Graduate Student Scholarship  | Hotchkiss Brain Institute | University of Calgary",
@@ -6522,6 +7111,70 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-14T09:14:20+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "b8c8b234be6c",
+"url": "https://islandstudies.com/2021/04/28/mais-student-awarded-national-scholarship",
+"title": "NEWS: MAIS Thesis Student awarded national scholarship – Island Studies",
+"uni": "I4405287752",
+"uni_name": "Institute of Island Studies",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "6118dd3e2ded55c6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "78924cf00d1e",
+"url": "https://islandstudies.com/2021/05/04/future-prosperity-scholarships-awarded-to-upei-island-studies-students",
+"title": "[Press Release] Future Prosperity Scholarships awarded to UPEI Island Studies students – Island Studies",
+"uni": "I4405287752",
+"uni_name": "Institute of Island Studies",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "b53baf4f11c62700",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "ad4bfcef6a9e",
+"url": "https://islandstudies.com/tag/master-of-arts-in-island-studies",
+"title": "Master of Arts in Island Studies – Island Studies",
+"uni": "I4405287752",
+"uni_name": "Institute of Island Studies",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Sessions will be delivered using a combination of face-to-face classes, video link and online, starting in September."
+],
+"hash": "587a21afd5b3369a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "80376cdab05b",

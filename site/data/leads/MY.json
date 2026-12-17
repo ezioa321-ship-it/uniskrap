@@ -1033,6 +1033,76 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "43006e9ebb04",
+"url": "https://www.wou.edu.my/admissions-overview",
+"title": "Admissions Overview | WOU",
+"uni": "I204405542",
+"uni_name": "Wawasan Open University",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"4 January – 2 May 2027",
+"3 May – 29 August 2027",
+"30 August 2027 – 3 January 2028",
+"You should apply for admission well in advance of the term start date."
+],
+"hash": "b45da9ed5c97f1fd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "dbd8bb51c9bc",
+"url": "https://www.wou.edu.my/scholarships-and-financial-aid",
+"title": "Scholarships & Financial Aid | WOU",
+"uni": "I204405542",
+"uni_name": "Wawasan Open University",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"When is the scholarship application deadline?"
+],
+"hash": "2155c90442d7823b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "84c6b865ff8e",
+"url": "https://www.wou.edu.my/tuition-fee",
+"title": "Tuition Fee | WOU",
+"uni": "I204405542",
+"uni_name": "Wawasan Open University",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "37e40881a32999f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "80738ec21cb2",
 "url": "https://unirazak.edu.my/admission/intakes",
 "title": "Intakes - UNIRAZAKVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTub",
@@ -1697,6 +1767,184 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "f4f8af3d98c7",
+"url": "https://klust.edu.my/admissions/scholarships-and-loans",
+"title": "Scholarships and Loans - Kuala Lumpur University of Science and Technology (KLUST)",
+"uni": "I4210125267",
+"uni_name": "Kuala Lumpur University of Science & Technology",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "eb1994254c36a15f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "a86eb837832e",
+"url": "https://klust.edu.my/admissions/scholarships-and-loans/2026-your-future-starts-here-scholarships-promotions",
+"title": "2026 Your Future Starts Here - Scholarships & Promotions - Kuala Lumpur University of Science and Technology (KLUST)",
+"uni": "I4210125267",
+"uni_name": "Kuala Lumpur University of Science & Technology",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "4d5f6e97196bfc0e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "7d9c3c9714b2",
+"url": "https://klust.edu.my/admissions/scholarships-and-loans/affin-education-financing-i",
+"title": "AFFIN Education Financing-I - Kuala Lumpur University of Science and Technology (KLUST)",
+"uni": "I4210125267",
+"uni_name": "Kuala Lumpur University of Science & Technology",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "8641c38cea37f0cb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "2cc35dc384ac",
+"url": "https://klust.edu.my/admissions/scholarships-and-loans/free-foundation",
+"title": "Free Foundation Programme (with RM3,000 Rebate) - Kuala Lumpur University of Science and Technology (KLUST)",
+"uni": "I4210125267",
+"uni_name": "Kuala Lumpur University of Science & Technology",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f237e5dcd4946fbf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "c0fbeac78cfd",
+"url": "https://klust.edu.my/admissions/scholarships-and-loans/klust-sports-excellence-scholarship",
+"title": "KLUST Sports Excellence Scholarship - Kuala Lumpur University of Science and Technology (KLUST)",
+"uni": "I4210125267",
+"uni_name": "Kuala Lumpur University of Science & Technology",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "1a6312fdefa12b23",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "9277473be11e",
+"url": "https://klust.edu.my/admissions/scholarships-and-loans/study-loans",
+"title": "Study Loans - Kuala Lumpur University of Science and Technology (KLUST)",
+"uni": "I4210125267",
+"uni_name": "Kuala Lumpur University of Science & Technology",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [
+"Agreement approval within 7 days after the closing date"
+],
+"hash": "8a7db9fe4dde0898",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "6b3d8dab88bf",
+"url": "https://klust.edu.my/programme/doctor-philosophy-phd-business-administration",
+"title": "Doctor of Philosophy (PhD) in Business Administration - Kuala Lumpur University of Science and Technology (KLUST)",
+"uni": "I4210125267",
+"uni_name": "Kuala Lumpur University of Science & Technology",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering",
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "9510bb6ea008b1e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "25825fdbf8d8",
@@ -2380,6 +2628,87 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "df55ab5e9779",
+"url": "https://www.mediu.edu.my/admission-for-november-2026-intake-is-now-open",
+"title": "Admission for November 2026 Intake is Now Open! – Al-Madinah International University",
+"uni": "I4210153375",
+"uni_name": "Al Madinah International University",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "35cf1db07f645116",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "fcb670e64dd1",
+"url": "https://www.mediu.edu.my/apply-now",
+"title": "Apply Now – Al-Madinah International University",
+"uni": "I4210153375",
+"uni_name": "Al Madinah International University",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "841932ccd1cbe618",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "8b3ce03f486b",
+"url": "https://www.mediu.edu.my/scholarship-for-sudanese-students-30-tuition-fee-discount-september-2026-intake",
+"title": "Scholarship for Sudanese Students – 30% Tuition Fee Discount September 2026 Intake – Al-Madinah International University",
+"uni": "I4210153375",
+"uni_name": "Al Madinah International University",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "0dcbe6a3aa3389f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "1488e3feb2f1",
+"url": "https://www.mediu.edu.my/student-admissions",
+"title": "Student Admissions – Al-Madinah International University",
+"uni": "I4210153375",
+"uni_name": "Al Madinah International University",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "6f849ef27ea8f505",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "250c53a582f9",
 "url": "https://sdsc.uts.edu.my/financial-assistance/scholarship",
 "title": "Scholarship – Student Development And Service Centre",
@@ -2451,6 +2780,203 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-17T06:13:13+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "a39173fcc5ff",
+"url": "https://mila.edu.my/bursary-financial-aids",
+"title": "Bursary & Financial Aid - MILA University",
+"uni": "I4403386478",
+"uni_name": "MILA University",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d91a32f8a30dfd69",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "f0fa253c5314",
+"url": "https://mila.edu.my/bursary-financial-aids-malaysian-students",
+"title": "Bursary & Financial Aid - Malaysian Students - MILA University",
+"uni": "I4403386478",
+"uni_name": "MILA University",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "fcc9d93426457f02",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "7649a60927a2",
+"url": "https://mila.edu.my/jeddah-scholarship",
+"title": "Scholarship Application Day - MILA University",
+"uni": "I4403386478",
+"uni_name": "MILA University",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science",
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d280133acae7a157",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "c378e9894906",
+"url": "https://mila.edu.my/jeddah-scholarship-old",
+"title": "Scholarship Application Day - MILA University",
+"uni": "I4403386478",
+"uni_name": "MILA University",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"biotechnology",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f504a3f72382cd0c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "560b679a8dac",
+"url": "https://mila.edu.my/mila-foon-yew-excellence-scholarship",
+"title": "MILA Foon Yew Excellence Scholarship - MILA University",
+"uni": "I4403386478",
+"uni_name": "MILA University",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science",
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "c9842cc3ae553c53",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "15b383f0985b",
+"url": "https://mila.edu.my/programme/master-of-computer-science",
+"title": "Master of Computer Science - MILA University",
+"uni": "I4403386478",
+"uni_name": "MILA University",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"computer-science",
+"business",
+"engineering",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "5059e3257ea9da39",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "c77acdf1ff68",
+"url": "https://mila.edu.my/scholarship-day",
+"title": "Scholarship Day - MILA University",
+"uni": "I4403386478",
+"uni_name": "MILA University",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science",
+"biotechnology"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "683557aad971b430",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "32148f30cf86",
+"url": "https://mila.edu.my/uec-merit-scholarships",
+"title": "UEC Merit Scholarships - MILA University",
+"uni": "I4403386478",
+"uni_name": "MILA University",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science",
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "9b30c088365d0620",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "7cd2cedbdfb9",
@@ -2836,6 +3362,251 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-17T19:15:41+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ff8e19f88f55",
+"url": "https://www.umwales.edu.my/admissions",
+"title": "Admissions - UM-Wales",
+"uni": "I4405278123",
+"uni_name": "Universiti Malaya-Wales",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences",
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [
+"The Full Paper Submission Deadline is 31 May 2021. The submitting author(s) will be notified of the acceptance decision before 18 June 2021. All submissions are subject to a double-blind review process organized by the Review Committee consisting of a panel of leading scholars.",
+"Authors who received a “Conditionally Accepted” or “Awaiting Decision” notification are requested to resubmit their revised (final) manuscripts before a specified date (the tentative deadline is 2nd August 2021).",
+"Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
+"100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
+],
+"hash": "ed46471683a2a056",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "33bc375964a1",
+"url": "https://www.umwales.edu.my/admissions/apply-now",
+"title": "Apply Now - UM-Wales",
+"uni": "I4405278123",
+"uni_name": "Universiti Malaya-Wales",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences",
+"humanities",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [
+"The Full Paper Submission Deadline is 31 May 2021. The submitting author(s) will be notified of the acceptance decision before 18 June 2021. All submissions are subject to a double-blind review process organized by the Review Committee consisting of a panel of leading scholars.",
+"Authors who received a “Conditionally Accepted” or “Awaiting Decision” notification are requested to resubmit their revised (final) manuscripts before a specified date (the tentative deadline is 2nd August 2021).",
+"Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
+"100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
+],
+"hash": "acabe42355e234b1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "238d959e36df",
+"url": "https://www.umwales.edu.my/admissions/scholarships-malaysia",
+"title": "Scholarships Malaysia for UK Education - IUMW",
+"uni": "I4405278123",
+"uni_name": "Universiti Malaya-Wales",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences",
+"humanities",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [
+"Applications can be made throughout the year based on the opening and closing date.",
+"The Full Paper Submission Deadline is 31 May 2021. The submitting author(s) will be notified of the acceptance decision before 18 June 2021. All submissions are subject to a double-blind review process organized by the Review Committee consisting of a panel of leading scholars.",
+"Authors who received a “Conditionally Accepted” or “Awaiting Decision” notification are requested to resubmit their revised (final) manuscripts before a specified date (the tentative deadline is 2nd August 2021).",
+"Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester."
+],
+"hash": "b4bf2ec153aec14a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "8fa91574a1d2",
+"url": "https://www.umwales.edu.my/admissions/scholarships-malaysia/financial-support-services-epf-withdrawal-faq",
+"title": "Financial Support Services – EPF withdrawal FAQ - UM-Wales",
+"uni": "I4405278123",
+"uni_name": "Universiti Malaya-Wales",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences",
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [
+"The Full Paper Submission Deadline is 31 May 2021. The submitting author(s) will be notified of the acceptance decision before 18 June 2021. All submissions are subject to a double-blind review process organized by the Review Committee consisting of a panel of leading scholars.",
+"Authors who received a “Conditionally Accepted” or “Awaiting Decision” notification are requested to resubmit their revised (final) manuscripts before a specified date (the tentative deadline is 2nd August 2021).",
+"Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
+"100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
+],
+"hash": "5b2ddb968381a0cb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "28a5558cf32b",
+"url": "https://www.umwales.edu.my/admissions/scholarships-malaysia/financial-support-services-ptptn-faq",
+"title": "Financial Support Services PTPTN - FAQ - UM-Wales",
+"uni": "I4405278123",
+"uni_name": "Universiti Malaya-Wales",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences",
+"biotechnology",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [
+"You will receive an SMS notification from the PTPTN within 7 days of the closing date or you may check the PTPTN website for the approval status.",
+"The Full Paper Submission Deadline is 31 May 2021. The submitting author(s) will be notified of the acceptance decision before 18 June 2021. All submissions are subject to a double-blind review process organized by the Review Committee consisting of a panel of leading scholars.",
+"Authors who received a “Conditionally Accepted” or “Awaiting Decision” notification are requested to resubmit their revised (final) manuscripts before a specified date (the tentative deadline is 2nd August 2021).",
+"Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester."
+],
+"hash": "99081989647ce9e3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "8ef4d53b1641",
+"url": "https://www.umwales.edu.my/odl-masters",
+"title": "ODL Masters Degree - UM-Wales",
+"uni": "I4405278123",
+"uni_name": "Universiti Malaya-Wales",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences",
+"humanities",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [
+"The Full Paper Submission Deadline is 31 May 2021. The submitting author(s) will be notified of the acceptance decision before 18 June 2021. All submissions are subject to a double-blind review process organized by the Review Committee consisting of a panel of leading scholars.",
+"Authors who received a “Conditionally Accepted” or “Awaiting Decision” notification are requested to resubmit their revised (final) manuscripts before a specified date (the tentative deadline is 2nd August 2021).",
+"Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
+"100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
+],
+"hash": "7cc20e603ffc2c63",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "1a467fc86098",
+"url": "https://www.umwales.edu.my/postgraduate",
+"title": "Postgraduate - UM-Wales",
+"uni": "I4405278123",
+"uni_name": "Universiti Malaya-Wales",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences",
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [
+"The Full Paper Submission Deadline is 31 May 2021. The submitting author(s) will be notified of the acceptance decision before 18 June 2021. All submissions are subject to a double-blind review process organized by the Review Committee consisting of a panel of leading scholars.",
+"Authors who received a “Conditionally Accepted” or “Awaiting Decision” notification are requested to resubmit their revised (final) manuscripts before a specified date (the tentative deadline is 2nd August 2021).",
+"Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
+"100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
+],
+"hash": "1597bfcb2588f5c5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "c2bfa3435126",
+"url": "https://www.umwales.edu.my/postgraduate/postgraduate-studies",
+"title": "Postgraduate Studies - UM-Wales",
+"uni": "I4405278123",
+"uni_name": "Universiti Malaya-Wales",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences",
+"humanities",
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [
+"The Full Paper Submission Deadline is 31 May 2021. The submitting author(s) will be notified of the acceptance decision before 18 June 2021. All submissions are subject to a double-blind review process organized by the Review Committee consisting of a panel of leading scholars.",
+"Authors who received a “Conditionally Accepted” or “Awaiting Decision” notification are requested to resubmit their revised (final) manuscripts before a specified date (the tentative deadline is 2nd August 2021).",
+"Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
+"100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
+],
+"hash": "2849d7e2d8fd43fc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "47de69ab0833",
@@ -3625,6 +4396,208 @@
 "first_seen": "2026-12-15T07:55:36+00:00",
 "last_checked": "2026-12-15T07:55:36+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "1912513ba91b",
+"url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/doctor-of-education",
+"title": "Doctor of Education - Open University Malaysia",
+"uni": "I72700828",
+"uni_name": "Open University Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "a1253f9c14e43aae",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "4f8079e02aa7",
+"url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/doctor-of-nursing",
+"title": "Doctor of Nursing - Open University Malaysia",
+"uni": "I72700828",
+"uni_name": "Open University Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"public-health",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "66d40e072ed6b4e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "9db6fa8390d0",
+"url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-in-data-science",
+"title": "Master in Data Science - Open University Malaysia",
+"uni": "I72700828",
+"uni_name": "Open University Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"computer-science",
+"business",
+"humanities",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d67fa7d266e51f68",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "c83cd06ad4a8",
+"url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-counselling",
+"title": "Master of Counselling - Open University Malaysia",
+"uni": "I72700828",
+"uni_name": "Open University Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ac545f48d54bb6d1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "d05577e6c139",
+"url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-education",
+"title": "Master of Education - Open University Malaysia",
+"uni": "I72700828",
+"uni_name": "Open University Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"education",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "350ed82c538ea81e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "3e3f72915009",
+"url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-management",
+"title": "Master of Management - Open University Malaysia",
+"uni": "I72700828",
+"uni_name": "Open University Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"environment"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "eae737a2b206e0fd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "49305392b09c",
+"url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-nursing",
+"title": "Master of Nursing - Open University Malaysia",
+"uni": "I72700828",
+"uni_name": "Open University Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [
+"Unfortunately, we require that your undergraduate degree be conferred no later than the application deadline, which is typically latest by December."
+],
+"hash": "ea89c880cc13cc4a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "f1ee65f4bcda",
+"url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-psychology",
+"title": "Master of Psychology - Open University Malaysia",
+"uni": "I72700828",
+"uni_name": "Open University Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d58d5405bea67cc9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "74ad3d574506",

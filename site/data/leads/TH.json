@@ -708,6 +708,26 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "58e4aa924917",
+"url": "https://rmutsb.ac.th/category?code=admission",
+"title": "ประกาศรับสมัคร | มทร.สุวรรณภูมิ",
+"uni": "I4210106845",
+"uni_name": "Rajamangala University of Technology Suvarnabhumi",
+"country": "TH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "96feaacaae4751ff",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "a47b6a3ca641",
 "url": "https://pccms.cra.ac.th/en/scholarships",
 "title": "Scholarships - วิทยาลัยวิทยาศาสตร์การแพทย์เจ้าฟ้าจุฬาภรณ์ ราชวิทยาลัยจุฬาภรณ์",
@@ -896,5 +916,27 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-16T03:57:48+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "b24ba1523b86",
+"url": "https://www.cmru.ac.th/en/international-admissions",
+"title": "International Admissions | Chiang Mai Rajabhat University",
+"uni": "I9340882",
+"uni_name": "Chiang Mai Rajabhat University",
+"country": "TH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ff2cb11c66c4941f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 }
 ]

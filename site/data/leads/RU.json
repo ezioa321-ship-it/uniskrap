@@ -1220,6 +1220,95 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "8f86e068f78c",
+"url": "https://en.unecon.ru/admission",
+"title": "Admission – St. Petersburg State University of Economics (UNECON)",
+"uni": "I2801267580",
+"uni_name": "Saint Petersburg State University of Economics",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "3786f338c2ab4ff2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "0af43257abbd",
+"url": "https://en.unecon.ru/admission/exchange-students",
+"title": "Exchange Students – St. Petersburg State University of Economics (UNECON)",
+"uni": "I2801267580",
+"uni_name": "Saint Petersburg State University of Economics",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f6aa6d2748883276",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "ca6c82c8c3b5",
+"url": "https://en.unecon.ru/admission/freemovers",
+"title": "Freemovers – St. Petersburg State University of Economics (UNECON)",
+"uni": "I2801267580",
+"uni_name": "Saint Petersburg State University of Economics",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "966c7ce783712587",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "86bc03f1c059",
+"url": "https://en.unecon.ru/admission/full-time-students",
+"title": "Full-time Students – St. Petersburg State University of Economics (UNECON)",
+"uni": "I2801267580",
+"uni_name": "Saint Petersburg State University of Economics",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "904364b98f40a491",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "fed6314ce70a",
 "url": "https://mrsu.ru/ru/admission/programs/master",
 "title": "Гид по специальностям — Поступающему — МГУ им. Н. П. Огарёва",
@@ -1836,6 +1925,31 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "99cee96c1e36",
+"url": "https://new.vyatsu.ru/admission/prep_admission/olympiads-and-competitions.php",
+"title": "Олимпиады и конкурсы ВятГУ",
+"uni": "I4210103655",
+"uni_name": "Vyatka State University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"февраль 2027 года",
+"апрель 2027 года",
+"январь 2027 года",
+"февраль – март 2027 года"
+],
+"hash": "2b62922dd950fd95",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "e5964deac382",
 "url": "https://news.tyuiu.ru/27-studentov-tiu-stali-stipendiatami-prezidenta-i-pravitelstva-rf",
 "title": "Новости ТИУ -  27 студентов ТИУ стали стипендиатами Президента и Правительства РФ",
@@ -1979,6 +2093,28 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-17T13:28:20+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "a0e80daa3c4c",
+"url": "https://rzgmu.ru/admission/magistr",
+"title": "Магистратура",
+"uni": "I4210141419",
+"uni_name": "Ryazan State Medical University named after Academician I.P. Pavlov",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Реестр стоимости обучения для студентов РФ и стран СНГ на 2026-2027 учебный год, 1 курс"
+],
+"hash": "10af9f8e612ee256",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "885a405f0a22",

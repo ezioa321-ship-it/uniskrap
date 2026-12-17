@@ -1,5 +1,152 @@
 [
 {
+"id": "b4a297d0ee23",
+"url": "https://sgu.ac.id/admission/graduate",
+"title": "Graduate – Swiss German University",
+"uni": "I100406981",
+"uni_name": "Swiss German University",
+"country": "ID",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "01847a9024f8f101",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "e6ea4d46593a",
+"url": "https://sgu.ac.id/admission/graduate/study-fee",
+"title": "Study Fee – Swiss German University",
+"uni": "I100406981",
+"uni_name": "Swiss German University",
+"country": "ID",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "07c2135308893b11",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "ec5fcb889bf3",
+"url": "https://sgu.ac.id/admission/international/graduate",
+"title": "Graduate – Swiss German University",
+"uni": "I100406981",
+"uni_name": "Swiss German University",
+"country": "ID",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "5e92991eac701b78",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "41c76cde04e1",
+"url": "https://sgu.ac.id/admission/master-study-fee",
+"title": "Master Study Fee – Swiss German University",
+"uni": "I100406981",
+"uni_name": "Swiss German University",
+"country": "ID",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "07c2135308893b11",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "48567b5f55bc",
+"url": "https://sgu.ac.id/congratulations-dr-dipl-ing-samuel-p-kusumocahyo-on-your-appointment-as-the-rector-of-sgu-for-the-2023-2027-term",
+"title": "Congratulations Dr. Dipl. -Ing. Samuel P. Kusumocahyo on your appointment as the Rector of SGU for the 2023-2027 term!",
+"uni": "I100406981",
+"uni_name": "Swiss German University",
+"country": "ID",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Kusumocahyo on your appointment as the Rector of SGU for the 2023-2027 term!"
+],
+"hash": "bd6ebb1e53e1c52f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "f5a188561155",
+"url": "https://sgu.ac.id/sgu-hosts-informative-session-on-master-and-phd-studies-in-germany-and-daad-scholarship-opportunities",
+"title": "SGU Hosts Informative Session on Master and PhD Studies in Germany and DAAD Scholarship Opportunities",
+"uni": "I100406981",
+"uni_name": "Swiss German University",
+"country": "ID",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "250d4aeff4f9ace5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "4854b39b3ccf",
 "url": "https://www.uph.edu/2011/05/12/because-im-precious",
 "title": "Because I?m Precious - UPH | Universitas Pelita Harapan",
@@ -2157,6 +2304,51 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "e0bfb4694d6a",
+"url": "https://univbatam.ac.id/en/study-program/doctoral-program-in-human-resource-management",
+"title": "Doctoral Program in Human Resource Management",
+"uni": "I4210092132",
+"uni_name": "Universitas Batam",
+"country": "ID",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "4e23991cda09a661",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "3cb2068e5173",
+"url": "https://univbatam.ac.id/en/study-program/master-of-notarial-law",
+"title": "Master of Notarial Law",
+"uni": "I4210092132",
+"uni_name": "Universitas Batam",
+"country": "ID",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f4dc6d4779ace4b3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "be336d3103d0",
 "url": "https://ubharajaya.ac.id/dosen-kriminologi-university-of-mindanao-mengikuti-program-visiting-fellowship-di-ubj",
 "title": "Dosen Kriminologi University of Mindanao Mengikuti Program Visiting Fellowship di UBJ – Universitas Bhayangkara Jakarta Raya",
@@ -2401,6 +2593,50 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "9b77f27ddd3d",
+"url": "http://www.itn.ac.id/seputar-kampus/paguyuban-duta-kampus-itn-malang-bagikan-nasi-kotak-untuk-tukang-becak-dan-tunawisma",
+"title": "Paguyuban Duta Kampus ITN Malang Bagikan Nasi Kotak untuk Tukang Becak dan Tunawisma - Institut Teknologi Nasional Malang",
+"uni": "I4210103127",
+"uni_name": "Institut Teknologi Nasional Malang",
+"country": "ID",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "a7fc6be3f78956de",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "bd73174f3531",
+"url": "https://kwikkiangie.ac.id/2025/09/15/apply-now-at-cimb-niaga",
+"title": "Apply Now At CIMB NIAGA. - Kampus Kwik Kian GieInstagramLinkedInYouTube",
+"uni": "I4210104702",
+"uni_name": "Kwik Kian Gie School of Business",
+"country": "ID",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Batas Pengumpulan Soft Cover Skripsi/Karya Akhir dan Magang Kerja/Mentorship Periode Gasal 2026/2027",
+"SK Rektor Penetapan Mahasiswa Penerima Bantuan UKT Periode Gasal 2026/2027",
+"Kuliah Pengganti dan Libur Perkuliahan Semester Gasal Tahun Akademik 2026/2027"
+],
+"hash": "8c4a4b8974e5a29b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "98bf90b55e92",
 "url": "https://uinsgd.ac.id/hima-pbi-gelar-international-scholarship-seminar-2",
 "title": "Hima PBI Gelar International Scholarship Seminar - UIN Sunan Gunung Djati Bandung",
@@ -2539,6 +2775,31 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "36cf8b936089",
+"url": "https://uniqbu.ac.id/en/pembukaan-ujian-seleksi-masuk-perguruan-tinggi-usmpt-universitas-iqra-buru-gelombang-ii-tahun-akademik-20262027",
+"title": "Opening of Iqra Buru University College Entrance Selection Examination (USMPT) Wave II Academic Year 2026/2027 — Universitas Iqra Buru",
+"uni": "I4210109163",
+"uni_name": "Universitas Iqra Buru",
+"country": "ID",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Opening of Iqra Buru University College Entrance Selection Examination (USMPT) Wave II Academic Year 2026/2027",
+"Iqra Buru University (UNIQBU) held the University Entrance Selection Examination (USMPT) Wave II for the 2026/2027 Academic Year on Friday, August 14 2026. The activity began with an opening ceremony which took place in the Seminar Room at Iqra Buru University.",
+"Sehol, S.Pd., M.Si., M.Pd.Si., as well as officially opening the implementation of the University Entrance Selection Examination (USMPT) Wave II for the 2026/2027 Academic Year.",
+"Through the implementation of USMPT Wave II for the 2026/2027 Academic Year, Iqra Buru University hopes to attract prospective students who have the potential, motivation and commitment to develop through higher education."
+],
+"hash": "2e78acda0f39acfd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "4b0799d18326",
@@ -3091,6 +3352,26 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-17T13:28:20+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "1b87d03592ac",
+"url": "https://uim-makassar.ac.id/2020/12/21/membanggakan-wisudawan-terbaik-uim-direbut-anak-tukang-becak-dan-petani",
+"title": "Membanggakan, Wisudawan Terbaik UIM Direbut Anak Tukang Becak dan Petani - Universitas Islam Makassar",
+"uni": "I4210165272",
+"uni_name": "Universitas Islam Makassar",
+"country": "ID",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "445145bb4648a22e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "f6486004d2bb",
@@ -3989,6 +4270,73 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-17T13:28:20+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "a4656b7e206b",
+"url": "https://ulbi.ac.id/beasiswa-jabar-future-leaders-scholarship-jfls-untuk-mahasiswa-baru-aktif-program-sarjana-s1-di-ulbi-tahun-2024",
+"title": "BEASISWA JABAR FUTURE LEADERS SCHOLARSHIP (JFLS) UNTUK MAHASISWA BARU/AKTIF PROGRAM SARJANA (S1) di ULBI TAHUN 2024 - Universitas Logistik dan Bisnis Internasional",
+"uni": "I4405274225",
+"uni_name": "Universitas Logistik dan Bisnis Internasional",
+"country": "ID",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Garudafood IDEAVerse 2027 Resmi Dibuka, Ajak Mahasiswa Berinovasi di Bidang Logistik dan Supply Chain",
+"ULBI adalah institusi pendidikan tinggi yang didirikan oleh Yayasan Pendidikan Bhakti Pos Indonesia (YPBPI), ULBI memiliki visi menjadi menjadi Universitas yang unggul dalam tata kelola dan pendidikan di bidang Bisnis Logistik dan Manajemen Rantai Pasok pada tahun 2027."
+],
+"hash": "0ed3adbc06a7c005",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "c163504b4c8c",
+"url": "https://uniramalang.ac.id/scholarship-discussion-berburu-beasiswa-di-negeri-cina",
+"title": "Scholarship Discussion : Berburu Beasiswa di Negeri Cina - Universitas Islam Raden Rahmat Malang",
+"uni": "I4405274536",
+"uni_name": "Universitas Islam Raden Rahmat Malang",
+"country": "ID",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Unira Malang Bekali Mahasiswa KKN-T 2027, Perkuat Pemberdayaan dan Ekosistem Desa Wisata"
+],
+"hash": "d8e4d2c93a445899",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "80d88193df5f",
+"url": "https://itbaas.ac.id/seminar-international-student-culture-and-how-to-get-advanced-study-scholarships",
+"title": "Seminar International Student Culture and How to get Advanced Study Scholarships - Kampus PTS Solo Terbaik di Solo Raya ITB AAS INDONESIA",
+"uni": "I4405275066",
+"uni_name": "Institut Teknologi Bisnis AAS Indonesia",
+"country": "ID",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Pendaftaran Magister Manajemen (S2 MM) ITB AAS Indonesia Tahun Akademik 2026/2027 Resmi Dibuka"
+],
+"hash": "ecaed962e59a4959",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "edfcaa4066b4",

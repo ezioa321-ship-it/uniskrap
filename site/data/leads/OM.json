@@ -1,5 +1,100 @@
 [
 {
+"id": "0d905524a7ab",
+"url": "https://mec.edu.om/ar/admission",
+"title": "Admission - Middle East College (MEC)",
+"uni": "I204409756",
+"uni_name": "Middle East College",
+"country": "OM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"computer-science",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "fdd94f16386c9d5a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "d0116900b949",
+"url": "https://mec.edu.om/en/admission",
+"title": "Admission - Middle East College (MEC)",
+"uni": "I204409756",
+"uni_name": "Middle East College",
+"country": "OM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "5d3f209ff236454b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "bb8548430a00",
+"url": "https://mec.edu.om/en/middle-east-college-launches-postgraduate-qualifying-programme-pqp-for-aspiring-masters-students",
+"title": "Middle East College launches Postgraduate Qualifying Programme (PQP) for aspiring Master's students - Middle East College (MEC)",
+"uni": "I204409756",
+"uni_name": "Middle East College",
+"country": "OM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "17c7fc2ab3ea240d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "f6d749788770",
+"url": "https://mec.edu.om/en/middle-east-college-offers-bsc-hons-business-analytics-and-management-for-2026-2027",
+"title": "Business Analytics and Management at MEC for 2026–27 Middle East College (MEC)",
+"uni": "I204409756",
+"uni_name": "Middle East College",
+"country": "OM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "bedd9c833759d8a6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
 "id": "8de2258c11f7",
 "url": "https://buc.edu.om/academics/postgraduate_programs/master-in-english-language-studies",
 "title": "Master in English Language Studies - BUC",
@@ -127,6 +222,119 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "edbd6bafdf19",
+"url": "https://www.mcbs.edu.om/academics/graduate-programs",
+"title": "Graduate Programs – Modern College of Business and Science (MCBS)",
+"uni": "I4210131232",
+"uni_name": "Modern College of Business and Science",
+"country": "OM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "20ee2ffe72638d9f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "b127ba955142",
+"url": "https://www.mcbs.edu.om/admission/graduate-admission-arabic",
+"title": "Graduate Admission Arabic – Modern College of Business and Science (MCBS)",
+"uni": "I4210131232",
+"uni_name": "Modern College of Business and Science",
+"country": "OM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "e37cb7403486b906",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "e9cf21d6f744",
+"url": "https://www.mcbs.edu.om/admission/graduate-admission-en",
+"title": "Graduate Admission English – Modern College of Business and Science (MCBS)",
+"uni": "I4210131232",
+"uni_name": "Modern College of Business and Science",
+"country": "OM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "2fdccf3933139c68",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "8b873c2d7e55",
+"url": "https://www.mcbs.edu.om/doctor-of-philosophy-phd",
+"title": "Doctor of Philosophy (PhD) – Modern College of Business and Science (MCBS)",
+"uni": "I4210131232",
+"uni_name": "Modern College of Business and Science",
+"country": "OM",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "8cdaacd88164849c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "55117f47f853",
+"url": "https://www.mcbs.edu.om/how-to-apply",
+"title": "How To Apply – Modern College of Business and Science (MCBS)",
+"uni": "I4210131232",
+"uni_name": "Modern College of Business and Science",
+"country": "OM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "8482f578edc05cd3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "9f44f81c5864",
