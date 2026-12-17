@@ -148,5 +148,94 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "65ad72412701",
+"url": "https://www.au.edu.kw/admissions",
+"title": "Admissions - AU",
+"uni": "I67042835",
+"uni_name": "Australian University, Kuwait",
+"country": "KW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "d2a7835015957475",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "32461c4ab650",
+"url": "https://www.au.edu.kw/admissions/diploma-applicant",
+"title": "2-Year Diploma Degree Applicants - AU",
+"uni": "I67042835",
+"uni_name": "Australian University, Kuwait",
+"country": "KW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "15c9f341b3303b99",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "ce734d67bea1",
+"url": "https://www.au.edu.kw/admissions/fees-and-student-finances",
+"title": "Fees and Student Finances - AU",
+"uni": "I67042835",
+"uni_name": "Australian University, Kuwait",
+"country": "KW",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "145942f1b76f4007",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "25e05802339e",
+"url": "https://www.au.edu.kw/admissions/scholarships-grants-and-awards",
+"title": "Scholarships and Grants - AU",
+"uni": "I67042835",
+"uni_name": "Australian University, Kuwait",
+"country": "KW",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "8fd0fffb03210989",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 }
 ]

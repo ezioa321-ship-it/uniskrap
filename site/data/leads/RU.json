@@ -1,5 +1,134 @@
 [
 {
+"id": "62c183cc178b",
+"url": "http://en.psu.ru/admission",
+"title": "ADMISSION – Perm State University",
+"uni": "I105056648",
+"uni_name": "Perm State University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "7d68baf306e12de6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "5ba3ca3394cb",
+"url": "http://en.psu.ru/admission/step-by-step",
+"title": "STEP BY STEP – Perm State University",
+"uni": "I105056648",
+"uni_name": "Perm State University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "de34b45ceb8fbf42",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e58bab6c6172",
+"url": "http://en.psu.ru/admission/step-by-step/application-form",
+"title": "Application Form – Perm State University",
+"uni": "I105056648",
+"uni_name": "Perm State University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "504ef25cd4c64416",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "cf2aee091d0c",
+"url": "http://en.psu.ru/admission/visa-issues",
+"title": "VISA ISSUES – Perm State University",
+"uni": "I105056648",
+"uni_name": "Perm State University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"In case of missing the deadline for the secondary migration registration, the foreign citizen is due to be departing from the Russian Federation immediately.",
+"In case of missing the deadline for the visa extension, the foreign citizen must departure from the Russian Federation immediately.",
+"In case of missing the deadline for migration registration extension, the foreign citizen should departure from the Russian Federation immediately."
+],
+"hash": "59ece701aec3bb12",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "10959941248a",
+"url": "http://en.psu.ru/apply-for-a-scholarship-in-romania-applications-due-to-30-april",
+"title": "Apply for a Scholarship in Romania! (Applications due to 30 April) – Perm State University",
+"uni": "I105056648",
+"uni_name": "Perm State University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "0b0ab078a9f3765c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "d47c5e020429",
+"url": "http://en.psu.ru/scholarship-opportunity-at-psu",
+"title": "Scholarship Opportunity at PSU – Perm State University",
+"uni": "I105056648",
+"uni_name": "Perm State University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "492c94021bb49adb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "8817a8b70f1f",
 "url": "https://tusur.ru/en/about-tusur/inostrannye-studenty-2026-2027-uchebnyy-god",
 "title": "TUSUR International",
@@ -163,6 +292,148 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-14T09:14:20+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "82d57d15dbcd",
+"url": "http://eng.timacad.ru/admission-requirements",
+"title": "Admission - RSAU-MTAA",
+"uni": "I11954620",
+"uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The following papers must be submitted before July, 15th (Ph.D.",
+"To be registered at the University the following papers are to be submitted before July, 15:"
+],
+"hash": "69895c289682b306",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "f58a5e31e27f",
+"url": "http://eng.timacad.ru/admission-requirements/admission-requirements",
+"title": "Admission requirements - RSAU-MTAA",
+"uni": "I11954620",
+"uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The following papers must be submitted before July, 15th (Ph.D.",
+"To be registered at the University the following papers are to be submitted before July, 15:"
+],
+"hash": "6d960a207d7213d1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "dd29bd1300dc",
+"url": "http://eng.timacad.ru/admission-requirements/admission-requirements-for-5-year-specialist-degree-program",
+"title": "Admission requirements and costs for 5-year “Specialist” degree program - RSAU-MTAA",
+"uni": "I11954620",
+"uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "02dc549849588803",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "c4e278f8589d",
+"url": "http://eng.timacad.ru/admission-requirements/admission-requirements-for-master-m-sc-degree-programs",
+"title": "Admission requirements and costs for Master (M.Sc.) degree programs - RSAU-MTAA",
+"uni": "I11954620",
+"uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"life-sciences",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "154f289fd35d4f63",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "7ec3e3c1723c",
+"url": "http://eng.timacad.ru/admission-requirements/admission-requirements-for-ph-d-programs",
+"title": "Admission requirements and costs for Ph.D. programs - RSAU-MTAA",
+"uni": "I11954620",
+"uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "961a93d24b361b1d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "c03514aa9a6c",
+"url": "http://eng.timacad.ru/admission-requirements/preparatory-department-for-foreign-citizens",
+"title": "Preparatory department for foreign citizens - RSAU-MTAA",
+"uni": "I11954620",
+"uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "b708fd8b8b62d647",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "0e2d2d8dea0d",
@@ -651,6 +922,73 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "0ba987b07280",
+"url": "https://eng.ncfu.ru/admission/how-to-apply",
+"title": "How to apply",
+"uni": "I210043505",
+"uni_name": "North-Caucasus Federal University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"engineering",
+"computer-science",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ef8692233fb8ea8c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "7cfbb2b216df",
+"url": "https://eng.ncfu.ru/admission/location",
+"title": "Location",
+"uni": "I210043505",
+"uni_name": "North-Caucasus Federal University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"environment"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "b495055c726b33e0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "69cc0c9aa73d",
+"url": "https://eng.ncfu.ru/admission/visa-support",
+"title": "Visa Support",
+"uni": "I210043505",
+"uni_name": "North-Caucasus Federal University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "8c49cdcfafccf41d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "65bdb29de425",
 "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/limm/admission-and-scholarship/admission-and-scholarship-337140.html",
 "title": "Admission and scholarship",
@@ -754,6 +1092,167 @@
 "first_seen": "2026-12-15T07:55:36+00:00",
 "last_checked": "2026-12-15T07:55:36+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "178760b8961e",
+"url": "https://samgtu.com/admission",
+"title": "Admission information | Samara Polytech",
+"uni": "I3123529209",
+"uni_name": "Samara State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "a4e4c7ff2c94e0f1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "456c4f715dad",
+"url": "https://samgtu.com/admission/why-samara",
+"title": "Samara Region | Samara Polytech",
+"uni": "I3123529209",
+"uni_name": "Samara State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ccab2458ec90c4f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "95cdb19f37e4",
+"url": "https://samgtu.com/admission/why-sstu",
+"title": "Why Samara Polytech? | Samara State Technical University",
+"uni": "I3123529209",
+"uni_name": "Samara State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "255646a15fafdb23",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "abc4d61614ee",
+"url": "https://samgtu.com/cn/foreign/admission",
+"title": "SAMARA POLYTECH Flagship University",
+"uni": "I3123529209",
+"uni_name": "Samara State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "15be41b4c0bc1ad0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "7d708a58459f",
+"url": "https://samgtu.com/es/foreign/admission",
+"title": "SAMARA POLYTECH Flagship University",
+"uni": "I3123529209",
+"uni_name": "Samara State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "15be41b4c0bc1ad0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "2a37c5a12746",
+"url": "https://samgtu.com/foreign/admission",
+"title": "Admission Procedure & entrance tests | Samara Polytech",
+"uni": "I3123529209",
+"uni_name": "Samara State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"humanities",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Admission policies for the enrollment of foreign citizens in SAMARA POLYTECH are given in Admission Rules for 2026/2027 academic year, section XII.",
+"The list of entrance tests according to training program (specialty) is given in Appendix 1 of Admission Rules for 2026/2027 academic year.",
+"The rules of entrance tests conducted by SAMARA POLYTECH can be found in section XII of Admission Rules for 2026/2027 academic year."
+],
+"hash": "7393c1ecd788d966",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "0adab570a037",
+"url": "https://samgtu.com/fr/foreign/admission",
+"title": "SAMARA POLYTECH Flagship University",
+"uni": "I3123529209",
+"uni_name": "Samara State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "15be41b4c0bc1ad0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "7d192dbdfe25",

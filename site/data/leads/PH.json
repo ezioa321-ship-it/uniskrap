@@ -1,5 +1,71 @@
 [
 {
+"id": "dbcc95517703",
+"url": "https://www.upv.edu.ph/admission",
+"title": "Admission – University of the Philippines Visayas",
+"uni": "I203187632",
+"uni_name": "University of the Philippines Visayas",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "ffc53361835c9dfc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "0dac9034a2da",
+"url": "https://www.upv.edu.ph/admission/graduate",
+"title": "Graduate – University of the Philippines Visayas",
+"uni": "I203187632",
+"uni_name": "University of the Philippines Visayas",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"life-sciences",
+"business",
+"food-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "a1d5a3937a6211ab",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "829295419ea2",
+"url": "https://www.upv.edu.ph/admission/high-school",
+"title": "High School – University of the Philippines Visayas",
+"uni": "I203187632",
+"uni_name": "University of the Philippines Visayas",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "ed097192083419f4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "2e64570b4f09",
 "url": "https://ngohs.upm.edu.ph/admissions",
 "title": "Admissions",
@@ -271,5 +337,145 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "147119f31197",
+"url": "https://su.edu.ph/admission-procedures",
+"title": "Admission Procedures and Requirements | Silliman University",
+"uni": "I99714305",
+"uni_name": "Silliman University",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"humanities",
+"business",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Admissions SY 2026-2027"
+],
+"hash": "692a6eec1bf2909c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "a7dac0aa42e5",
+"url": "https://su.edu.ph/admissions/enrollment-profile",
+"title": "Enrollment Profile | Silliman University",
+"uni": "I99714305",
+"uni_name": "Silliman University",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "2931c8fa661efe86",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "894ab73bef71",
+"url": "https://su.edu.ph/admissions/international",
+"title": "International | Silliman University",
+"uni": "I99714305",
+"uni_name": "Silliman University",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "fd0306823371518d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "4119ce4c4eca",
+"url": "https://su.edu.ph/admissions/quick-student-guide",
+"title": "Quick Student Guide | Silliman University",
+"uni": "I99714305",
+"uni_name": "Silliman University",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "5c96f0dd18fe4c48",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "d9595d0fcea6",
+"url": "https://su.edu.ph/friends-of-silliman/scholarships",
+"title": "Scholarships | Silliman University",
+"uni": "I99714305",
+"uni_name": "Silliman University",
+"country": "PH",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "988b2c891c4e0243",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "54ffa2f4d275",
+"url": "https://su.edu.ph/scholarships",
+"title": "Scholarships and Aid | Silliman University",
+"uni": "I99714305",
+"uni_name": "Silliman University",
+"country": "PH",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"law",
+"social-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Students who wish to apply for a scholarship grant must comply with the minimum requirements on the set deadline.",
+"All applications must be submitted on or before the designated deadline set by the SSAD office.",
+"Available SCHOLARSHIPS for SY 2026-2027",
+"Deadline: June 30, 2026"
+],
+"hash": "78799975d6a02f3a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 }
 ]

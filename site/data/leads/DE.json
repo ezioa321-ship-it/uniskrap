@@ -440,6 +440,28 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "3065134d8002",
+"url": "https://www.dhbw.de/english/application-admission",
+"title": "Application & Admission | Duale Hochschule Baden-Württemberg",
+"uni": "I108806672",
+"uni_name": "Baden-Wuerttemberg Cooperative State University",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "6395f245e34a3194",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "40e53476cc66",
 "url": "https://badw.de/forschung/stipendien",
 "title": "Stipendien",
@@ -1400,6 +1422,94 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "4890b929f75a",
+"url": "https://www.hochschule-trier.de/forschung/forschungsprofil/promotionen",
+"title": "Promotionenback-to-top",
+"uni": "I137932638",
+"uni_name": "Trier University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "13f371a422ff2c34",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e9a2d4e80ca9",
+"url": "https://www.hochschule-trier.de/studium/bewerbung-zulassung/mint-space",
+"title": "MINT-Spaceback-to-top",
+"uni": "I137932638",
+"uni_name": "Trier University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "e521ad90412cffa9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "38d3a63aa592",
+"url": "https://www.hochschule-trier.de/studium/bewerbung-zulassung/workshops-fuer-schuelerinnen",
+"title": "Workshops für Schüler*innenback-to-top",
+"uni": "I137932638",
+"uni_name": "Trier University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "7898394b2aa6a604",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "1043ddd75148",
+"url": "https://www.hs-hannover.de/ueber-uns/organisation/akademische-angelegenheiten/studieninteressierte/bewerbung/bewerbung-fuer-master-studiengang",
+"title": "Bewerbung für ein Master-Studium – Hochschule Hannover",
+"uni": "I140025399",
+"uni_name": "Hochschule Hannover",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"das Bewerbungsportal für das Sommersemester 2027 (Semesterbeginn: 01.03.2027) wurde freigeschaltet.",
+"Rufen Sie die Übersicht der angebotenen Studiengänge für das Sommersemester 2027 auf, um den gewünschten Master-Studiengang, der jeweiligen Fakultät zu finden.",
+"[NEU] zum Sommersemester 2027:",
+"Der bisherige Masterstudiengang „Social Work“ wird ab dem Sommersemester 2027 unter der Bezeichnung „Forschung und Professionalisierung Sozialer Arbeit“ fortgeführt."
+],
+"hash": "7efaf4ac1291a2d2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "2306e530709e",
 "url": "https://www.htwk-leipzig.de/pro-fellowship/bewerbung",
 "title": "Pro.Fellowship | Bewerbung ǀ HTWK Leipzig",
@@ -2034,6 +2144,59 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "edc10bdde5f9",
+"url": "https://www.hs-coburg.de/hochschulvertrag-2023-2027",
+"title": "Hochschulvertrag 2023-2027 – Hochschule Coburg",
+"uni": "I157413458",
+"uni_name": "Coburg University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Hochschulvertrag 2023-2027",
+"Unsere Vereinbarungen für 2023–2027",
+"Rahmenvereinbarung Hochschulen 2023-2027"
+],
+"hash": "e28585878d945f2b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "506fb797f39d",
+"url": "https://www.hs-coburg.de/studieren/master/masterstudiengaenge-wirtschaft/master-betriebswirtschaft",
+"title": "Betriebswirtschaft – Hochschule Coburg",
+"uni": "I157413458",
+"uni_name": "Coburg University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Mittwoch, 13.01.2027",
+"Mittwoch, 03.02.2027",
+"Mittwoch, 03.03.2027",
+"11.01.2027 | 18:00 Uhr - 19:00 Uhr"
+],
+"hash": "1d3e10636f78ca0d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "56cf3b2b7675",
 "url": "https://www.uni-hamburg.de/campuscenter/bewerbung.html",
 "title": "Bewerbung : UHH : Universität Hamburg",
@@ -2486,6 +2649,201 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-16T03:57:48+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "1bbdacd5c40d",
+"url": "https://www.hs-koblenz.de/studieninteressierte/bewerbung-einschreibung/bewerbung/bewerbung-online",
+"title": "Jetzt online bewerben - Hochschule Koblenz",
+"uni": "I16264642",
+"uni_name": "Koblenz University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "af596f506dfdb09a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "10569334d69a",
+"url": "https://www.hs-koblenz.de/studierende/international/international-office/support-fuer-internationale-studierende/bachelor-und-masterstudium/stipendien",
+"title": "Studienfinanzierung: Stipendien",
+"uni": "I16264642",
+"uni_name": "Koblenz University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "27540c5300d7bcde",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "c5a3f5d2adf7",
+"url": "https://www.hs-koblenz.de/studierende/stipendien/stipendienangebote",
+"title": "Stipendienangebote",
+"uni": "I16264642",
+"uni_name": "Koblenz University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "1e1ef04de26d4b87",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "374c28f86bb6",
+"url": "https://www.hs-mainz.de/studium/studiengaenge/technik/bau-und-immobilienmanagementfacilities-management-mengmsc/bewerben/brueckenkurse-bewerber-mit-vorstudium",
+"title": "Hochschule Mainz: University of Applied Sciences: Brückenkurse, Bewerber mit VorstudiumBrückenkurse, Bewerber mit Vorstudium - Hochschule Mainz",
+"uni": "I164387090",
+"uni_name": "University of Applied Sciences Mainz",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "9ed29b2a46365f5d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "ee151e9ba21c",
+"url": "https://www.hs-mainz.de/studium/studiengaenge/technik/geoinformatik-msc/bewerben",
+"title": "Hochschule Mainz: University of Applied Sciences: Geoinformatik, Master of Science - Bewerben | Hochschule MainzGeoinformatik, Master of Science - Bewerben | Hochschule Mainz",
+"uni": "I164387090",
+"uni_name": "University of Applied Sciences Mainz",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Die Bewerbungsfrist für das Sommersemester 2027 wird verlängert bis 15.02.2027",
+"Zum Sommersemester 2027: Mitte November 2026 bis 15. Januar 2027"
+],
+"hash": "6cb5252ce90b9b29",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "f39997642f83",
+"url": "https://www.hs-mainz.de/studium/studiengaenge/wirtschaft/management-berufsintegrierend-msc/bewerben/bewerbung-mit-deutscher-hochschulzugangsberechtigung",
+"title": "Hochschule Mainz: University of Applied Sciences: Bewerbung mit deutscher HochschulzugangsberechtigungBewerbung mit deutscher Hochschulzugangsberechtigung - Hochschule Mainz",
+"uni": "I164387090",
+"uni_name": "University of Applied Sciences Mainz",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f0a36f5633098d42",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "91ae8f8ea2df",
+"url": "https://www.hs-mainz.de/studium/studiengaenge/wirtschaft/management-msc/bewerben",
+"title": "Hochschule Mainz: University of Applied Sciences: Bewerbung Management M.Sc. | Hochschule MainzBewerbung Management M.Sc. | Hochschule Mainz",
+"uni": "I164387090",
+"uni_name": "University of Applied Sciences Mainz",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Zum Sommersemester 2027: Mitte November 2026 bis 15. Januar 2027"
+],
+"hash": "10e7d74533cc0ea5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "1efc5dba5aa5",
+"url": "https://www.hs-mainz.de/studium/studiengaenge/wirtschaft/management-msc/bewerben/bewerbung-mit-deutscher-hochschulzugangsberechtigung",
+"title": "Hochschule Mainz: University of Applied Sciences: Management M.Sc. | Bewerbung mit deutscher HZBManagement M.Sc. | Bewerbung mit deutscher HZB",
+"uni": "I164387090",
+"uni_name": "University of Applied Sciences Mainz",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "0cedcf9975abff92",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "8ec48bbafbf2",
+"url": "https://www.hs-mainz.de/studium/vor-dem-studium/bewerbung/bewerbungsablauf",
+"title": "Hochschule Mainz: University of Applied Sciences: Ablauf: Erstes und höhere SemesterAblauf: Erstes und höhere Semester - Hochschule Mainz",
+"uni": "I164387090",
+"uni_name": "University of Applied Sciences Mainz",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "590f17ccde4fdef1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "e43599228690",
@@ -5285,6 +5643,176 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "ee5b272ff1d9",
+"url": "https://www.hs-pforzheim.de/hochschule/stipendien_foerderungen/deutschlandstipendium",
+"title": "Hochschule Pforzheim - Deutschlandstipendium",
+"uni": "I27469343",
+"uni_name": "Pforzheim University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Die nächste Bewerbungsphase startet am 01. Mai 2027. Weitere Informationen finden Sie zeitnah hier."
+],
+"hash": "4f3cbd3e8613057b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e202afbf9d25",
+"url": "https://www.hs-pforzheim.de/hochschule/stipendien_foerderungen/stipendien_ueberblick",
+"title": "Hochschule Pforzheim - Stipendien Überblick",
+"uni": "I27469343",
+"uni_name": "Pforzheim University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "29f1df9abbf2a627",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "5608ea083e3c",
+"url": "https://www.hs-pforzheim.de/studium/jetzt_bewerben/ablehnung_wiederbewerbung",
+"title": "Hochschule Pforzheim - Bewerbungsablehnung & Wiederbewerbung | Hochschule Pforzheim",
+"uni": "I27469343",
+"uni_name": "Pforzheim University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "2efde84f039fe88d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "4c7c1252ae51",
+"url": "https://www.hs-pforzheim.de/studium/jetzt_bewerben/bewerbung_bachelor/auswahlverfahren/auswahlverfahren_fakultaet_technik",
+"title": "Hochschule Pforzheim - Auswahlverfahren Fakultät Technik",
+"uni": "I27469343",
+"uni_name": "Pforzheim University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "318e5e11689a7afb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "5f90ccc8c92b",
+"url": "https://www.hs-pforzheim.de/studium/jetzt_bewerben/bewerbung_bachelor/auswahlverfahren/auswahlverfahren_fakultaet_wirtschaft_und_recht",
+"title": "Hochschule Pforzheim - Auswahlverfahren Fakultät Wirtschaft und Recht",
+"uni": "I27469343",
+"uni_name": "Pforzheim University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d5ff52d8de4f2e07",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "2d1e6681da8b",
+"url": "https://www.hs-pforzheim.de/studium/jetzt_bewerben/bewerbung_master",
+"title": "Hochschule Pforzheim - Master-Bewerbung: Voraussetzungen & Fristen | Hochschule Pforzheim",
+"uni": "I27469343",
+"uni_name": "Pforzheim University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "fb67eb3ea2351e29",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "cabff0b7782c",
+"url": "https://www.hs-pforzheim.de/studium/vor_dem_studium/bewerbung/bewerbungsprozess",
+"title": "Hochschule Pforzheim - Bewerbungsprozess",
+"uni": "I27469343",
+"uni_name": "Pforzheim University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d203ad8efa380a30",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "187bfce38376",
 "url": "https://www.hhl.de/admission-tests",
 "title": "Admission Tests | HHLGroupinstagram-logofacebook-logo (3)Fill 3Groupinstagram-logofacebook-logo (3)Fill 3Groupinstagram-logofacebook-logo (3)Fill 3",
@@ -5482,6 +6010,95 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "169f199d29fe",
+"url": "https://www.hcu-hamburg.de/en/master/reap",
+"title": "HafenCity Universität Hamburg (HCU): Resource Efficiency in Architecture and Planning",
+"uni": "I2801160284",
+"uni_name": "HafenCity University Hamburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "c5c7538b8d656c1b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "8a56d1fade19",
+"url": "https://www.hcu-hamburg.de/en/master/urban-design",
+"title": "HafenCity Universität Hamburg (HCU): Urban Design",
+"uni": "I2801160284",
+"uni_name": "HafenCity University Hamburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "f42e1c5bf179f52f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "2752e5258b48",
+"url": "https://www.hcu-hamburg.de/en/research/deutschlandstipendium",
+"title": "HafenCity Universität Hamburg (HCU): Deutschlandstipendium",
+"uni": "I2801160284",
+"uni_name": "HafenCity University Hamburg",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "7860f6a912a931ee",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "bc97345c4877",
+"url": "https://www.hcu-hamburg.de/en/research/doctoral-stud-/-postdoc-info/doctoral-studies",
+"title": "HafenCity Universität Hamburg (HCU): Doctoral Studies",
+"uni": "I2801160284",
+"uni_name": "HafenCity University Hamburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"26.01. 18.02. 23.03. 15.04. 25.05. 17.06. 27.07. 19.08. 28.09. 21.10. 23.11. 16.12. 11.01.2027",
+"02.06.2027 (Dies Academicus; Verlegung wahrscheinlich)"
+],
+"hash": "b5a9cdb6043a7e35",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "52bff031443a",
@@ -5872,6 +6489,137 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-14T09:14:20+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "ee8a8dd50982",
+"url": "https://www.hft-stuttgart.de/bauingenieurwesen/master-umweltschutz",
+"title": "Studiengang Master Umweltschutz | Studienbereich Bauingenieurwesen | HFT Stuttgart",
+"uni": "I31582689",
+"uni_name": "Stuttgart Technical University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "3206535434584049",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e422f2691c3d",
+"url": "https://www.hft-stuttgart.de/bauphysik/master-gebaeudephysik",
+"title": "Master Gebäudephysik | Studienbereich Bauphysik | HFT Stuttgart",
+"uni": "I31582689",
+"uni_name": "Stuttgart Technical University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "4e1b2682978ab9d6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "5f3b1f229330",
+"url": "https://www.hft-stuttgart.de/informatik/master-software-technology",
+"title": "Master Software Technology | Studienbereich Informatik | HFT Stuttgart",
+"uni": "I31582689",
+"uni_name": "Stuttgart Technical University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "3243a4f1970f1747",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "659297490f04",
+"url": "https://www.hft-stuttgart.de/studium/bewerbung",
+"title": "Bewerbung um einen Studienplatz | HFT Stuttgart",
+"uni": "I31582689",
+"uni_name": "Stuttgart Technical University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "72ad9c64481c5f6a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "09da8dd878ff",
+"url": "https://www.hft-stuttgart.de/vermessung/master-vermessung",
+"title": "Master Vermessung | Studienbereich Vermessung | HFT Stuttgart",
+"uni": "I31582689",
+"uni_name": "Stuttgart Technical University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "e1c85685a8bcdff5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "44f92335eb62",
+"url": "https://www.hft-stuttgart.de/wirtschaft/master-general-management",
+"title": "Studiengang Master General Management | HFT Stuttgart",
+"uni": "I31582689",
+"uni_name": "Stuttgart Technical University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "f6472d2754880165",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "de829e7f2c13",
@@ -6487,6 +7235,357 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "baf42da42c43",
+"url": "https://www.hawk.de/de/annahme-deutschlandstipendium-stipendiatinnen",
+"title": "Annahme Deutschlandstipendium 2025/26 | HAWK Hochschule für angewandte Wissenschaft und Kunst",
+"uni": "I4210089959",
+"uni_name": "University of Applied Sciences and Arts Hildesheim/Holzminden/Göttingen",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "f56f48d29ec7d78b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "22a7dafb9c82",
+"url": "https://www.hawk.de/de/newsportal/pressemeldungen/jetzt-bei-german-design-graduates-bewerben",
+"title": "Jetzt bei German Design Graduates bewerben | HAWK Hochschule für angewandte Wissenschaft und Kunst",
+"uni": "I4210089959",
+"uni_name": "University of Applied Sciences and Arts Hildesheim/Holzminden/Göttingen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Auszeichnungen und individuelle Förderungen erleichtern den Start in die Designkarriere."
+],
+"hash": "ab900ddd1c7816b5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e16c83389958",
+"url": "https://www.hawk.de/de/newsportal/pressemeldungen/jetzt-bewerben-fuer-das-ait-stipendium-interior-scholarship",
+"title": "Jetzt bewerben für das AIT-Stipendium \"Interior Scholarship\" | HAWK Hochschule für angewandte Wissenschaft und Kunst",
+"uni": "I4210089959",
+"uni_name": "University of Applied Sciences and Arts Hildesheim/Holzminden/Göttingen",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "1535b3170c52409c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "ac6ae3cda0e9",
+"url": "https://www.hawk.de/de/studium/bewerbung/bewerbungsfristen",
+"title": "Bewerbungsfristen | HAWK Hochschule für angewandte Wissenschaft und Kunst",
+"uni": "I4210089959",
+"uni_name": "University of Applied Sciences and Arts Hildesheim/Holzminden/Göttingen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Bewerbungsphase für das Sommersemester 2027 läuft",
+"Bewerbungsfrist: 15.01.2027",
+"Bewerbungsfrist: 15.02.2027"
+],
+"hash": "00c67354f828ae68",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "f8c03de47475",
+"url": "https://www.hawk.de/en/research/doctorate/funding",
+"title": "Funding via doctoral scholarships and competitions | HAWK University of applied sciences and arts",
+"uni": "I4210089959",
+"uni_name": "University of Applied Sciences and Arts Hildesheim/Holzminden/Göttingen",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "1f7f5c47e34a769c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "1d5f2d245931",
+"url": "https://www.hs-bremerhaven.de/de/studium/bewerberinnenmanagement",
+"title": "Bewerber:innenmanagementGebärdenspracheEinfache SpracheLogo Hochschule Bremerhaven",
+"uni": "I4210091436",
+"uni_name": "Hochschule Bremerhaven",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Termine für Sommersemesterbewerbungsphase 2027 (immer um 14 Uhr):",
+"09. Dezember 2026, 06. und 20. Januar 2027; 03. und 17. Februar 2027; 03., 17. und 31. März 2027 (Änderung vorbehalten)"
+],
+"hash": "ef58541369730b59",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "10d9d9b95f3b",
+"url": "https://www.hs-bremerhaven.de/masterbewerbung",
+"title": "Bewerbung Masterstudiengänge | Studium in BremerhavenGebärdenspracheEinfache SpracheLogo Hochschule Bremerhaven",
+"uni": "I4210091436",
+"uni_name": "Hochschule Bremerhaven",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "d780cce7b8b9361f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e216cb4a925a",
+"url": "https://www.th-nuernberg.de/forschung-innovation/promotion-und-nachwuchsfoerderung/promotionszentrum-energietechnik",
+"title": "Promotionszentrum Energietechnik – Technische Hochschule Nürnberg Georg Simon Ohm",
+"uni": "I4210100612",
+"uni_name": "Georg Simon Ohm University of Applied Sciences Nuremberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Donnerstag, 11. Februar 2027",
+"Donnerstag, 07. Oktober 2027",
+"Donnerstag, 21. Januar 2027",
+"Donnerstag, 16. September 2027"
+],
+"hash": "521e6fa32ecfc864",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "b60b8d1d31f8",
+"url": "https://www.th-nuernberg.de/forschung-innovation/promotion-und-nachwuchsfoerderung/promotionszentrum-materialien-und-produktionstechnik",
+"title": "Promotionszentrum Materialien und Produktionstechnik – Technische Hochschule Nürnberg Georg Simon Ohm",
+"uni": "I4210100612",
+"uni_name": "Georg Simon Ohm University of Applied Sciences Nuremberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "cc34a8bebeec4b00",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "7fb4f43d9547",
+"url": "https://www.th-nuernberg.de/pressemitteilung/6584-drei-neue-masterstudiengaenge-starten-zum-sommersemester-2027",
+"title": "Drei neue Masterstudiengänge starten zum Sommersemester 2027 – Technische Hochschule Nürnberg Georg Simon Ohm",
+"uni": "I4210100612",
+"uni_name": "Georg Simon Ohm University of Applied Sciences Nuremberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Ob experimentelle Physik, Game Design oder die Entwicklung nutzerfreundlicher digitaler Produkte: Zum Sommersemester 2027 erweitert die Technische Hochschule Nürnberg Georg Simon Ohm (Ohm) ihr Masterangebot um drei Studiengänge."
+],
+"hash": "e6ddf3f7336e62e3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "86841874628e",
+"url": "https://www.th-nuernberg.de/studium-karriere/zulassung-und-bewerbung",
+"title": "Zulassung und Bewerbung – Technische Hochschule Nürnberg Georg Simon Ohm",
+"uni": "I4210100612",
+"uni_name": "Georg Simon Ohm University of Applied Sciences Nuremberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "eb7ace50b613a904",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e758406ed5bf",
+"url": "https://www.th-nuernberg.de/studium-karriere/zulassung-und-bewerbung/bewerbungsablauf",
+"title": "Bewerbungsablauf – Technische Hochschule Nürnberg Georg Simon Ohm",
+"uni": "I4210100612",
+"uni_name": "Georg Simon Ohm University of Applied Sciences Nuremberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "630c8a8b041c9635",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "7d846d09a8a1",
+"url": "https://www.th-nuernberg.de/studium-karriere/zulassung-und-bewerbung/bewerbungszeitraeume",
+"title": "Bewerbungszeiträume – Technische Hochschule Nürnberg Georg Simon Ohm",
+"uni": "I4210100612",
+"uni_name": "Georg Simon Ohm University of Applied Sciences Nuremberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "56d27d30975ecc56",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "efa947e9e852",
+"url": "https://www.th-nuernberg.de/studium-karriere/zulassung-und-bewerbung/faq-bewerbung",
+"title": "FAQ Bewerbung – Technische Hochschule Nürnberg Georg Simon Ohm",
+"uni": "I4210100612",
+"uni_name": "Georg Simon Ohm University of Applied Sciences Nuremberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "413298590275cb18",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "311a1c82b337",
+"url": "https://www.thi.de/",
+"title": "Technische Hochschule IngolstadtTechnische Hochschule Ingolstadt LogoIcon menu_openIcon menu_closeIcon globeIcon menu_searchIcon person-standingIcon linkIcon globeIcon menu_searchIcon menu_searchIcon menu_searchIcon arrow_right-longIcon arrow_right-longIcon arrow_right-longIcon arrow_right-longIcon ",
+"uni": "I4210106192",
+"uni_name": "Technische Hochschule Ingolstadt",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Jugend-Nachhaltigkeitspreis 2027",
+"Bis 28.2.2027 für Studienbeginn im Sommer 2027 bewerben",
+"Equal Pay Day 25.02.2027",
+"Dein Start in die Wachstumsbranche Erneuerbare Energien"
+],
+"hash": "ed3e6970961f3f68",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "db3055c602c9",
+"url": "https://www.thi.de/studium/studienbewerbung",
+"title": "Studienplatzbewerbung an der THITechnische Hochschule Ingolstadt LogoIcon menu_openIcon menu_closeIcon globeIcon menu_searchIcon person-standingIcon linkIcon globeIcon menu_searchIcon menu_searchIcon menu_searchIcon chevron_leftIcon chevron_rightIcon chevron_leftIcon chevron_rightIcon chevron_upIcon",
+"uni": "I4210106192",
+"uni_name": "Technische Hochschule Ingolstadt",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "4b1bf9ff83cccf12",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "c174d35e6529",
 "url": "https://www.eah-jena.de/hochschule/servicebereiche/master-service",
 "title": "Master Service der Ernst-Abbe-Hochschule Jena: https://www.eah-jena.de",
@@ -6527,6 +7626,31 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "465894a67c84",
+"url": "https://www.hs-niederrhein.de/bewerbung-und-einschreibung",
+"title": "Bewerbung und Einschreibung - Hochschule Niederrhein",
+"uni": "I4210113269",
+"uni_name": "Hochschule Niederrhein",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Ab dem 01. Dezember 2026 können Sie sich für das Sommersemester 2027 bewerben."
+],
+"hash": "6fd9eec88c2e4f6a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "abf6d01ddea6",
@@ -6615,6 +7739,131 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "d396efcbeaaf",
+"url": "https://psychologische-hochschule.de/studium-ausbildung/bewerbung",
+"title": "Bewerbung - PHB: Die Universität für Psychologie in Berlin",
+"uni": "I4210118884",
+"uni_name": "Psychologische Hochschule Berlin",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Ab dem 1. Oktober können Sie Bewerbungen für die Jahrgänge einreichen, die im Wintersemester 2027 starten.",
+"Bewerbungen können vom 1. Oktober bis zum 31. Januar 2027 eingereicht werden!"
+],
+"hash": "eab933bd71882afe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "ee75ddbd111a",
+"url": "https://psychologische-hochschule.de/studium-ausbildung/finanzierung/phb-deutschlandstipendium",
+"title": "PHB Deutschlandstipendium - PHB: Die Universität für Psychologie in Berlin",
+"uni": "I4210118884",
+"uni_name": "Psychologische Hochschule Berlin",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"01.10.2026 bis 30.09.2027 (12 Monate)"
+],
+"hash": "f871e85244e9a3d0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "d27528b2fd5c",
+"url": "https://psychologische-hochschule.de/studium-ausbildung/studiengaenge/doppelmaster-psychologie",
+"title": "Doppel-Master - PHB: Die Universität für Psychologie in Berlin",
+"uni": "I4210118884",
+"uni_name": "Psychologische Hochschule Berlin",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "9aae9a40242e0657",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "06ef85c40267",
+"url": "https://psychologische-hochschule.de/studium-ausbildung/studiengaenge/msc-klinische-psychologie-und-psychotherapie",
+"title": "M.Sc. Psychologie: Klinische Psychologie und Psychotherapie - PHB: Die Universität für Psychologie in Berlin",
+"uni": "I4210118884",
+"uni_name": "Psychologische Hochschule Berlin",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "8b03471cdbe2c3c2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "9a9b2205f3b0",
+"url": "https://psychologische-hochschule.de/studium-ausbildung/studiengaenge/msc-psychologie-rechtspsychologie",
+"title": "M.Sc. Psychologie: Rechtspsychologie - PHB: Die Universität für Psychologie in Berlin",
+"uni": "I4210118884",
+"uni_name": "Psychologische Hochschule Berlin",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "3fdd033e56449777",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "80bdb63d7d68",
+"url": "https://psychologische-hochschule.de/studium-ausbildung/studiengaenge/msc-rechtspsychologie-begutachtung-und-intervention",
+"title": "M.Sc. Rechtspsychologie: Begutachtung und Intervention - PHB: Die Universität für Psychologie in Berlin",
+"uni": "I4210118884",
+"uni_name": "Psychologische Hochschule Berlin",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "653ed45ebe677f7d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "c2f4a207648a",
@@ -7424,6 +8673,94 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "d88e2cc24309",
+"url": "https://www.htw-dresden.de/international/wege-ins-ausland/dein-weg-ins-ausland-2027/28-informationstage",
+"title": "Dein Weg ins Ausland 2027/28 - Informationstage: HTW Dresden",
+"uni": "I4210165059",
+"uni_name": "Hochschule für Technik und Wirtschaft Dresden – University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Dein Weg ins Ausland - Informationstage für Dein Auslandssemester 2027/28",
+"Egal, ob Du selbst internationale Studierende kennenlernen, als Buddy den Start in Dresden erleichtern oder Mitglied bei faranto e.V.",
+"In unserem Webinar geben wir dir praktische Tipps und wichtige Informationen rund um deinen Start in Frankreich:"
+],
+"hash": "62f1e1d1e4c9e0c8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "3c55e71b5722",
+"url": "https://www.htw-dresden.de/promotion",
+"title": "Promotion: HTW DresdenLink zu DateiExterner LinkLink zu DateiLink zu DateiExterner LinkExterner LinkExterner LinkExterner LinkExterner Link",
+"uni": "I4210165059",
+"uni_name": "Hochschule für Technik und Wirtschaft Dresden – University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "4dbb5abf061ab3d0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "afdcfc94756c",
+"url": "https://www.htw-dresden.de/studium/vor-dem-studium/bewerbung-und-zulassung",
+"title": "Bewerbung und Zulassung an der HTW Dresden: HTW Dresden",
+"uni": "I4210165059",
+"uni_name": "Hochschule für Technik und Wirtschaft Dresden – University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "d21a7eb0df9ec535",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "78cfba4ded5f",
+"url": "https://www.htw-dresden.de/studium/vor-dem-studium/bewerbung-und-zulassung/master",
+"title": "Bewerbung Master: HTW Dresden",
+"uni": "I4210165059",
+"uni_name": "Hochschule für Technik und Wirtschaft Dresden – University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "5543a93c6c1d8daf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "6a6bbb71183b",
 "url": "https://www.hs-geisenheim.de/hochschule/foerderungen-und-fundraising/stipendien/deutschlandstipendium/stimmen-der-stipendiaten",
 "title": "Stimmen der Stipendiaten",
@@ -7526,6 +8863,87 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "67f929a69549",
+"url": "https://rptu.de/deutschlandstipendium",
+"title": "Deutschlandstipendium - RPTU Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+"uni": "I4387152675",
+"uni_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "7019af284973f118",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "0831ccd4db84",
+"url": "https://rptu.de/international/phd/prospective-phd-students",
+"title": "Prospective PhD Students - RPTU Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+"uni": "I4387152675",
+"uni_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "165315f5ad0d6578",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "6048c73fe773",
+"url": "https://rptu.de/international/phd/prospective-phd-students-landau",
+"title": "Prospective PhD Students Landau - RPTU Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+"uni": "I4387152675",
+"uni_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "071c20da78413f8d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "d3efe9acc432",
+"url": "https://rptu.de/studium/vor-dem-studium/bewerbung",
+"title": "Bewerbung - RPTU Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+"uni": "I4387152675",
+"uni_name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "c1e641323e4405c5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "0fbef347e9ac",
@@ -8505,6 +9923,50 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "8f3d79788bb6",
+"url": "https://www.hs-rm.de/kooperationen/foerderkultur/deutschlandstipendium/stipendienbezug/faq-zum-deutschlandstipendium-waehrend-des-stipendiums",
+"title": "FAQ zum Deutschlandstipendium – während des Stipendiums",
+"uni": "I4829542",
+"uni_name": "RheinMain University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "f505a9f982390dd1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "bb8308046e3e",
+"url": "https://www.hs-rm.de/studium/vor-dem-studium/bewerbung-und-immatrikulation/bewerbung-mit-auslaendischen-zeugnissen/bewerbung-fuer-das-studienkolleg",
+"title": "Bewerbung für das Studienkolleg",
+"uni": "I4829542",
+"uni_name": "RheinMain University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "4eab54dbf8213269",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "f687f1dad2d4",
 "url": "https://www.uni-weimar.de/de/studium/studienbewerbung",
 "title": "Bauhaus-Universität Weimar: Bewerbung",
@@ -8572,6 +10034,66 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-14T09:14:20+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "9f6b761dce83",
+"url": "https://www.th-owl.de/studium/bewerbung-einschreibung",
+"title": "Bewerbung und Einschreibung: TH OWL",
+"uni": "I5209920",
+"uni_name": "Ostwestfalen-Lippe University of Applied Sciences and Arts",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "094204c3dc83bd51",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e767e0c83107",
+"url": "https://www.th-owl.de/studium/bewerbung-einschreibung/zugangsmoeglichkeiten/bewerbung-auf-ein-hoeheres-fachsemester",
+"title": "Bewerbung auf ein höheres Fachsemester: TH OWL",
+"uni": "I5209920",
+"uni_name": "Ostwestfalen-Lippe University of Applied Sciences and Arts",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "8bd0e67f8389fe75",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "9c2b963e2cc3",
+"url": "https://www.th-owl.de/studium/bewerbung-einschreibung/zugangsmoeglichkeiten/master",
+"title": "Masterstudiengänge: TH OWL",
+"uni": "I5209920",
+"uni_name": "Ostwestfalen-Lippe University of Applied Sciences and Arts",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "480aef3878dad021",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "62804a6b12bd",
@@ -9054,6 +10576,69 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "16cbb79bf053",
+"url": "https://www.hochschule-rhein-waal.de/en/research/research-services/doctorate",
+"title": "Pursuing a PhD at Rhine-Waal University of Applied Sciences - HSRW",
+"uni": "I70865968",
+"uni_name": "Rhine-Waal University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "da7fe98945ba7c0f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "8da67cf30919",
+"url": "https://www.hochschule-rhein-waal.de/en/study/all-about-university-life/costs-and-funding/scholarships",
+"title": "Scholarships - HSRW",
+"uni": "I70865968",
+"uni_name": "Rhine-Waal University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Applications can be submitted before the start of your studies and up until the end of the second semester."
+],
+"hash": "93fb250667f96132",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "eaa59bb9e75d",
+"url": "https://www.hochschule-rhein-waal.de/en/study/during-your-studies/semester-abroad/stays-abroad-and-scholarships/funding-and-support",
+"title": "Funding for studying abroad | Rhine-Waal University of Applied Sciences - HSRW",
+"uni": "I70865968",
+"uni_name": "Rhine-Waal University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "0f6c3d956e753081",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "2089ab32251b",
 "url": "https://www.h-ka.de/bewerben-fuer-master/bewerben",
 "title": "Die HKA - Die Hochschule Karlsruhe : Auf einen Masterstudienplatz bewerbenHochschule KarlsruheAuswahlpfeilNavigation öffnenNavigation schließenZurückMenuZurückZurückZurückZurückZurückZurückZurückMenuZurückZurückZurückZurückZurückZurückZurückZurückZurückZurückZurückZurückZurückMenuZurückZurückZurückZ",
@@ -9331,6 +10916,221 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-16T03:57:48+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "93c88f27e8cc",
+"url": "http://hs-duesseldorf.de:80/Seiten/ERASMUS-Charter-2021-2027.aspx",
+"title": "erasmuscharter",
+"uni": "I75356249",
+"uni_name": "Hochschule Düsseldorf University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"HSD > ERASMUS Charter 2021-2027",
+"ERASMUS Charter 2021-2027",
+"​​HSD has been awarded the ERASMUS Charter 2021-2027 by the European Commisson.",
+"ERASMUS-Charta 2021-2027 der HSD"
+],
+"hash": "f9dde269afce17a8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "c804d141c1ca",
+"url": "http://hs-duesseldorf.de:80/erasmus-charter-2021-2027",
+"title": "erasmuscharter",
+"uni": "I75356249",
+"uni_name": "Hochschule Düsseldorf University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"HSD > ERASMUS Charter 2021-2027",
+"ERASMUS Charter 2021-2027",
+"​​HSD has been awarded the ERASMUS Charter 2021-2027 by the European Commisson.",
+"ERASMUS-Charta 2021-2027 der HSD"
+],
+"hash": "f9dde269afce17a8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "68c40cf0912a",
+"url": "http://hs-duesseldorf.de:80/hochschule/verwaltung/kommunikation-marketing/deutschlandstipendium/stipendiaten/20180126-stipendiaten-bei-der-abschlussveranstaltung-businessplan",
+"title": "Stipendiaten bei der Abschlussveranstaltung Businessplan",
+"uni": "I75356249",
+"uni_name": "Hochschule Düsseldorf University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "31ba75fd23b3dba8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "f0fee18a744e",
+"url": "http://hs-duesseldorf.de:80/hochschule/verwaltung/recht-compliance/gremienwahlen/studgremienwahlen2027",
+"title": "Stud. Gremienwahlen 2027",
+"uni": "I75356249",
+"uni_name": "Hochschule Düsseldorf University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Gremienwahlen 2027",
+"Gremienwahlen 2027 > Stud.",
+"​​Im Sommersemester 2027 werden die studentischen Vetreter*innen der Mitglieder des"
+],
+"hash": "51a345de89a42a51",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "644fcd803a37",
+"url": "http://hs-duesseldorf.de:80/studium/internationales/Seiten/ERASMUS-Charta-2021-2027.aspx",
+"title": "ERASMUS Charta 2021-2027",
+"uni": "I75356249",
+"uni_name": "Hochschule Düsseldorf University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"HSD > Studium > Internationales > ERASMUS Charta 2021-2027",
+"ERASMUS Charta 2021-2027",
+"ERASMUS-Charta 2021-2027 der HSD",
+"​​Hier finden Sie den Text zum Herunterladen und Nachlesen: ​ERASMUS Charta 2021-2027.pdf"
+],
+"hash": "43f8cdc890aa5983",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "c90bb2bee56f",
+"url": "http://hs-duesseldorf.de:80/studium/internationales/erasmus-charta-2021-2027",
+"title": "ERASMUS Charta 2021-2027",
+"uni": "I75356249",
+"uni_name": "Hochschule Düsseldorf University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"HSD > Studium > Internationales > ERASMUS Charta 2021-2027",
+"ERASMUS Charta 2021-2027",
+"ERASMUS-Charta 2021-2027 der HSD",
+"​​Hier finden Sie den Text zum Herunterladen und Nachlesen: ​ERASMUS Charta 2021-2027.pdf"
+],
+"hash": "43f8cdc890aa5983",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "130b1c9d5abf",
+"url": "http://hs-duesseldorf.de:80/studium/internationales/profil/hsdjapangateway/winterschool/Seiten/Winter-School-2027---CfA.aspx",
+"title": "Winter School 2027 - Call for Applications",
+"uni": "I75356249",
+"uni_name": "Hochschule Düsseldorf University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"engineering",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Winter School 2027 Call for Applications",
+"HSD > Studium > Internationales > Profil > HSD-Japan Gateway > Winter School > Winter School - CfA 2027",
+"Winter SchoolWinter School - CfA 2027",
+"​Japan Gateway Winter School ​2027"
+],
+"hash": "3ace320f219d86f4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "2a756980d47a",
+"url": "http://hs-duesseldorf.de:80/studium/internationales/profil/hsdjapangateway/winterschool/winter-school-2027-cfa",
+"title": "Winter School 2027 - Call for Applications",
+"uni": "I75356249",
+"uni_name": "Hochschule Düsseldorf University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"engineering",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Winter School 2027 Call for Applications",
+"HSD > Studium > Internationales > Profil > HSD-Japan Gateway > Winter School > Winter School - CfA 2027",
+"Winter SchoolWinter School - CfA 2027",
+"​Japan Gateway Winter School ​2027"
+],
+"hash": "3ace320f219d86f4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "b250e91631ca",
@@ -9629,6 +11429,123 @@
 "first_seen": "2026-12-14T08:46:29+00:00",
 "last_checked": "2026-12-14T08:46:29+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "e322061e7b15",
+"url": "https://www.th-deg.de/bewerbung",
+"title": "Bewerbung | THD",
+"uni": "I83041830",
+"uni_name": "Deggendorf Institute of Technology",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Bitte beachte, dass ab dem Sommersemester 2027 indische Studienbewerbende für einen Masterstudiengang, das Absolvieren eines Digital Master Tests (dMAT) nachweisen müssen."
+],
+"hash": "923e7f98485967d7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "67d4ea273e49",
+"url": "https://www.th-deg.de/bewerbungsprozess",
+"title": "Bewerbungsprozess | THD",
+"uni": "I83041830",
+"uni_name": "Deggendorf Institute of Technology",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "71fba7c9436b6f39",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "4b6752838b52",
+"url": "https://www.th-deg.de/de/studieninteressierte/finanzierung-und-stipendien",
+"title": "Finanzierung | THD",
+"uni": "I83041830",
+"uni_name": "Deggendorf Institute of Technology",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Die Verleihung der Stipendien findet im Rahmen der Firstcontact am 06.04.2027 in den Deggendorfer Stadthallen",
+"Ihr könnt euch vom 1. November 2026 bis 15. Dezember 2026 für die nächste Runde 2027/28 bewerben .",
+"Stipendieninfo 2027/28",
+"Wir danken unseren Förderern 2026/2027. 61 Stipendien, 219.600 Euro."
+],
+"hash": "0eef5df88a8f666e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "41b438df3c91",
+"url": "https://www.th-deg.de/de/weiterbildung/informationen-bewerben",
+"title": "Infos & Bewerbung | THD",
+"uni": "I83041830",
+"uni_name": "Deggendorf Institute of Technology",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "df455feabf5e46cc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "40b396bd4831",
+"url": "https://www.th-deg.de/masterstudiengaenge",
+"title": "Masterstudiengänge | THD",
+"uni": "I83041830",
+"uni_name": "Deggendorf Institute of Technology",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "36c546cdb04f15e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "770fcb021b96",
@@ -10141,6 +12058,149 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-16T03:57:48+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "550a4f242d77",
+"url": "https://www.hs-offenburg.de/forschung/promotion",
+"title": "Promotion | Hochschule OffenburgIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon searchIcon door-openIcon crossIcon burgerIcon cross-slimIcon media-playIcon media-pauseIcon media-nextIcon homeIcon listIcon chevron-slim",
+"uni": "I913140155",
+"uni_name": "Offenburg University of Applied Sciences",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "8352ba62ff08aea3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "cf3ad3bd5089",
+"url": "https://www.hs-offenburg.de/studium/master/applied-research",
+"title": "Applied Research studieren | Hochschule OffenburgIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon searchIcon door-openIcon crossIcon burgerIcon cross-slimIcon chevron-upIcon social-instagramIcon social-youtubeIcon soci",
+"uni": "I913140155",
+"uni_name": "Offenburg University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "6601cdbd7b014a8a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "f27de404a7c4",
+"url": "https://www.hs-offenburg.de/studium/master/betriebswirtschaft",
+"title": "BWL Master studieren | Hochschule OffenburgIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon searchIcon door-openIcon crossIcon burgerIcon cross-slimIcon chevron-upIcon social-instagramIcon social-youtubeIcon social-lin",
+"uni": "I913140155",
+"uni_name": "Offenburg University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Bewerbungszeitraum: 14. Dezember 2026 bis 15. Januar 2027"
+],
+"hash": "d9ff3fe0959adea2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "d70194a42209",
+"url": "https://www.hs-offenburg.de/studium/master/biotechnology",
+"title": "Biotechnology studieren | Hochschule OffenburgIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon searchIcon door-openIcon crossIcon burgerIcon cross-slimIcon chevron-upIcon social-instagramIcon social-youtubeIcon social-",
+"uni": "I913140155",
+"uni_name": "Offenburg University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"biotechnology",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "03a019561d241a82",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "8288c7918251",
+"url": "https://www.hs-offenburg.de/studium/master/informatik",
+"title": "Informatik Master studieren | Hochschule OffenburgIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon searchIcon door-openIcon crossIcon burgerIcon cross-slimIcon chevron-upIcon social-instagramIcon social-youtubeIcon soc",
+"uni": "I913140155",
+"uni_name": "Offenburg University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"computer-science",
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Bewerbungszeitraum: 14. Dezember 2026 bis 26. Februar 2027",
+"Auch wenn im Bewerberportal der 15. Juli als Frist steht: Deine Bewerbung ist für diesen Master bis zum 26. Februar 2027 möglich."
+],
+"hash": "c2475d28dd93f329",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "2457ac2886fb",
+"url": "https://www.hs-offenburg.de/studium/master/medizintechnik",
+"title": "Medizintechnik | Hochschule OffenburgIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon burgerIcon crossIcon searchIcon door-openIcon crossIcon burgerIcon cross-slimIcon chevron-upIcon social-instagramIcon social-youtubeIcon social-linkedinI",
+"uni": "I913140155",
+"uni_name": "Offenburg University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Bewerbungszeitraum: 14. Dezember 2026 bis 26. Februar 2027",
+"Auch wenn im Bewerberportal der 15. Juli als Frist steht: Deine Bewerbung ist für diesen Master bis zum 26. Februar 2027 möglich."
+],
+"hash": "a07f265285abfdd2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "2e3ba8d396cd",

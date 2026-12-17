@@ -385,6 +385,54 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "54d84ff7c84c",
+"url": "https://aksu.edu.ng/web/admissions",
+"title": "Admissions | Akwa Ibom State University",
+"uni": "I127206278",
+"uni_name": "Akwa Ibom State University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"medicine",
+"law"
+],
+"intake_2027": false,
+"snippets": [
+"Prospective postgraduate applicants are expected to have the transcripts of their academic records from other tertiary institutions (except AKSU) forwarded to the Secretary, School of Postgraduate Studies, on or before the closing date of online applications."
+],
+"hash": "73f7aef35b3f435b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "38652ece116c",
+"url": "https://aksu.edu.ng/web/admissions-records-unit",
+"title": "Admissions & Records Unit | Akwa Ibom State University",
+"uni": "I127206278",
+"uni_name": "Akwa Ibom State University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "553810d0ae478639",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "c4aeee5d969a",
 "url": "https://abu.edu.ng/dac-sales-of-screening-forms-for-admission-into-hnd-nd-ii-special-nd-for-2026-2027-academic-session",
 "title": "DAC: Sales of Screening Forms for Admission into HND, ND II Special, ND for 2026/2027 Academic Session - Ahmadu Bello University",
@@ -1209,6 +1257,28 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "93d9e8122f53",
+"url": "https://fulafia.edu.ng/2025/01/24/asuu-gives-scholarships-to-fulafia-students",
+"title": "ASUU gives scholarships to FULafia students – Federal University of Lafia",
+"uni": "I2800437794",
+"uni_name": "Federal University Lafia",
+"country": "NG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "fd479d38ab869c05",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
 "id": "1e0397be5209",
 "url": "https://www.abuad.edu.ng/2442-students-gain-admission-into-abuad-for-2026-2027-session",
 "title": "2,442 STUDENTS GAIN ADMISSION INTO ABUAD FOR 2026/2027 SESSION – Afe Babalola University",
@@ -1286,6 +1356,119 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "7913f9316f65",
+"url": "https://kasu.edu.ng/apply-to-kasu",
+"title": "Apply To KASU – KASU",
+"uni": "I307268238",
+"uni_name": "Kaduna State University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "47756a5ad1c3de36",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "16252d4e3a5c",
+"url": "https://kasu.edu.ng/apply-to-kasu/graduate",
+"title": "Diploma – KASU",
+"uni": "I307268238",
+"uni_name": "Kaduna State University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"medicine",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "b3608cc9ca7fc875",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e9d2b75b0e2c",
+"url": "https://kasu.edu.ng/apply-to-kasu/post-graduate",
+"title": "Post Graduate – KASU",
+"uni": "I307268238",
+"uni_name": "Kaduna State University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"medicine",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d616fded0556ab2a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "baaa357a284d",
+"url": "https://kasu.edu.ng/college-of-postgraduate-studies",
+"title": "College of Postgraduate Studies – KASU",
+"uni": "I307268238",
+"uni_name": "Kaduna State University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "d5aadc8480df30ee",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "d71e04c965b8",
+"url": "https://kasu.edu.ng/portfolio/graduate-admissions",
+"title": "Graduate Admissions – KASU",
+"uni": "I307268238",
+"uni_name": "Kaduna State University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "9bd00947aaf1b396",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "36e17c030090",
@@ -1577,6 +1760,76 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-16T03:57:48+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "7c0bbd73eaf6",
+"url": "https://www.unimed.edu.ng/student/scholarship",
+"title": "scholarship :: University of Medical Sciences, Ondo, Ondo State.",
+"uni": "I4387155186",
+"uni_name": "University of Medical Sciences, Ondo",
+"country": "NG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"physical-sciences",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "446abd54eca4e143",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "633ee887a985",
+"url": "https://fuwukari.edu.ng/admission",
+"title": "Admission - Federal University Wukari",
+"uni": "I4400600929",
+"uni_name": "Federal University Wukari",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "b9058e5cf86a65e6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "812e252a8ba2",
+"url": "https://fuwukari.edu.ng/postgraduate",
+"title": "Postgraduate - Federal University Wukari",
+"uni": "I4400600929",
+"uni_name": "Federal University Wukari",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"life-sciences",
+"agriculture",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "9cda6872fa0f0b39",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "b6fde49257d3",
@@ -2171,6 +2424,166 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "4fb9df6d74eb",
+"url": "https://fupre.edu.ng/admission-requirements",
+"title": "Admission Requirements – Federal University of Petroleum Resources Effurun",
+"uni": "I891860020",
+"uni_name": "Federal University of Petroleum Resource Effurun",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"life-sciences",
+"business",
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "1af5a062e423359d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "cc5d799babbe",
+"url": "https://fupre.edu.ng/applications-open-for-fupre-energy-business-school-2026-2027-session-batch-5",
+"title": "Applications Open for FUPRE Energy Business School 2026/2027 Session (Batch 5) – Federal University of Petroleum Resources Effurun",
+"uni": "I891860020",
+"uni_name": "Federal University of Petroleum Resource Effurun",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Applications Open for FUPRE Energy Business School 2026/2027 Session (Batch 5)",
+"🗓️ Key Application Window",
+"Application Deadline: July 31, 2026"
+],
+"hash": "f0a62e9ea7655d70",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "edfc978e73ef",
+"url": "https://fupre.edu.ng/apply-now-fupre-postgraduate-admission-2026-2027",
+"title": "Apply Now: FUPRE Postgraduate Admission 2026/2027 – Federal University of Petroleum Resources Effurun",
+"uni": "I891860020",
+"uni_name": "Federal University of Petroleum Resource Effurun",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Apply Now: FUPRE Postgraduate Admission 2026/2027",
+"The Federal University of Petroleum Resources, Effurun (FUPRE) is officially inviting suitably qualified candidates to apply for admission into its diverse postgraduate programmes for the 2026/2027 academic session.",
+"Application Closing Date: September 28th, 2026."
+],
+"hash": "b486a9095bd36593",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "f132e4b3e46d",
+"url": "https://fupre.edu.ng/fupre-2026-2027-post-utme-direct-entry-admission-screening-application",
+"title": "FUPRE 2026/2027 Post-UTME & Direct Entry Admission Screening Application – Federal University of Petroleum Resources Effurun",
+"uni": "I891860020",
+"uni_name": "Federal University of Petroleum Resource Effurun",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"FUPRE 2026/2027 Post-UTME & Direct Entry Admission Screening Application",
+"The management of the Federal University of Petroleum Resources, Effurun (FUPRE), Delta State, Nigeria—the 1st university of its kind in Africa and 6th in the world—hereby declares open the sale of Post-UTME Application Forms for the 2026/2027 Academic Session.",
+"Closing Date: Friday, 17th July, 2026",
+"Institutional Choice: Candidates must have chosen FUPRE as their first choice institution or must successfully complete a change of institution to FUPRE on the JAMB portal before the application window closes."
+],
+"hash": "67a9db27d873b260",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "4d8f4ad9c47d",
+"url": "https://fupre.edu.ng/fupre-supplementary-post-utme-direct-entry-screening-2026-2027",
+"title": "FUPRE Supplementary Post-UTME / Direct Entry Screening (2026/2027) – Federal University of Petroleum Resources Effurun",
+"uni": "I891860020",
+"uni_name": "Federal University of Petroleum Resource Effurun",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"FUPRE Supplementary Post-UTME / Direct Entry Screening (2026/2027)",
+"The Management of the Federal University of Petroleum Resources, Effurun (FUPRE) wishes to inform all prospective candidates that the online portal for the Supplementary Post-UTME and Direct Entry Screening Application for the 2026/2027 academic session is now open.",
+"Missed Applicants/Candidates: Candidates who missed the initial application deadline or missed taking the previously conducted screening exams.",
+"Supplementary Application Deadline"
+],
+"hash": "e3bb9275dfb47d28",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "12195cc9b7d9",
+"url": "https://fupre.edu.ng/fupre-warns-against-admission-related-extortion-reassures-prospective-candidates-of-admission-opportunities",
+"title": "FUPRE Warns Against Admission-Related Extortion, Reassures Prospective Candidates Of Admission Opportunities – Federal University of Petroleum Resources Effurun",
+"uni": "I891860020",
+"uni_name": "Federal University of Petroleum Resource Effurun",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"The Management of the Federal University of Petroleum Resources, Effurun (FUPRE), has received credible reports of attempts by some unscrupulous individuals to exploit the ongoing 2026/2027 admission exercise by demanding money from parents, guardians and prospective students under the false pretext",
+"The University wishes to clarify that the recently released cut-off marks represent the merit cut-off for the current phase of the 2026/2027 admission exercise.",
+"FUPRE remains fully committed to giving qualified candidates every fair and legitimate opportunity to gain admission while ensuring that the 2026/2027 admission exercise is conducted transparently, fairly and in strict accordance with approved criteria and due process."
+],
+"hash": "5a5cfdacf6480611",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-17T06:13:13+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "31a300e4f522",
