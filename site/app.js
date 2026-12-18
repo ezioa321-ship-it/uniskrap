@@ -146,7 +146,7 @@ function card(o, extra = "") {
         ${o.degrees.length ? `<span>${h(o.degrees.map(d => DEGREE[d] || label(d)).join(", "))}</span>` : ""}
         ${o.intake ? `<span>Intake: ${h(o.intake)}</span>` : ""}</div>
       <div class="tags">${trust(o)} ${countdown(o)}</div>
-      ${o.summary ? `<p class="summary">${h(o.summary)}</p>` : ""}
+      ${o.summary ? `<p class="desc">${h(o.summary)}</p>` : ""}
       ${(g => g.length ? `<dl class="glance">${g.slice(0, 4).map(([k, v]) => `<div><dt>${h(k)}</dt><dd>${h(clip(v, 150))}</dd></div>`).join("")}</dl>
         ${o.src === "lead" ? `<p class="small muted">Quoted from the page, not checked. Checked ${h(o.checked || "—")}.</p>` : ""}`
         : `<p class="small muted">No duration, fee or funding details found on the page yet. Checked ${h(o.checked || "—")}.</p>`)(glance(o))}
