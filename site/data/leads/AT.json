@@ -1,30 +1,8 @@
 [
 {
-"id": "751785d6f71a",
-"url": "https://www.wu.ac.at/mitarbeitende/infos-fuer-lehrende/scholarship-of-teaching-and-learning",
-"title": "Scholarship of Teaching and Learning - Infos für Lehrende - Mitarbeitende",
-"uni": "I102248843",
-"uni_name": "Vienna University of Economics and Business",
-"country": "AT",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "0cd0e76c5864fefe",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
 "id": "104e6b2b005c",
 "url": "https://www.wu.ac.at/studierende/study-internationally/exchange-semester-master",
-"title": "Exchange semester (master) - Study internationally - Studierende",
+"title": "Exchange programs (master) – Study internationally",
 "uni": "I102248843",
 "uni_name": "Vienna University of Economics and Business",
 "country": "AT",
@@ -43,16 +21,22 @@
 "*Exchange places will be added after the main application period is officially closed.",
 "You can apply for up to seven universities per application period and rank them according to your preferences!"
 ],
-"hash": "e2a4e9b535ee9bb5",
+"summary": "On this page, you will find everything you need to know about applying for an exchange program, including exchange semesters, special programs, and double degree programs for selected master’s programs.",
+"facts": {
+"funding": "After you have been allocated an exchange place, you will receive an invitation to your WU email address to attend the grant and credit transfer session (German: Stipendien- und Anerkennungsveranstaltung).",
+"duration": "The International Office will email you about the final selection results approximately one month after the application deadline.",
+"language": "A confirmation about the language of instruction in your degree program may also be accepted."
+},
+"hash": "5a7101e942543b48",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "21e49c7e11ea",
 "url": "https://www.wu.ac.at/studium/bewerbung-und-zulassung",
-"title": "Bewerbung und Zulassung - Studium - WU (Wirtschaftsuniversität Wien)",
+"title": "Bewerbung und Zulassung – Studium",
 "uni": "I102248843",
 "uni_name": "Vienna University of Economics and Business",
 "country": "AT",
@@ -66,22 +50,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "In unserem Bewerbungsguide finden Sie alle relevanten Informationen zu den Voraussetzungen, dem Bewerbungs-/Aufnahmeverfahren und der Zulassung zu Ihrem Wunschstudium.",
+"facts": {},
 "hash": "436681441396d84d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "80153b44d3f7",
 "url": "https://www.wu.ac.at/studium/doktorat-phd",
-"title": "Doktorat / PhD - Studium - WU (Wirtschaftsuniversität Wien)",
+"title": "Doktorat / PhD – Studium",
 "uni": "I102248843",
 "uni_name": "Vienna University of Economics and Business",
 "country": "AT",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -91,10 +76,14 @@
 "snippets": [
 "Am Dienstag, 16. März 2027, findet ab 17:00 Uhr (s.t.)ein Informationsabend des Programmdirektors statt."
 ],
+"summary": "Die Doktorats- und PhD-Programme der WU haben eine Mindeststudiendauer von 6 Semestern.",
+"facts": {
+"language": "Die Unterrichtssprache der PhD-Programme in Finance und International Business Taxation ist Englisch, jene der Doktoratsprogramme deutsch."
+},
 "hash": "80e23fecf3543a3a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -118,56 +107,457 @@
 "Studiendauer 4 Semester ECTS-Credits 120 Unterrichtssprache Deutsch Studientyp Vollzeitstudium Bewerbungszeitraum Frühjahr 2027",
 "Studiendauer 5 Semester ECTS-Credits 150 Unterrichtssprache Deutsch Studientyp Vollzeitstudium Bewerbungszeitraum Frühjahr 2027"
 ],
+"summary": "Entdecken Sie das vielfältige Master-Angebot der WU Wien. Finden Sie das passende Studium für Ihre Karriere. Jetzt mehr erfahren!",
+"facts": {
+"duration": "Studiendauer 4 Semester ECTS-Credits 120 Unterrichtssprache Deutsch und Englisch Studientyp Vollzeitstudium Bewerbungszeitraum Frühjahr 2027",
+"language": "Studiendauer 4 Semester ECTS-Credits 120 Unterrichtssprache Deutsch und Englisch Studientyp Vollzeitstudium Bewerbungszeitraum Frühjahr 2027",
+"funding": "Finden Sie hier das passende Stipendium für Ihr Masterstudium an der WU."
+},
 "hash": "a5997e45c7d39bb4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "0f8d4880e114",
-"url": "https://careers.univie.ac.at/wie-bewerben",
-"title": "Arbeitgeberin Universität Wien | Bewerben",
-"uni": "I129774422",
-"uni_name": "University of Vienna",
+"id": "0301cc72fccf",
+"url": "https://www.fh-joanneum.at/architektur/master",
+"title": "Architektur",
+"uni": "I103365165",
+"uni_name": "FH JOANNEUM University of Applied Sciences",
 "country": "AT",
 "kind": "admission",
 "degrees": [
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "dd3a5ad6707f3f2c",
+"intake_2027": true,
+"snippets": [
+"Online, 2027, 16:00 – 17:00 Uhr",
+"Ball der Technik 2027",
+"Congress Graz, 2027, 19:45 – 04:00 Uhr",
+"FH JOANNEUM Graz, Kapfenberg und Bad Gleichenberg, 2027, jeweils 08:30 – 13:00 Uhr"
+],
+"summary": "Mit unserem Architektur-Studium bieten wir Ihnen eine interaktive und fächerübergreifende Ausbildung, die Ihnen ein vielfältiges Berufsfeld eröffnet.",
+"facts": {
+"duration": "Berufsermöglichend / 4 Semester / 120 ECTS",
+"language": "Unterrichtssprache"
+},
+"hash": "564133c5f356a6cb",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
-"id": "e2e8131ce345",
-"url": "https://studieren.univie.ac.at/studienangebot/masterstudien",
-"title": "Masterstudien",
-"uni": "I129774422",
-"uni_name": "University of Vienna",
+"id": "689cdd039b5e",
+"url": "https://www.fh-joanneum.at/bankmanagement/master",
+"title": "Bankmanagement",
+"uni": "I103365165",
+"uni_name": "FH JOANNEUM University of Applied Sciences",
 "country": "AT",
 "kind": "admission",
 "degrees": [
 "masters"
 ],
 "subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Online, 2027, 16:00 – 17:00 Uhr",
+"Ball der Technik 2027",
+"Congress Graz, 2027, 19:45 – 04:00 Uhr",
+"FH JOANNEUM Graz, Kapfenberg und Bad Gleichenberg, 2027, jeweils 08:30 – 13:00 Uhr"
+],
+"summary": "Das Masterstudium bereitet auf anspruchsvolle Fach- und Führungsaufgaben sowie die Herausforderungen der Digitalisierung in Banken im In- und Ausland vor.",
+"facts": {
+"duration": "Berufsbegleitend / 4 Semester / 120 ECTS",
+"language": "Unterrichtssprache"
+},
+"hash": "f494692e731796e9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "2a156907e202",
+"url": "https://www.fh-joanneum.at/european-joint-master-digital-and-sustainable-manufacturing-engineering/master",
+"title": "Digital and Sustainable Manufacturing Engineering – Master",
+"uni": "I103365165",
+"uni_name": "FH JOANNEUM University of Applied Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Online, 2027, 16:00 – 17:00 Uhr",
+"Ball der Technik 2027",
+"Congress Graz, 2027, 19:45 – 04:00 Uhr",
+"FH JOANNEUM Graz, Kapfenberg und Bad Gleichenberg, 2027, jeweils 08:30 – 13:00 Uhr"
+],
+"summary": "Werden Sie Expert:in in der Umsetzung des grünen & digitalen Wandels in der Fertigungstechnik und rüsten Sie sich für Führungsaufgaben in Industrie & Forschung.",
+"facts": {
+"duration": "Dual / 3 Semester / 90 ECTS",
+"language": "Unterrichtssprache"
+},
+"hash": "27a2c0a0391602fe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "164bbf979169",
+"url": "https://www.fh-joanneum.at/fahrzeugtechnik/master",
+"title": "Fahrzeugtechnik / Automotive Engineering",
+"uni": "I103365165",
+"uni_name": "FH JOANNEUM University of Applied Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"FH JOANNEUM Graz, 2027, 18:00 – 20:00 Uhr",
+"Online, 2027, 16:00 – 17:00 Uhr",
+"Ball der Technik 2027",
+"Congress Graz, 2027, 19:45 – 04:00 Uhr"
+],
+"summary": "Das Master-Studium \"Fahrzeugtechnik / Automotive Engineering\" steht für eine einzigartige Kombination aus Technik und Management.",
+"facts": {
+"duration": "Vollzeit / 4 Semester / 120 ECTS",
+"language": "Unterrichtssprache"
+},
+"hash": "fa354f7128ec05aa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "116f7af229ba",
+"url": "https://www.fh-joanneum.at/luftfahrt/master",
+"title": "Luftfahrt / Aviation",
+"uni": "I103365165",
+"uni_name": "FH JOANNEUM University of Applied Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Online, 2027, 16:00 – 17:00 Uhr",
+"Ball der Technik 2027",
+"Congress Graz, 2027, 19:45 – 04:00 Uhr",
+"FH JOANNEUM Graz, Kapfenberg und Bad Gleichenberg, 2027, jeweils 08:30 – 13:00 Uhr"
+],
+"summary": "Im Masterstudium können Sie sich in einer aeronautischen Disziplinspezialisieren und Ihre Kenntnisse in das „joanneum aeronautics“-Team einbringen.",
+"facts": {
+"duration": "Vollzeit / 4 Semester / 120 ECTS",
+"language": "Unterrichtssprache"
+},
+"hash": "4d85a961299fde66",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "887854905881",
+"url": "https://www.fh-joanneum.at/media-design/master",
+"title": "Studium Media Design",
+"uni": "I103365165",
+"uni_name": "FH JOANNEUM University of Applied Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Online, 2027, 16:00 – 17:00 Uhr",
+"Ball der Technik 2027",
+"Congress Graz, 2027, 19:45 – 04:00 Uhr",
+"FH JOANNEUM Graz, Kapfenberg und Bad Gleichenberg, 2027, jeweils 08:30 – 13:00 Uhr"
+],
+"summary": "Werden Sie Media-Designer:in und gestalten Sie Realfilme, 2D- und 3D-Animationen, VFX, Motion Graphics und Projekte im virtuellen Raum.",
+"facts": {
+"duration": "Berufsermöglichend / 4 Semester / 120 ECTS",
+"language": "Unterrichtssprache"
+},
+"hash": "fc80cf19cb2d6088",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "b6f035c16810",
+"url": "https://www.fh-joanneum.at/sound-design/master",
+"title": "Studium Sound Design",
+"uni": "I103365165",
+"uni_name": "FH JOANNEUM University of Applied Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Online, 2027, 16:00 – 17:00 Uhr",
+"Ball der Technik 2027",
+"Congress Graz, 2027, 19:45 – 04:00 Uhr",
+"FH JOANNEUM Graz, Kapfenberg und Bad Gleichenberg, 2027, jeweils 08:30 – 13:00 Uhr"
+],
+"summary": "Im Designstudium vertiefen Sie sich in die Gestaltung und Aufbereitung von Klang. Sie gestalten Klänge für Filme, Computerspiele, Audiologos und Markenjingles.",
+"facts": {
+"duration": "Berufsermöglichend / 4 Semester / 120 ECTS",
+"language": "Unterrichtssprache"
+},
+"hash": "4028314057ee7405",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "3d47237416fa",
+"url": "https://www.fh-joanneum.at/soziale-arbeit/master",
+"title": "Soziale Arbeit – Masterstudium",
+"uni": "I103365165",
+"uni_name": "FH JOANNEUM University of Applied Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Online, 2027, 16:00 – 17:00 Uhr",
+"Ball der Technik 2027",
+"Congress Graz, 2027, 19:45 – 04:00 Uhr",
+"FH JOANNEUM Graz, Kapfenberg und Bad Gleichenberg, 2027, jeweils 08:30 – 13:00 Uhr"
+],
+"summary": "Das Masterstudium bietet anwendungsorientierte Module wie Internationale und interkulturelle Sozialarbeit oder Sozialwirtschaft und Sozialmanagement.",
+"facts": {
+"duration": "Berufsbegleitend / 4 Semester / 120 ECTS",
+"language": "Unterrichtssprache"
+},
+"hash": "12c893b1d9fd522b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "e2e8131ce345",
+"url": "https://studieren.univie.ac.at/studienangebot/masterstudien",
+"title": "Studium finden mit dem Studienfilter – Universität Wien",
+"uni": "I129774422",
+"uni_name": "University of Vienna",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
 "business",
 "environment",
-"physical-sciences",
-"humanities"
+"computer-science",
+"physical-sciences"
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "eb5673bcb9a61d10",
+"summary": "Finden Sie Ihr passendes Bachelor-, Diplom- oder Masterstudium. Filtern Sie nach Studienart, Unterrichtssprache, Themengebiet oder Schlagwörtern.",
+"facts": {
+"language": "Suchen Sie nach Schlagwörtern oder filtern Sie nach Studienart, Unterrichtssprache oder Themengebiet."
+},
+"hash": "74c211d9d2601272",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "863c53cb67fc",
+"url": "https://www.donau-uni.ac.at/de/universitaet/fakultaeten/gesundheit-medizin/departments/psychosomatische-medizin-psychotherapie/news-veranstaltungen/veranstaltungen/2027/infoveranstaltung-ordentliches-msc-psychotherapie-25.02.2027.html",
+"title": "Online-Infoveranstaltung: Ordentliches Masterstudium Psychotherapie 25. Februar 2027",
+"uni": "I132976966",
+"uni_name": "Universität für Weiterbildung Krems",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Online-Infoveranstaltung: Ordentliches Masterstudium Psychotherapie 25. Februar 2027",
+"25.02.2027, 16:00"
+],
+"summary": "Das neue kostenfreie Masterstudium Psychotherapie: Online-Infoveranstaltung am 25. Februar 2027",
+"facts": {},
+"hash": "4a41e6d41ec5ef0d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "d69f2ce04095",
+"url": "https://www.donau-uni.ac.at/de/universitaet/fakultaeten/gesundheit-medizin/departments/psychosomatische-medizin-psychotherapie/news-veranstaltungen/veranstaltungen/2027/infoveranstaltung-ordentliches-msc-psychotherapie-27.01.2027.html",
+"title": "Online-Infoveranstaltung: Ordentliches Masterstudium Psychotherapie 27. Jänner 2027",
+"uni": "I132976966",
+"uni_name": "Universität für Weiterbildung Krems",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Online-Infoveranstaltung: Ordentliches Masterstudium Psychotherapie 27. Jänner 2027",
+"27.01.2027, 16:00"
+],
+"summary": "Erfahren Sie alles Wissenswerte bei der Informationsveranstaltung!",
+"facts": {},
+"hash": "9fe2f8dc71adc12b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "a01cd78d6909",
+"url": "https://www.donau-uni.ac.at/de/universitaet/fakultaeten/wirtschaft-globalisierung/departments/sicherheitsforschung/news-veranstaltungen/veranstaltungen/2027/exklusive-masterclass--security---resilience.html",
+"title": "Exklusive Masterclass: „Security & Resilience“",
+"uni": "I132976966",
+"uni_name": "Universität für Weiterbildung Krems",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Das Team des Zentrums für Infrastrukturelle Sicherheit am Department für Sicherheitsforschung lädt Sie herzlich vom 26. bis 28. August 2027 zur exklusiven Masterclass „Security & Resilience” ein.",
+"Tag 1: 26.08.2027",
+"Tag 2: 27.08.2027",
+"Tage 3: 28.08.2027"
+],
+"summary": "Exklusive Masterclass: „Security & Resilience“ an der Universität für Weiterbildung Krems",
+"facts": {},
+"hash": "52a0ad405dea68d9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "5365e37747ea",
+"url": "https://www.donau-uni.ac.at/de/universitaet/fakultaeten/wirtschaft-globalisierung/departments/wirtschafts-und-managementwissenschaften/news-veranstaltungen/veranstaltungen/2027/msc-info-session.html",
+"title": "Info-Session – MSc",
+"uni": "I132976966",
+"uni_name": "Universität für Weiterbildung Krems",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"28.01.2027, 14:00",
+"► Studienstart: Oktober 2027",
+"28. Jänner 2027, 14:00 Uhr, ONLINE"
+],
+"summary": "Sie sind bereit für den Schritt zum Master? Wir informieren Sie über unsere berufsbegleitenden Masterstudien und Certficate Programs in<br/>HR Management & Organisationspsychologie | Controlling & Finance | Marketing & Sales | Innovation | Management",
+"facts": {},
+"hash": "5e8223624d892bea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "10ff9e136ab1",
+"url": "https://www.donau-uni.ac.at/de/universitaet/service/alumni-club/news-und-veranstaltungen/veranstaltungen/2027/alumni-visit-art-for-art0.html",
+"title": "Alumni-Visit",
+"uni": "I132976966",
+"uni_name": "Universität für Weiterbildung Krems",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"10.02.2027, 15:00",
+"Wann: Mittwoch, 10. Februar 2027",
+"Anmeldung ab Jänner 2027 möglich!"
+],
+"summary": "Wir freuen uns sehr, unsere Alumna Petra Höfinger an ihrem Arbeitsplatz bei ART for ART besuchen zu dürfen und dabei einen exklusiven Blick hinter die Kulissen zu erhalten.",
+"facts": {},
+"hash": "87276e7b023ea20f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "0d484bf1e01d",
+"url": "https://www.donau-uni.ac.at/de/universitaet/service/alumni-club/news-und-veranstaltungen/veranstaltungen/2027/online-talk-brinkmann.html",
+"title": "Alumni-Club – Expert Insights",
+"uni": "I132976966",
+"uni_name": "Universität für Weiterbildung Krems",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"19.01.2027, 19:00",
+"Wann: Dienstag, 19. Jänner 2027"
+],
+"summary": "Wie verändert die Digitalisierung unsere Wahrnehmung von Kunst? Und was geht verloren oder entsteht neu, wenn wir Kunst nicht mehr nur im Original erleben? Diese Fragen möchten wir gemeinsam mit Ihnen beleuchten, diskutieren und darüber nachdenken, wie sich Kunsterfahrung im postdigitalen Zeitalter ",
+"facts": {},
+"hash": "9ae3863365f05cb6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "a08b9d31a0a9",
@@ -178,7 +568,6 @@
 "country": "AT",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -192,22 +581,25 @@
 "Admission time: until 16.11. Application deadline for non EU or EWR Students: 05.09. Teaching and examination period: Start: 01.10., End: 01.02. ADMISSION FOR SUMMER TERM",
 "Regular admission time: until 16.04. Application deadline for non EU or EWR Students: 05.02. Teaching and examination period: Start: 01.03., End: Beginning of July"
 ],
+"summary": "A degree in an approved postsecondary education unit, comparable in form and content to a masters degree and providing the student with the required basic knowledge to participate in a doctoral program.",
+"facts": {
+"duration": "You also have to register with the municipal authority/magistrate (Magistrat, Bezirkshauptmannschaft) within the first 3 months of your stay and you will receive a confirmation of registration."
+},
 "hash": "093a74d831aa631f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "2b741f38ad40",
 "url": "https://www.tuwien.at/forschung/tuw-doctoral-center",
-"title": "TUW Doctoral Center | TU Wien",
+"title": "TUW Doctoral Center",
 "uni": "I145847075",
 "uni_name": "TU Wien",
 "country": "AT",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -217,10 +609,12 @@
 "snippets": [
 "Datum: 07.01.2027 und 08.01.2027"
 ],
+"summary": "Das TU Wien Doctoral Center unterstützt die gesamte Doktoratsausbildung an der TU Wien.",
+"facts": {},
 "hash": "d1857a7165e6e25b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -237,14 +631,20 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
-"Der Weg zur Zulassung 2026/2027",
-"Die Registrierung zur Online-Voranmeldung für das Aufnahmeverfahren für das Studienjahr 2026/2027 ist beendet."
+"Online-Voranmeldung 2027/2028",
+"Die Registrierung zur Online-Voranmeldung für das Studienjahr 2027/28 findet von 01. März 2027 bis 30. April 2027 statt.",
+"Der Link zur Registrierung wird ab 01. März 2027 an dieser Stelle freigeschalten.",
+"01. März bis 05. Mai 2027"
 ],
-"hash": "28da4289221e7e65",
+"summary": "Sie wollen Master Vergleichende Biomedizin an der Vetmeduni Austria studieren? Hier finden Sie die einzelnen Schritte bis zur Zulassung.",
+"facts": {
+"funding": "Stipendien, Preise & Förderungen"
+},
+"hash": "70e4c5bd8a6012d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "7aba36d98c33",
@@ -260,16 +660,20 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
-"Veröffentlichung Interviewtermine IMHAI - Aufnahmeverfahren 2026/2027",
-"Interviewtermine für das Masterstudium IMHAI - Aufnahmeverfahren 2026/2027",
-"Der Weg zur Zulassung 2026/2027",
-"Die Registrierung zur Online-Voranmeldung für das Aufnahmeverfahren für das Studienjahr 2026/2027 ist beendet."
+"Online-Voranmeldung 2027/2028",
+"Die Registrierung zur Online-Voranmeldung für das Studienjahr 2027/28 findet von 01. März 2027 bis 30. April 2027 statt.",
+"Der Link zur Registrierung wird ab 01. März 2027 an dieser Stelle freigeschalten.",
+"01. März bis 05. Mai 2027"
 ],
-"hash": "5663183536bdbbd2",
+"summary": "Sie wollten Master Mensch-Tier-Beziehung an der Vetmeduni Austria studieren? Hier finden Sie die einzelnen Schritte bis zur Zulassung.",
+"facts": {
+"funding": "Stipendien, Preise & Förderungen"
+},
+"hash": "f7fd1e3acf0c23f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "22da8e7991df",
@@ -285,10 +689,14 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Vetmeduni Austria Masterstudien: Master Vergleichende Biomedizin - Master Mensch-Tier-Beziehung - Master Digitalisierung im Tiergesundheitsmanagement",
+"facts": {
+"funding": "Stipendien, Preise & Förderungen"
+},
 "hash": "2b9c32f4ceb2dfba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -307,10 +715,16 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Masterstudium Evolutionary Genomics and Systems Biology (In Kooperation mit der Universität Wien) an der Vetmeduni Wien: ✓ Gliederung ✓ Zulassungsvoraussetzungen ✓ Studienplan",
+"facts": {
+"funding": "Stipendien, Preise & Förderungen",
+"language": "Unterrichtssprache",
+"duration": "Das Masterstudium umfasst 4 Semester mit einer Gesamtzahl von 120 ECTS-Punkten."
+},
 "hash": "0fc6549f7a27b1d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -322,17 +736,22 @@
 "country": "AT",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "daf3333f04764ed6",
+"summary": "Masterstudium Vergleichende Biomedizin an der Vetmeduni Austria studieren - Berufsfelder: ✓ Pharma ✓ Produktentwicklung ✓ Forschung",
+"facts": {
+"funding": "Stipendien, Preise & Förderungen",
+"language": "Unterrichtssprache",
+"duration": "Master's Thesis: 1 Semester"
+},
+"hash": "59c9e85f5456257e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "1f42a0ee9c19",
@@ -348,11 +767,17 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "caea00b0d8678906",
+"summary": "Master Wildtierökologie und Wildtiermanagement in Wien: ✓ In Kooperation mit der BOKU ✓ Wildtierökologie ✓ Wildtiermanagement ✓ Limnologie ✓ Wildtiermedizin",
+"facts": {
+"funding": "Stipendien, Preise & Förderungen",
+"language": "Unterrichtssprache",
+"duration": "Das Masterstudium umfasst 4 Semester mit einer Gesamtzahl von 120 ECTS-Punkten."
+},
+"hash": "f4b2a0ed4709d3a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "84dec9f8b6bc",
@@ -363,19 +788,24 @@
 "country": "AT",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "medicine"
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "57340a1673e784fd",
+"summary": "Mensch-Tier-Beziehung Master an der Vetmeduni Austria studieren - Berufsfelder: ✓Ethik ✓Neurowissenschaften ✓Verhaltensbiologie ✓Tierschutz ►Zum Studium anmelden",
+"facts": {
+"funding": "Stipendien, Preise & Förderungen",
+"language": "Unterrichtssprache",
+"duration": "Das Masterstudium umfasst 4 Semester mit einer Gesamtzahl von 120 ECTS-Punkten."
+},
+"hash": "ccaa48705a2d1805",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "fbe1736501f7",
@@ -391,122 +821,181 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Die österreichische und internationale Wissenschaftslandschaft bietet zahlreiche Stipendien, Förderungen und Preise zur Unterstützung Studierender und Wissenschafter*innen.",
+"facts": {
+"funding": "Stipendien, Preise & Förderungen"
+},
 "hash": "9b688b77c7e1b6ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "c8f6c5b6258a",
-"url": "https://ista.ac.at/de/ausbildung/graduate-school",
-"title": "ISTA  | Graduate School",
-"uni": "I157556583",
-"uni_name": "Institute of Science and Technology Austria",
+"id": "3885aeabd7bd",
+"url": "https://www.modul.ac.at/programs/masters-programs/msc-in-management",
+"title": "MSc in Management",
+"uni": "I150545927",
+"uni_name": "MODUL University Vienna",
 "country": "AT",
-"kind": "scholarship",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science",
+"social-sciences",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"Open Day: 13 March 2027",
+"Open Day: 5 June 2027"
+],
+"summary": "MSc in Management combines ethics, business intelligence, sustainability, and personal development to foster the growth of future business leaders.",
+"facts": {
+"duration": "Over the course of two semesters, you will be mentored by a senior-level manager to learn first-hand how management decisions are made in the modern business environment."
+},
+"hash": "3724defd43b18153",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "632915d9d42f",
+"url": "https://www.modul.ac.at/study-at-mu/admissions/master-admissions",
+"title": "Master Admissions",
+"uni": "I150545927",
+"uni_name": "MODUL University Vienna",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science",
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Open Day: 13 March 2027",
+"Open Day: 5 June 2027"
+],
+"summary": "When applying to Modul University Vienna for a Master program, you need to meet the following admissions entry requirements.",
+"facts": {
+"duration": "Bachelor's Degree (minimum of 3 years)"
+},
+"hash": "2f09f44043322832",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "8496f37bbfe6",
+"url": "https://www.modul.ac.at/study-at-mu/admissions/phd-admissions",
+"title": "PhD Admissions",
+"uni": "I150545927",
+"uni_name": "MODUL University Vienna",
+"country": "AT",
+"kind": "admission",
 "degrees": [
 "doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "497f75f85dcf6808",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "ae6bfa991804",
-"url": "https://ista.ac.at/de/ausbildung/internship-und-scholarship",
-"title": "ISTA  | Internship",
-"uni": "I157556583",
-"uni_name": "Institute of Science and Technology Austria",
-"country": "AT",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "68b38fa562470171",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "4d488b0ead11",
-"url": "https://ista.ac.at/en/education/graduate-school",
-"title": "ISTA  | Graduate School",
-"uni": "I157556583",
-"uni_name": "Institute of Science and Technology Austria",
-"country": "AT",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "96ad3cb4a1609e58",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "c5a33d1388a5",
-"url": "https://ista.ac.at/en/education/internship-and-scholarship",
-"title": "ISTA  | Internship",
-"uni": "I157556583",
-"uni_name": "Institute of Science and Technology Austria",
-"country": "AT",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "078b2863d6212f94",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "f1b06dcf7a82",
-"url": "https://ista.ac.at/en/education/postdocs/sirius-fellowship",
-"title": "ISTA  | Sirius Fellowship",
-"uni": "I157556583",
-"uni_name": "Institute of Science and Technology Austria",
-"country": "AT",
-"kind": "scholarship",
-"degrees": [
-"masters"
 ],
 "subjects": [],
 "intake_2027": true,
 "snippets": [
-"Successful Fellows must begin their employment at ISTA on or around September 1, 2027.",
-"The closing date for the 2026 Call for Proposals was October 15, 2026 (2 pm CEST)"
+"Open Day: 13 March 2027",
+"Open Day: 5 June 2027"
 ],
-"hash": "2146a40cd3e8e9db",
+"summary": "When applying to Modul University Vienna for a PhD program, you need to meet the following admissions entry requirements.",
+"facts": {
+"duration": "Bachelor (3-year) and Master (2-year) diploma"
+},
+"hash": "5dc7188c353b49bd",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "86c2b41de3ae",
-"url": "https://ista.ac.at/en/research/research-funding",
-"title": "ISTA  | Research Funding",
-"uni": "I157556583",
-"uni_name": "Institute of Science and Technology Austria",
+"id": "4f95b166b5d8",
+"url": "https://www.modul.ac.at/study-at-mu/early-bird-offer---spring-2027",
+"title": "Early Bird Offer – Spring 2027",
+"uni": "I150545927",
+"uni_name": "MODUL University Vienna",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"computer-science",
+"social-sciences",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"Apply by the 15th of August 2026 and pay tuition by the 1st of September 2026 to take advantage of this limited-time offer to join our Spring 2027 intake.",
+"Application Deadline: Outside of the EU (NON-EU) and need a visa",
+"Application Deadline: 90 days visa free entry to Austria",
+"Application Deadline: EU / EEA citizen or resident"
+],
+"summary": "Apply by 15 August 2026 for €‎2000 off your first academic year.",
+"facts": {
+"tuition": "Apply by the 15th of August 2026 and pay tuition by the 1st of September 2026 to take advantage of this limited-time offer to join our Spring 2027 intake.",
+"duration": "The discount is split over 2 semesters at €1,000 per semester for a total of €2,000 in your first academic year.",
+"funding": "Even better: this Early Bird discount can be combined with scholarships or reductions."
+},
+"hash": "496b379b86078eaa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "1e640897cd9d",
+"url": "https://www.modul.ac.at/study-at-mu/early-commitment-bonus-spring-2027",
+"title": "Early Commitment Bonus – Spring 2027",
+"uni": "I150545927",
+"uni_name": "MODUL University Vienna",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Start at Modul University Vienna in Spring 2027 and receive up to €500 off your first tuition payment",
+"Explore your options at Modul University Vienna and find a Spring 2027 program that fits your ambitions.",
+"Apply for Spring 2027",
+"Available for eligible Spring 2027 applicants"
+],
+"summary": "Apply by 1 January 2027 for €500 off your first tuition payment.",
+"facts": {
+"funding": "Scholarships and tuition reductions may help make your studies at MU more accessible."
+},
+"hash": "46070ee122054254",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "117924811f4b",
+"url": "https://www.modul.ac.at/study-at-mu/tuition-fees/graduate-excellence-scholarship",
+"title": "Graduate Excellence Scholarship",
+"uni": "I150545927",
+"uni_name": "MODUL University Vienna",
 "country": "AT",
 "kind": "scholarship",
 "degrees": [
@@ -515,40 +1004,78 @@
 "subjects": [
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
-"hash": "d586f81d02c57b5f",
+"intake_2027": true,
+"snippets": [
+"Open Day: 13 March 2027",
+"Open Day: 5 June 2027"
+],
+"summary": "Reward your academic achievements with MU’s Graduate Excellence Scholarship, offering tuition support for high-performing master’s applicants.",
+"facts": {
+"funding": "Graduate Academic Excellence Scholarship",
+"tuition": "Successful applicants can receive a tuition fee reduction of up to 25% for the MSc programs and up to 50% for the MBA program, based on their academic qualifications and achievements."
+},
+"hash": "5e8466753196c32d",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "d75cf9e0c3f9",
-"url": "https://www.plus.ac.at/karriere/informationen-zur-bewerbung",
-"title": "FAQs zum Bewerbungsprozess - Universität Salzburg",
-"uni": "I182212641",
-"uni_name": "University of Salzburg",
+"id": "02313df2c92b",
+"url": "https://www.modul.ac.at/study-at-mu/tuition-fees/phd--next-generation-scholarship",
+"title": "PhD Next Generation Scholarship",
+"uni": "I150545927",
+"uni_name": "MODUL University Vienna",
 "country": "AT",
-"kind": "admission",
+"kind": "scholarship",
 "degrees": [
-"masters"
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Open Day: 13 March 2027",
+"Open Day: 5 June 2027"
+],
+"summary": "Advance your research career with MU’s PhD Next Generation Scholarship, supporting talented candidates shaping innovative, global solutions.",
+"facts": {
+"funding": "PhD Next Generation Scholarship",
+"tuition": "Successful applicants can receive a tuition fee reduction of up to 75%, based on the quality of their research proposal, academic qualifications and achievements."
+},
+"hash": "c9a5922a3295bb7b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "c8f6c5b6258a",
+"url": "https://ista.ac.at/de/ausbildung/graduate-school",
+"title": "Graduate School",
+"uni": "I157556583",
+"uni_name": "Institute of Science and Technology Austria",
+"country": "AT",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "aaad2999f8e0b8ba",
+"summary": "Graduate School Die Ausbildung von PhD-Studierenden ist zentraler Bestandteil der Mission des Institute of Science and Technology Austria (ISTA). Unsere Graduate School bietet dazu ein interdisziplinäres PhD-Programm an, welches Studierende zu Expert:innen in ihrem Fachbereich ausbildet. Kommunik",
+"facts": {},
+"hash": "497f75f85dcf6808",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "820306d1211e",
-"url": "https://www.plus.ac.at/studium/foerderungen-und-stipendien",
-"title": "Förderungen und Stipendien - Universität Salzburg",
-"uni": "I182212641",
-"uni_name": "University of Salzburg",
+"id": "ae6bfa991804",
+"url": "https://ista.ac.at/de/ausbildung/internship-und-scholarship",
+"title": "Internship",
+"uni": "I157556583",
+"uni_name": "Institute of Science and Technology Austria",
 "country": "AT",
 "kind": "scholarship",
 "degrees": [
@@ -557,30 +1084,56 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "53c70021343c26ce",
+"summary": "Internship Bachelor- oder Master-Studierende, die gerne mehr Praxiserfahrung im wissenschaftlichen Arbeiten und Forschen sammeln möchten, können sich für ein Internship am Institute of Science and Technology Austria (ISTA) bewerben. Während des Bachelor- oder Masterstudiums ist dies eine ausge",
+"facts": {},
+"hash": "68b38fa562470171",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "692599062ca3",
-"url": "https://personalabteilung.unileoben.ac.at/bewerberinnen",
-"title": "BewerberInnen",
-"uni": "I182712176",
-"uni_name": "Montanuniversität Leoben",
+"id": "4d488b0ead11",
+"url": "https://ista.ac.at/en/education/graduate-school",
+"title": "Graduate School",
+"uni": "I157556583",
+"uni_name": "Institute of Science and Technology Austria",
 "country": "AT",
-"kind": "admission",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Graduate School Educating PhD students is a core mission of the Institute of Science and Technology Austria (ISTA). Our Graduate School offers an interdisciplinary PhD program that supports students in becoming experts in their fields while fostering communication and collaboration across researc",
+"facts": {},
+"hash": "96ad3cb4a1609e58",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "c5a33d1388a5",
+"url": "https://ista.ac.at/en/education/internship-and-scholarship",
+"title": "Internship",
+"uni": "I157556583",
+"uni_name": "Institute of Science and Technology Austria",
+"country": "AT",
+"kind": "scholarship",
 "degrees": [
 "masters"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "5b842d8c141f1423",
+"summary": "Internship Bachelor’s or master’s degree students who would like to gain more research experience are invited to apply for internships at Institute of Science and Technology Austria (ISTA). Taking part in such opportunities during your bachelor’s and/or master’s studies is a great way to gain",
+"facts": {},
+"hash": "078b2863d6212f94",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -603,16 +1156,21 @@
 "Freitag, 16. April 2027",
 "Freitag, 11. Juni 2027"
 ],
-"hash": "2050138dd77fec17",
+"summary": "Vertiefe dein Wissen mit einem Masterabschluss an der Montanuniversität Leoben. Entdecke unser vielfältiges Angebot und starte deine Karriere noch heute!",
+"facts": {
+"duration": "Vertiefe dein Wissen im Masterstudium an der Montanuniversität Leoben in vier Semestern (120 ECTS) und schließe mit der Masterarbeit ab.",
+"language": "(EN) Unterrichtssprache Englisch"
+},
+"hash": "8c4fa99a8524fec9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "acea2c769ae0",
 "url": "https://www.unileoben.ac.at/studium/master/prozesse/recyclingtechnik",
-"title": "Recyclingtechnik | Masterstudium",
+"title": "Recyclingtechnik – Masterstudium",
 "uni": "I182712176",
 "uni_name": "Montanuniversität Leoben",
 "country": "AT",
@@ -623,16 +1181,21 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Werde zum Experten oder zur Expertin in der Kreislaufwirtschaft und erlerne die Strategien effizienter Recylingtechniken. Jetzt informieren und loslegen!",
+"facts": {
+"duration": "Studiendauer: 4 Semester",
+"language": "Unterrichtssprache: Deutsch"
+},
 "hash": "6b3a7fccfcd5ba18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "a809e69986f5",
 "url": "https://www.unileoben.ac.at/studium/studierende/stipendien-und-preise",
-"title": "Stipendien für dein Studium an der Montanuniversität Leoben",
+"title": "Stipendien und Preise",
 "uni": "I182712176",
 "uni_name": "Montanuniversität Leoben",
 "country": "AT",
@@ -646,11 +1209,170 @@
 "WKO-Forschungsstipendien 2026/2027",
 "Im Sommersemester 2027 (voraussichtlich Juni 2027) wird eine Abschlussveranstaltung mit den Stipendiat/innen und deren Familien, den Vertreter/innen der Hochschulen, den Jury-Mitgliedern, den Betreuer/innen sowie den Vertreter/innen der WKO Steiermark stattfinden (Termin und Ort werden noch bekannt "
 ],
+"summary": "Du studierst an der Montanuni Leoben? Informiere dich über Stipendien und finde Unterstützung, die zu dir und deinem Weg passt.",
+"facts": {
+"funding": "Stipendien und Preise"
+},
 "hash": "95a18db33136ebfa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "22dd01882682",
+"url": "https://www.webster.ac.at/academics/graduate.php",
+"title": "Master's Degree Programs",
+"uni": "I185278702",
+"uni_name": "Webster Vienna Private University",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Mar 19, 2027: WVPU 2027 Open House",
+"May 15, 2027: WVPU 2027 Commencement Ceremony at Hofburg Imperial Palace, Vienna"
+],
+"summary": "At Webster Vienna, our advanced degree options provide our students with the skills and competencies necessary to engage in an increasingly interconnected world.",
+"facts": {
+"language": "Our master’s degrees are taught in the English language, so applicants must have a",
+"duration": "We also offer one- and two-year duration degrees"
+},
+"hash": "ec322ed2563dd5d3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "98f682e7a5fb",
+"url": "https://www.webster.ac.at/admissions/admissions-contact.php",
+"title": "Contact Admissions",
+"uni": "I185278702",
+"uni_name": "Webster Vienna Private University",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Contact Admissions - For general inquiries, campus tours and introductory appointment requests, find your point of contact.",
+"facts": {
+"funding": "General scholarship and transfer credit inquiries"
+},
+"hash": "1a5d186ec4e2bed3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "cf7a82680c1a",
+"url": "https://www.webster.ac.at/admissions/index.php",
+"title": "Admissions",
+"uni": "I185278702",
+"uni_name": "Webster Vienna Private University",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Spring 2027 - Spring 2028",
+"NOTE: All students must arrive on campus one week before the start date of the term,",
+"Spring Semester 2027",
+"Fall Semester 2027"
+],
+"summary": "The admissions team is here to assist you with the application process for a bachelor's or master's degree at Webster University Vienna.",
+"facts": {
+"duration": "Transcripts showing attendance for the previous four years at a secondary school taught",
+"language": "Transcripts showing attendance for a bachelor degree taught in English, or",
+"funding": "** No scholarship applications possible; only limited places available in required",
+"tuition": "campus network receive a 10% tuition reduction (5% for extended family)."
+},
+"hash": "cb3f609bfb2cfbdb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "78be92b049cd",
+"url": "https://www.webster.ac.at/admissions/studyabroad.php",
+"title": "Study Abroad",
+"uni": "I185278702",
+"uni_name": "Webster Vienna Private University",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Webster University offers an unparalleled network of campuses on four continents in nine countries worldwide, including Vienna, Austria. Get started today!",
+"facts": {
+"duration": "You may choose to study one term or more at one of our international"
+},
+"hash": "32bc7ca0a0d2a1cf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "79ffc09fb3ce",
+"url": "https://www.webster.ac.at/financialinformation/tuitionandfees.php",
+"title": "Tuition and Fees",
+"uni": "I185278702",
+"uni_name": "Webster Vienna Private University",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"social-sciences",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Webster University's tuition rates listed below are for the 2026–2027 academic year",
+"2026-2027 Tuition Rates",
+"course in 2026–2027 will cost 2,340 euros.",
+"For example, a 3-credit course in 2026–2027 will cost 2,340 euros."
+],
+"summary": "Before embarking on your one-of-a-kind Study Abroad experience, check out Webster Vienna's tuition and fees, including undergraduate and graduate tuition costs.",
+"facts": {
+"tuition": "Webster University's tuition rates listed below are for the 2026–2027 academic year",
+"duration": "Fee for one semester (excluding miscellaneous fees)",
+"funding": "Scholarships, grants and discounts are deducted from the first installment."
+},
+"hash": "aee2db591ea9572a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "954d180550e0",
@@ -661,7 +1383,6 @@
 "country": "AT",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -676,16 +1397,22 @@
 "May 31, 2027 - Candidates from visa-required countries will receive a status update latest on this date.",
 "August 1, 2027 - Candidates needing no visa to Austria will receive a status update latest on this date."
 ],
-"hash": "aa81b11f478d363e",
+"summary": "Get started on your CEU PhD journey: find out if you’re eligible, review deadlines, gather documents, apply online, and follow your application status",
+"facts": {
+"duration": "35 Years News (15)",
+"language": "If the language of instruction is not clearly stated in your university academic records, upload an official letter from your university confirming that you were/are being taught exclusively in English throughout your studies.",
+"tuition": "CEU charges an application fee of EUR 30 for each candidate irrespective of the number of programs applied to in the given admissions cycle."
+},
+"hash": "a2361cead9b09fcd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "7e8b4dc28442",
 "url": "https://www.ceu.edu/admissions/financial-aid",
-"title": "Funding Your Studies at CEU | Finanical Aid | Central European University",
+"title": "Funding Your Studies at CEU – Finanical Aid",
 "uni": "I198945027",
 "uni_name": "Central European University",
 "country": "AT",
@@ -705,44 +1432,22 @@
 "For students arriving after the program start date, stipends are paid out on a pro-rated basis starting from the arrival date on campus.",
 "If you are a continuing student, you will receive your first stipend once your program officially starts in the actual academic year."
 ],
-"hash": "5111cbd5c4ed3549",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"summary": "Discover funding your studies and financial aid at CEU. Explore costs, scholarships, and support options to help you manage your education expenses.",
+"facts": {
+"duration": "35 Years News (15)",
+"funding": "Scholarships Funded by CEU Supporters",
+"tuition": "This is a merit-based award, which may cover up to 50% of the tuition fee (up to €4,000 per academic year)."
 },
-{
-"id": "b9983ec60cc9",
-"url": "https://www.ceu.edu/admissions/financial-aid/external-funding-opportunities",
-"title": "External Funding Opportunities at CEU",
-"uni": "I198945027",
-"uni_name": "Central European University",
-"country": "AT",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"social-sciences",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"January 15, 2027",
-"January 31, 2027",
-"February 1, 2027"
-],
-"hash": "157dfeaa52a9f931",
+"hash": "dacbb48031d82b94",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "8a4020684cae",
 "url": "https://www.ceu.edu/admissions/financial-aid/student-scholarships",
-"title": "CEU Student Scholarships | Central European University",
+"title": "CEU Student Scholarships",
 "uni": "I198945027",
 "uni_name": "Central European University",
 "country": "AT",
@@ -760,11 +1465,17 @@
 "snippets": [
 "Please note that applications for this scholarship will be open only to those candidates who applied in Round 1 (by October 15, 2026, deadline) for an eligible MA program and passed the first stage of the admission process."
 ],
-"hash": "b86dd28d3cd94e19",
+"summary": "Explore student scholarships at Central European University (CEU) in Vienna. Discover scholarship opportunities to support your academic journey",
+"facts": {
+"duration": "35 Years News (15)",
+"funding": "Scholarships Funded by CEU Supporters",
+"tuition": "The scholarship provides a full tuition award, along with a monthly stipend and/or housing benefits, valued at €8,000 per academic year."
+},
+"hash": "ca4a62db1061c0bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "ef639ea670fb",
@@ -775,8 +1486,7 @@
 "country": "AT",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -791,11 +1501,18 @@
 "External financial aid options and other scholarship opportunities may be applicable in all rounds, depending on each one’s own specific deadline.",
 "Deadline: October 15, 2026 (23:59, Central European Time)"
 ],
-"hash": "ff0f884f939552e5",
+"summary": "Apply to a CEU master’s program: see if you're eligible, check deadlines, prepare documents, apply online, and track your admission status",
+"facts": {
+"duration": "35 Years News (15)",
+"funding": "External financial aid options and other scholarship opportunities may be applicable in all rounds, depending on each one’s own specific deadline.",
+"language": "If the language of instruction is not clearly stated in your academic records, upload an official letter from your university confirming that you were/are being taught exclusively in English throughout your studies.",
+"tuition": "CEU charges an application fee of EUR 30 for each candidate irrespective of the number of programs applied to in the given admissions cycle."
+},
+"hash": "42899332fcb13c64",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "1534c7d3ef7b",
@@ -806,7 +1523,6 @@
 "country": "AT",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -814,11 +1530,15 @@
 ],
 "intake_2027": true,
 "snippets": [],
-"hash": "fbc9401c4caccfcc",
+"summary": "This page provides step-by-step guidelines to those who wish to attend CEU as non-degree students for a limited period of time.",
+"facts": {
+"duration": "35 Years News (15)"
+},
+"hash": "6fc3ad6f82ff45ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "bca8c9f3e5f1",
@@ -834,7 +1554,6 @@
 ],
 "subjects": [
 "business",
-"social-sciences",
 "law"
 ],
 "intake_2027": true,
@@ -844,11 +1563,16 @@
 "The IPP request (for the 1st Tuition fee installment and/or the Enrollment fee) must be addressed to the Financial Aid Office via email to finaid@ceu.edu between June 1 and July 25. Please note that an IPP can only be approved if the Registration fee, the Enrollment fee, the OH fee payments as well ",
 "Please note that IPP requests cannot be submitted before June 1 or after July 25. December 2, 2026 - 2nd installment (50% of the fee)"
 ],
-"hash": "03c00f182afc8bd9",
+"summary": "Tuition and Other Fees for Bachelor's, Master's, Doctoral and non-degree programs at Central European University",
+"facts": {
+"tuition": "Tuition for each of CEU’s bachelor’s degree programs is €8,000 per year.",
+"duration": "Doctoral program in Economics (first 18 months)"
+},
+"hash": "7c28e69f6c8afa41",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "8a9635122396",
@@ -864,7 +1588,6 @@
 ],
 "subjects": [
 "business",
-"social-sciences",
 "law"
 ],
 "intake_2027": true,
@@ -874,11 +1597,16 @@
 "The IPP request (for the 1st Tuition fee installment and/or the Enrollment fee) must be addressed to the Financial Aid Office via email to finaid@ceu.edu between June 1 and July 25. Please note that an IPP can only be approved if the Registration fee, the Enrollment fee, the OH fee payments as well ",
 "Please note that IPP requests cannot be submitted before June 1 or after July 25. December 2, 2026 - 2nd installment (50% of the fee)"
 ],
-"hash": "03c00f182afc8bd9",
+"summary": "Tuition and Other Fees for Bachelor's, Master's, Doctoral and non-degree programs at Central European University",
+"facts": {
+"tuition": "Tuition for each of CEU’s bachelor’s degree programs is €8,000 per year.",
+"duration": "Doctoral program in Economics (first 18 months)"
+},
+"hash": "7c28e69f6c8afa41",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "0d129fb0bd38",
@@ -889,7 +1617,6 @@
 "country": "AT",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -900,31 +1627,38 @@
 "Start: Sommersemester 2027",
 "Der nächste Universitätslehrgang wird voraussichtlich im Sommersemester 2027 gestartet ."
 ],
+"summary": "Weltweit erbringen Universitäten, Fachhochschulen, Krankenanstaltenbetriebsgesellschaften und Rettungsdienste Aus- und Weiterbildungsleistungen auf höchstem Niveau.",
+"facts": {
+"duration": "Dauer: 2 Semester, berufsbegleitend"
+},
 "hash": "d131d80b1cdada4e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "da478b352226",
 "url": "https://www.medunigraz.at/clinical-fellowship",
-"title": "Medizinische Universität Graz | Clinical Fellowship",
+"title": "Medizinische Universität Graz – Clinical Fellowship",
 "uni": "I202276237",
 "uni_name": "Medical University of Graz",
 "country": "AT",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Ziel des Clinical Fellowships ist die Erweiterung der fachspezifischen Kenntnisse und Fertigkeiten innerhalb erfahrener Teams am LKH-Univ. Klinikum Graz.",
+"facts": {
+"funding": "Die Finanzierung sowie Organisation des Aufenthalts obliegt dem*der Fellow.-Die Finanzierung über Fördergeber*innen (offizielle Stipendiengelder…) ist zulässig, sofern diese die Rahmenbedingungen des Clinical Fellowship erlauben."
+},
 "hash": "71d3d85ccaafa3b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -948,18 +1682,20 @@
 "Dates for application in summer term 2027",
 "Deadline 1: MUGthesis entry of the dissertation topic by the main supervisor for Summer Term 2027: December 04th, 2026",
 "Deadline 2: Registration deadline for the admission interview: January 13th, 2027",
-"The admission interviews will take place during calendar weeks 8 and 9, 2027. (The exact date will be announced soon!)"
+"March 03th, 2027 AND/OR March 04th, 2027"
 ],
-"hash": "3aaa12c67b4e1fed",
+"summary": "The completion of a degree program in (human) medicine or dental medicine or of a related life science or engineer diploma/Master’s program is required for admission to the Doctoral Degree Program in Medical Science.",
+"facts": {},
+"hash": "411d3e0a6fa5c2af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "e90f20b46fc1",
 "url": "https://www.medunigraz.at/doktoratsstudien/phd-program",
-"title": "Medical University Graz | PhD program",
+"title": "Medical University Graz – PhD program",
 "uni": "I202276237",
 "uni_name": "Medical University of Graz",
 "country": "AT",
@@ -972,11 +1708,13 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "1ac9fa6ddc495991",
+"summary": "The PhD program at Med Uni Graz offers talented and highly motivated students excellent scientific training at an internationally competitive level.",
+"facts": {},
+"hash": "d7cb71395c8eac6c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "886f34b935db",
@@ -987,7 +1725,6 @@
 "country": "AT",
 "kind": "research_position",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -996,11 +1733,13 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "a302a94d8c8c2e52",
+"summary": "Project: Investigating subcellular iron fluxes in cancer cells by high-resolution fluorescence microscopy",
+"facts": {},
+"hash": "2da1b23c6878ca14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "d072b19e883a",
@@ -1011,7 +1750,6 @@
 "country": "AT",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1021,10 +1759,16 @@
 "snippets": [
 "The next call for applications will be open in February 2027."
 ],
+"summary": "Join our cutting-edge PhD programs at one of Europe's leading universities in the field of medical research.",
+"facts": {
+"duration": "PhD students receive a fully funded working contract (30 hours/week) for three years (1 initial year + 2 years extension) including health insurance and social benefits.",
+"funding": "PhD students receive a fully funded working contract (30 hours/week) for three years (1 initial year + 2 years extension) including health insurance and social benefits.",
+"language": "The language of instruction is English and applicants are expected to be highly proficient in this language."
+},
 "hash": "b07c6f23b768e8c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1048,11 +1792,13 @@
 "Mit dem Wintersemester 2027/28 setzt die Paracelsus Medizinische Privatuniversität (PMU) in Salzburg einen weiteren Schritt in Richtung Internationalisierung: Das bisher deutschsprachige Pharmaziestudium wird künftig auch in englischer Sprache angeboten.",
 "Die internationale Erweiterung fällt mit einem besonderen Meilenstein zusammen: 2027 feiert das Pharmaziestudium an der PMU sein zehnjähriges Bestehen."
 ],
-"hash": "f7824dbc5fbf0a75",
+"summary": "Ab Herbst 2027 bietet die Paracelsus Medizinische Privatuniversität (PMU) ihr Pharmaziestudium erstmals auch in englischer Sprache an.",
+"facts": {},
+"hash": "61e236388f9c0b12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "b6fb4fe43cae",
@@ -1063,7 +1809,6 @@
 "country": "AT",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1071,11 +1816,16 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "cb13e362f0dd2369",
+"summary": "Sie forschen - wir fördern Ihr Talent! Verbinden Sie Beruf & Studium mit dem internationalen Doktoratsstudium an der Paracelsus Medizinische Privatuniversität. Jetzt erkunden.",
+"facts": {
+"funding": "Studiengebühr, Stipendien & Finanzierung",
+"duration": "Das Doktorat Medical Science wird in Englischer Sprache unterrichtet und dauert mindestens 3 Jahre."
+},
+"hash": "53f14a1024f02270",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "2889cdf6c065",
@@ -1084,7 +1834,7 @@
 "uni": "I27945538",
 "uni_name": "Paracelsus Medical University",
 "country": "AT",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
@@ -1093,11 +1843,15 @@
 "snippets": [
 "Damit wird der erste Jahrgang des Masterstudiums im Studienjahr 2026/2027 starten."
 ],
-"hash": "9a058b750060f3eb",
+"summary": "In nur 5 Jahren zum Abschluss. Kleingruppen & persönliche Betreuung. VR- und AR-Technologien. Früher Patient*innenkontakt. Auslandsaufenthalt in den USA.",
+"facts": {
+"funding": "Studiengebühr, Stipendien & Finanzierung"
+},
+"hash": "1ec9b942b30ad7f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "d6947c8a544f",
@@ -1106,7 +1860,7 @@
 "uni": "I27945538",
 "uni_name": "Paracelsus Medical University",
 "country": "AT",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
@@ -1117,18 +1871,134 @@
 "snippets": [
 "So gelingt der Start in die vielversprechende Karriere."
 ],
-"hash": "1dcd9522b116013a",
+"summary": "Der Masterstudiengang Pharmazie an der PMU in Salzburg ist das direkte Sprungbrett in eine gut bezahlte und zukunftssichere Branche. Jetzt informieren!",
+"facts": {
+"funding": "Studiengebühr, Stipendien & Finanzierung",
+"tuition": "die PMU übernimmt Ihre Studiengebühren iHv 40-70%"
+},
+"hash": "0b5efbecb9ad57e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "5b1dd48f0bee",
-"url": "https://www.pmu.ac.at/ueber-die-pmu/internationales/mobilitaeten/stipendien-zuschuesse-und-fellowships",
-"title": "Forschungsförderung bei der PMU: PMU-RIF und externe Stipendien",
-"uni": "I27945538",
-"uni_name": "Paracelsus Medical University",
+"id": "11d3be272041",
+"url": "https://www.uni-seeburg.at/studiengang/master/betriebswirtschaftslehre",
+"title": "Betriebswirtschaft (Master) > Berufsbegleitend",
+"uni": "I3130523916",
+"uni_name": "Seeburg Castle University",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "BWL Master Studium: ✔️Ideal für Berufstätige ✔️Flexibles E-Learning ✔️Master BWL ohne NC ➤ Jetzt anmelden!",
+"facts": {
+"duration": "Das Curriculum besteht aus 120 ECTS-Punkten, die Ihnen nach und nach für erfolgreich abgeschlossene Module gutgeschrieben werden.",
+"funding": "Daneben gibt es weitere Finanzierungsmöglichkeiten wie Stipendien, Studienkredite oder BAföG (für Studierende aus Deutschland)."
+},
+"hash": "1ae4021d1c9bd9ef",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "a291e9bd6a2c",
+"url": "https://www.uni-seeburg.at/studiengang/master/wirtschaftspsychologie",
+"title": "Wirtschaftspsychologie (Master) > Berufsbegleitend",
+"uni": "I3130523916",
+"uni_name": "Seeburg Castle University",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Wirtschaftspsychologie Master Studium: ✔️Neben dem Beruf ✔️In Wien & Seekirchen ✔️ Master WiPsy ohne NC ➤ Jetzt anmelden!",
+"facts": {
+"duration": "Das Curriculum besteht aus 120 ECTS-Punkten, die Ihnen nach und nach für erfolgreich abgeschlossene Module gutgeschrieben werden.",
+"funding": "Daneben gibt es weitere Finanzierungsmöglichkeiten wie Stipendien, Studienkredite oder BAföG (für Studierende aus Deutschland)."
+},
+"hash": "8fd540643dd3791d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "2a2bec3a7fb7",
+"url": "https://www.uni-seeburg.at/studiengang/promotion/doktorat-innovationsmanagement",
+"title": "Doktorat Innovationsmanagement > Berufsbegleitend",
+"uni": "I3130523916",
+"uni_name": "Seeburg Castle University",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Doktorat Innovationsmanagement: ✔️International anerkannter Doktor ✔️Bequem von Zuhause aus ✔️Blended Learning ➤ Jetzt anmelden!",
+"facts": {
+"duration": "1 Semester Vorsemester",
+"funding": "So haben alle Studierenden von Privatuniversitäten das gleiche Anrecht auf Stipendien wie jene von öffentlichen Universitäten."
+},
+"hash": "8bccfde6f0b363b4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "4e8c8d585a6b",
+"url": "https://www.uni-seeburg.at/studium/bewerbung",
+"title": "Bewerbung > Studium",
+"uni": "I3130523916",
+"uni_name": "Seeburg Castle University",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Bewerbung für ein Studium der Universität Schloss Seeburg ✔️Bewerbungsverfahren ✔️Zulassungsvoraussetzung ✔️Fristen ✔️...",
+"facts": {
+"duration": "Mindestalter 21 Jahre",
+"funding": "Informationen zu Finanzierung und Stipendien"
+},
+"hash": "6a17aa35e66c0d9c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "a0f14ebacf1b",
+"url": "https://www.uni-seeburg.at/studium/stipendium",
+"title": "Stipendien ━ SCU",
+"uni": "I3130523916",
+"uni_name": "Seeburg Castle University",
 "country": "AT",
 "kind": "scholarship",
 "degrees": [
@@ -1137,18 +2007,789 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "36404aaa1bf7cc1f",
+"summary": "Stipendien: ✔️staatliche Stipendien ✔️Leistungsstipendium ✔️Kriterien & Bewerbungsfrist ➤Jetzt Kontakt aufnehmen & beraten lassen",
+"facts": {
+"funding": "Alle Studierenden von Privatuniversitäten haben das gleiche Anrecht auf Stipendien wie jene von öffentlichen Universitäten."
+},
+"hash": "47d631e3035dcd9e",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
-"id": "6b3f0792d6ce",
-"url": "https://www.meduniwien.ac.at/web/phd-programmes-vienna",
-"title": "PhD und Doktoratsstudien | Studium an der MedUni Wien",
-"uni": "I76134821",
-"uni_name": "Medical University of Vienna",
+"id": "f26b9c9e0b17",
+"url": "https://www.mci.edu/en/study-at-mci/application-admission",
+"title": "Application & Admission – MCI Innsbruck",
+"uni": "I41073452",
+"uni_name": "Management Center Innsbruck",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"January 30, 2027",
+"January 12 & 13, 2027",
+"Save 10%* on all Executive Master's programs through February 7, 2027.",
+"Application Deadlines 2027/2028"
+],
+"summary": "MCI MANAGEMENT CENTER INNSBRUCK - THE ENTREPRENEURIAL SCHOOL® - International Bachelor- & Masterprograms in Business & Economic Sciences, Social Sciences and Engineering. Vocational studies for executives and future executives in Business, Nonprofit Management and Public Administration.",
+"facts": {
+"tuition": "*regular tuition fee minus 10%",
+"duration": "Bachelor diploma, confirmation of prospective completion of studies or equivalent diploma of a 3-year degree program at a national / international higher education institution",
+"funding": "Scholarships and grants"
+},
+"hash": "f927605bf1c82955",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "35b5cecf5054",
+"url": "https://www.mci.edu/en/study-at-mci/services/scholarships-grants",
+"title": "Scholarships & Grants – MCI Innsbruck",
+"uni": "I41073452",
+"uni_name": "Management Center Innsbruck",
+"country": "AT",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The application deadline is usually during the month of April"
+],
+"summary": "MCI MANAGEMENT CENTER INNSBRUCK - THE ENTREPRENEURIAL SCHOOL® - International Bachelor- & Masterprograms in Business & Economic Sciences, Social Sciences and Engineering. Vocational studies for executives and future executives in Business, Nonprofit Management and Public Administration.",
+"facts": {
+"funding": "International students (full-degree) , who are citizens of countries outside the European Union and the European Economic Area, can avail of a range of prestigious scholarships."
+},
+"hash": "86e915615f2c2ad7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "3dcb21cfbad2",
+"url": "https://www.hcw.ac.at/studium-weiterbildung/bewerbung-und-aufnahme",
+"title": "Bewerbung und Aufnahme",
+"uni": "I4210088715",
+"uni_name": "Hochschule Campus Wien",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"medicine",
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Voraussetzung zum Studium - Gewisse Zulassungsvoraussetzungen müssen erfüllt sein um sich für ein Studium an der Hochschule Campus Wien bewerben zu können.",
+"facts": {
+"duration": "eine Urkunde über den Abschluss eines mindestens dreijährigen Studiums mit 180 ECTS-Credits an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung,",
+"tuition": "Information zum Erlass der Studiengebühr bei Nachweis eines Behinderungsgrads von mindestens 50 %,",
+"funding": "Förderungen & Stipendien"
+},
+"hash": "586581e7ef899a8a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "7a3f6bc6020e",
+"url": "https://www.hcw.ac.at/studium-weiterbildung/bewerbung-und-aufnahme/ausbildungsvertrag",
+"title": "Ausbildungsvertrag",
+"uni": "I4210088715",
+"uni_name": "Hochschule Campus Wien",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Wenn Sie ein Fachhochschulstudium beginnen, schließt die Hochschule Campus Wien mit Ihnen als Studierende*r einen Ausbildungsvertrag ab. In diesem sind Rechte und Pflichten der*des Studierenden und der Hochschule Campus Wien festgelegt.",
+"facts": {},
+"hash": "5ef5d981f93f68dd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "2a298cace0dd",
+"url": "https://www.hcw.ac.at/studium-weiterbildung/bewerbung-und-aufnahme/buddy-netzwerk",
+"title": "Buddy Netzwerk",
+"uni": "I4210088715",
+"uni_name": "Hochschule Campus Wien",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Da Bewerbungsphase und Studienbeginn erfahrungsgemäß viele Fragen aufwerfen, bieten wir InteressentInnen bzw. BewerberInnen die Möglichkeit, sich mit einer höhersemestrigen Studentin, einem höhersemestrigen Studenten aus bestimmten technischen Studiengängen zu vernetzen.",
+"facts": {},
+"hash": "ab036e2d171d082e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "2f73c4b22023",
+"url": "https://hochschule-burgenland.at/studium-weiterbildung/bewerbung-und-aufnahme",
+"title": "Bewerbung und Aufnahme – Hochschule Burgenland",
+"uni": "I4210094037",
+"uni_name": "University of Applied Sciences Burgenland",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Wählen Sie Ihr Wunschstudium und melden Sie sich ganz einfach online zum Aufnahmeverfahren für das Studienjahr 2027/2028 an!",
+"Please note: the application deadline for applicants from third-party states ends 15 March.",
+"Bewerbung bis 31.03.2027 möglich",
+"Bewerbung bis 31.05.2027 möglich"
+],
+"summary": "Wählen Sie Ihr Wunschstudium und melden Sie sich ganz einfach online zum Aufnahmeverfahren für das Studienjahr 2027/2028 an!",
+"facts": {},
+"hash": "f652167cb389fe47",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "dcd958b148b7",
+"url": "https://hochschule-burgenland.at/studium-weiterbildung/bewerbung-und-aufnahme/faqs",
+"title": "Häufige Fragen – Hochschule Burgenland",
+"uni": "I4210094037",
+"uni_name": "University of Applied Sciences Burgenland",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Bewerbungsfristen für das Studienjahr 2027/28",
+"von 3. November 2026 bis 31. März 2027",
+"von 3. November 2026 bis 15. März 2027",
+"Die Bewerbungsperiode für das Studienjahr 2028/29 startet wieder mit November 2027. Sie können aber bereits vorab Infos zu Ihrem gewünschten Studiengang anfordern."
+],
+"summary": "Angefangen von den Zugangsvoraussetzungen bis hin zur Organisationsform des Studiums: Am Anfang jedes Ausbildungswegs stehen zunächst einmal viele Fragezeichen.",
+"facts": {
+"duration": "Bachelorstudiengänge (Vollzeit und berufsbegleitend) dauern in der Regel sechs Semester (180 ECTs) also drei Jahre, verlängert berufsbegleitende Bachelorstudien acht Semester.",
+"funding": "Welche Stipendien und Förderungen gibt es an der Hochschule Burgenland?"
+},
+"hash": "9a5c497e0b5e26f5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "00b987907726",
+"url": "https://www.phst.at/ausbildung/am-ende-des-studiums/masterpruefung",
+"title": "Masterprüfung – Pädagogische Hochschule Steiermark",
+"uni": "I4210100987",
+"uni_name": "University of Teacher Education Styria",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Informationen und Formulare zur Masterprüfung",
+"facts": {
+"duration": "Sondervertragslehrperson für entweder 20, 60 oder 90 ECTS-AP",
+"funding": "Stipendien & Förderungen"
+},
+"hash": "9d68799a5aa018ee",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "b1ee5fac1597",
+"url": "https://www.phst.at/ausbildung/vor-dem-studium/stipendien-foerderungen",
+"title": "Stipendien & Förderungen – Pädagogische Hochschule Steiermark",
+"uni": "I4210100987",
+"uni_name": "University of Teacher Education Styria",
+"country": "AT",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Auf dieser Seite möchten wir Ihnen eine praktische Link-Liste bieten, die Sie bei der Suche nach Behörden und Institutionen unterstützen soll.",
+"facts": {
+"duration": "Sondervertragslehrperson für entweder 20, 60 oder 90 ECTS-AP",
+"funding": "Stipendien & Förderungen"
+},
+"hash": "d5451f4b0c8b6eee",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "999edecfe650",
+"url": "https://www.phst.at/ausbildung/waehrend-des-studiums/masterarbeit",
+"title": "Masterarbeit – Pädagogische Hochschule Steiermark",
+"uni": "I4210100987",
+"uni_name": "University of Teacher Education Styria",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Allgemeine sowie spezifische Informationen für Masterarbeiten der Lehramtsstudien an der PH Steiermark.",
+"facts": {
+"duration": "Sondervertragslehrperson für entweder 20, 60 oder 90 ECTS-AP",
+"funding": "Stipendien & Förderungen"
+},
+"hash": "b1f3034bd0b74061",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "9236215ddd0e",
+"url": "https://www.phst.at/ausbildung/waehrend-des-studiums/masterarbeit/informationen-zu-masterarbeiten-primarstufe",
+"title": "Masterarbeiten Primarstufe – Pädagogische Hochschule Steiermark",
+"uni": "I4210100987",
+"uni_name": "University of Teacher Education Styria",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die PH Steiermark bietet Lehramtsstudien der Primarstufe, der Sekundarstufe Allgemeinbildung und Berufsbildung sowie Fort- und Weiterbildung für LehrerInnen aller Schultypen.",
+"facts": {
+"duration": "Sondervertragslehrperson für entweder 20, 60 oder 90 ECTS-AP",
+"funding": "Stipendien & Förderungen"
+},
+"hash": "9a10f195faca08ad",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "8d9ff6f47eac",
+"url": "https://www.phst.at/ausbildung/waehrend-des-studiums/masterarbeit/informationen-zu-masterarbeiten-primarstufe/masterarbeit-120-ec",
+"title": "Masterarbeit 120 EC – Pädagogische Hochschule Steiermark",
+"uni": "I4210100987",
+"uni_name": "University of Teacher Education Styria",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die PH Steiermark bietet Lehramtsstudien der Primarstufe, der Sekundarstufe Allgemeinbildung und Berufsbildung sowie Fort- und Weiterbildung für LehrerInnen aller Schultypen.",
+"facts": {
+"duration": "Sondervertragslehrperson für entweder 20, 60 oder 90 ECTS-AP",
+"funding": "Stipendien & Förderungen"
+},
+"hash": "3f27a351fa9d6047",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "446de6b98f10",
+"url": "https://www.phst.at/ausbildung/waehrend-des-studiums/masterarbeit/informationen-zu-masterarbeiten-primarstufe/masterarbeit-60/90-option-1",
+"title": "Masterarbeit 60/90 EC (TBV nach 31.12.2025) – Pädagogische Hochschule Steiermark",
+"uni": "I4210100987",
+"uni_name": "University of Teacher Education Styria",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die PH Steiermark bietet Lehramtsstudien der Primarstufe, der Sekundarstufe Allgemeinbildung und Berufsbildung sowie Fort- und Weiterbildung für LehrerInnen aller Schultypen.",
+"facts": {
+"duration": "Sondervertragslehrperson für entweder 20, 60 oder 90 ECTS-AP",
+"funding": "Stipendien & Förderungen"
+},
+"hash": "ef73fcea460b33df",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "97ebfe9965b8",
+"url": "https://www.phst.at/ausbildung/waehrend-des-studiums/masterarbeit/informationen-zu-masterarbeiten-primarstufe/masterarbeit-60/90-option-2",
+"title": "Masterarbeit 60/90 EC (TBV vor 01.01.2026) – Pädagogische Hochschule Steiermark",
+"uni": "I4210100987",
+"uni_name": "University of Teacher Education Styria",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die PH Steiermark bietet Lehramtsstudien der Primarstufe, der Sekundarstufe Allgemeinbildung und Berufsbildung sowie Fort- und Weiterbildung für LehrerInnen aller Schultypen.",
+"facts": {
+"duration": "Sondervertragslehrperson für entweder 20, 60 oder 90 ECTS-AP",
+"funding": "Stipendien & Förderungen"
+},
+"hash": "2384972720696444",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "13c6f5c26e19",
+"url": "https://www.phst.at/fortbildung-beratung/weiterbildung/masterlehrgaenge",
+"title": "Masterlehrgänge – Pädagogische Hochschule Steiermark",
+"uni": "I4210100987",
+"uni_name": "University of Teacher Education Styria",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die Masterlehrgänge der Pädagogischen Hochschule Steiermark im Überblick.",
+"facts": {
+"duration": "Sondervertragslehrperson für entweder 20, 60 oder 90 ECTS-AP",
+"funding": "Stipendien & Förderungen"
+},
+"hash": "13916fd937d5b256",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "a4625794f50a",
+"url": "https://www.da-vienna.ac.at/en/Admission/Application-Process",
+"title": "Application – Vienna School of International Studies",
+"uni": "I4210110766",
+"uni_name": "Diplomatic Academy of Vienna",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Diplomatische Akademie Wien - Vienna School of International Studies is the oldest professional school in the world, dedicated to preparing talented university and college graduates for international careers and positions of leadership in international organisations, the EU, in public service an",
+"facts": {},
+"hash": "8e14c9de184697c8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "ae923b8d1bc4",
+"url": "https://www.da-vienna.ac.at/en/Admission/FAQ",
+"title": "Vienna School of International Studies",
+"uni": "I4210110766",
+"uni_name": "Diplomatic Academy of Vienna",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Depending on the programme you are applying for, two or three academic recommendation letters have to be submitted by your respective referees.",
+"When after the application deadline will I be informed if I am accepted?",
+"Can I send the proof of English language (TOEFL, CPE, IELTS) after the application deadline?",
+"If you don’t have the proof of English language ready by the application deadline, you may send or hand it in later."
+],
+"summary": "The Diplomatische Akademie Wien - Vienna School of International Studies is the oldest professional school in the world, dedicated to preparing talented university and college graduates for international careers and positions of leadership in international organisations, the EU, in public service an",
+"facts": {
+"language": "Are there any obligatory courses taught in languages other than English?",
+"duration": "All test results must have been obtained in the past three years.",
+"funding": "a scholarship or tuition waiver?",
+"tuition": "The amount granted through scholarships and tuition waivers varies, but most cover between 20 and 50 percent of the current tuition fee."
+},
+"hash": "05fc097490fff1d9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "304198042a39",
+"url": "https://www.da-vienna.ac.at/en/Programmes/MSc-Digital-International-Affairs-DIA",
+"title": "Vienna School of International Studies",
+"uni": "I4210110766",
+"uni_name": "Diplomatic Academy of Vienna",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences",
+"law",
+"business",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Tuition fee: EUR 33,600* (4th MSc DIA programme, 2027-29)",
+"The tuition fee for the 2027-28 academic year will be EUR 16.400, for 2028-29 EUR 17,200. Due to inflation, tuition may be increased on an annual basis and will therefore be reassessed and approved each year.",
+"Early decision deadline",
+"Regular deadline"
+],
+"summary": "Do you want to stay ahead of the curve in today's digital world? The Master of Science in Digital International Affairs (MSc DIA) might be the perfect fit for you! With a curriculum that covers everything from big data and cybersecurity to digital diplomacy and international law, you will be prepare",
+"facts": {
+"duration": "The MSc DIA is a two-year full-time interdisciplinary programme on the digital transformation of international affairs equipping students with the knowledge and skills necessary to shape the international relations of tomorrow.",
+"language": "Language of instruction: English, with some optional courses offered in German and French",
+"tuition": "Tuition fee: EUR 33,600* (4th MSc DIA programme, 2027-29)"
+},
+"hash": "72d6a8e3ed344334",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "55313ca346ef",
+"url": "https://www.da-vienna.ac.at/en/Programmes/Master-of-Advanced-International-Studies-MAIS",
+"title": "Vienna School of International Studies",
+"uni": "I4210110766",
+"uni_name": "Diplomatic Academy of Vienna",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Tuition fee: EUR 33,600* (32nd MAIS programme, 2027-29)",
+"The tuition fee for the 2027-28 academic year will be EUR 16.400, for 2028-29 EUR 17,200. Due to inflation, tuition may be increased on an annual basis and will therefore be reassessed and approved each year.",
+"International applicants requiring an Austrian residence permit are encouraged to apply by 15 January to allow sufficient time for admission, residence permit processing and relocation arrangements before the start of studies."
+],
+"summary": "The Master of Advanced International Studies (MAIS) is a two-year academic programme, organised as a joint master's degree in cooperation with the University of Vienna. The MAIS programme is aimed at university and college graduates of all disciplines and all nationalities who wish to attain profoun",
+"facts": {
+"duration": "The Master of Advanced International Studies (MAIS) is a two-year academic programme, organised as a joint master's degree in cooperation with the University of Vienna.",
+"language": "Language of instruction: English, with some optional courses offered in German and French",
+"tuition": "Tuition fee: EUR 33,600* (32nd MAIS programme, 2027-29)"
+},
+"hash": "a17b59d5c449a035",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "724339dca8b2",
+"url": "https://fh-ooe.at/bewerbung/aufnahmeverfahren-hagenberg",
+"title": "Lust in Hagenberg zu studieren? Dann gleich bewerben! – FH OÖ",
+"uni": "I4210136249",
+"uni_name": "University of Applied Sciences Upper Austria",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Bewerbungsfrist für Studienstart im Herbst 2027",
+"Allgemeine Bewerbungsfrist: 30.06.2027",
+"Spezielle Bewerbungsfrist: 31.05.2027"
+],
+"summary": "Eine Bewerbung für das kommende Studienjahr ist immer ab 1. Oktober des Vorjahres (Studienstart berufsbegleitende Studiengänge meist schon im September, Vollzeit-Studiengänge Anfang Oktober) möglich.",
+"facts": {},
+"hash": "d783fcf69fb31c0c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "cc07f0ea295e",
+"url": "https://fh-ooe.at/bewerbung/aufnahmeverfahren-linz",
+"title": "Termine Aufnahmeverfahren – FH OÖ",
+"uni": "I4210136249",
+"uni_name": "University of Applied Sciences Upper Austria",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Aufnahmeverfahren 2027:"
+],
+"summary": "Die Einladung zum Aufnahmegespräch Sozial-, Public- & Nonprofit-Management erhalten Sie zeitgerecht per Mail.",
+"facts": {},
+"hash": "934daf7774c7d77a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "79f33d420152",
+"url": "https://fh-ooe.at/bewerbung/aufnahmeverfahren-steyr",
+"title": "5 Schritte zum Erfolg – FH OÖ",
+"uni": "I4210136249",
+"uni_name": "University of Applied Sciences Upper Austria",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Gibt es noch Fragen zu unseren 15 Studiengängen oder zum Studieren und Leben in Steyr im Allgemeinen?",
+"facts": {},
+"hash": "9451b74d6e004104",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "a0d92da587fa",
+"url": "https://fh-ooe.at/bewerbung/aufnahmeverfahren-wels",
+"title": "Aufnahmeverfahren – FH OÖ",
+"uni": "I4210136249",
+"uni_name": "University of Applied Sciences Upper Austria",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Auf unserer Online-Bewerbungsplattform können alle Interessierten die Bewerbungsunterlagen ganz einfach hochladen.",
+"facts": {},
+"hash": "afebd4732144eda6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "fc1e779aa227",
+"url": "https://www.kl.ac.at/de/person/bettina-schreiner-msc-msc",
+"title": "Bettina Schreiner MSc MSc – Karl Landsteiner Privatuniversität",
+"uni": "I4210149039",
+"uni_name": "Karl Landsteiner University of Health Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Schulreich, S., Stanika, R., Haddad, S., Ablinger, C., Hessenberger, M., Lindner, S., Schreiner, B., Bretterbauer, T., Shigemoto, R., & Obermair, G.",
+"facts": {
+"funding": "Stipendien und Finanzierung"
+},
+"hash": "e6a1cfe497693db6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "2a3ac12ccd76",
+"url": "https://www.kl.ac.at/de/person/ddr-lukas-moser-msc-phd",
+"title": "DDr. Lukas Moser MSc PhD – Karl Landsteiner Privatuniversität",
+"uni": "I4210149039",
+"uni_name": "Karl Landsteiner University of Health Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ökologische Auswirkungen orthopädischer Operationen: Plastikabfälle und CO₂-Emissionen bei endoprothetischen und arthroskopischen Operationen",
+"facts": {
+"duration": "Clinical follow-up 7-12 years after autologous chondrocyte implantation with a hydrogel scaffold (CaReS©) in knee cartilage defects.",
+"funding": "Stipendien und Finanzierung"
+},
+"hash": "d63eabd44e532e4f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "11c190ea5125",
+"url": "https://www.kl.ac.at/de/person/phdr-michaela-trapl-grundschober-msc-phd",
+"title": "PhDr. Michaela Trapl-Grundschober MSc PhD – Karl Landsteiner Privatuniversität",
+"uni": "I4210149039",
+"uni_name": "Karl Landsteiner University of Health Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Verabreichung von Medikamenten bei Dysphagie nach einem Schlaganfall: Bewertung der Schlucksicherheit fester Darreichungsformen",
+"facts": {
+"funding": "Stipendien und Finanzierung"
+},
+"hash": "90910edc847cf4f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "f52015232021",
+"url": "https://www.kl.ac.at/de/person/sun-sun-yap-bsc-bsc-msc-phd",
+"title": "Sun Sun Yap BSc BSc MSc PhD – Karl Landsteiner Privatuniversität",
+"uni": "I4210149039",
+"uni_name": "Karl Landsteiner University of Health Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "A mixed methods study on the emergence of nonverbal and heart-rate synchrony during single music therapy sessions in neurorehabilitation.",
+"facts": {
+"funding": "Stipendien und Finanzierung"
+},
+"hash": "67b0a4a452b0e668",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "913e4f17f24d",
+"url": "https://www.kl.ac.at/de/studium-und-weiterbildung/doctoral-school/phd-programs/phd-program-mental-health-and-neuroscience",
+"title": "Curriculum – Karl Landsteiner Privatuniversität",
+"uni": "I4210149039",
+"uni_name": "Karl Landsteiner University of Health Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Wir verwenden Cookies, die zum einen technisch notwendig für die Funktionalität unserer Website",
+"facts": {
+"funding": "Stipendien und Finanzierung"
+},
+"hash": "8b3b4c08c484b64a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "943e18c5690c",
+"url": "https://www.kl.ac.at/de/studium-und-weiterbildung/doctoral-school/phd-programs/phd-program-mental-health-and-neuroscience-0",
+"title": "Internationality – Karl Landsteiner Privatuniversität",
+"uni": "I4210149039",
+"uni_name": "Karl Landsteiner University of Health Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The PhD programme \"Mental Health and Neuroscience: Disease Mechanisms - Diagnostics and Therapy - Clinical Neuroscience\" is part of the Network of European Neuroscience Schools (NENS).",
+"facts": {
+"funding": "Stipendien und Finanzierung"
+},
+"hash": "7040fb399b3cda34",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "13eeef2869bf",
+"url": "https://www.kl.ac.at/de/studium-und-weiterbildung/doctoral-school/phd-programs/phd-program-mental-health-and-neuroscience-1",
+"title": "Seminars – Karl Landsteiner Privatuniversität",
+"uni": "I4210149039",
+"uni_name": "Karl Landsteiner University of Health Sciences",
 "country": "AT",
 "kind": "admission",
 "degrees": [
@@ -1158,18 +2799,343 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
+"Seminar Mental Health and Neuroscience | 03.02.2027",
+"Seminar Mental Health and Neuroscience | 05.05.2027"
+],
+"summary": "Presentations: Kick-Off Symposium Gabriel, Progress Report Simon, Journal Club Presentation Keerthi",
+"facts": {
+"funding": "Stipendien und Finanzierung"
+},
+"hash": "67fffe48a90e5946",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "a90b1ceb77c8",
+"url": "https://www.kl.ac.at/de/studium-und-weiterbildung/doctoral-school/selection-procedures-and-admission-phd-degree",
+"title": "Selection procedures and admission to the PhD degree – Karl Landsteiner Privatuniversität",
+"uni": "I4210149039",
+"uni_name": "Karl Landsteiner University of Health Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"physical-sciences",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Candidates submit their application to the programme in response to a call for PhD student projects together with a motivation statement explaining why they want to do their doctoral thesis within the respective PhD programme topic and on the respective project and what qualifies them for it.",
+"facts": {
+"duration": "This applies only if the lacking knowledge can be acquired within two semesters of preliminary admission by successfully passing courses at a recognized domestic or foreign post-secondary educational institution.",
+"funding": "Stipendien und Finanzierung"
+},
+"hash": "bce70925942c1ae0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "a8d59be1ef10",
+"url": "https://www.fh-wien.ac.at/studium/bewerben/aufnahmeverfahren-master",
+"title": "Aufnahmeverfahren Master-Studiengänge",
+"uni": "I4405252845",
+"uni_name": "FHWien der WKW",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Ab 7. Jänner 2027 können Sie sich für Studiengänge an der FHWien der WKW bewerben, die im Herbst 2027 starten.",
+"Das Bewerbungsende ist der 30. März 2027. Für BewerberInnen mit Abschlussdokumenten aus einem Drittstaat endet die Bewerbungsphase am 9. März 2027. Alle wichtigen Schritte und Punkte, die Sie bei der Vorbereitung und Bewerbung beachten müssen, können Sie in dieser Checkliste nachlesen."
+],
+"summary": "Sie erfüllen die Voraussetzungen für einen Master-Studiengang an der FHWien der WKW? Erfahren Sie, welche Bewerbungsschritte auf Sie warten.",
+"facts": {},
+"hash": "44bc1f6f50c3dc13",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "ad2e07d4e810",
+"url": "https://www.fh-wien.ac.at/studium/bewerben/aufnahmeverfahren-master/beispielfragen",
+"title": "Beispielfragen IT-gestützter Aufnahmetest – Master-Studiengänge",
+"uni": "I4405252845",
+"uni_name": "FHWien der WKW",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Hier finden Sie Beispielfragen für den IT-gestützten Aufnahmetest für die Master-Studiengänge der FHWien der WKW.",
+"facts": {},
+"hash": "7dac40a8071ca270",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "3f500199a96b",
+"url": "https://www.fh-wien.ac.at/studium/bewerben/voraussetzungen-master/admission-requirements-ma-executive-management",
+"title": "Admission Requirements MA Executive Management",
+"uni": "I4405252845",
+"uni_name": "FHWien der WKW",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Find out which requirements you have to meet to apply for the Master's program in Executive Management.",
+"facts": {
+"duration": "The standard admissions requirements for a Master’s degree program is a completed academic study program lasting at least 6 semesters at a recognized domestic or international post-secondary educational institution."
+},
+"hash": "d4681a79dbae5d8e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "7cc69e49c536",
+"url": "https://www.akbild.ac.at/de/institute/kunst-und-kulturwissenschaften/veranstaltungen/vortrage-events/2027/phd-in-practice-info-meeting-1-27",
+"title": "PhD in Practice – Info Meeting",
+"uni": "I5075986",
+"uni_name": "Akademie der bildenden Künste Wien",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Im Vorfeld des Bewerbungsverfahrens für das PhD in Practice-Programm 2027 laden wir interessierte und potenzielle Bewerber zu einer Online-Informationsveranstaltung ein.",
+"Bewerbungszeitraum: 1. Februar – 1. März 2027",
+"Studienbeginn: 1. Oktober 2027",
+"Mittwoch, 13. Jänner 2027, 17:00 Uhr"
+],
+"summary": "Im Vorfeld des Bewerbungsverfahrens für das PhD in Practice-Programm 2027 laden wir interessierte und potenzielle Bewerber zu einer Online-Informationsveranstaltung ein.",
+"facts": {},
+"hash": "b22daee32d6deb9c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "f4c8fa758b0d",
+"url": "https://www.akbild.ac.at/de/studium/termine-2027-28/zulassungspruefungen-2027-28",
+"title": "Zulassungsprüfungen 2027/28 – A...kademie der bildenden Künste Wien",
+"uni": "I5075986",
+"uni_name": "Akademie der bildenden Künste Wien",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Zulassungsprüfungen 2027/28",
+"Online-Anmeldung: 20.1., (10 h) – 10.2.2027 (12 h)",
+"Upload digitales Portfolio: 20.1., (10 h) – 10.2.2027 (12 h)",
+"Besichtigung der vorgelegten Arbeiten, Bekanntgabe Ergebnis: 18.3.2027 (ab 13 h per Email)"
+],
+"summary": "Besichtigung der vorgelegten Arbeiten, Bekanntgabe Ergebnis: 18.3.2027 (ab 13 h per Email)",
+"facts": {},
+"hash": "0fef5d21a00cc90d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d024773e00d3",
+"url": "https://www.fhv.at/bewerberdaten",
+"title": "Datenschutz-Information für die Onlinebewerbung zum Studium",
+"uni": "I675453",
+"uni_name": "Vorarlberg University of Applied Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "FHV Datenschutz-Information für die Onlinebewerbung zum Studium",
+"facts": {
+"funding": "Stipendien und Förderungen"
+},
+"hash": "e37bdd87cd331a81",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "f5812ca0a673",
+"url": "https://www.fhv.at/en/studies/doctorate",
+"title": "Doctorate – Studying at the FHV",
+"uni": "I675453",
+"uni_name": "Vorarlberg University of Applied Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Pursue a project-based PhD at FHV with international partners. Employed as a researcher with expert supervision, funding, and tuition waivers.",
+"facts": {
+"funding": "Scholarships and Grants"
+},
+"hash": "3ddedff8d408d29a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "a62aa1a97f81",
+"url": "https://www.fhv.at/fh/die-fhv/hochschulorganisation/hochschulservices/international-office/wettbewerbe/teilnahmebedingungen-fotowettbewerb",
+"title": "Teilnahmebedingungen Fotowettbewerb",
+"uni": "I675453",
+"uni_name": "Vorarlberg University of Applied Sciences",
+"country": "AT",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Veranstalter dieses Fotowettbewerbes sind das International Office der Fachhochschule Vorarlberg (FHV – Vorarlberg University of Applied Sciences) sowie EUROPE DIRECT Vorarlberg (ED Vorarlberg).",
+"facts": {
+"funding": "Stipendien und Förderungen"
+},
+"hash": "bd500e066b30bae3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "d7df31bb5996",
+"url": "https://www.fhv.at/fh/die-fhv/hochschulorganisation/hochschulservices/international-office/wettbewerbe/teilnahmebedingungen-wettbewerb-klimafreundliches-reisen",
+"title": "Teilnahmebedingungen Wettbewerb klimafreundliches Reisen",
+"uni": "I675453",
+"uni_name": "Vorarlberg University of Applied Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Veranstalter dieses Wettbewerbes sind das International Office der FHV – Vorarlberg University of Applied Sciences sowie EUROPE DIRECT Vorarlberg (ED Vorarlberg).",
+"facts": {
+"funding": "Stipendien und Förderungen"
+},
+"hash": "f013b6663bb0601e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e9a12f9de5e6",
+"url": "https://www.fhv.at/studium/infos-zur-bewerbung/bewerbungsfristen",
+"title": "Bewerbungsfristen – Studium",
+"uni": "I675453",
+"uni_name": "Vorarlberg University of Applied Sciences",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Hier findest dualle wichtigen Bewerbungsfristen für das Wintersemester 2026/27 an der FHV. Vergiss nicht, dich rechtzeitig zu bewerben!",
+"facts": {
+"funding": "Stipendien und Förderungen"
+},
+"hash": "5f35d89fa8598367",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "6b3f0792d6ce",
+"url": "https://www.meduniwien.ac.at/web/phd-programmes-vienna",
+"title": "PhD und Doktoratsstudien – Studium an der MedUni Wien",
+"uni": "I76134821",
+"uni_name": "Medical University of Vienna",
+"country": "AT",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
 "Der nächste PhD Call startet am 16.03.2027"
 ],
-"hash": "6214c731667f2a53",
+"summary": "Entdecken Sie vielfältige PhD-Möglichkeiten an der Medizinischen Universität Wien. Unsere Forschungsprojekte richten sich an Bewerber:innen aus unterschiedlichsten Fachrichtungen – von Medizin und Life Sciences über KI und Data Science bis hin zu Physik, Technik und verwandten Disziplinen",
+"facts": {
+"duration": "Keine Studiengebühren für bis zu 4 Jahre",
+"tuition": "Keine Studiengebühren für bis zu 4 Jahre"
+},
+"hash": "1ef0ba86d15a1a6e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "acd11735232a",
 "url": "https://www.meduniwien.ac.at/web/studium-weiterbildung/masterstudien",
-"title": "Masterstudien | MedUni Wien",
+"title": "Masterstudien – MedUni Wien",
 "uni": "I76134821",
 "uni_name": "Medical University of Vienna",
 "country": "AT",
@@ -1180,22 +3146,25 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Die Masterstudien der MedUni Wien verbinden medizinische Fragestellungen mit aktuellen Entwicklungen in Wissenschaft, Technologie und Gesundheitsversorgung.",
+"facts": {
+"duration": "Speicherdauer: 13 months"
+},
 "hash": "05f66967e817b242",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "f3c64e4fc5a7",
 "url": "https://www.meduniwien.ac.at/web/studium-weiterbildung/phd-und-doktoratsstudien/phd-studium/phd-offene-stellen",
-"title": "PhD Offene Stellen | MedUni Wien",
+"title": "PhD Offene Stellen – MedUni Wien",
 "uni": "I76134821",
 "uni_name": "Medical University of Vienna",
 "country": "AT",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -1206,10 +3175,14 @@
 "Bewerbungszeitraum: 16. März – 23. April 2027",
 "Bewerbungsfrist: 23. April 2027, 23:55 Uhr (Lokalzeit)"
 ],
-"hash": "aa1dfaa73b316960",
+"summary": "Entdecken Sie das nächste Kapitel Ihrer akademischen Karriere und besuchen Sie unsere PhD-Opportunitäten Website! Wir öffnen Ihnen nicht nur die Tür zu akademischer Exzellenz, sondern laden auch zu einer bereichernden persönlichen Reise ein. Stellen Sie sich eine Karriere vor, in der Ihre Forschung ",
+"facts": {
+"duration": "8 Semester Studienbeitragsfrei"
+},
+"hash": "373157f246b534d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 }
 ]

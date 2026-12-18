@@ -1,10 +1,66 @@
 [
 {
-"id": "bc72e523052b",
-"url": "https://www.uns.ac.rs/index.php/saradnja-uns/podrska/stipendije",
-"title": "Универзитет у Новом Саду - Стипендије",
-"uni": "I170726198",
-"uni_name": "University of Novi Sad",
+"id": "db97094374e2",
+"url": "https://www.dunp.np.ac.rs/eng/academics/admission.html",
+"title": "Admission to SUNP",
+"uni": "I207056914",
+"uni_name": "State University of Novi Pazar",
+"country": "RS",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Preliminary ranking lists by study programme for enrolment in the 2026/2027 academic year.",
+"Final ranking lists by study programme for enrolment in the 2026/2027 academic year.",
+"Office within the deadline specified in the call.",
+"Key Dates 2026/2027"
+],
+"summary": "All information on admission to the State University of Novi Pazar: call for enrolment, entrance examination, ranking lists and required documents.",
+"facts": {
+"duration": "Completed four-year secondary education"
+},
+"hash": "756bb4c0e6648edd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "d68c8ac4e17e",
+"url": "https://educons.edu.rs/konkurs-za-upis-studenata-u-novu-skolsku-2026-2027-godinu",
+"title": "Konkurs za upis studenata u novu školsku 2026/2027.godinu – Educons : Educons",
+"uni": "I4210126020",
+"uni_name": "Educons University",
+"country": "RS",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Konkurs za upis studenata u novu školsku 2026/2027.godinu"
+],
+"summary": "Prijavljivanje kandidata se vrši putem aplikacije: https://prijemni.educons.edu.rs (obavezno pročitajte prvo proceduru (tačka 2)",
+"facts": {
+"funding": "Da li stipendije važe sve 4 godine ili samo prvu godinu studija?"
+},
+"hash": "0e59bb25f6923bde",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "4e27f23ef90d",
+"url": "https://educons.edu.rs/poziv-za-ucesce-na-konkursu-za-dodelu-stipendija-za-master-i-doktorske-studije",
+"title": "Poziv za učešće na konkursu za dodelu stipendija za master i doktorske studije u Narodnoj Republici Kini – Educons : Educons",
+"uni": "I4210126020",
+"uni_name": "Educons University",
 "country": "RS",
 "kind": "scholarship",
 "degrees": [
@@ -13,30 +69,87 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "98dfa9f5c56d8185",
+"summary": "Poziv za učešće na konkursu za dodelu stipendija za master i doktorske studije u Narodnoj Republici Kini",
+"facts": {
+"funding": "Poziv za učešće na konkursu za dodelu stipendija za master i doktorske studije u Narodnoj Republici Kini"
+},
+"hash": "054e8fe59eedde3b",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "e543c285123f",
-"url": "https://www.bg.ac.rs/admissions",
-"title": "ADMISSIONS  – Univerzitet u Beogradu",
-"uni": "I4068193",
-"uni_name": "University of Belgrade",
+"id": "66903b1280dc",
+"url": "https://educons.edu.rs/poziv-za-ucesce-na-konkursu-za-dodelu-stipendija-za-master-studije-u-spaniji",
+"title": "Poziv za učešće na konkursu za dodelu stipendija za master studije u Španiji – Educons : Educons",
+"uni": "I4210126020",
+"uni_name": "Educons University",
 "country": "RS",
-"kind": "admission",
+"kind": "scholarship",
 "degrees": [
 "masters"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "a9a5812da38d9df0",
+"summary": "Obaveštavamo studente da je Centar za obuku „Next Educacion“ iz Španije za stipendije za 2019/2020. godinu raspisao konkurs za dodelu stipendija za naše studente.",
+"facts": {
+"funding": "Poziv za učešće na konkursu za dodelu stipendija za master studije u Španiji"
+},
+"hash": "31ca8112caf9995d",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "76eb4f5c179d",
+"url": "https://www.ibiss.bg.ac.rs/en/naucne-aktivnosti-ibiss/dogadjanja/4657-marie-sklodowska-curie-postdoctoral-fellowship-was-awarded",
+"title": "Institut za biološka istraživanja \"Siniša Stanković\"",
+"uni": "I4400009014",
+"uni_name": "Institute for Biological Research “Siniša Stanković”",
+"country": "RS",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Institut za biološka istraživanja \"Siniša Stanković\"",
+"facts": {},
+"hash": "853213cc5a8cdf2a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "20c35167a676",
+"url": "https://www.gulfuniversity.edu.bh/apply/admission",
+"title": "Admission Enquiry",
+"uni": "I63327873",
+"uni_name": "Gulf University",
+"country": "RS",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Gulf University is a leading private university in the Kingdom of Bahrain, offering accredited bachelor, master, and doctoral programs across engineering, business, law, and communication & media technologies.",
+"facts": {},
+"hash": "d1608bc2a1ab22d2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 }
 ]

@@ -10,6 +10,9 @@ on:
       concurrency:
         description: "Sites crawled in parallel (each site still gets 1 request / 3 s)"
         default: "40"
+      refresh:
+        description: "Known leads to re-read (least recently checked first)"
+        default: "1500"
 permissions:
   contents: write
 concurrency: data-writes
@@ -23,6 +26,10 @@ jobs:
         with: { python-version: "3.12", cache: pip, cache-dependency-path: pipeline/pyproject.toml }
       - run: pip install -e pipeline
       - run: python -m ggo.crawl --batch "${{ inputs.batch || 1000 }}" --concurrency "${{ inputs.concurrency || 40 }}"
+        env:
+          GGO_BOT_CONTACT: ${{ vars.GGO_BOT_CONTACT }}
+      # Re-read known leads so "last checked" stays true and parser fixes reach old data.
+      - run: python -m ggo.crawl --refresh "${{ inputs.refresh || 1500 }}" --concurrency "${{ inputs.concurrency || 40 }}"
         env:
           GGO_BOT_CONTACT: ${{ vars.GGO_BOT_CONTACT }}
       - run: python -m ggo.records sync

@@ -1,28 +1,208 @@
 [
 {
-"id": "b8881f4e8288",
-"url": "https://ar.hkbu.edu.hk/tpg-admissions",
-"title": "TPG Admissions | HKBU AR",
-"uni": "I141568987",
-"uni_name": "Hong Kong Baptist University",
+"id": "2129706094c6",
+"url": "https://www.twc.edu.hk/admission",
+"title": "Admission System",
+"uni": "I107182072",
+"uni_name": "Tung Wah College",
 "country": "HK",
 "kind": "admission",
 "degrees": [
-"masters"
+"masters",
+"doctoral"
 ],
 "subjects": [],
+"intake_2027": true,
+"snippets": [
+"Application deadline",
+"2027 Mainland Joint Entrance Examination (Gaokao) candidates: TBC",
+"Non-2027 Mainland Gaokao candidates: Until further notice",
+"Admission year: 2027"
+],
+"summary": "Note: Provision of any false or misleading statements or information may lead to the DISQUALIFICATION of the application.",
+"facts": {},
+"hash": "126de7450c7f12b6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "4031214d4278",
+"url": "https://www.twc.edu.hk/en/Programmes/mainland_admission",
+"title": "内地生入学计划 – 前言",
+"uni": "I107182072",
+"uni_name": "Tung Wah College",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"social-sciences",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"内地生可申请之课程及学费 (2027/28学年)"
+],
+"summary": "List of Programmes for Admission to Senior Year Entry of TWC's Degree Programmes (Advanced Standing)",
+"facts": {
+"duration": "Five-Year Strategic Plan 2026-2031",
+"funding": "Scholarships and Financial Assistance"
+},
+"hash": "f266321ccb345213",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "91010595eacd",
+"url": "https://www.twc.edu.hk/en/Programmes/phdn",
+"title": "Doctor of Philosophy in Nursing (PhD(N)) – General Information",
+"uni": "I107182072",
+"uni_name": "Tung Wah College",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"humanities",
+"business",
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "List of Programmes for Admission to Senior Year Entry of TWC's Degree Programmes (Advanced Standing)",
+"facts": {
+"duration": "Five-Year Strategic Plan 2026-2031",
+"funding": "Scholarships and Financial Assistance"
+},
+"hash": "f69159b31d07f280",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "56c0039d828e",
+"url": "https://www.twc.edu.hk/en/Programmes/phdn?utm_source=Online_PHDN&utm_medium=TWC+Web+Banner&utm_campaign=AY+202627+Programme",
+"title": "Doctor of Philosophy in Nursing (PhD(N)) – General Information",
+"uni": "I107182072",
+"uni_name": "Tung Wah College",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"humanities",
+"business",
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "List of Programmes for Admission to Senior Year Entry of TWC's Degree Programmes (Advanced Standing)",
+"facts": {
+"duration": "Five-Year Strategic Plan 2026-2031",
+"funding": "Scholarships and Financial Assistance"
+},
+"hash": "f69159b31d07f280",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "485c932d0405",
+"url": "https://www.twc.edu.hk/en/twc/About_TWC/graduate_attributes",
+"title": "Graduate Attributes",
+"uni": "I107182072",
+"uni_name": "Tung Wah College",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"medicine",
+"social-sciences",
+"life-sciences"
+],
 "intake_2027": false,
 "snippets": [],
-"hash": "16765ebbd4abffbd",
+"summary": "List of Programmes for Admission to Senior Year Entry of TWC's Degree Programmes (Advanced Standing)",
+"facts": {
+"duration": "Five-Year Strategic Plan 2026-2031",
+"funding": "Scholarships and Financial Assistance"
+},
+"hash": "eb8656693b9976f8",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "09ca22b62431",
+"url": "https://www.twc.edu.hk/sc/Programmes/mainland_admission",
+"title": "内地生入学计划 – 前言",
+"uni": "I107182072",
+"uni_name": "Tung Wah College",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"内地生可申请之课程及学费 (2027/28学年)"
+],
+"summary": "",
+"facts": {},
+"hash": "e4a46a917ec8c635",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "ed39b8dd2d27",
+"url": "https://www.twc.edu.hk/sc/Programmes/mainland_admission/applytwc",
+"title": "内地生入学计划",
+"uni": "I107182072",
+"uni_name": "Tung Wah College",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"内地生可申请之课程及学费 (2027/28学年)"
+],
+"summary": "",
+"facts": {},
+"hash": "0706870b9095e09a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "50e4c82e5f8c",
 "url": "https://gs.hkbu.edu.hk/admission/research-postgraduate-programmes/introduction",
-"title": "Research Postgraduate  (RPg) Programmes| HKBU Graduate School",
+"title": "Research Postgraduate (RPg) Programmes – HKBU Graduate School",
 "uni": "I141568987",
 "uni_name": "Hong Kong Baptist University",
 "country": "HK",
@@ -39,22 +219,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Discover the diverse MPhil and PhD research postgraduate programmes at HKBU Graduate School. Apply for rewarding opportunities today!",
+"facts": {
+"duration": "A full-time MPhil student is expected to complete the programme in two years whereas a full-time PhD student is expected to do so in four years."
+},
 "hash": "a48dfc92d433d991",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "54d5f2ea44bb",
 "url": "https://research.hkbu.edu.hk/funding-opportunities",
-"title": "List of Funding Grants | HKBU Research",
+"title": "List of Funding Grants – HKBU Research",
 "uni": "I141568987",
 "uni_name": "Hong Kong Baptist University",
 "country": "HK",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -68,110 +251,25 @@
 "New Round of Research Matching Grant Scheme (RMGS) - 2027 First Processing Cycle",
 "NSFC/RGC Collaborative Research Scheme (CRS) 2027/28"
 ],
-"hash": "55018b6aedfd5b6a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"summary": "Croucher FoundationEnvironment and Conservation Fund (ECF) Guangdong Province Natural Science Foundation (GDNSF)Guangdong Provincial Department of Science and Technology (GDSTC)Health and Medical Research Fund (HMRF)Hong Kong Scholars ProgramIncentive Schemes for Newly Joined Academics/ Internal Awa",
+"facts": {
+"funding": "Open Access Scholarship Grant (OASG) (AY2026/27)"
 },
-{
-"id": "a11197748a49",
-"url": "https://www.hkbu.edu.hk/en/admissions/higher-diploma.html",
-"title": "Higher Diploma Programmes - HKBU",
-"uni": "I141568987",
-"uni_name": "Hong Kong Baptist University",
-"country": "HK",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "94dfedc8d02b6697",
+"hash": "87c4121a0f4b865d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "3f8a6ebd72b7",
-"url": "https://www.hkbu.edu.hk/en/whats-new/press-release/2026/1208-hkbu-physics-professor-receives-croucher-senior-research-fellowship-2027.html",
-"title": "HKBU Physics professor receives Croucher Senior Research Fellowship 2027",
-"uni": "I141568987",
-"uni_name": "Hong Kong Baptist University",
-"country": "HK",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"HKBU Physics professor receives Croucher Senior Research Fellowship 2027",
-"Professor Ma Guancong, Chair Professor in the Department of Physics, Faculty of Science and Technology at Hong Kong Baptist University (HKBU), has been honoured with the Croucher Senior Research Fellowship 2027 by the Croucher Foundation in recognition of his outstanding contributions in scientific ",
-"The Croucher Foundation presents the Croucher Senior Research Fellowship 2027 to Professor Ma Guancong, Chair Professor in the Department of Physics, Faculty of Science and Technology at HKBU."
-],
-"hash": "3615bfdbade64dda",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "8a1a352954bf",
-"url": "https://www.polyu.edu.hk/media/media-releases/2026/0925_polyu-info-day-for-undergraduate-admissions-to-be-held-on-10-october",
-"title": "理大本科入學資訊日將於10月10日舉行 逾250項活動介紹本科課程及最新入學資訊 | 香港理工大學",
-"uni": "I14243506",
-"uni_name": "Hong Kong Polytechnic University",
-"country": "HK",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4b08aa44e0be7472",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "670f0a41d05c",
-"url": "https://www.polyu.edu.hk/sc/admissions/tuition-fees-and-scholarships",
-"title": "香港理工大学 - 学生资助计划资格，学费及奖学金",
-"uni": "I14243506",
-"uni_name": "Hong Kong Polytechnic University",
-"country": "HK",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "01d51a80c254350e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "3e2ed3e3faa7",
 "url": "https://www.polyu.edu.hk/sc/media/media-releases/2026/1110_polyu-recognised-at-ces-2027-innovation-awards",
-"title": "理大于2027年消费电子展连夺两奖 | 香港理工大学",
+"title": "理大于2027年消费电子展连夺两奖 – 香港理工大学",
 "uni": "I14243506",
 "uni_name": "Hong Kong Polytechnic University",
 "country": "HK",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -179,36 +277,18 @@
 "snippets": [
 "CES由美国消费技术协会（CTA）主办，聚焦消费电子领域的突破性创新，是全球具影响力的消费电子技术盛事之一。理大将率领得奖团队及十三家理大初创企业，参与于2027年1月6日至9日在美国拉斯维加斯举行的CES 2027，展出上述获奖技术，以及理大其他前沿研究成果。"
 ],
+"summary": "",
+"facts": {},
 "hash": "55ffd0506c3a037a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "1c987bd7712d",
-"url": "https://www.polyu.edu.hk/tc/admissions/tuition-fees-and-scholarships",
-"title": "大學學費、學生資助計劃資格與獎學金 | 香港理工大學",
-"uni": "I14243506",
-"uni_name": "Hong Kong Polytechnic University",
-"country": "HK",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "f3a323414108511e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "be7c97ed7a5d",
 "url": "https://www.ln.edu.hk/admissions",
-"title": "Admissions | Lingnan University",
+"title": "Admissions",
 "uni": "I165488957",
 "uni_name": "Lingnan University",
 "country": "HK",
@@ -221,37 +301,42 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Lingnan University, a global leader in quality education and high-impact research, empowers students and researchers to connect people, cultures, and ideas, addressing the world's evolving needs.",
+"facts": {
+"funding": "Admission and Scholarship"
+},
 "hash": "a676c6d2e9571c78",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "2941787f93b9",
 "url": "https://www.ln.edu.hk/admissions/research-postgraduate-programmes/description-of-rpg-programmes",
-"title": "RPg programmes | Lingnan University",
+"title": "RPg programmes",
 "uni": "I165488957",
 "uni_name": "Lingnan University",
 "country": "HK",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "The University places great emphasis on the inter-relationship between teaching and research, and currently offers MPhil and PhD programmes in Arts, Business, Data Science, Science/Interdisciplinary Studies and Social Sciences disciplines.",
+"facts": {},
 "hash": "255b3a1625440654",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "9e4464f7712b",
 "url": "https://www.ln.edu.hk/admissions/taught-postgraduate-admissions",
-"title": "Taught Postgraduate Admissions | Lingnan University",
+"title": "Taught Postgraduate Admissions",
 "uni": "I165488957",
 "uni_name": "Lingnan University",
 "country": "HK",
@@ -264,36 +349,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "With a rich heritage dating back to 1888, Lingnan University provides generations of Lingnan students with rich, diversified and professional experiential learning experience through its century-old liberal arts education.",
+"facts": {},
 "hash": "57f0e3eb99980378",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "e7f0cba0ac52",
-"url": "https://www.ln.edu.hk/admissions/why-lingnan",
-"title": "Why Lingnan – Admissions – Lingnan University",
-"uni": "I165488957",
-"uni_name": "Lingnan University",
-"country": "HK",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "c4f81a70564a0da0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "da35c5edfec8",
 "url": "https://hkust.edu.hk/about/leadership/professor-penger-tong-bsc-msc-phd",
-"title": "Prof. Penger TONG (Associate Vice-President for Research and Development (Research)) | HKUST",
+"title": "Prof. Penger TONG (Associate Vice-President for Research and Development (Research))",
 "uni": "I200769079",
 "uni_name": "Hong Kong University of Science and Technology",
 "country": "HK",
@@ -310,69 +377,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Prof. Penger TONG is the Associate Vice-President for Research and Development (Research) of HKUST.",
+"facts": {
+"funding": "Scholarship, Financial Aid and Insurance"
+},
 "hash": "e7fbf555221ce531",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "819f3949de9e",
-"url": "https://hkust.edu.hk/admissions",
-"title": "University Exchange Programmes & Scholarships in Asia | HKUST",
-"uni": "I200769079",
-"uni_name": "Hong Kong University of Science and Technology",
-"country": "HK",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering",
-"medicine"
-],
-"intake_2027": false,
-"snippets": [
-"Boosting the knowledge of high school students by giving them a head start in university education."
-],
-"hash": "c6d6dabb4bb1b1d2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "3aeb44130929",
-"url": "https://hkust.edu.hk/boundless/article/hkust-moves-33rd-qs-world-university-rankings-2027",
-"title": "HKUST Moves Up to 33rd in QS World University Rankings 2027 | HKUST",
-"uni": "I200769079",
-"uni_name": "Hong Kong University of Science and Technology",
-"country": "HK",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"medicine",
-"engineering"
-],
-"intake_2027": true,
-"snippets": [
-"HKUST Moves Up to 33rd in QS World University Rankings 2027",
-"HKUST has risen 11 places to 33rd in the QS World University Rankings 2027, marking a meaningful milestone as the University celebrates its 35th anniversary."
-],
-"hash": "8f830a51fb7a9725",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "b2e600206501",
 "url": "https://hkust.edu.hk/zh-hans/about/leadership/tongpengerjiaoshou-bsc-msc-phd",
-"title": "童彭尔教授（协理副校长（研究）） | 香港科大",
+"title": "童彭尔教授（协理副校长（研究）） – 香港科大",
 "uni": "I200769079",
 "uni_name": "Hong Kong University of Science and Technology",
 "country": "HK",
@@ -384,18 +402,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "71883d712eec1060",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "d574ab6ab827",
-"url": "https://www.hku.hk/en/admission-aid",
-"title": "Admission & Aid | The University of Hong Kong (HKU)",
-"uni": "I889458895",
-"uni_name": "University of Hong Kong",
+"id": "765a7be5dc7a",
+"url": "https://thei.edu.hk/admission/postgraduate",
+"title": "Postgraduate Programme",
+"uni": "I4400573269",
+"uni_name": "Technological and Higher Education Institute of Hong Kong",
 "country": "HK",
 "kind": "admission",
 "degrees": [
@@ -404,10 +424,36 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "1e80d4d805b49031",
+"summary": "Postgraduate Our Programmes Master of Business Administration in Digital Transformation Master of Science in Urban Forestry Master of Science in Digital Tourism and Hospitality Management Master of Science in Organisation of Sports Event Master of Business Administration in Digital Transformation …",
+"facts": {},
+"hash": "67b9049ba3137249",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "893e709e5524",
+"url": "https://thei.edu.hk/admission/postgraduate-degree-programmes",
+"title": "Postgraduate Degree Programmes",
+"uni": "I4400573269",
+"uni_name": "Technological and Higher Education Institute of Hong Kong",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Postgraduate Degrees Application Procedures Entry Requirement & Fees Master’s Programmes Leaflet THEi currently offers four postgraduate degrees designed to meet the increasing demand for highly skilled professionals in the market and industry. Whether in digital transformation, digital tourism and ",
+"facts": {},
+"hash": "1d6f3d257edce644",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
 }
 ]

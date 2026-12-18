@@ -1,5 +1,53 @@
 [
 {
+"id": "a7ae5f9edeee",
+"url": "https://seu.edu.sa/ar/advertisements/the-deanship-of-graduate-studies-announces-the-start-of-admission-to-postgraduate-programs-masters",
+"title": "تعلن عمادة الدراسات العليا عن بدء القبول في برامج الدراسات العليا “ الماجستير ”",
+"uni": "I120238654",
+"uni_name": "Saudi Electronic University",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "تعلن عمادة الدراسات العليا عن بدء القبول في برامج الدراسات العليا “ الماجستير ”",
+"facts": {},
+"hash": "c36daac2ed31056c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "23af14c38ad4",
+"url": "https://seu.edu.sa/en/departments/admission-procedures-department-graduate-studies/tuition-fees",
+"title": "Tuition fees for master's programs",
+"uni": "I120238654",
+"uni_name": "Saudi Electronic University",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Secure websites in the Kingdom of Saudi Arabia use the HTTPS protocol for encryption.",
+"facts": {
+"tuition": "Total fees = Number of hours (12) x Cost per hour (750) Riyals = 9000 Riyals"
+},
+"hash": "38fad3d432a5af0c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
 "id": "daf19822aa64",
 "url": "https://apply.kfupm.edu.sa/",
 "title": "KFUPM",
@@ -16,16 +64,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "b7aa07b1c0104398",
+"summary": "Complement your major with these structured additional concentrations of your main program.",
+"facts": {
+"duration": "Apply to our 1-Year MBA for Entrepreneurs Program"
+},
+"hash": "0692c884c9221276",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "131154d8cd6c",
 "url": "https://www.kfupm.edu.sa/e-services/graduate-studies",
-"title": "Home | CGIS",
+"title": "Your pathway to a world-class",
 "uni": "I134085113",
 "uni_name": "King Fahd University of Petroleum and Minerals",
 "country": "SA",
@@ -41,11 +93,15 @@
 "snippets": [
 "07 February 2027"
 ],
-"hash": "fb56ebee3137c0a8",
+"summary": "KFUPM offers a diverse range of graduate programs meticulously designed to cater to the global demands and advancements of the modern world.",
+"facts": {
+"funding": "KFUPM Scholarship"
+},
+"hash": "ce7cd86c2cf522a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "4222ff589107",
@@ -64,11 +120,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "b7aa07b1c0104398",
+"summary": "Complement your major with these structured additional concentrations of your main program.",
+"facts": {
+"duration": "Apply to our 1-Year MBA for Entrepreneurs Program"
+},
+"hash": "0692c884c9221276",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "25e3aca0f223",
@@ -88,10 +148,16 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore over 40 interdisciplinary, non-thesis MX master's programs at KFUPM, including AI, cybersecurity, and renewable energy, designed to align with Saudi Vision 2030 and global industry needs.",
+"facts": {
+"funding": "Tuition costs and Scholarships",
+"duration": "Most master’s programs finish in 1–2 years, with classes offered only twice per week and after working hours.",
+"tuition": "Non-refundable processing fee (100 SAR)"
+},
 "hash": "29839b1c4f12ebdf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -111,10 +177,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore fully funded scholarships at KFUPM covering tuition, living expenses, medical care, and more for international students seeking advanced degrees in Saudi Arabia.",
+"facts": {
+"funding": "Tuition costs and Scholarships",
+"language": "That is why all our courses are taught in English and your academic journey is supported by KFUPM."
+},
 "hash": "da8b5abebfc7db85",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -137,100 +208,59 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore KFUPM's diverse graduate programs, including MS, PhD, and MX degrees in science, engineering, and technology, aligned with global trends and Saudi Arabia's Vision 2030.",
+"facts": {
+"funding": "Tuition costs and Scholarships",
+"duration": "A four-year Bachelor’s (B.S.) degree in engineering or science from a recognized institution with a major in the proposed field or evidence of suitable background for entering the proposed field."
+},
 "hash": "e2ee289ea07d8bd9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "fe88f2699c08",
-"url": "https://psau.edu.sa/en/admission-criteria",
-"title": "Admission Criteria | Prince Sattam University",
-"uni": "I142608572",
-"uni_name": "Prince Sattam Bin Abdulaziz University",
+"id": "1ecbbabe1ac1",
+"url": "https://www.qu.edu.sa/en/graduate-admission",
+"title": "Graduate Program Admissions",
+"uni": "I156216236",
+"uni_name": "Qassim University",
 "country": "SA",
 "kind": "admission",
 "degrees": [
 "masters"
 ],
-"subjects": [],
+"subjects": [
+"business",
+"humanities",
+"engineering",
+"social-sciences"
+],
 "intake_2027": false,
-"snippets": [],
-"hash": "07d1cfecaec49d72",
+"snippets": [
+"The deadline for receiving electronic applications.",
+"The applicant must have, during or before the application period, a result in the General Abilities Test for Undergraduates, held by the National Center for Measurement and Evaluation."
+],
+"summary": "Qassim University Postgraduate Admissions: Learn about Master's and PhD programs, admission requirements, application deadlines, and scholarships.",
+"facts": {
+"tuition": "The application fee is SAR 100 (one hundred Saudi Riyals) (non-refundable).",
+"funding": "Non-Saudis are accepted in external and internal scholarship tracks according to the following conditions and procedures.",
+"duration": "Applicants for master's programs should not be more than 30 years old and for doctoral programs should not be more than 35 years old for non-Saudis."
+},
+"hash": "760c84ffb3d5b472",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "a51d7895f4ff",
-"url": "https://psau.edu.sa/en/admission-guides",
-"title": "Admission Guides | Prince Sattam University",
-"uni": "I142608572",
-"uni_name": "Prince Sattam Bin Abdulaziz University",
+"id": "d562f6f86c39",
+"url": "https://ibnsina.edu.sa/masters-programs-in-dentistry",
+"title": "Master’s Programmesin Dentistry",
+"uni": "I2802668928",
+"uni_name": "Ibn Sina National College for Medical Studies",
 "country": "SA",
 "kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "9045f234d69dc57a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "03f8537f23ad",
-"url": "https://psau.edu.sa/en/advertisements/graduate-admission-1447",
-"title": "Graduate Programs for the Second Semester of 1447 AH",
-"uni": "I142608572",
-"uni_name": "Prince Sattam Bin Abdulaziz University",
-"country": "SA",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4d27474702f10bbc",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "9ae34104be51",
-"url": "https://psau.edu.sa/en/advertisements/postgraduate-admission-1448",
-"title": "Graduate Admissions for the First Semester of 1448 AH",
-"uni": "I142608572",
-"uni_name": "Prince Sattam Bin Abdulaziz University",
-"country": "SA",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "f9244b1c687bb59c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "16d198211185",
-"url": "https://psau.edu.sa/en/scholarships",
-"title": "Scholarships | Prince Sattam University",
-"uni": "I142608572",
-"uni_name": "Prince Sattam Bin Abdulaziz University",
-"country": "SA",
-"kind": "scholarship",
 "degrees": [
 "masters"
 ],
@@ -238,19 +268,610 @@
 "medicine"
 ],
 "intake_2027": false,
-"snippets": [
-"The application must be done during the specified application period for students, and the procedures for acceptance will be achieved by the university."
-],
-"hash": "3ba5fa08aa2b500d",
+"snippets": [],
+"summary": "Advance your professional knowledge and clinical skills through postgraduate dental education at Ibn Sina National College for Medical Studies.",
+"facts": {},
+"hash": "aba7818291ee1a1c",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "c543191bdc2c",
+"url": "https://www.dah.edu.sa/en/admission/Pages/Admission-Dates.aspx",
+"title": "Announcement of DAH Admission Dates and Deadlines",
+"uni": "I3132564352",
+"uni_name": "Dar Al-Hekma University",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Dar Al-Hekma University is glad to announce the dates and deadlines of the admission and the first day of classes.",
+"facts": {
+"funding": "Scholarships and Loans"
+},
+"hash": "6273c2f63e854416",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e72a17b45f38",
+"url": "https://www.dah.edu.sa/en/admission/Pages/Graduate-Registration.aspx",
+"title": "Master Degree​ Registration",
+"uni": "I3132564352",
+"uni_name": "Dar Al-Hekma University",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"The withdrawal from these courses must be completed before the deadline specified in the"
+],
+"summary": "If you continue to use this website it is assumed that the user SIA satisfied and consent to its use of cookies.",
+"facts": {
+"funding": "Scholarships and Loans",
+"duration": "Students may repeat a failed course (a course in which they received a grade of \"F\", \"NF\" or \"DN\") only once within two semesters, the registration for which should be completed through the"
+},
+"hash": "1db96488e45d312b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "cb90a8d5f1f2",
+"url": "https://www.dah.edu.sa/en/admission/Pages/Graduate-Scholarships.aspx",
+"title": "Master Degree​ Scholarships – Scholarshipss for Masters Degrees",
+"uni": "I3132564352",
+"uni_name": "Dar Al-Hekma University",
+"country": "SA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"January 3-7, 2027"
+],
+"summary": "Looking for a way to fund your Master's degree? Check out the master scholarship opportunities available at our university",
+"facts": {
+"funding": "Master Degree​ Scholarships",
+"duration": "The student is obligated to register a number of credit hours per semester in accordance with the study plan for each major, so that this does not affect the time period for completing the study in two years for a master's degree, depending on the program."
+},
+"hash": "788ce739a2627434",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b6c87b8c2cc4",
+"url": "https://www.dah.edu.sa/en/admission/Pages/gr-admission-requirements.aspx",
+"title": "Admission Requirements for Graduate Studies at DAH",
+"uni": "I3132564352",
+"uni_name": "Dar Al-Hekma University",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"law",
+"computer-science",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Find out the admission requirements of all graduate majors at Dar Al-Hekma University.",
+"facts": {
+"funding": "Scholarships and Loans"
+},
+"hash": "7b2ef310ad1b9fb1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ef00eba4f4fa",
+"url": "https://www.dah.edu.sa/en/admission/Pages/gr-tuition.aspx",
+"title": "Master Degree Tuition",
+"uni": "I3132564352",
+"uni_name": "Dar Al-Hekma University",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "If you continue to use this website it is assumed that the user SIA satisfied and consent to its use of cookies.",
+"facts": {
+"funding": "Scholarships and Loans",
+"tuition": "Students who fail to register within the regular registration period specified in the University's Academic Calendar will be considered late registrants and will be subject to the applicable late registration fee 1,150 SR.​"
+},
+"hash": "2ee98d0469294ff4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "8b83615ebcd4",
+"url": "https://www.fbsu.edu.sa/All/Pages/About-Us/Vacancies",
+"title": "FBSU",
+"uni": "I3133211407",
+"uni_name": "Fahd bin Sultan University",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Spring 2026-2027 Schedule"
+],
+"summary": "Fahad Bin Sultan University is announcing the need to hire citizens for numerous academic vacancies held by non-citizens in the following colleges and specializations for the academic year 1445-1446 AH.",
+"facts": {},
+"hash": "4c621ac783e575d6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "214fa2b45a4d",
+"url": "https://www.mbsc.edu.sa/finance-for-non-finance-managers-april-2027",
+"title": "MBSC Finance for Non-Finance Managers – April 2027",
+"uni": "I4210120708",
+"uni_name": "Prince Mohammad Bin Salman College of Business and Entrepreneurship",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "As managers advance in their careers, financial literacy becomes essential to effective decision-making and organizational success.",
+"facts": {
+"funding": "His research has won several awards in Canada such as the National Bank Initiative in Entrepreneurship and Family Business Award and the Bell Research Centre – Scholarship Award."
+},
+"hash": "f6d1887a51dde4a0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "7489d1175c56",
+"url": "https://www.mbsc.edu.sa/leadership-essentials-january-2027",
+"title": "Leadership Essentials – January 2027",
+"uni": "I4210120708",
+"uni_name": "Prince Mohammad Bin Salman College of Business and Entrepreneurship",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"March 14th, 2027"
+],
+"summary": "This Program focuses on gauging and expanding high-performing managers' natural ability in exploring their own leadership potential, developing their leadership capabilities, and eventually helping their followers/associates become leaders.",
+"facts": {},
+"hash": "2f02fa1ef9c52088",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "71b8431d6407",
+"url": "https://www.mbsc.edu.sa/leading-digital-transformation-january-2027",
+"title": "MBSC Leading Digital Transformation – January 2027",
+"uni": "I4210120708",
+"uni_name": "Prince Mohammad Bin Salman College of Business and Entrepreneurship",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"January 10th, 2027"
+],
+"summary": "This program will explore the strategic importance of IT & IS for businesses & managers, aiming to enhance their grasp of essential technologies and relevant platforms that can be utilized effectively.",
+"facts": {
+"duration": "He has an academic career of over 19 years, having held positions in the United States, Turkey, and Cyprus."
+},
+"hash": "b8bb48e819152cf4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "4db1dc66e163",
+"url": "https://www.mbsc.edu.sa/mbsc-pricing-strategy-2027",
+"title": "MBSC Pricing Strategy – 2027",
+"uni": "I4210120708",
+"uni_name": "Prince Mohammad Bin Salman College of Business and Entrepreneurship",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"March 28th, 2027"
+],
+"summary": "Most companies price on the wrong reference points cost plus markups, competitor matching and leave real value uncaptured.",
+"facts": {
+"duration": "For the past 5 years, Dr."
+},
+"hash": "1b792347b2c47522",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "6dd1de3979d4",
+"url": "https://www.mbsc.edu.sa/strategy-leading-change-january-2027",
+"title": "MBSC Strategy & Leading Change – January 2027",
+"uni": "I4210120708",
+"uni_name": "Prince Mohammad Bin Salman College of Business and Entrepreneurship",
+"country": "SA",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Most organizations struggle not because they lack strategy—but because they fail to execute it.",
+"facts": {},
+"hash": "a84cf451f1726f91",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "a78304680a68",
+"url": "https://yu.edu.sa/admission/tuition-fees",
+"title": "Tuition & Fees",
+"uni": "I4210135077",
+"uni_name": "Al Yamamah University",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The university grants siblings discounts as well as discounts for YU alumni and graduates of partner high schools. For more information, please contact the",
+"facts": {
+"duration": "Tuition fees (4 semesters)",
+"tuition": "Tuition fees (4 semesters)"
+},
+"hash": "9cb984e0028f9183",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "0d875e1fee92",
+"url": "https://yu.edu.sa/masters-scholarships-for-achieving-your-dreams",
+"title": "Master's Scholarships for Achieving Your Dreams",
+"uni": "I4210135077",
+"uni_name": "Al Yamamah University",
+"country": "SA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The constant pursuit of success is the engine of every student's education journey, as each stage in this journey requires different requirements and needs",
+"facts": {
+"funding": "Master’s Scholarships for Achieving Your Dreams",
+"language": "Language: If the program is taught in a different language than your native language, many scholarships may require passing a recognized language test."
+},
+"hash": "d267e6d87c02054e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "d216a4e577d1",
+"url": "https://dau.edu.sa/en/admission-apply",
+"title": "admission apply : DAU University",
+"uni": "I4210149130",
+"uni_name": "Dar Al Uloom University",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "bbc85996bb8666b8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "8a9c4597d9eb",
+"url": "https://iu.edu.sa/faculty-of-engineering/admission/master-degree",
+"title": "قبول وتسجيل طلاب كلية الهندسة في مرحلة الماجستير – الجامعة الإسلامية",
+"uni": "I4210151290",
+"uni_name": "Islamic University of Madinah",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "أن يكون المتقدم حاصلاً على درجة البكالوريوس (انتظام) من جهة أكاديمية سعودية أو جامعة معترف بها في إحدى التخصصات الهندسية (الهندسية الكهربائية، الهندسية الميكانيكية أوأي مجال آخر ذي صلة) ، بمعدل تراكمي لا يقل عن جيد جداً (3.75 من 5) أو ما يعادله.",
+"facts": {},
+"hash": "c257eddf96b11c7b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "28c60e876253",
+"url": "https://iu.edu.sa/faculty-of-engineering/admission/master-degree-0",
+"title": "Admission and Registration in Master Programs",
+"uni": "I4210151290",
+"uni_name": "Islamic University of Madinah",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Hold a regular (full-time) bachelor’s degree from a Saudi academic institution or a recognized university in one of the engineering disciplines (Electrical Engineering, Mechanical Engineering, or any other related field) with a cumulative GPA of no less than Very Good (3.75 out of 5) or its equivale",
+"facts": {
+"duration": "For Saudi or GCC nationals, the applicant must have a minimum score of 65 on the Qiyas General Aptitude Test, and the score must not be older than five years."
+},
+"hash": "19edc4755e05259f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "685cb4eae39b",
+"url": "https://arabeast.edu.sa/ar/admission-reg/admission-steps/master",
+"title": "برنامج الماجستير – كليات الشرق العربي",
+"uni": "I4405258128",
+"uni_name": "Arab East Colleges",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "يشترط في الطالب المتقدم للالتحاق ببرنامج الماجستير أن يكون حاصلاً على درجة البكالوريوس أو ما يعادلها من جامعة معترف بها بتقدير جيد على الأقل، ويجوز قبول الحاصلين على تقدير جيد على أن لا يقل معدل الطالب في مقررات التخصص عن جيد جداً.",
+"facts": {},
+"hash": "26d5660a275cce4e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "5aaf73535c93",
+"url": "https://www.fakeehcollege.edu.sa/programs/post-graduate-programs/msc-critical-care-nursing",
+"title": "MSc Critical Care Nursing",
+"uni": "I4405259154",
+"uni_name": "Fakeeh College for Medical Sciences",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"epidemiology",
+"humanities",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Quality, Integration and Innovation. And our corporate strategic plan is designed to enable our organization to become a true integrated healthcare leader.",
+"facts": {
+"duration": "The master’s degree requires two years of study."
+},
+"hash": "cbbb94917da5523c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "bb6d4f63a704",
+"url": "https://www.fakeehcollege.edu.sa/programs/post-graduate-programs/msc-medical-education",
+"title": "MSc in Medical Education",
+"uni": "I4405259154",
+"uni_name": "Fakeeh College for Medical Sciences",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Quality, Integration and Innovation. And our corporate strategic plan is designed to enable our organization to become a true integrated healthcare leader.",
+"facts": {
+"duration": "Two years, six academic semesters, the first five semesters covering eight blocks and the fourth semester reserved for the thesis."
+},
+"hash": "c4b18d1501c7d54c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "49cc91695bf8",
+"url": "https://www.fakeehcollege.edu.sa/programs/post-graduate-programs/msc-nursing-administration",
+"title": "MSc Nursing Administration",
+"uni": "I4405259154",
+"uni_name": "Fakeeh College for Medical Sciences",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"epidemiology",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Quality, Integration and Innovation. And our corporate strategic plan is designed to enable our organization to become a true integrated healthcare leader.",
+"facts": {
+"duration": "The master’s degree requires Two years, six academic semesters of study, the first five semesters covering fifteen courses, and the sixth semester reserved for the thesis preparation."
+},
+"hash": "a6cb9e9f59010189",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "a68dcefd1a60",
+"url": "https://www.fakeehcollege.edu.sa/programs/post-graduate-programs/msc-womens-health-nursing",
+"title": "MSc Women’s Health Nursing",
+"uni": "I4405259154",
+"uni_name": "Fakeeh College for Medical Sciences",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Quality, Integration and Innovation. And our corporate strategic plan is designed to enable our organization to become a true integrated healthcare leader.",
+"facts": {
+"duration": "The master curriculum is a two-year postgraduate degree program."
+},
+"hash": "6690acabf2891a7d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "da0df2ba7572",
+"url": "https://www.fakeehcollege.edu.sa/programs/post-graduate-programs/msc-wound-care-nursing",
+"title": "MSc Wound Care Nursing",
+"uni": "I4405259154",
+"uni_name": "Fakeeh College for Medical Sciences",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"epidemiology"
+],
+"intake_2027": true,
+"snippets": [
+"2026–2027 Academic Year"
+],
+"summary": "Quality, Integration and Innovation. And our corporate strategic plan is designed to enable our organization to become a true integrated healthcare leader.",
+"facts": {
+"duration": "2 Years (4 Semesters)"
+},
+"hash": "b6327546f34dd55a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "9041c089b4b1",
 "url": "https://admissions.kaust.edu.sa/",
-"title": "Home",
+"title": "Discover Your Potential at KAUST",
 "uni": "I71920554",
 "uni_name": "King Abdullah University of Science and Technology",
 "country": "SA",
@@ -264,22 +885,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Join one of the world’s leading graduate research universities and become part of a global community tackling the world’s challenges.",
+"facts": {
+"funding": "Over 90% of admitted students receive full tuition support, a monthly stipend, housing, medical coverage, and relocation assistance."
+},
 "hash": "28b4e876dfb662a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "a560af90e53f",
 "url": "https://www.kaust.edu.sa/en/about/ibn-rushd-postdoctoral-fellow-positions",
-"title": "Ibn Rushd | King Abdullah University",
+"title": "Ibn Rushd",
 "uni": "I71920554",
 "uni_name": "King Abdullah University of Science and Technology",
 "country": "SA",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -290,23 +914,27 @@
 "snippets": [
 "Closing date:Open until filled"
 ],
+"summary": "The Ibn Rushd Program is a prestigious academic initiative established by KAUST to empower Saudi students and scholars by providing transformative global research experiences.",
+"facts": {
+"duration": "graduates (who obtained their degree within the past three years) to pursue their postdoctoral research",
+"funding": "Generous annual stipend"
+},
 "hash": "1567d93c0496039e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "e2d5b301041e",
 "url": "https://www.kaust.edu.sa/en/study/masters-program",
-"title": "Masters Program | King Abdullah University",
+"title": "Masters Program",
 "uni": "I71920554",
 "uni_name": "King Abdullah University of Science and Technology",
 "country": "SA",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [],
 "intake_2027": true,
@@ -314,22 +942,25 @@
 "APPLICATIONS FOR FALL 2027 ADMISSION: 3 JANUARY 2027",
 "Students pursuing the thesis option must apply by the eighth week of their"
 ],
+"summary": "Admission to the M.S. program requires the satisfactory completion of an undergraduate B.S. degree in a relevant or related area, such as Engineering, Mathematics or the Physical, Chemical and Biological Sciences.",
+"facts": {
+"duration": "degree in three semesters and one summer"
+},
 "hash": "024ce7f600513344",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "d4fd0ee64a03",
 "url": "https://www.kaust.edu.sa/en/study/phd-program",
-"title": "Ph.D. Program | King Abdullah University",
+"title": "Ph.D. Program",
 "uni": "I71920554",
 "uni_name": "King Abdullah University of Science and Technology",
 "country": "SA",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -338,11 +969,39 @@
 "We are currently accepting applications for Spring and Fall 2018!​ Apply by",
 "APPLICATIONS FOR FALL 2027 ADMISSION: 3 JANUARY 2027"
 ],
+"summary": "Ph.D. students apply for and enter a specific degree program. A faculty advisor is either immediately designated (in the case of a student being recruited by a specific faculty member) or temporarily assigned;",
+"facts": {
+"duration": "master's degree is two years, and three years for students entering with a bachelor's degree."
+},
 "hash": "324846e7ae2b0408",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "d57ce1fecf20",
+"url": "https://www.ut.edu.sa/en/study-university/admission-and-scholarships/graduate-admission",
+"title": "Graduate Admission",
+"uni": "I72264486",
+"uni_name": "University of Tabuk",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Review the admission requirements, eligibility criteria, and application conditions for graduate programs at the University of Tabuk.",
+"facts": {
+"funding": "Admission and Scholarships"
+},
+"hash": "1647533d4ea87817",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "50222a796367",
@@ -358,11 +1017,16 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "b3fb0426e9327212",
+"summary": "Scholarship Administration,Supervisor&#039;s Message,Overview,Vision, Mission, and Objectives,Organizational Structure,Administration Staff,Former Sup...",
+"facts": {
+"funding": "Scholarship Administration - King Khalid University",
+"duration": "Teaching assistants who have not completed their postgraduate studies and hold only a bachelor's degree, have been appointed for at least one year, and have not previously studied the language."
+},
+"hash": "421445f79a72685d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "1a0fc82e9191",
@@ -378,11 +1042,15 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "6b28973a0dd08c55",
+"summary": "Administración de becas,Mensaje del Supervisor,Visión general,Visión, misión y objetivos,Estructura organizativa,Personal administrativo,Antiguos supe...",
+"facts": {
+"funding": "InicioAdministración de becas"
+},
+"hash": "8c108a1e0338da3b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "708123a46b02",
@@ -393,17 +1061,20 @@
 "country": "SA",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "a778be46eb58ba26",
+"summary": "Estudios de posgrado,Acerca de,Vicepresidente de Estudios de Posgrado e Investigación Científica,Administraciones afiliadas,Estructura organizativa,Di...",
+"facts": {
+"funding": "Presidente del Comité Permanente de Becas"
+},
+"hash": "334411cac0a42123",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "95470e050a13",
@@ -419,11 +1090,15 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "b458b512a864fbcf",
+"summary": "Administration des bourses d&#039;études,Message du superviseur,Aperçu général,Vision, mission et objectifs,Structure organisationnelle,Personnel de l...",
+"facts": {
+"funding": "AccueilAdministration des bourses..."
+},
+"hash": "b1bd2d71bbefe704",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "31e0af941099",
@@ -434,17 +1109,20 @@
 "country": "SA",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "0fd930c1a6417200",
+"summary": "獎學金管理,主管致辞,概述,愿景、使命与目标,组织结构,行政人员,历任部门主管,规章制度与指导方针,哈立德国王大学英语本地化项目,隶属于本部门的服务平台,联系方式",
+"facts": {
+"funding": "电子邮箱：scholarship@kku.edu.sa"
+},
+"hash": "b5bb468e8b5b95b0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "195102614188",
@@ -455,16 +1133,17 @@
 "country": "SA",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "20540125aa9c26ab",
+"summary": "研究生教育,关于,研究生和科学研究副校长,下属管理机构,组织结构,员工名录,联系我们",
+"facts": {},
+"hash": "d83c66b2028a21c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 }
 ]

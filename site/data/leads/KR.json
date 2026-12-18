@@ -1,10 +1,10 @@
 [
 {
-"id": "ddaadc36042a",
-"url": "http://www.ewha.ac.kr/ewhaen/bachelor/graduate05.do",
-"title": "EWHA WOMANS UNIVERSITY | Academics | Academic Resources | Graduation | FAQ",
-"uni": "I138925566",
-"uni_name": "Ewha Womans University",
+"id": "092dea060332",
+"url": "https://uni.dongseo.ac.kr/eng/index.php?pCode=GHowtoApply",
+"title": "Dongseo University How to Apply |",
+"uni": "I102786147",
+"uni_name": "Dongseo University",
 "country": "KR",
 "kind": "admission",
 "degrees": [
@@ -13,18 +13,236 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [
-"You can graduate if you have applied for graduation during the graduation intent application period at the end of each semester along with passing your thesis or graduation test."
+"- Must be valid until the final date of the application period.",
+"- If the application fee is not paid within deadline, documents and application are not accepted."
 ],
-"hash": "279f00c2e454a31c",
+"summary": "Foreigners and non-native Koreans are eligible to apply for the graduate program.",
+"facts": {
+"duration": "- The Bank Balance Certificate must be issued within 30 days of submission; or, if the Bank Balance Certificate lists a period of validity, it is acceptable only within that period(up to 6 months)."
+},
+"hash": "136edad43fa9fb19",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "d8c186d37452",
+"url": "https://uni.dongseo.ac.kr/eng/index.php?pCode=HowtoApply",
+"title": "Dongseo University How to Apply |",
+"uni": "I102786147",
+"uni_name": "Dongseo University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Must be valid until the final date of the application period.",
+"If the application fee is not paid within deadline, documents and application are not accepted."
+],
+"summary": "Foreigners and non-native Koreans are eligible to apply for the graduate program.",
+"facts": {
+"duration": "The Bank Balance Certificate must be issued within 30 days of submission; or, if the Bank Balance Certificate lists a period of validity, it is acceptable only within that period(up to 6 months)."
+},
+"hash": "5a7b1fbd01271e9c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "ccfdd27938ed",
+"url": "https://english.kookmin.ac.kr/academics/graduate",
+"title": "Graduate Program – Academics",
+"uni": "I110273157",
+"uni_name": "Kookmin University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"engineering",
+"social-sciences",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Graduate School presently has 37 departments for Master’s Courses, 31 departments for Doctoral Courses, 28 departments for Master’s & Doctoral Courses, and 5 departments for Collaborated Courses.",
+"facts": {
+"funding": "Under this system, many graduate students are sufficiently supported by university scholarships as well as external scholarships while they complete their academic studies."
+},
+"hash": "cdb1b8e33664fe3e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "dd4554208efe",
+"url": "https://english.kookmin.ac.kr/admissions/graduate",
+"title": "Graduate - Admissions | Graduate - Kookmin University",
+"uni": "I110273157",
+"uni_name": "Kookmin University",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Only TOPIK scores valid as of the application deadline are accepted for scholarship.",
+"(Submitted during the application period)"
+],
+"summary": "It offer to Admission guideline and Graduate program information.",
+"facts": {
+"duration": "Completed(or are expected to complete) more than one semester and received more than 6 credits in domestic or foreign graduate school.",
+"funding": "Scholarships for New Students (Only for the first semester)"
+},
+"hash": "ed125717e8eaa5ed",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "51b86c0c27b3",
+"url": "https://english.kookmin.ac.kr/admissions/scholarship",
+"title": "Global Korea Scholarship – Global Korea Scholarship",
+"uni": "I110273157",
+"uni_name": "Kookmin University",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application Period and Document Submission"
+],
+"summary": "It offer to qualification for Korea Government Scholarship",
+"facts": {
+"funding": "Global Korea Scholarship",
+"duration": "Applicants must be under 40 years of age of the selection year."
+},
+"hash": "2d466447c21a3b73",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "6fdfd002dff3",
+"url": "https://www.handong.edu/eng/admission/graduate",
+"title": "Handong Global University",
+"uni": "I113825674",
+"uni_name": "Handong Global University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"law",
+"humanities",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Application Requirements for Prospective International Students Academic Year - Spring, 2027",
+"Applicants must hold a bachelor’s or master’s degree from an accredited college or university (or be expected to receive such a degree before Feb, 2027), or have an educational attainment equivalent to bachelor’s/master’s degree approved by law (16 years of elementary, junior/middle, high school and",
+"* The passport expiration date must be after the semester start date",
+"~ 1.4.2027.(Mon)"
+],
+"summary": "Application Requirements for Prospective International Students Academic Year - Spring, 2027",
+"facts": {
+"duration": "d-1. Official University/Graduate School transcripts(for 4 years/2 years) 1 copy",
+"tuition": "*Admission fee amount (900,000 KRW)",
+"funding": "Scholarships for Enrolled Students"
+},
+"hash": "8c262c94ff719db4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "83fe7a097020",
+"url": "https://www.handong.edu/eng/admission/graduate/school",
+"title": "Handong Global University",
+"uni": "I113825674",
+"uni_name": "Handong Global University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"law",
+"humanities",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Application Requirements for Prospective International Students Academic Year - Spring, 2027",
+"Applicants must hold a bachelor’s or master’s degree from an accredited college or university (or be expected to receive such a degree before Feb, 2027), or have an educational attainment equivalent to bachelor’s/master’s degree approved by law (16 years of elementary, junior/middle, high school and",
+"* The passport expiration date must be after the semester start date",
+"~ 1.4.2027.(Mon)"
+],
+"summary": "Application Requirements for Prospective International Students Academic Year - Spring, 2027",
+"facts": {
+"duration": "d-1. Official University/Graduate School transcripts(for 4 years/2 years) 1 copy",
+"tuition": "*Admission fee amount (900,000 KRW)",
+"funding": "Scholarships for Enrolled Students"
+},
+"hash": "8c262c94ff719db4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "138a98b47136",
+"url": "https://www.tukorea.ac.kr/graduate/index.do",
+"title": "일반대학원",
+"uni": "I1322422313",
+"uni_name": "Tech University of Korea",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"[현장실습지원센터] 2027 상반기 KOTRA 해외무역관 현장실습 실습생 모집 안내"
+],
+"summary": "학위복 대여 안내2월 졸업예정자의 원활한 학위복 대여를 위해 사전 안내 드립니다박사의 경우 해당 업체에 개별문의하여 대여가 필요합니다추가 신청이 어려운바 아래 내용을 확인하시어 추",
+"facts": {},
+"hash": "46f85d5e56893e50",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "5938bf734207",
 "url": "http://www.ewha.ac.kr/ewhaen/bachelor/scholarship-graduate.do",
-"title": "EWHA WOMANS UNIVERSITY | Academics | Scholarship | Graduate",
+"title": "Academics",
 "uni": "I138925566",
 "uni_name": "Ewha Womans University",
 "country": "KR",
@@ -38,11 +256,40 @@
 "snippets": [
 "Application Period"
 ],
+"summary": "Students with high grades and recommended by a professor as a research assistant",
+"facts": {
+"funding": "Scholarship for Graduate",
+"duration": "Max 6 months of selected semester"
+},
 "hash": "b04854b8be47a22e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "b6d62aabc910",
+"url": "http://graduate.yongin.ac.kr/",
+"title": "용인대학교 대학원",
+"uni": "I144648050",
+"uni_name": "Yong In University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"- 단축근무 기간: 2026. 12. 24.(목) ~ 2027. 2. 12.(금)"
+],
+"summary": "태권도의 학문적 정립과 올바른 가치함양 및 태권도 지도자로서의 자질과 소양을 배양하고, 나아가 우리나라의 국기인 태권도의 위상을 높이는 것을 목적으로 합니다.",
+"facts": {},
+"hash": "950ad73ee3627081",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "84bd49c2a186",
@@ -60,44 +307,40 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "과학 인재 양성과 국가 정책으로 추진하는 과학기술연구 수행을 위해 설립된 대한민국의 국립 특수 대학교. 대전광역시 유성구 대학로 291에 위치하고 있다.",
+"facts": {},
 "hash": "04c1de3ee84aad40",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "0423bb35e32c",
-"url": "https://graduate.sejong.ac.kr/graduate/index.do",
-"title": "세종대학교 일반대학원",
-"uni": "I28777354",
-"uni_name": "Sejong University",
+"id": "a1061315ead8",
+"url": "https://www.syu.ac.kr/admissions-education/undergraduate-education/mvp-certificate-2013",
+"title": "MVP인증제 – 삼육대학교",
+"uni": "I27941296",
+"uni_name": "Sahmyook University",
 "country": "KR",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
-"subjects": [
-"engineering",
-"humanities",
-"computer-science",
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"[2027-1학기 신입생 장학금 지급 기준 및 제출 서류]는 어떻게 되나요?"
-],
-"hash": "5aceebcd27bc9bf8",
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "삼육MVP 인증프로그램은 우리 대학교의 특화된 교육인 “삼육MVP 교육”을 요약하고 가시화하는 프로그램으로, 정규교육과정 이외에 별도의 자격을 구비해야하는 인정제에서 벗어나 충실한 교육과정 이수에 가치를 부여한 성장형 프로그램임.",
+"facts": {},
+"hash": "4561b425f2d639b2",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "bc96bd5f6018",
 "url": "https://www.sejong.ac.kr/kor/academics/freshman-scholarship_2027.do",
-"title": "2027 | 세종대학교",
+"title": "2027 – 세종대학교",
 "uni": "I28777354",
 "uni_name": "Sejong University",
 "country": "KR",
@@ -108,10 +351,370 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [],
+"summary": "3. 성적 우수 장학금(수능 위주), 특별 장학금(예체능 특기 장학금 제외)은 수시 및 정시의 구분 없이 전체 합격자를 대상으로 함 (단, 재외국민과 외국인 특별전형 및 추가모집 합격자는 대상에서 제외함)",
+"facts": {},
 "hash": "0ea4a478aed2a0d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "46ca660ba3fb",
+"url": "https://www.kdischool.ac.kr/admissions",
+"title": "ADMISSIONS",
+"uni": "I4405260054",
+"uni_name": "KDI School of Public Policy and Management",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"[2027 KOICA-ED] Notice on Final Result (Nov.6, 10:00 KST)",
+"The Final Result for the Spring 2027 Admission has been announced on November 6th(Fri.), 2026 around 10 AM (KST).",
+"2027 SPRING ADMISSION",
+"2027 Brochure (Kor)"
+],
+"summary": "Introducing the Global Policy Scholarship for Young Leaders – A Korean Government-funded Scholarship for aspiring and current policy leaders from Non-Reci..",
+"facts": {
+"funding": "Introducing the Global Policy Scholarship for Young Leaders:..",
+"language": "taught in English",
+"duration": "is possible within 1.5 years"
+},
+"hash": "b7fb065a211b269f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "9bf8e9926a44",
+"url": "https://www.kdischool.ac.kr/admissions_korean",
+"title": "입학 국문",
+"uni": "I4405260054",
+"uni_name": "KDI School of Public Policy and Management",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027 SPRINGADMISSION",
+"국내 최종합격자발표 (2027 봄)",
+"2027 Brochure (Kor)",
+"2027 Leaflet (Eng)"
+],
+"summary": "",
+"facts": {
+"language": "taught in English",
+"duration": "is possible within 1.5 years"
+},
+"hash": "a6843456634119be",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "94bc1415f6f9",
+"url": "https://www.hongik.ac.kr/en/admissions/apply.do",
+"title": "Graduate Program",
+"uni": "I94588446",
+"uni_name": "Hongik University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "★For inquiries, please leave yours via Kakaotalk Channel or contact gradsch@hongik.ac.kr",
+"facts": {
+"funding": "Global Scholarship"
+},
+"hash": "374b0b64828da072",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "38ec0d87afe3",
+"url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do",
+"title": "Plan your studies – Run by Korean Government",
+"uni": "P-study-in-korea",
+"uni_name": "Study in Korea (GKS)",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Period : February",
+"Application Period : February - March",
+"Application Period : April - June",
+"Application Period : June"
+],
+"summary": "The official portal for studying in Korea, operated by the Korean government. Information on studying in Korea, universities (language institutes), immigration procedures, student life, employment, and consultation.",
+"facts": {
+"funding": "Explore scholarship programs offered by the Korean government, corporations, and individual universities for international students.",
+"duration": "Korean language training (1 year) + associate degree programs (2-3 years), bachelor's degree programs (4-6 years), master's degrees (2 years), doctoral degrees (3 years)"
+},
+"hash": "a35e62f013fb6886",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "ba595f414c3f",
+"url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=etc-tab1",
+"title": "Plan your studies – Run by Korean Government",
+"uni": "P-study-in-korea",
+"uni_name": "Study in Korea (GKS)",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Period : February",
+"Application Period : February - March",
+"Application Period : April - June",
+"Application Period : June"
+],
+"summary": "The official portal for studying in Korea, operated by the Korean government. Information on studying in Korea, universities (language institutes), immigration procedures, student life, employment, and consultation.",
+"facts": {
+"funding": "Explore scholarship programs offered by the Korean government, corporations, and individual universities for international students.",
+"duration": "Korean language training (1 year) + associate degree programs (2-3 years), bachelor's degree programs (4-6 years), master's degrees (2 years), doctoral degrees (3 years)"
+},
+"hash": "a35e62f013fb6886",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "ed7c6731e621",
+"url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=etc-tab2",
+"title": "Plan your studies – Run by Korean Government",
+"uni": "P-study-in-korea",
+"uni_name": "Study in Korea (GKS)",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Period : February",
+"Application Period : February - March",
+"Application Period : April - June",
+"Application Period : June"
+],
+"summary": "The official portal for studying in Korea, operated by the Korean government. Information on studying in Korea, universities (language institutes), immigration procedures, student life, employment, and consultation.",
+"facts": {
+"funding": "Explore scholarship programs offered by the Korean government, corporations, and individual universities for international students.",
+"duration": "Korean language training (1 year) + associate degree programs (2-3 years), bachelor's degree programs (4-6 years), master's degrees (2 years), doctoral degrees (3 years)"
+},
+"hash": "a35e62f013fb6886",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "dcc4732f7bbd",
+"url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=etc-tab3",
+"title": "Plan your studies – Run by Korean Government",
+"uni": "P-study-in-korea",
+"uni_name": "Study in Korea (GKS)",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Period : February",
+"Application Period : February - March",
+"Application Period : April - June",
+"Application Period : June"
+],
+"summary": "The official portal for studying in Korea, operated by the Korean government. Information on studying in Korea, universities (language institutes), immigration procedures, student life, employment, and consultation.",
+"facts": {
+"funding": "Explore scholarship programs offered by the Korean government, corporations, and individual universities for international students.",
+"duration": "Korean language training (1 year) + associate degree programs (2-3 years), bachelor's degree programs (4-6 years), master's degrees (2 years), doctoral degrees (3 years)"
+},
+"hash": "a35e62f013fb6886",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "87c62a70be42",
+"url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1",
+"title": "Plan your studies – Run by Korean Government",
+"uni": "P-study-in-korea",
+"uni_name": "Study in Korea (GKS)",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Period : February",
+"Application Period : February - March",
+"Application Period : April - June",
+"Application Period : June"
+],
+"summary": "The official portal for studying in Korea, operated by the Korean government. Information on studying in Korea, universities (language institutes), immigration procedures, student life, employment, and consultation.",
+"facts": {
+"funding": "Explore scholarship programs offered by the Korean government, corporations, and individual universities for international students.",
+"duration": "Korean language training (1 year) + associate degree programs (2-3 years), bachelor's degree programs (4-6 years), master's degrees (2 years), doctoral degrees (3 years)"
+},
+"hash": "a35e62f013fb6886",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "4de9c870c84f",
+"url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab2",
+"title": "Plan your studies – Run by Korean Government",
+"uni": "P-study-in-korea",
+"uni_name": "Study in Korea (GKS)",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Period : February",
+"Application Period : February - March",
+"Application Period : April - June",
+"Application Period : June"
+],
+"summary": "The official portal for studying in Korea, operated by the Korean government. Information on studying in Korea, universities (language institutes), immigration procedures, student life, employment, and consultation.",
+"facts": {
+"funding": "Explore scholarship programs offered by the Korean government, corporations, and individual universities for international students.",
+"duration": "Korean language training (1 year) + associate degree programs (2-3 years), bachelor's degree programs (4-6 years), master's degrees (2 years), doctoral degrees (3 years)"
+},
+"hash": "a35e62f013fb6886",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "5a7dc3760a1d",
+"url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab3",
+"title": "Plan your studies – Run by Korean Government",
+"uni": "P-study-in-korea",
+"uni_name": "Study in Korea (GKS)",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Period : February",
+"Application Period : February - March",
+"Application Period : April - June",
+"Application Period : June"
+],
+"summary": "The official portal for studying in Korea, operated by the Korean government. Information on studying in Korea, universities (language institutes), immigration procedures, student life, employment, and consultation.",
+"facts": {
+"funding": "Explore scholarship programs offered by the Korean government, corporations, and individual universities for international students.",
+"duration": "Korean language training (1 year) + associate degree programs (2-3 years), bachelor's degree programs (4-6 years), master's degrees (2 years), doctoral degrees (3 years)"
+},
+"hash": "a35e62f013fb6886",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "a74b1b9f24bd",
+"url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab4",
+"title": "Plan your studies – Run by Korean Government",
+"uni": "P-study-in-korea",
+"uni_name": "Study in Korea (GKS)",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Period : February",
+"Application Period : February - March",
+"Application Period : April - June",
+"Application Period : June"
+],
+"summary": "The official portal for studying in Korea, operated by the Korean government. Information on studying in Korea, universities (language institutes), immigration procedures, student life, employment, and consultation.",
+"facts": {
+"funding": "Explore scholarship programs offered by the Korean government, corporations, and individual universities for international students.",
+"duration": "Korean language training (1 year) + associate degree programs (2-3 years), bachelor's degree programs (4-6 years), master's degrees (2 years), doctoral degrees (3 years)"
+},
+"hash": "a35e62f013fb6886",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
 }
 ]

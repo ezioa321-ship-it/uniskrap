@@ -1,27 +1,207 @@
 [
 {
-"id": "bee08c1ccaac",
-"url": "https://english.tau.ac.il/tuition_main",
-"title": "Tuition Fee Regulations | Tel Aviv University | Tel Aviv University",
-"uni": "I16391192",
-"uni_name": "Tel Aviv University",
+"id": "781ab34619fd",
+"url": "https://www.yvc.ac.il/admission",
+"title": "תנאי קבלה לתואר ראשון ושני : האקדמית עמק יזרעאל",
+"uni": "I116660002",
+"uni_name": "The Max Stern Yezreel Valley College",
 "country": "IL",
 "kind": "admission",
 "degrees": [
 "masters"
 ],
-"subjects": [
-"medicine",
-"humanities",
-"computer-science"
-],
+"subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "d3e15a915d472628",
+"summary": "תנאי קבלה לתואר ראשון ושני באקדמית עמק יזרעאל: מסלולי קבלה, דרישות כלליות ותנאים ייחודיים לחוגים, כולל מידע על פסיכומטרי, בגרות ושפות. בדקו עכשיו.",
+"facts": {},
+"hash": "d05a21a2cd8482a1",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "9254f4baa590",
+"url": "https://www.vanleer.org.il/en/international-junior-scholars-in-residence-2026-2027",
+"title": "International junior scholars-in-residence 2026-2027 – The Vanleer Institute in Jerusalem",
+"uni": "I175182079",
+"uni_name": "Van Leer Jerusalem Institute",
+"country": "IL",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"International junior scholars-in-residence 2026-2027",
+"For academic year 2026-2027, the Polonsky Academy will grant short-term residencies (one or two semesters) to PhD candidates in the final stages of writing up their dissertations, post-doctoral researchers, or early-career untenured academics."
+],
+"summary": "International junior scholars-in-residence 2026-2027 | The Van Leer Jerusalem Institute fosters innovative interdisciplinary research in the humanities and the social sciences and promotes original thought for contending with key issues in Israeli society.",
+"facts": {
+"duration": "Up to 30 Israeli and international Fellows form a vibrant community, conducting research independently or in collaboration with ongoing projects at the Institute, for up to four years.",
+"funding": "In turn, they will enjoy a nurturing and stimulating academic environment, a spacious private office, library services, and a stipend of up to $20,000 per semester (depending on academic rank)"
+},
+"hash": "206be290ab4b0016",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "cd3a1f894374",
+"url": "https://www.colman.ac.il/registration-and-information/scholarships/aid-scholarships",
+"title": "מלגות סיוע לסטודנטים ולמועמדים – המסלול האקדמי המכללה למינהל",
+"uni": "I25623903",
+"uni_name": "College of Management Academic Studies",
+"country": "IL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "מגוון מלגות סיוע מוצעות לסטודנטים ולמועמדים. היכנסו לעמוד מלגות סיוע באתר המכללה למינהל ובדקו כיצד ניתן לממן את התואר.",
+"facts": {},
+"hash": "24935008a72c4d81",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "06b764049a24",
+"url": "https://www.colman.ac.il/registration-and-information/scholarships/aid-scholarships/assistance-scholarships-for-applicants",
+"title": "מלגות סיוע מטעם המכללה למועמדים – המסלול האקדמי המכללה למינהל",
+"uni": "I25623903",
+"uni_name": "College of Management Academic Studies",
+"country": "IL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "האתר הרשמי של המסלול האקדמי המכללה למינהל בראשון לציון. באתר תוכלו להתרשם ממגוון מסלולי הלימוד לתואר ראשון ושני ומסלולי המכינות. לפרטים, הכנסו לכאן.",
+"facts": {},
+"hash": "c94c2775765b9f83",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "947da5b47cfb",
+"url": "https://www.colman.ac.il/registration-and-information/scholarships/aid-scholarships/assistance-scholarships-for-students",
+"title": "מלגות סיוע מטעם המכללה לסטודנטים – המסלול האקדמי המכללה למינהל",
+"uni": "I25623903",
+"uni_name": "College of Management Academic Studies",
+"country": "IL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "האתר הרשמי של המסלול האקדמי המכללה למינהל בראשון לציון. באתר תוכלו להתרשם ממגוון מסלולי הלימוד לתואר ראשון ושני ומסלולי המכינות. לפרטים, הכנסו לכאן.",
+"facts": {},
+"hash": "55f9da9bea121c33",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "65a1879cd75c",
+"url": "https://www.colman.ac.il/registration-and-information/scholarships/aid-scholarships/external-aid-scholarships",
+"title": "מלגות סיוע חיצוניות – המסלול האקדמי המכללה למינהל",
+"uni": "I25623903",
+"uni_name": "College of Management Academic Studies",
+"country": "IL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "האתר הרשמי של המסלול האקדמי המכללה למינהל בראשון לציון. באתר תוכלו להתרשם ממגוון מסלולי הלימוד לתואר ראשון ושני ומסלולי המכינות. לפרטים, הכנסו לכאן.",
+"facts": {},
+"hash": "eb17ddd5d8a9499a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "3d58535d956d",
+"url": "https://www.colman.ac.il/registration-and-information/scholarships/excellence-scholarships",
+"title": "מלגות הצטיינות לסטודנטים – המסלול האקדמי המכללה למינהל",
+"uni": "I25623903",
+"uni_name": "College of Management Academic Studies",
+"country": "IL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "מגוון מלגות הצטיינות מוצעות לסטודנטים. היכנסו לעמוד מלגות הצטיינות באתר המכללה למינהל ובדקו כיצד ניתן לממן את התואר.",
+"facts": {},
+"hash": "f5b11d67bfa525ba",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "784e0adbf217",
+"url": "https://www.colman.ac.il/registration-and-information/scholarships/scholarship-receiving-procedures",
+"title": "המכללה למנהל – נהלי קבלת מלגת המסלול האקדמי המכללה למינהל",
+"uni": "I25623903",
+"uni_name": "College of Management Academic Studies",
+"country": "IL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "האתר הרשמי של המסלול האקדמי המכללה למינהל בראשון לציון. באתר תוכלו להתרשם ממגוון מסלולי הלימוד לתואר ראשון ושני ומסלולי המכינות. לפרטים, הכנסו לכאן.",
+"facts": {},
+"hash": "8627623b51216c6b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "6f60174a971b",
+"url": "https://www.pac.ac.il/admissions",
+"title": "תנאי קבלה ללימודי תואר ראשון ושני – המרכז האקדמי פרס",
+"uni": "I3131684620",
+"uni_name": "Peres Academic Center",
+"country": "IL",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "כל המידע על תנאי הקבלה במרכז האקדמי פרס: דרישות קבלה לתואר ראשון ושני, מסלולי לימוד, הקלות ואפשרויות קבלה מותאמות. לפרטים נוספים היכנסו >>",
+"facts": {},
+"hash": "abeac0a706c8dcae",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "bd4985dc7c45",
@@ -30,9 +210,8 @@
 "uni": "I53964585",
 "uni_name": "Weizmann Institute of Science",
 "country": "IL",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -40,23 +219,26 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "40a494373dd30ddf",
+"summary": "We offer an exceptional program designed for future physician-scientists: the MD-PhD integrated program",
+"facts": {
+"funding": "We emphasize small-group learning, providing personalized support, close mentorship and full tuition coverage with a generous stipend."
+},
+"hash": "0ef0f0f61eb6ea6d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "c86e093a7a85",
 "url": "https://www.weizmann.ac.il/wsos/admissions/about-msc-tracks",
-"title": "MSc Programs at WISsE | Weizmann School of Science",
+"title": "MSc Programs at WISsE – Weizmann School of Science",
 "uni": "I53964585",
 "uni_name": "Weizmann Institute of Science",
 "country": "IL",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "physical-sciences",
@@ -65,22 +247,26 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore. Question. Challenge yourself. Join the more than 300 students who are currently pursuing MSc degrees at the Weizmann School of Science─ a world-leading, scientific center where students take the initiative in exploring new research ideas and gaining key skills. At the Weizmann School of Sci",
+"facts": {
+"duration": "The David Lopatie Fellowship is a two-year program designed for the top cadre of students in the Weizmann School of Science’s MSc program.",
+"funding": "Increased scholarship (equals to the scholarship granted to PhD students), for those who opt to transfer to the direct PhD track during the second year of studies."
+},
 "hash": "3f820a79ff314ab5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "8ee028e01da7",
 "url": "https://www.weizmann.ac.il/wsos/admissions/about-phd-program",
-"title": "About the PhD Program | Weizmann School of Science",
+"title": "About the PhD Program – Weizmann School of Science",
 "uni": "I53964585",
 "uni_name": "Weizmann Institute of Science",
 "country": "IL",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -88,16 +274,114 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The best students. From every type of background At the Weizmann Institute, the breadth of research collaborations and an international student body combine to create an unusual atmosphere ─ and a profile that rivals that of any leading research institution in the world. As a PhD student at the Weiz",
+"facts": {
+"duration": "If your potential advisor is scheduled to be on a leave of absence for more than three months during the first year of your studies then you will not be able to start your PhD until their return to the Institute."
+},
 "hash": "1430627e9580ea05",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "e11a1dfaa9d6",
+"url": "https://www.netanya.ac.il/academic-funding-and-study-scholarships",
+"title": "מימון ומלגות לימודים אקדמיים: כל הדרכים למימון התואר במכללה האקדמית נתניה – המכללה האקדמית נתניה",
+"uni": "I55693919",
+"uni_name": "Netanya Academic College",
+"country": "IL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "האתר הרשמי של המכללה האקדמית נתניה - מימון ומלגות לימודים אקדמיים: כל הדרכים למימון התואר במכללה האקדמית נתניה . באתר תוכלו להתרשם ממגוון מסלולי הלימוד לתואר ראשון ושני ותוכניות הלימוד השונות. לייעוץ ופרטים נוספים>>",
+"facts": {},
+"hash": "089a7bfa6843e5ed",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "287f85616736",
+"url": "https://www.netanya.ac.il/conditions-dadmission",
+"title": "Conditions d’Admission – המכללה האקדמית נתניה",
+"uni": "I55693919",
+"uni_name": "Netanya Academic College",
+"country": "IL",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "האתר הרשמי של המכללה האקדמית נתניה - Conditions d’Admission . באתר תוכלו להתרשם ממגוון מסלולי הלימוד לתואר ראשון ושני ותוכניות הלימוד השונות. לייעוץ ופרטים נוספים>>",
+"facts": {},
+"hash": "67f2a7201c928d03",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "ee97cbc2848a",
+"url": "https://www.netanya.ac.il/les-bourses-et-tutorats",
+"title": "Les Bourses et Tutorats – המכללה האקדמית נתניה",
+"uni": "I55693919",
+"uni_name": "Netanya Academic College",
+"country": "IL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "האתר הרשמי של המכללה האקדמית נתניה - Les Bourses et Tutorats . באתר תוכלו להתרשם ממגוון מסלולי הלימוד לתואר ראשון ושני ותוכניות הלימוד השונות. לייעוץ ופרטים נוספים>>",
+"facts": {
+"funding": "Les Bourses et Tutorats"
+},
+"hash": "132481ac7984bc9e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "ef0e54525d3f",
+"url": "https://www.netanya.ac.il/licences-et-masters",
+"title": "Licences et Masters – המכללה האקדמית נתניה",
+"uni": "I55693919",
+"uni_name": "Netanya Academic College",
+"country": "IL",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "האתר הרשמי של המכללה האקדמית נתניה - Licences et Masters . באתר תוכלו להתרשם ממגוון מסלולי הלימוד לתואר ראשון ושני ותוכניות הלימוד השונות. לייעוץ ופרטים נוספים>>",
+"facts": {
+"duration": "La licence peut se poursuivre en programme intensif de 6 semestres sur deux ans"
+},
+"hash": "1f5a0879be5e23d7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "60ba4e74393d",
 "url": "https://www.haifa.ac.il/en/2020/09/27/masters-degree-in-economics",
-"title": "Master’s degree in Economics - אוניברסיטת חיפה",
+"title": "Master’s degree in Economics – אוניברסיטת חיפה",
 "uni": "I91203450",
 "uni_name": "University of Haifa",
 "country": "IL",
@@ -110,10 +394,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Masters Degree Study Departments Master’s degree in Economics Learning period: Research track:3 years, non research track:2 years | Registration Status: open for Fall semester 2021-2022 | Department web site About Admission Requirements Programs Employment About The aim of the Department of Economic",
+"facts": {
+"duration": "Learning period: Research track:3 years, non research track:2 years | Registration Status: open for Fall semester 2021-2022 | Department web site"
+},
 "hash": "f41a56361654e63b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]

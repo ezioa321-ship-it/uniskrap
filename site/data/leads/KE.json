@@ -1,30 +1,8 @@
 [
 {
-"id": "23b120e749ff",
-"url": "http://www.uonbi.ac.ke/content/how-apply",
-"title": "How to Apply | University of Nairobi",
-"uni": "I12859529",
-"uni_name": "University of Nairobi",
-"country": "KE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "d742e2448870da1e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
 "id": "665749f683b5",
 "url": "http://www.uonbi.ac.ke/content/postgraduate-education",
-"title": "Postgraduate Education | University of Nairobi",
+"title": "Postgraduate Education",
 "uni": "I12859529",
 "uni_name": "University of Nairobi",
 "country": "KE",
@@ -36,10 +14,1194 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Academic Division co-ordinates graduate programmes at the University of Nairobi; the division coordinates syllabi and regulations; admission of graduate students; coordination of supervision of graduate programmes; and processing of graduate theses, projects and dissertations.",
+"facts": {
+"funding": "Further, the Academic Affairs Division provides support in sourcing and administration of graduate scholarships and research grants, as well as ensure general welfare and discipline of graduate students."
+},
 "hash": "1a486cc6f82fe82c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "0f0b8377b2c9",
+"url": "https://www.ku.ac.ke/admission",
+"title": "Admissions",
+"uni": "I153975220",
+"uni_name": "Kenyatta University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Begin your journey at Kenyatta University — applications open for September 2027 intake",
+"January & September 2027 Intakes: Applications are OPEN",
+"January 2027 Intake Adverts",
+"Applications are open for undergraduate and postgraduate programmes beginning January 2027. Choose an advert to see the programmes, campuses, entry requirements and how to apply online."
+],
+"summary": "Apply to Kenyatta University — undergraduate, postgraduate and international student admissions.",
+"facts": {
+"funding": "Fees & Scholarships"
+},
+"hash": "cfc5fab70278cace",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "e48153067403",
+"url": "https://www.ku.ac.ke/admission-jan-2027-continuing-education",
+"title": "Postgraduate Continuing Education Programmes, January 2027 Intake",
+"uni": "I153975220",
+"uni_name": "Kenyatta University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"humanities",
+"medicine",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"January 2027 intake · Continuing Education Programme (CEP) mode",
+"Continuing Education (CEP), January 2027",
+"January 2027 Intake: Applications are OPEN",
+"StartsJanuary 2027 (Academic Year 2026/2027)"
+],
+"summary": "Kenyatta University January 2027 intake: Masters, postgraduate diploma and PhD programmes for working professionals, offered under the Continuing Education Programme mode. Entry requirements, campuses and how to apply.",
+"facts": {
+"tuition": "Have the application fee on your M-Pesa line: KSh 3,050 for East Africans and KSh 5,050 for applicants from outside East Africa."
+},
+"hash": "beb476446267c2b6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "1b76f8480301",
+"url": "https://www.ku.ac.ke/admission-jan-2027-postgraduate",
+"title": "Postgraduate Programmes, January 2027 Intake",
+"uni": "I153975220",
+"uni_name": "Kenyatta University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"medicine",
+"agriculture"
+],
+"intake_2027": true,
+"snippets": [
+"January 2027 intake · Regular (full-time and part-time) and blended modes",
+"Postgraduate (Regular), January 2027",
+"January 2027 Intake: Applications are OPEN",
+"StartsJanuary 2027 (Academic Year 2026/2027)"
+],
+"summary": "Kenyatta University January 2027 intake: Masters, postgraduate diploma and PhD programmes in full-time, part-time and blended modes at Main, City, Parklands, Mombasa and other campuses. Entry requirements, campuses and how to apply.",
+"facts": {
+"duration": "Performance will last a minimum of 3 years.",
+"tuition": "Have the application fee on your M-Pesa line: KSh 3,050 for East Africans and KSh 5,050 for applicants from outside East Africa."
+},
+"hash": "d6b2d85b45cfb194",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "31b9c7622984",
+"url": "https://www.ku.ac.ke/admission-jan-2027-virtual-open-learning",
+"title": "Postgraduate Programmes on Virtual and Open Learning, January 2027 Intake",
+"uni": "I153975220",
+"uni_name": "Kenyatta University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"social-sciences",
+"agriculture"
+],
+"intake_2027": true,
+"snippets": [
+"January 2027 intake · Virtual and Open Learning, Digital School of Virtual and Open Learning",
+"Virtual & Open Learning (DSVOL), January 2027",
+"January 2027 Intake: Applications are OPEN",
+"StartsJanuary 2027 (Academic Year 2026/2027)"
+],
+"summary": "Kenyatta University January 2027 intake: Masters, postgraduate diploma and PhD programmes studied online through the Digital School of Virtual and Open Learning. Entry requirements, campuses and how to apply.",
+"facts": {
+"duration": "The duration of the course will be one academic year of two semesters during which 10 units of 35 contact hours each will be covered and a research project undertaken",
+"tuition": "Have the application fee on your M-Pesa line: KSh 3,050 for East Africans and KSh 5,050 for applicants from outside East Africa."
+},
+"hash": "4d5382e4a60cceeb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "af3d92bf6034",
+"url": "https://www.ku.ac.ke/schools/school-graduate",
+"title": "Graduate School",
+"uni": "I153975220",
+"uni_name": "Kenyatta University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"If written material is submitted by the candidate for consideration by the supervisors, the supervisors must respond within a period of at most two weeks."
+],
+"summary": "Kenyatta University Graduate School — programmes, patterns and regulations, and forms and guidelines for postgraduate students.",
+"facts": {
+"duration": "Under special circumstances, a period of study may be extended for no longer than 6 months and 12 months for full-time and part-time candidates respectively."
+},
+"hash": "4e6621d3e8ac6768",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "168395e2c5f9",
+"url": "https://maseno.ac.ke/fully-funded-phd-and-masters-scholarships-anthropology",
+"title": "FULLY FUNDED PhD AND MASTERS SCHOLARSHIPS IN ANTHROPOLOGY – Fountain of excellence",
+"uni": "I195610458",
+"uni_name": "Maseno University",
+"country": "KE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Deadline for applications is 31st July, 2025. For any further inquiries, please contact Prof."
+],
+"summary": "The Department of Sociology and Anthropology at Maseno University, Kenya in collaboration with the Department of Anthropology at the University of Copenhagen, Denmark, is offering:",
+"facts": {
+"funding": "FULLY FUNDED PhD AND MASTERS SCHOLARSHIPS IN ANTHROPOLOGY",
+"duration": "The PhD positions are awarded for a maximum of four years, with no extension.",
+"tuition": "The scholarship includes all university fees, fieldwork costs, costs for books, and a monthly stipend of 900 USD/month."
+},
+"hash": "428d2b3e45e6d288",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "d6cbf45351bc",
+"url": "https://maseno.ac.ke/masters-scholarships-medical-and-environmental-anthropology-2-years",
+"title": "Masters Scholarships in Medical and Environmental Anthropology (2 years) – Fountain of excellence",
+"uni": "I195610458",
+"uni_name": "Maseno University",
+"country": "KE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [
+"DEADLINE FOR APPLICATIONS IS MAY 1, 2024. PLEASE SEND APPLICATIONS OR WRITE FOR ADVICE TO: Project administrator Hilde Spjelkavik Kveseth - h.s.kveseth@sai.uio.no"
+],
+"summary": "The research and training programme in Medical and Environmental Anthropology for East Africa in the 21st-century (AnthEM) is looking for candidates for fully-funded 2-year MA scholarships in social anthropology.",
+"facts": {
+"duration": "Masters Scholarships in Medical and Environmental Anthropology (2 years)",
+"funding": "Masters Scholarships in Medical and Environmental Anthropology (2 years)"
+},
+"hash": "fbde4a3462972c1f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "3b639935c346",
+"url": "https://maseno.ac.ke/masters-studentships-medical-and-environmental-anthropology-2-years",
+"title": "Masters studentships in Medical and Environmental Anthropology-2 years – Fountain of excellence",
+"uni": "I195610458",
+"uni_name": "Maseno University",
+"country": "KE",
+"kind": "research_position",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The research and training programme in Medical and Environmental Anthropology for East Africa in the 21st-century (AnthEM) is looking for candidates for fully-funded 2-year MA studentships in social anthropology at Maseno University and the University of Nairobi.",
+"facts": {
+"duration": "Masters studentships in Medical and Environmental Anthropology-2 years",
+"tuition": "The scholarship includes all university fees, fieldwork costs and a monthly stipend of 50,000 KES.",
+"funding": "The scholarship includes all university fees, fieldwork costs and a monthly stipend of 50,000 KES."
+},
+"hash": "4df397b72a7ed0a8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "38e87cb43468",
+"url": "https://www.egerton.ac.ke/admissions/phd",
+"title": "PhD Programmes",
+"uni": "I195931504",
+"uni_name": "Egerton University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "598196d83d463e30",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "1a7a20e01db4",
+"url": "https://www.egerton.ac.ke/admissions/phd-programmes",
+"title": "PhD Programmes",
+"uni": "I195931504",
+"uni_name": "Egerton University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"agriculture",
+"humanities",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Prime number, shores of the cosmic ocean the ash of stellar alchemy, decipherment kindling the energy hidden in matter rich in mystery vastness is bearable only through love, radio telescope consciousness billions upon billions Drake Equation dream of the mind's eye with pretty stories.",
+"facts": {},
+"hash": "97dcd06d4bbecae7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "7c5b2366b1ee",
+"url": "https://www.egerton.ac.ke/admissions/postgraduate-admissions",
+"title": "Masters Programmes",
+"uni": "I195931504",
+"uni_name": "Egerton University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"agriculture",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Prime number, shores of the cosmic ocean the ash of stellar alchemy, decipherment kindling the energy hidden in matter rich in mystery vastness is bearable only through love, radio telescope consciousness billions upon billions Drake Equation dream of the mind's eye with pretty stories.",
+"facts": {},
+"hash": "2e19f20798864d39",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "b17ffac27767",
+"url": "https://www.uoeld.ac.ke/academic/call-applications-16-phd-graduate-teaching-assistantship-gta-positions-under-tagdev-20",
+"title": "Call for Applications – 16 PhD Graduate Teaching Assistantship (GTA) Positions under TAGDev 2.0",
+"uni": "I22607950",
+"uni_name": "University of Eldoret",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The University of Eldoret, through the TAGDev 2.0 Programme, invites applications for 16 Graduate Teaching Assistantship (GTA) positions for the 2026/2027–2029/2030 academic period.",
+"Application Deadline",
+"Semester I 2026/2027 Examination, Guidelines & Regulations",
+"Requirements for Sitting Semester I 2026/2027 Academic Year Regular Examinations"
+],
+"summary": "Call for Applications – 16 PhD Graduate Teaching Assistantship (GTA) Positions under TAGDev 2.0The University of Eldoret, through the TAGDev 2.0 Programme, invites applications for 16 Graduate Teaching Assistantship (GTA) positions for the 2026/2027–2029/2030 academic period.The call is open to elig",
+"facts": {
+"duration": "Preferably not be above 40 years of age at the time of application.",
+"funding": "Not hold another scholarship that fully supports the same programme of study."
+},
+"hash": "87ee55442fb90711",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "56bdba6c327c",
+"url": "https://www.uoeld.ac.ke/admissions/information-postgraduate-application-procedure",
+"title": "Information for Postgraduate: Application Procedure",
+"uni": "I22607950",
+"uni_name": "University of Eldoret",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "DownloadsDownload Academic ProgrammesDownload Admissions Application and Recommendation Forms&nbsp;Download Fees Structure and Bank Details&nbsp;Postgraduate DiplomaPrint three (3) copies of application forms;Attach:Certified copy of undergraduate degree certificateCertified copies of transcriptsCer",
+"facts": {
+"tuition": "Pay an application fee of KES2,000.00 by depositing the amount into the University Bank A/C and presenting the receipt together with the application forms."
+},
+"hash": "36589c83fa7101eb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "d5a32bde7b0c",
+"url": "http://mku.ac.ke/master-of-science-in-bioethics-and-post-graduate-diploma-in-bioethics-programmes",
+"title": "Master of Science in Bioethics and Post Graduate Diploma in Bioethics Programmes",
+"uni": "I250207469",
+"uni_name": "Mount Kenya University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [
+"My Story (articles submitted by student)"
+],
+"summary": "There is need to have a framework for moral reasoning amidst the rising advancement and increase in usage of research and technology in the human population. It is essential to consolidate insights from various disciplines to bear on the complex interaction of human life, science, religion, environm",
+"facts": {
+"duration": "Course duration: Four semesters",
+"tuition": "Fees: KShs 90,000 per semester"
+},
+"hash": "378f51174b3fb15b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ff6b7e4b7810",
+"url": "http://mku.ac.ke/pioneer-class-of-10-uk-international-fellowship-nurses-graduate-at-mku",
+"title": "Pioneer class of 10 UK International Fellowship nurses graduate at MKU",
+"uni": "I250207469",
+"uni_name": "Mount Kenya University",
+"country": "KE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"law",
+"business",
+"public-health"
+],
+"intake_2027": false,
+"snippets": [
+"This followed a thorough vetting of applications by an independent international committee which shortlisted 15 proposals out of 88 submitted by various Universities and institutions in the Eastern African region.",
+"My Story (articles submitted by student)"
+],
+"summary": "Ten nurses have graduated in the first cohort of training in a partnership between Thika-based Mount Kenya University (MKU) and the Bradford District Care NHS Foundation Trust of Britain. Last year, MKU and the Trust partnered to develop an International Junior Nurse Fellowship (IJNF) in response to",
+"facts": {
+"duration": "The fellowship is a 12-month programme that was being delivered virtually, with 10 early career nurses (in Bradford District Care NHS Foundation Trust of UK) and 10 senior student nurses at MKU.",
+"funding": "In 2018/2019, the German Academic Exchange Service, DAAD selected MKU to offer graduate Scholarships in the field of Master of Science Nursing (Medical Surgical Nursing) and Master of Public Health (Epidemiology & Disease Control)."
+},
+"hash": "5cd161813b3f5cd0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "0c4f9247e625",
+"url": "https://www.seku.ac.ke/component/content/article/227-board-of-postgraduate-studies-website-welcome-message.html?catid=22:admissions&amp;Itemid=101",
+"title": "Welcome To Board Of Postgraduate Studies",
+"uni": "I263567798",
+"uni_name": "South Eastern Kenya University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Directorate strive to promote University excellence in postgraduate training, research and dissemination of research findings. The Mission of the Directorate is to provide high quality Postgraduate training...",
+"facts": {},
+"hash": "47461f2f2b00272d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "abc139f20e7a",
+"url": "https://www.seku.ac.ke/south-eastern-kenya-university-undergraduate-admissions.html?view=article&amp;id=227:board-of-postgraduate-studies-website-welcome-message&amp;catid=22",
+"title": "Welcome To Board Of Postgraduate Studies",
+"uni": "I263567798",
+"uni_name": "South Eastern Kenya University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Directorate strive to promote University excellence in postgraduate training, research and dissemination of research findings. The Mission of the Directorate is to provide high quality Postgraduate training...",
+"facts": {},
+"hash": "abcfac7138c79312",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e396a85d8bc6",
+"url": "https://www.tum.ac.ke/admissions/requirements",
+"title": "Application Requirements",
+"uni": "I294845491",
+"uni_name": "Technical University of Mombasa",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Technical University of Mombasa - a premier institution of higher learning at sea level.",
+"facts": {},
+"hash": "9afc560aa1c25d3e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "80c955d21538",
+"url": "https://www.tum.ac.ke/programmes/masters-in-public-health",
+"title": "Masters in Public Health",
+"uni": "I294845491",
+"uni_name": "Technical University of Mombasa",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"public-health",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Bachelor of Medicine and Bachelor of Surgery, Bachelor of Science in Community Health, Population Health, Environmental Health OR Public Health, Medical Lab Sciences, Nutrition and Dietetics with at least Second Class Honours (Upper Division) from TUM OR An equivalent qualification from a recognized",
+"facts": {},
+"hash": "1524ea56da7576fb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "d3f1ad9646db",
+"url": "https://www.tum.ac.ke/programmes/phd-in-biochemistry",
+"title": "PhD in Biochemistry",
+"uni": "I294845491",
+"uni_name": "Technical University of Mombasa",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"life-sciences",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Master’s degree in Biochemistry, Biotechnology, Molecular Biology, Molecular Medicine, or Microbiology from a recognized/ accredited institution.",
+"facts": {},
+"hash": "02b7630105f030a5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "46ab95ba8ca0",
+"url": "https://www.tum.ac.ke/programmes/phd-in-biotechnology",
+"title": "PhD in Biotechnology",
+"uni": "I294845491",
+"uni_name": "Technical University of Mombasa",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"biotechnology",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Master’s degree in Biotechnology, Molecular Biology, Biochemistry, Molecular Medicine, Microbiology from a recognized/accredited institution.",
+"facts": {},
+"hash": "d47b7a0ce683f761",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "718b225663c0",
+"url": "https://www.tum.ac.ke/programmes/phd-in-development-studies",
+"title": "PhD in Development Studies",
+"uni": "I294845491",
+"uni_name": "Technical University of Mombasa",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanitarian"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Master of Arts/Master of Science Degree in Social Sciences from a recognized/accredited institution",
+"facts": {},
+"hash": "98fdb318d8c38b27",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "8697cc8a0098",
+"url": "http://kabianga.ac.ke/how-apply-0",
+"title": "University of Kabianga",
+"uni": "I299595467",
+"uni_name": "University of Kabianga",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "b7828745e47560cf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-17T23:53:25+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "cbe54cb7c4c2",
+"url": "https://kabarak.ac.ke/bids/pre-of-suppliers-for-goods-services-and-provision-of-small-works-for-the-financial-years-2025%202027",
+"title": "Prequalification of Suppliers for Goods, Services, and Provision of Small Works for the Financial Years 2025 2027",
+"uni": "I3131121749",
+"uni_name": "Kabarak University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Prequalification of Suppliers for Goods, Services, and Provision of Small Works for the Financial Years 2025 2027"
+],
+"summary": "Kabarak University invites applications from interested, eligible, capable individuals and firms for prequalification/Registration as suppliers and services...",
+"facts": {},
+"hash": "ef82e6d7da54e821",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "71fdaa0ba9a3",
+"url": "https://kabarak.ac.ke/kso/kuso-aspirants-debate-ahead-of-2026-2027-student-elections",
+"title": "Kabarak University Hosts KUSO Aspirants Debate Ahead of 2026/2027 Student Elections",
+"uni": "I3131121749",
+"uni_name": "Kabarak University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Kabarak University Hosts KUSO Aspirants Debate Ahead of 2026/2027 Student Elections",
+"That message took centre stage on 29 October 2026 as Kabarak University hosted the Kabarak University Student Organisation (KUSO) Aspirants Debate, bringing candidates and members of the university community together ahead of the 2026/2027 student elections.",
+"As the university prepares for the 2026/2027 KUSO elections, candidates and voters alike have an opportunity to reflect on the responsibilities that come with student representation."
+],
+"summary": "Kenya's Top Private chartered Institution of Higher Learning",
+"facts": {},
+"hash": "ef0350d40bae2230",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "735d02609f5e",
+"url": "https://kabarak.ac.ke/kuso-2026-2027",
+"title": "KUSO Leadership 2026 / 2027",
+"uni": "I3131121749",
+"uni_name": "Kabarak University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"KUSO Leadership 2026 / 2027"
+],
+"summary": "Kenya's Top Private chartered Institution of Higher Learning",
+"facts": {},
+"hash": "4d8952f112fa5224",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "313525979469",
+"url": "https://kabarak.ac.ke/sol-admission",
+"title": "Academic Programmes",
+"uni": "I3131121749",
+"uni_name": "Kabarak University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"law",
+"medicine",
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Kenya's Top Private chartered Institution of Higher Learning",
+"facts": {
+"duration": "Duration: 4–7 years",
+"tuition": "The current fee is KSh 1,000."
+},
+"hash": "ab312a8a60f33d89",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "3c2ec68ec07f",
+"url": "https://kabarak.ac.ke/updates/2027–2031-strategic-plan-dev",
+"title": "Kabarak University Begins Development of 2027–2031 Strategic Plan to Shape Its Next Phase of Growth",
+"uni": "I3131121749",
+"uni_name": "Kabarak University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Kabarak University Begins Development of 2027–2031 Strategic Plan to Shape Its Next Phase of Growth",
+"Kabarak University has begun the process of developing its Fifth Strategic Plan, covering the period 2027–2031, with an inception meeting held on Thursday, 5 November 2026. The exercise sets the stage for a comprehensive review of the University's progress and the formulation of priorities that will",
+"The 2027–2031 Strategic Plan comes at a time when higher education is undergoing significant changes driven by technological advancement, artificial intelligence, evolving labour market demands, new approaches to teaching and learning, and growing expectations for research, innovation and institutio",
+"Otieno is expected to guide a comprehensive review of the implementation of the 2022–2027 Strategic Plan, undertake an assessment of the University's internal and external environment, and facilitate the development of strategic objectives, initiatives and measurable performance indicators."
+],
+"summary": "Kenya's Top Private chartered Institution of Higher Learning",
+"facts": {
+"duration": "The plan should serve as a practical management tool to guide decision-making, resource allocation, performance management and institutional development over the next five years."
+},
+"hash": "f61ceaa2dc3bb020",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "05080c2d23c1",
+"url": "https://kabarak.ac.ke/updates/eac-scholarship-programme-opens-opportunities-for-masters-students-across-ea",
+"title": "East African Community (EAC) Scholarship Programme Opens Opportunities for Master’s Students Across East Africa",
+"uni": "I3131121749",
+"uni_name": "Kabarak University",
+"country": "KE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"nutrition"
+],
+"intake_2027": false,
+"snippets": [
+"Submit a complete scholarship application within the stipulated application period."
+],
+"summary": "Kenya's Top Private chartered Institution of Higher Learning",
+"facts": {
+"funding": "East African Community (EAC) Scholarship Programme Opens Opportunities for Master’s Students Across East Africa",
+"duration": "The two-year scholarship package includes:"
+},
+"hash": "25b446791097370c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "5483a4c8624e",
+"url": "https://kabarak.ac.ke/year-2026-2027",
+"title": "Year 2026 – 2027",
+"uni": "I3131121749",
+"uni_name": "Kabarak University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Year 2026 - 2027"
+],
+"summary": "Kenya's Top Private chartered Institution of Higher Learning",
+"facts": {},
+"hash": "59a8d1043d978425",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "a9fad75b4c89",
+"url": "https://www.mmarau.ac.ke/maasai-mara-university-admission",
+"title": "Contact Us for any Queries",
+"uni": "I3131228027",
+"uni_name": "Maasai Mara University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The University offers a wide range of competitive academic programmes under the Government-sponsored student’s Programme (GSSP) and privately sponsored students programmes (PSSP).",
+"facts": {},
+"hash": "e1501c3a750d9ca7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "4e5883550b09",
+"url": "https://www.mmarau.ac.ke/maasai-mara-university-admission/admission-requirements",
+"title": "Admission Requirements",
+"uni": "I3131228027",
+"uni_name": "Maasai Mara University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Applicants admitted into programmes offered at Maasai Mara University must meet the following general minimum entry requirements in addition to specific subject requirements for each programme.",
+"facts": {
+"duration": "1 year Diploma programmes require a minimum mean grade of C plain at KCSE"
+},
+"hash": "fca2eb53c764f258",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "37d9bb6ec743",
+"url": "https://www.mmarau.ac.ke/maasai-mara-university-admission/admission-requirements/faqs",
+"title": "FAQs",
+"uni": "I3131228027",
+"uni_name": "Maasai Mara University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Does MMARAU show preference in the admission process for students who have demonstrated interest by visiting, calling and emailing?",
+"facts": {
+"tuition": "The Tuition fee for international students (excluding East African Community citizens) is 30% higher."
+},
+"hash": "49af723ec8db2023",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "3e37e5d95094",
+"url": "https://www.chuka.ac.ke/apply-for-an-iucea-scholarship-at-chuka-university",
+"title": "Chuka Univeristy",
+"uni": "I3132944300",
+"uni_name": "Chuka University",
+"country": "KE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application Period"
+],
+"summary": "Chuka University, Advertisement for IUCEA Scholarship",
+"facts": {
+"funding": "Scholarships and Grants"
+},
+"hash": "8d23180caa20827b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "06fe2e80b68d",
+"url": "https://www.chuka.ac.ke/eac-scholarship-strengthens-regional-postgraduate-collaboration",
+"title": "EAC Scholarship Strengthens Regional Postgraduate Collaboration – Chuka Univeristy",
+"uni": "I3132944300",
+"uni_name": "Chuka University",
+"country": "KE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Chuka University Faculty of Science and Technology, EAC Scholarship Strengthens Regional Postgraduate Collaboration",
+"facts": {
+"funding": "Scholarships and Grants"
+},
+"hash": "9a538fb2432e2ec5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "dce30b9311b9",
+"url": "https://jooust.ac.ke/index.php/about-jooust/jooust-downloads/3-university-downloads/35-admissions?download=983:academic-programmes-and-admissions-requirements-booklet",
+"title": "Downloads",
+"uni": "I315205436",
+"uni_name": "Jaramogi Oginga Odinga University of Science and Technology",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "1fda7ce2fc4f4e24",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "679d27e57729",
+"url": "https://www.jooust.ac.ke/index.php/jooust-admissions/fee-structures",
+"title": "Fee Structures",
+"uni": "I315205436",
+"uni_name": "Jaramogi Oginga Odinga University of Science and Technology",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "f7c819712ae33449",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "b7ed97f0d25b",
+"url": "https://www.dkut.ac.ke/index.php/semester-schedules-for-2025-2026-2026-2027-academic-year",
+"title": "Semester Schedules for 2025/2026 & 2026/2027 Academic Year",
+"uni": "I344018163",
+"uni_name": "Dedan Kimathi University of Technology",
+"country": "KE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Semester Schedules for 2025/2026 & 2026/2027 Academic Year",
+"SCHEDULE XXIII - 1.2 Certificate in Coffee Tech and Quality mgt-Java Nextgen Scholarship Students reporting on 4th January 2027 (PDF)"
+],
+"summary": "Dedan Kimathi University of Technology (DeKUT) is a Chartered Public University located in Nyeri County, Kenya. The University’s Main Campus is situated along the Nyeri–Mweiga Road, approximately 6 kilometres from Nyeri Town.",
+"facts": {
+"funding": "SCHEDULE XX - 1.1 Diploma in Coffee Cupping and Tech-Java Nextgen Scholarship Students reporting on 14th September 2026 - Revised (PDF)"
+},
+"hash": "dedbf8076949346f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "5becc1b03880",
+"url": "https://kisiiuniversity.ac.ke/admissions",
+"title": "Kisii University",
+"uni": "I4210151796",
+"uni_name": "Kisii University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [
+"Check the current status and deadline before applying."
+],
+"summary": "Kisii University public website focused on teaching, research, and community service.",
+"facts": {},
+"hash": "4257b0402e98c612",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "d618ed4f0237",
+"url": "https://kisiiuniversity.ac.ke/postgraduate",
+"title": "Postgraduate Studies",
+"uni": "I4210151796",
+"uni_name": "Kisii University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore postgraduate programmes, application guidance, and research support at Kisii University.",
+"facts": {},
+"hash": "b96a1da2021294ff",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "545a08520c2d",
+"url": "https://kisiiuniversity.ac.ke/postgraduate/programmes",
+"title": "Postgraduate programmes – Postgraduate Studies",
+"uni": "I4210151796",
+"uni_name": "Kisii University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Browse postgraduate diplomas, master’s programmes and doctorates. Check the entry requirements and current intake before you apply.",
+"facts": {},
+"hash": "7da5604bfb224d1f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "30af3294d1e4",
+"url": "https://pau-au.africa/admissions/prerequisites-to-apply",
+"title": "Prerequisites to apply",
+"uni": "I4387152863",
+"uni_name": "Pan African University Institute for Basic Sciences, Technology and Innovation",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Applications received after this deadline will NOT be considered."
+],
+"summary": "The Pan African University is the culmination of continental initiatives of the Commission of the African Union to revitalize higher education and research in Africa, under the Second Decade of Education for Africa and the consolidated Plan of Action of Science and Technology for Africa.",
+"facts": {
+"duration": "Not be older than 30 years for male and 35 years for female applicants;",
+"funding": "The African Union Commission will offer full scholarships to successful candidates."
+},
+"hash": "e87daddfde61b8f1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "b67c3379eab0",
+"url": "http://tmu.ac.ke/admissions/admission.php",
+"title": "Admissions",
+"uni": "I4405260281",
+"uni_name": "Tom Mboya University College",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Choose from a wide range of undergraduate and postgraduate programmes designed to prepare you for success.",
+"facts": {},
+"hash": "c694d201ee76051e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
 }
 ]

@@ -1,8 +1,37 @@
 [
 {
+"id": "bba7898505d3",
+"url": "https://iasbs.ac.ir/sections/international/admission",
+"title": "Institute for Advanced Studies in Basic Sciences (IASBS)",
+"uni": "I161028277",
+"uni_name": "Institute for Advanced Studies in Basic Sciences",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Institute for Advanced Studies in Basic Sciences(IASBS) is an advanced research center and graduate-level degree-granting institution in Zanjan, Iran",
+"facts": {
+"duration": "The master's degree takes two years and consists of 10 to 12 courses in the first year and submitting and defending a thesis project in the second year.",
+"funding": "Scholarships for international students"
+},
+"hash": "61851e9be2e4e0b7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
 "id": "8baf77c6fbcc",
 "url": "https://english.iut.ac.ir/how-to-apply",
-"title": "How to Apply | Isfahan University of Technology",
+"title": "How to Apply",
 "uni": "I170013655",
 "uni_name": "Isfahan University of Technology",
 "country": "IR",
@@ -18,10 +47,480 @@
 "Since PhD program is research-based, there is no deadline for PhD applicants to send their applications.",
 "Application deadline"
 ],
+"summary": "The most important is, the applicants' previous academic record, completed courses, received degrees, and overall standing.",
+"facts": {
+"duration": "In addition, the average of at least 6 main courses must be more than 14. The duration of a master's degree includes two academic years equal to 4 semesters."
+},
 "hash": "f49d7f93402d9e1d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "ef0d0243e996",
+"url": "https://en.sutech.ac.ir/admission",
+"title": "Admission – Shiraz University Of Technology",
+"uni": "I204490172",
+"uni_name": "Shiraz University of Technology",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Shiraz University of Technology is pleased to announce the admission of international students for graduate and doctoral programs for fall 2026 semester.",
+"facts": {
+"duration": "Call for Applications for International Students – Fall 2026 Semester"
+},
+"hash": "c5818a62da881a5a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "ad077d08179d",
+"url": "http://kmu.ac.ir/en/page/47509/MSc-Programs",
+"title": "Kerman University of Medical Sciences",
+"uni": "I235686326",
+"uni_name": "Kerman University of Medical Sciences",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"public-health",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "HIV/STI Surveillance Research Center, and WHO Collaborating Center for HIV Surveillance",
+"facts": {},
+"hash": "d7c160a00ee70f9d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "fad75f4331da",
+"url": "http://kmu.ac.ir/en/page/47511/PhD-Programs",
+"title": "Kerman University of Medical Sciences",
+"uni": "I235686326",
+"uni_name": "Kerman University of Medical Sciences",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"public-health",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "HIV/STI Surveillance Research Center, and WHO Collaborating Center for HIV Surveillance",
+"facts": {},
+"hash": "e62c1a9ba4bd4dc0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "9e7b69f3ef94",
+"url": "http://kmu.ac.ir/en/page/47514/Tuition-Fees",
+"title": "Kerman University of Medical Sciences",
+"uni": "I235686326",
+"uni_name": "Kerman University of Medical Sciences",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"public-health",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "HIV/STI Surveillance Research Center, and WHO Collaborating Center for HIV Surveillance",
+"facts": {},
+"hash": "6a98781b00633d35",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "b5de693ad540",
+"url": "http://kmu.ac.ir/en/page/47813/Doctorate-Programs",
+"title": "Kerman University of Medical Sciences",
+"uni": "I235686326",
+"uni_name": "Kerman University of Medical Sciences",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"public-health",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "HIV/STI Surveillance Research Center, and WHO Collaborating Center for HIV Surveillance",
+"facts": {},
+"hash": "676cda763a64be83",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "f491d6e3e0ba",
+"url": "http://kmu.ac.ir/en/page/47823/PhD-by-Research",
+"title": "Kerman University of Medical Sciences",
+"uni": "I235686326",
+"uni_name": "Kerman University of Medical Sciences",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"public-health",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "HIV/STI Surveillance Research Center, and WHO Collaborating Center for HIV Surveillance",
+"facts": {},
+"hash": "c75269ff2229e177",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "44ac8572456d",
+"url": "https://abru.ac.ir/how-to-apply",
+"title": "how to apply – دانشگاه آیت الله بروجردی",
+"uni": "I4210129530",
+"uni_name": "Ayatollah Boroujerdi University",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"law",
+"physical-sciences",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The application process for our university is straightforward. First, review the required information on our website and prepare the necessary documents.",
+"facts": {},
+"hash": "13e79bbdb1ca08e2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "07fffaf61f37",
+"url": "https://kut.ac.ir/en/general-admission-conditions-for-doctoral-studies",
+"title": "General Admission Conditions for Doctoral Studies – دانشگاه صنعتی کرمانشاه",
+"uni": "I4210151845",
+"uni_name": "Kermanshah University of Technology",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "3a076b10caeed9eb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "f0e9c69a34c9",
+"url": "https://kut.ac.ir/en/general-admission-conditions-for-doctoral-studies-2",
+"title": "General Admission Conditions for Doctoral Studies – دانشگاه صنعتی کرمانشاه",
+"uni": "I4210151845",
+"uni_name": "Kermanshah University of Technology",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "42c3541d283967e1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "daf67380c31f",
+"url": "https://kut.ac.ir/en/general-admission-conditions-for-masters-studies",
+"title": "General Admission Conditions for Master’s Studies – دانشگاه صنعتی کرمانشاه",
+"uni": "I4210151845",
+"uni_name": "Kermanshah University of Technology",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "cfbc4b10374730fb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "06ce66e4b04e",
+"url": "https://qut.ac.ir/ar/offices/reseption-desk/master%27s-degree-admission",
+"title": "پذیرش مقطع کارشناسی ارشد",
+"uni": "I4210157736",
+"uni_name": "Qom University of Technology",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "315475247bb25fe6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "89839c0e2881",
+"url": "https://qut.ac.ir/ar/offices/reseption-desk/phd-admission",
+"title": "پذیرش مقطع دکتری",
+"uni": "I4210157736",
+"uni_name": "Qom University of Technology",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "8e7a7ffe0ab3ad32",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "41ebaa65cd9d",
+"url": "https://qut.ac.ir/en/offices/reseption-desk/master%27s-degree-admission",
+"title": "Master's Admissions",
+"uni": "I4210157736",
+"uni_name": "Qom University of Technology",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "3fc93f5cad124338",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "5b7f48b412e4",
+"url": "https://qut.ac.ir/en/offices/reseption-desk/phd-admission",
+"title": "PhD Admissions",
+"uni": "I4210157736",
+"uni_name": "Qom University of Technology",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "b95ace9fb634d8fc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "9defe8ce8ac0",
+"url": "https://en.uswr.ac.ir/Tuition-Fee",
+"title": "Tuition Fee",
+"uni": "I4210166308",
+"uni_name": "University of Social Welfare and Rehabilitation Sciences",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "One of the most important points you should consider before applying to any overseas university is the matter of expenses.",
+"facts": {
+"tuition": "The tuition fees listed below will apply to February 2025 intake and will not change for those who are admitted to this package during their studies.",
+"duration": "Students are required to pay their one-year education fee as well as their other yearly expenses in full at the time of registration"
+},
+"hash": "4961e5e3cb36ba39",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "8687eb384d0d",
+"url": "https://fasau.ac.ir/www/en/page/749/admission-in-fasa-university",
+"title": "Admission in Fasa University",
+"uni": "I4400600978",
+"uni_name": "Fasa University",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Applicants can register on the Sanjesh website during the official application period, which usually coincides with the announcement of entrance exam results."
+],
+"summary": "Student Admission at Fasa University Fasa University admits students to undergraduate (B.A./B.Sc.) and graduate (M.A./M.Sc.) programs through the following methods: Admission via National Entrance Examination...",
+"facts": {},
+"hash": "093f1602bbe400e5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "793478acc8b9",
+"url": "https://www.varastegan.ac.ir/fa/admission-of-general-medical-doctorate",
+"title": "آیین نامه پذیرش دانشجوی دوره دکتری عمومی پزشکی از مقطع کارشناسی – علوم پزشکی وارستگان",
+"uni": "I4403386515",
+"uni_name": "Varastegan Institute for Medical Sciences",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "آیین نامه پذیرش دانشجوی دوره دکتری عمومی پزشکی از مقطع کارشناسی",
+"facts": {},
+"hash": "e7280be34000a829",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "47f9b7c7f343",
+"url": "https://www.varastegan.ac.ir/fa/masters-and-ph-d-admissions",
+"title": "پذیرفته شدگان تحصیلات تکمیلی – علوم پزشکی وارستگان",
+"uni": "I4403386515",
+"uni_name": "Varastegan Institute for Medical Sciences",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "دانش آموختگان پذیرفته شدگان تحصیلات تکمیلی",
+"facts": {},
+"hash": "fec6de224eefc875",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "4b8cd4f49595",
+"url": "https://www.varastegan.ac.ir/fa/obtaining-30-admission-statistics-of-varestegan-medical-science-graduates-in-the-ministry-of-health-masters-exam-1402",
+"title": "کسب آمار 30 درصدی پذیرش دانش آموختگان علوم پزشکی وارستگان در کنکور کارشناسی ارشد وزارت بهداشت 1402 – علوم پزشکی وارستگان",
+"uni": "I4403386515",
+"uni_name": "Varastegan Institute for Medical Sciences",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "کسب آمار 30 درصدی پذیرش دانش آموختگان علوم پزشکی وارستگان در کنکور کارشناسی ارشد وزارت بهداشت 1402",
+"facts": {},
+"hash": "dd606ccc45815c9d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 }
 ]

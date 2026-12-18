@@ -2,7 +2,7 @@
 {
 "id": "fd804a6dabcb",
 "url": "https://www.usach.cl/oferta-de-postgrado-y-educacion-continua-0",
-"title": "Oferta de Postgrado y Educación Continua | Universidad de Santiago de Chile",
+"title": "Oferta de Postgrado y Educación Continua",
 "uni": "I10457146",
 "uni_name": "Universidad de Santiago de Chile",
 "country": "CL",
@@ -13,16 +13,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Nuestra Casa de Estudios cuenta con más de 2 mil estudiantes de posgrado y Educación Continua. Imparte 42 programas de magíster y 17 programas de doctorados. A través de la Dirección de Posgrado, la universidad ofrece un conjunto de mecanismos de ayuda de financiamiento, tales como becas de exención",
+"facts": {},
 "hash": "14cc84835d24977f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "4959f00747f4",
 "url": "https://www.usach.cl/programas/postgrado",
-"title": "Postgrado | Universidad de Santiago de Chile",
+"title": "Postgrado",
 "uni": "I10457146",
 "uni_name": "Universidad de Santiago de Chile",
 "country": "CL",
@@ -34,11 +36,423 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Nuestra Casa de Estudios cuenta con más de 2 mil estudiantes de Postgrado y Educación Continua. Imparte 42 programas de magíster y 17 programas de doctorado.",
+"facts": {},
 "hash": "216170c9903a6006",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "3143c32ac66a",
+"url": "https://postgrados.umayor.cl/programas/doctorado-en-neurobiologia",
+"title": "Postgrados UM – Doctorado en Neurobiología",
+"uni": "I116419501",
+"uni_name": "Universidad Mayor",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Inicio clases: 2 Mar 2027"
+],
+"summary": "Programa doctoral interdisciplinario con el que se estudiará la complejidad inherente del sistema nervioso a partir de sus determinantes moleculares.",
+"facts": {
+"duration": "8 semestres cursados en 4 años"
+},
+"hash": "4565e0e19a2c9402",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "7a16ac515970",
+"url": "https://postgrados.umayor.cl/programas/doctorado-en-politicas-publicas",
+"title": "Postgrados UM – Doctorado en Políticas Públicas",
+"uni": "I116419501",
+"uni_name": "Universidad Mayor",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Inicio clases: 2 Mar 2027"
+],
+"summary": "El programa de Doctorado en Políticas Públicas es un programa que apunta a formar investigadores con capacidad de crear conocimiento nuevo y con implicancias, considerando diversos desafíos de políticas públicas como también sus distintos actores, instituciones y objetivos de interés social.",
+"facts": {
+"duration": "8 semestres cursados en 4 años"
+},
+"hash": "73f860c539f6057f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "a174ea654dee",
+"url": "https://postgrados.umayor.cl/tipos-de-programas/doctorado",
+"title": "Doctorado – Postgrados",
+"uni": "I116419501",
+"uni_name": "Universidad Mayor",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Son programas de estudios avanzados que conducen al máximo grado académico de Doctor y cuya actividad principal es una tesis de investigación.",
+"facts": {},
+"hash": "3a18ebf2063eaa31",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "126914518eee",
+"url": "https://vri.umayor.cl/doctorados/doctorado-en-ecologia-integrativa",
+"title": "Vicerrectoría de Investigación",
+"uni": "I116419501",
+"uni_name": "Universidad Mayor",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Doctorado en proceso de reacreditación ante la Comisión Nacional de Acreditación (CNA-Chile)",
+"facts": {},
+"hash": "ba639904a75f3554",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "b6a3bb391997",
+"url": "https://www.uantof.cl/doctorados/doctorado-educacion-consorciado",
+"title": "Doctorado en Educación Consorciado",
+"uni": "I129739261",
+"uni_name": "Universidad de Antofagasta",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "El programa de Doctorado en Educación Consorciado UPLA-ULAGOS-UA busca formar doctores/as con la capacidad de analizar, proponer e implementar proyectos en investigación educativa, especialmente en aquellas líneas que se asocian a los principales nudos críticos de cada macrozona y el país.",
+"facts": {
+"tuition": "Arancel de Inscripción $193.000.-",
+"funding": "El Sistema de Becas para Estudiantes de los Programas de postgrado de la Universidad de Antofagasta, contempla lo siguiente:"
+},
+"hash": "a9ed417dc6cd16c2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "83128ddd1b64",
+"url": "https://www.uantof.cl/doctorados/doctorado-en-astrofisica-y-astroinformatica",
+"title": "Doctorado en Astrofísica y Astroinformática",
+"uni": "I129739261",
+"uni_name": "Universidad de Antofagasta",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "El programa de Doctorado en Astrofísica y Astroinformática se enmarca en lo que estamos construyendo como programa de Postgrado del Centro de Investigación, Tecnología, Educación y Vinculación Astronómica (CITEVA), en articulación con el programa de Magíster en Astronomía.",
+"facts": {
+"tuition": "Arancel de Inscripción $200.000.-",
+"funding": "El Sistema de Becas para Estudiantes de los Programas de postgrado de la Universidad de Antofagasta, según Decreto Exento Nº 285/2020, contempla lo siguiente:"
+},
+"hash": "02586817e355960a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "e3d072b5362b",
+"url": "https://www.uantof.cl/doctorados/doctorado-en-energia-solar",
+"title": "Doctorado en Energía Solar",
+"uni": "I129739261",
+"uni_name": "Universidad de Antofagasta",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "El Doctorado en Energía Solar es un programa de carácter académico interdisciplinario, orientado a la generación de conocimiento en el ámbito de la producción, transporte, distribución y almacenamiento de la energía solar, desarrollando competencias en sus egresados de manera que sean capaces de enf",
+"facts": {
+"duration": "Duración: El plan de estudios tiene una duración de 4 años.",
+"tuition": "Arancel de Inscripción: 7 UF (siete unidades de fomento)",
+"funding": "Este es un programa de doctorado actualmente acreditado, por lo tanto, todos los estudiantes regulares, incluidos los nuevos ingresos, pueden postular a becas ANID para estudios de doctorado."
+},
+"hash": "bb55549f99178e7f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "58ecafc51763",
+"url": "https://www.uantof.cl/doctorados/doctorado-en-fisica-mencion-en-fisica-matematica",
+"title": "Doctorado en Física Mención en Física Matemática",
+"uni": "I129739261",
+"uni_name": "Universidad de Antofagasta",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "El objetivo del Programa de Doctorado en Física Mención Física-Matemática es formar doctores que posean una comprensión profunda de las leyes físicas de la naturaleza, conocimientos de frontera en su área de especialidad, y que además cuenten con una importante componente de formación matemática.",
+"facts": {
+"duration": "El programa de Doctorado en Física mención en Física Matemática se desarrolla en 4 años, bajo régimen semestral (8 semestres).",
+"tuition": "Arancel de inscripción: $150.000.-",
+"funding": "Este es un programa de doctorado actualmente acreditado, por lo tanto, todos los estudiantes regulares, incluidos los nuevos ingresos, pueden postular a becas Conicyt para estudios de doctorado."
+},
+"hash": "c1d78b1d8eed5131",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "4eaf0efc164b",
+"url": "https://www.uantof.cl/doctorados/phd-in-physics-mention-in-mathematical-physics",
+"title": "PhD in Physics, Mention in Mathematical Physics",
+"uni": "I129739261",
+"uni_name": "Universidad de Antofagasta",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The main goal of the PhD in Physics with a mention in Mathematical Physics program is to train Doctors who, in addition to their deep knowledge of the physical laws of nature and state-of-the-art knowledge in their specialization area, will have the relevant training in mathematics to reinforce thei",
+"facts": {
+"duration": "Duration: The curriculum has a duration of 4 years.",
+"funding": "Fees and Scholarships",
+"tuition": "Registration fee: $50.000 CLP"
+},
+"hash": "527ca006b7d4cdcc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "caad6a6625b3",
+"url": "https://www.uantof.cl/en/doctorados/phd-in-astrophysics-and-astroinformatics",
+"title": "PhD in Astrophysics and Astroinformatics",
+"uni": "I129739261",
+"uni_name": "Universidad de Antofagasta",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The PhD program in Astrophysics and Astroinformatics is part of what we are building as a graduate program of the Center for Research, Technology, Education and Astronomical Liaison (CITEVA), in articulation with the Master's program in Astronomy.",
+"facts": {
+"tuition": "Students accepted into the Program must pay the following annual fees for the year 2022.",
+"funding": "Scholarships of release of payment of program fee, exempting the beneficiary from the obligation to pay all or part of the fee of the respective program."
+},
+"hash": "68b45edea0683309",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "a2f28dc75c1b",
+"url": "https://www.uantof.cl/en/doctorados/phd-in-mineral-process-engineering",
+"title": "PhD in Mineral Process Engineering",
+"uni": "I129739261",
+"uni_name": "Universidad de Antofagasta",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "This program responds to the need to generate knowledge that facilitates the innovation and technological development of the mining industry.",
+"facts": {
+"duration": "Duration: The curriculum has a duration of 4 years.",
+"funding": "For approval, their grade must be above 5.0 on a scale of 1.0 to 7.0. Fees and Scholarships",
+"tuition": "Enrollment fee: $3.300.000 CLP; Registration fee: $140.000 CLP."
+},
+"hash": "7404c475957203ba",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "6a361fc20ea6",
+"url": "https://www.uantof.cl/en/doctorados/phd-in-solar-energy",
+"title": "PhD in Solar Energy",
+"uni": "I129739261",
+"uni_name": "Universidad de Antofagasta",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [
+"Application period for the 2021 academic year, first call: June 1, 2021, to June 25, 2021."
+],
+"summary": "The PhD in Solar Energy is an interdisciplinary academic program, dedicated to the creation of knowledge in the fields of solar energy production, transport, distribution and storage, by developing its graduates' skills so that they are able to face technological advances in the aforementioned areas",
+"facts": {
+"duration": "Duration: The curriculum has a duration of 4 years.",
+"funding": "Fees and Scholarships",
+"tuition": "Students accepted into the Program must pay the following annual fees for 2020."
+},
+"hash": "900c3ca554c7926a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "bb3dfd00088f",
+"url": "https://www.pucv.cl/pucv/pucv-internacional/testimonio-estudiantes-internacionales/becario-de-mozambique-realiza-magister-en-relaciones-internacionales",
+"title": "Becario de Mozambique realiza Magíster en Relaciones Internacionales",
+"uni": "I130474213",
+"uni_name": "Pontificia Universidad Católica de Valparaíso",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Felix Nhabanga es un estudiante de Mozambique que, por estos días, se encuentra en Valparaíso para cursar el Magíster en Relaciones Internacionales que ofrece el Centro de Estudios de Asistencia Legislativa, CEAL, de la Pontificia Universidad Católica de Valparaíso, PUCV; además del programa de cort",
+"facts": {
+"funding": "Felix es el primer mozambiqueño beneficiado con la beca de cooperación horizontal \"Nelson Mandela\" que entrega la Agencia de Cooperación Internacional (AGCI) a través del Ministerio de Relaciones Exteriores de nuestro país."
+},
+"hash": "5bf2f961c2aacd43",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "7e7323c079e1",
+"url": "https://www.utalca.cl/noticias/corporacion-registra-historico-resultado-en-becas-de-doctorado",
+"title": "Corporación registra histórico resultado en becas de Doctorado",
+"uni": "I134695357",
+"uni_name": "Universidad de Talca",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Conoce la Universidad de Talca. 40 carreras de pregrado. 23 programas de magíster. 14 programas de doctorado.",
+"facts": {
+"funding": "Corporación registra histórico resultado en becas de Doctorado"
+},
+"hash": "694ebc29beb120bd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "5ee5f2e82c9e",
+"url": "https://www.utalca.cl/noticias/universidad-registra-historico-resultado-en-becas-de-doctorado",
+"title": "Histórico resultado en becas de Doctorado",
+"uni": "I134695357",
+"uni_name": "Universidad de Talca",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Conoce la Universidad de Talca. 40 carreras de pregrado. 23 programas de magíster. 14 programas de doctorado.",
+"facts": {
+"funding": "Histórico resultado en becas de Doctorado"
+},
+"hash": "81e10994a51b0916",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "9ea1cd0ed52f",
+"url": "https://www.utalca.cl/noticias/utalca-adjudica-cifra-record-de-becas-anid-para-estudiantes-de-doctorado",
+"title": "UTalca adjudica cifra récord de becas ANID para estudiantes de doctorado",
+"uni": "I134695357",
+"uni_name": "Universidad de Talca",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Conoce la Universidad de Talca. 40 carreras de pregrado. 23 programas de magíster. 14 programas de doctorado.",
+"facts": {
+"funding": "UTalca adjudica cifra récord de becas ANID para estudiantes de doctorado"
+},
+"hash": "51773313056c2826",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "f106fbbb3845",
@@ -60,43 +474,758 @@
 "2027 Presencial Santiago Campus Los Leones",
 "9 y 16 de enero 2027 Presencial Santiago (Campus República)"
 ],
-"hash": "f90cd740ed4074c5",
+"summary": "En el buscador de programas descubre toda la gama de posgrados, maestrías, magister, doctorados, especializaciones que ofrece la UNAB",
+"facts": {},
+"hash": "3d2e46cbc68a031c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "8f3726e9406f",
-"url": "https://simuladorbecas.unab.cl/",
-"title": "Simulador de Becas y Beneficios UNAB",
-"uni": "I13897259",
-"uni_name": "Universidad Andrés Bello",
+"id": "dc013345fb70",
+"url": "https://www.uta.cl/index.php/2012/02/27/convocatoria-de-postulantes-a-becas-de-doctorado-al-extranjero-2012",
+"title": "CONVOCATORIA DE POSTULANTES A BECAS DE DOCTORADO AL EXTRANJERO 2012",
+"uni": "I185652977",
+"uni_name": "Universidad de Tarapacá",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Se encuentra abierto el período de postulación para las Becas de Doctorado del Ministerio de Educación, que se ejecuta a través del Programa Formación de Capital Humano Avanzado de la Comisión Nacional de Investigación Científica y Tecnológica (CONICYT), en el marco del programa BECAS CHILE.",
+"facts": {
+"funding": "CONVOCATORIA DE POSTULANTES A BECAS DE DOCTORADO AL EXTRANJERO 2012"
+},
+"hash": "a057fd18809a07d1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "3ee9bd57e01e",
+"url": "https://www.uta.cl/index.php/2016/06/12/se-abren-postulaciones-para-estadia-y-beca-pos-doctoral-de-academicos",
+"title": "Se abren postulaciones para estadía y beca pos doctoral de académicos HACS",
+"uni": "I185652977",
+"uni_name": "Universidad de Tarapacá",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Desde el lunes 13 hasta el martes 30 de junio del 2016, será el plazo para postular a la estadía y beca post doctoral en Chile y el extranjero, dirigidas a académicos de las Ciencias Sociales y Humanidades de las Líneas de Investigación que forman parte del Convenio de Desempeño Humanidades, Artes y",
+"facts": {
+"funding": "Se abren postulaciones para estadía y beca pos doctoral de académicos HACS"
+},
+"hash": "07d7509d6c2a425d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "4571a6dfc34b",
+"url": "https://www.uandes.cl/actualidad/noticias/direccion-de-investigacion-y-doctorado-da-a-conocer-resultados-de-las-becas-fai-doctorado-2026",
+"title": "Noticias – Becas FAI Doctorado benefician a 50 estudiantes de programas doctorales Uandes",
+"uni": "I189977406",
+"uni_name": "Universidad de los Andes",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Respecto del próximo proceso, las postulaciones para el año académico 2027 estarán abiertas entre el 30 de noviembre de 2026 y el 4 de enero de 2027. La convocatoria considera tres modalidades: Beca FAI Doctorados, dirigida a estudiantes de las cohortes 2023 a 2026, entre primer y cuarto año, ya sea"
+],
+"summary": "El proceso busca seguir fortaleciendo la formación avanzada y la investigación en ciencia y tecnología.",
+"facts": {
+"funding": "Universidad de los Andes > Actualidad > Noticias > Becas FAI Doctorado benefician a 50 estudiantes de programas doctorales Uandes",
+"tuition": "ARANCEL 50% Y MATRÍCULA 50%"
+},
+"hash": "841a48032baa5436",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "2525a5429ccd",
+"url": "https://www.uandes.cl/actualidad/noticias/direccion-de-investigacion-y-doctorados-da-a-conocer-los-resultados-de-las-becas-de-pasantia-doctoral-en-el-extranjero",
+"title": "Noticias – Dirección de Investigación y Doctorado dio a conocer los resultados de las Becas de Pasantía Doctoral en el extranjero",
+"uni": "I189977406",
+"uni_name": "Universidad de los Andes",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "La iniciativa busca fortalecer la internacionalización de la formación e investigación doctoral mediante la realización de estadías en universidades y centros de investigación fuera del país.",
+"facts": {
+"funding": "Universidad de los Andes > Actualidad > Noticias > Dirección de Investigación y Doctorado dio a conocer los resultados de las Becas de Pasantía Doctoral en el extranjero"
+},
+"hash": "5f420978790d4331",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "78ad105d0401",
+"url": "https://www.uandes.cl/actualidad/noticias/investigacion-y-doctorado-refuerza-acompanamiento-institucional-para-postulaciones-a-becas-anid-2026",
+"title": "Noticias – Investigación y Doctorado refuerza acompañamiento institucional para postulaciones a Becas ANID 2026",
+"uni": "I189977406",
+"uni_name": "Universidad de los Andes",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Como parte de su compromiso con la calidad de la formación doctoral, la Dirección de Investigación y Doctorado continúa el desarrollo de su ciclo de talleres",
+"facts": {
+"funding": "Universidad de los Andes > Actualidad > Noticias > Investigación y Doctorado refuerza acompañamiento institucional para postulaciones a Becas ANID 2026"
+},
+"hash": "c34a23d5fcf6023e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "1c5d8e9cead5",
+"url": "https://www.uandes.cl/actualidad/noticias/uandes-impulsa-ciclo-de-talleres-para-fortalecer-la-postulacion-a-becas-doctorales",
+"title": "Noticias – Uandes impulsa ciclo de talleres para fortalecer la postulación a becas doctorales",
+"uni": "I189977406",
+"uni_name": "Universidad de los Andes",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"La iniciativa busca entregar herramientas prácticas y acompañamiento durante el proceso de postulación a la Beca de Doctorado Nacional ANID 2027.",
+"La iniciativa busca entregar herramientas prácticas y acompañamiento durante el proceso de postulación a la Beca de Doctorado Nacional ANID 2027, especialmente en el uso del Sistema de Postulación en Línea (SPL), la preparación de documentos y la revisión de los requisitos administrativos.",
+"La convocatoria a la Beca de Doctorado Nacional ANID 2027 permanecerá abierta hasta el viernes 27 de noviembre de 2026, hasta las 13:00 horas."
+],
+"summary": "La iniciativa busca entregar herramientas prácticas y acompañamiento durante el proceso de postulación a la Beca de Doctorado Nacional ANID 2027.",
+"facts": {
+"funding": "Universidad de los Andes > Actualidad > Noticias > Uandes impulsa ciclo de talleres para fortalecer la postulación a becas doctorales"
+},
+"hash": "837c6c05b73026e2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "26fc20a7db8a",
+"url": "https://www.uai.cl/eventos/universidad/beca-de-doctorado-nacional-2027",
+"title": "Beca de Doctorado Nacional 2027",
+"uni": "I21067949",
+"uni_name": "Universidad Adolfo Ibáñez",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Beca de Doctorado Nacional 2027",
+"La Beca de Doctorado Nacional 2027 tiene por objetivo apoyar financieramente la realización de estudios conducentes al grado académico de doctor en todas las áreas del conocimiento, en programas acreditados e impartidos por universidades chilenas.",
+"Novedad convocatoria 2027: A partir de esta convocatoria, las personas seleccionadas deberán presentar, antes de la firma del convenio, un certificado emitido por la Tesorería General de la República que acredite no mantener deudas morosas del Crédito con Aval del Estado (CAE).",
+"https://api-uai.sietecms.app/api/v1/corporativo/eventos/universidad/beca-de-doctorado-nacional-2027?getip=4.242.27.90&getutm="
+],
+"summary": "Apoyo financiero para estudios de doctorado en programas acreditados de universidades chilenas, dirigido a todas las áreas del conocimiento.",
+"facts": {
+"funding": "Beca de Doctorado Nacional 2027"
+},
+"hash": "9ff0005bd8853d89",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "00f2b4e597a3",
+"url": "https://www.ucm.cl/ciencia-e-investigacion/postgrados-y-becas/becas-y-beneficios",
+"title": "Becas y Beneficios",
+"uni": "I2799535320",
+"uni_name": "Universidad Católica del Maule",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Descubre las diversas becas y beneficios ofrecidos por la Universidad Católica del Maule para estudios de postgrado y doctorado.",
+"facts": {
+"funding": "Postgrados y becas"
+},
+"hash": "f8cf575881eb1288",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "e9359e9cc7ac",
+"url": "https://postgrado.ucn.cl/",
+"title": "Postgrado UCN – Postgrado UCN",
+"uni": "I2802166871",
+"uni_name": "Universidad Católica del Norte",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Doctorado en Acuicultura abre postulaciones 2027 con formación científica de excelencia",
+"Doctorado en Minería inicia admisión 2027 y abre postulaciones a becas"
+],
+"summary": "Doctorado en Acuicultura abre postulaciones 2027 con formación científica de excelencia",
+"facts": {
+"funding": "Doctorado en Minería inicia admisión 2027 y abre postulaciones a becas"
+},
+"hash": "bcec7cc60b0e5832",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "c5caa5f407a6",
+"url": "https://www.uct.cl/actualidad/noticias/abren-convocatoria-a-becas-de-doctorado-y-estancias-cortas-posdoctorales-de-fundacion-carolina",
+"title": "Abren convocatoria a becas de doctorado y estancias cortas posdoctorales de Fundación Carolina > UCT",
+"uni": "I2802558902",
+"uni_name": "Universidad Católica de Temuco",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Inicio > Abren convocatoria a becas de doctorado y estancias cortas posdoctorales de Fundación Carolina",
+"facts": {
+"funding": "Inicio > Abren convocatoria a becas de doctorado y estancias cortas posdoctorales de Fundación Carolina",
+"duration": "De nuevas generaciones a trayectorias de 35 años: UCT reconoció a quienes construyen su historia institucional"
+},
+"hash": "3da4ebfa74ee69d9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "ba60928eda1e",
+"url": "https://www.uct.cl/actualidad/noticias/doctorado-en-educacion-impartido-por-cuatro-universidades-graduo-a-23-nuevos-doctores-este-2022",
+"title": "Doctorado en Educación impartido por cuatro universidades graduó a 23 nuevos doctores este 2022 > UCT",
+"uni": "I2802558902",
+"uni_name": "Universidad Católica de Temuco",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Inicio > Doctorado en Educación impartido por cuatro universidades graduó a 23 nuevos doctores este 2022",
+"facts": {
+"duration": "De nuevas generaciones a trayectorias de 35 años: UCT reconoció a quienes construyen su historia institucional"
+},
+"hash": "14ecc14532b06453",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "2f2e92bdc2a2",
+"url": "https://www.uct.cl/actualidad/noticias/escuela-de-posgrado-de-la-uct-realizo-talleres-abiertos-para-apoyar-postulaciones-a-becas-anid-de-doctorado-y-magister",
+"title": "Escuela de Posgrado de la UCT realizó talleres abiertos para apoyar postulaciones a Becas ANID de Doctorado y Magíster > UCT",
+"uni": "I2802558902",
+"uni_name": "Universidad Católica de Temuco",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Inicio > Escuela de Posgrado de la UCT realizó talleres abiertos para apoyar postulaciones a Becas ANID de Doctorado y Magíster",
+"facts": {
+"funding": "Inicio > Escuela de Posgrado de la UCT realizó talleres abiertos para apoyar postulaciones a Becas ANID de Doctorado y Magíster",
+"duration": "De nuevas generaciones a trayectorias de 35 años: UCT reconoció a quienes construyen su historia institucional"
+},
+"hash": "b2d92ec100ea0270",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "708496ff897e",
+"url": "https://www.uct.cl/actualidad/noticias/seis-becas-doctorales-anid-se-adjudicaron-estudiantes-de-la-uct",
+"title": "Seis becas doctorales ANID se adjudicaron estudiantes de la UCT > UCT",
+"uni": "I2802558902",
+"uni_name": "Universidad Católica de Temuco",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Tres de los becados ingresan este año a programas de posgrado de la Universidad y tres son estudiantes regulares.",
+"facts": {
+"funding": "Inicio > Seis becas doctorales ANID se adjudicaron estudiantes de la UCT",
+"duration": "De nuevas generaciones a trayectorias de 35 años: UCT reconoció a quienes construyen su historia institucional"
+},
+"hash": "5199d50f4a49c344",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "fab375bf131f",
+"url": "https://www.uautonoma.cl/doctorado-en-derecho/doctoral-program-in-law",
+"title": "Doctoral Program in Law",
+"uni": "I3121512035",
+"uni_name": "Universidad Autónoma de Chile",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"law",
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Applications for the 2027 cohort of the PhD in Law close on 30 november 2026",
+"Applications open: 1 July 2025",
+"Applications close: 30 November 2026",
+"Cohort start date: April 2026"
+],
+"summary": "The Doctoral Program in Law at the Universidad Autónoma de Chile has been accredited for four years by the Chilean National Accreditation Commission (CNA Chile), for the period from November 2024 to November 2028.",
+"facts": {
+"duration": "The Doctoral Program in Law at the Universidad Autónoma de Chile has been accredited for four years by the Chilean National Accreditation Commission (CNA Chile), for the period from November 2024 to November 2028.",
+"funding": "Scholarships and Benefits"
+},
+"hash": "edfeff97fd9c480e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "115112193596",
+"url": "https://postgrados.uss.cl/programas?tipo_programa=diplomado",
+"title": "Programas – Postgrados USS",
+"uni": "I3124150290",
+"uni_name": "Universidad San Sebastián",
 "country": "CL",
 "kind": "scholarship",
 "degrees": [
 "masters"
 ],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Encuentra tu programa de postgrado o educación continua: filtra por tipo de programa, modalidad, facultad y sede.",
+"facts": {},
+"hash": "49e836faa560b851",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "c8aa73a7c412",
+"url": "https://postgrados.uss.cl/programas?tipo_programa=magister",
+"title": "Programas – Postgrados USS",
+"uni": "I3124150290",
+"uni_name": "Universidad San Sebastián",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Encuentra tu programa de postgrado o educación continua: filtra por tipo de programa, modalidad, facultad y sede.",
+"facts": {},
+"hash": "49e836faa560b851",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "0f7a75ffcdc0",
+"url": "https://postgrados.uss.cl/programas?tipo_programa=postitulo",
+"title": "Programas – Postgrados USS",
+"uni": "I3124150290",
+"uni_name": "Universidad San Sebastián",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Encuentra tu programa de postgrado o educación continua: filtra por tipo de programa, modalidad, facultad y sede.",
+"facts": {},
+"hash": "49e836faa560b851",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "4c065709f8f6",
+"url": "https://postgrados.uahurtado.cl/doctorados",
+"title": "Doctorados UAH – Investigación Avanzada Admisión 2026",
+"uni": "I3129804457",
+"uni_name": "Universidad Alberto Hurtado",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
 "subjects": [],
 "intake_2027": true,
 "snippets": [
-"Simulador de Puntajes PAES y Becas UNAB 2027",
-"Ingresa tus antecedentes académicos, puntajes PAES y datos socioeconómicos para proyectar diferentes escenarios de Admisión 2027.",
-"Becas y beneficios UNAB 2027",
-"La evaluación definitiva dependerá de los requisitos, cupos y condiciones informados por UNAB para la Admisión 2027."
+"Acreditación: CNA | 3 años | desde 09 mayo 2024 hasta 09 mayo 2027",
+"Acreditación: CNA | 3 años | desde 03 abril 2024 hasta 03 abril 2027"
 ],
-"hash": "dfdb293df6b5881e",
+"summary": "Programas de Doctorado de la Universidad Alberto Hurtado Admisión 2026. Investigación de excelencia académica. Postulación, requisitos y líneas de estudio.",
+"facts": {
+"duration": "Acreditación: CNA | 3 años | desde 09 mayo 2024 hasta 09 mayo 2027"
+},
+"hash": "3b01613172229a6a",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
-"id": "14c1ad11311d",
-"url": "https://www.uc.cl/noticias/futuro-uc-2026-707-becas-que-cambian-trayectorias-de-vida-y-crean-comunidad",
-"title": "Futuro UC 2026: 707 becas que cambian trayectorias de vida y crean comunidad",
-"uni": "I162148367",
-"uni_name": "Pontificia Universidad Católica de Chile",
+"id": "392a015c99b1",
+"url": "https://postgrados.uahurtado.cl/programa/doctorado-en-derecho",
+"title": "Doctorado en Derecho – Postgrados UAH",
+"uni": "I3129804457",
+"uni_name": "Universidad Alberto Hurtado",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"CNA | 3 años | desde 09 mayo 2024 hasta 09 mayo 2027",
+"Inicio: 15 marzo 2027",
+"El programa, que se encuentra acreditado por la Comisión Nacional de Acreditación (CNA) por 3 años (2024 a 2027), es concordante con la misión y el sello de la Universidad Alberto Hurtado, así como también con las principales líneas de investigación que a lo largo del tiempo se han ido desarrollando",
+"Desde 15 marzo 2027 hasta 01 marzo 2031"
+],
+"summary": "El Doctorado en Derecho de la Universidad Alberto Hurtado es un programa que propende al desarrollo de investigación avanzada, entendida como producción de nuevos conocimientos útiles para abordar los desafíos a los que actualmente se enfrenta la profesión jurídica, con altos estándares de calidad.",
+"facts": {
+"duration": "CNA | 3 años | desde 09 mayo 2024 hasta 09 mayo 2027",
+"funding": "La Facultad de Derecho otorgará becas a postulantes destacados, cubriendo los costos de matrícula, arancel y manutención, equivalentes a las Becas ANID de Doctorado en Chile.",
+"tuition": "Arancel Total: $20.552.400.-"
+},
+"hash": "a8450ff0e50f5110",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "57f76c8dc5dd",
+"url": "https://postgrados.uahurtado.cl/programa/doctorado-en-educacion",
+"title": "Doctorado en Educación – Postgrados UAH",
+"uni": "I3129804457",
+"uni_name": "Universidad Alberto Hurtado",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Inicio: 01 marzo 2027",
+"Clases desde 01 marzo 2027 hasta 31 marzo 2031"
+],
+"summary": "El Doctorado en Educación es el primero en el país que se imparte en forma conjunta por dos universidades: la Universidad Alberto Hurtado y la Universidad Diego Portales, poniendo a disposición un cuerpo académico diverso, multidisciplinario y de reconocida trayectoria en investigación y políticas p",
+"facts": {
+"duration": "CNA | 6 años | desde 10 enero 2024 hasta 10 enero 2030",
+"tuition": "Arancel Total: $20.000.000.-",
+"funding": "Todos nuestros estudiantes postulan a becas ANID, con el apoyo y la asesoría del Programa de Doctorado y de ambas universidades."
+},
+"hash": "1a0c757b9f994d76",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "23aa20ee7fb6",
+"url": "https://postgrados.uahurtado.cl/programa/doctorado-en-filosofia",
+"title": "Doctorado en Filosofía – Postgrados UAH",
+"uni": "I3129804457",
+"uni_name": "Universidad Alberto Hurtado",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Inicio: 05 abril 2027",
+"Desde 05 abril 2027 hasta 30 marzo 2031"
+],
+"summary": "Doctorado en filosofía con líneas en fenomenología, hermenéutica, historia de la filosofía y filosofía de la mente",
+"facts": {
+"duration": "CNA | 8 años | desde 23 julio 2025 hasta 23 julio de 2033",
+"tuition": "Arancel Total: $17.600.000.-",
+"funding": "El programa ofrece becas completas de manutención y arancel."
+},
+"hash": "4eb2a8440c3bbf53",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "51de79538278",
+"url": "https://postgrados.uahurtado.cl/programa/doctorado-en-psicologia",
+"title": "Doctorado en Psicología – Postgrados UAH",
+"uni": "I3129804457",
+"uni_name": "Universidad Alberto Hurtado",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Inicio: 15 marzo 2027"
+],
+"summary": "El Doctorado pretende favorecer el desarrollo de investigación en Psicología con un sello eminentemente social e interdisciplinar, que permita comprender los procesos psicológicos considerando sus dinámicas históricas, culturales, macro y micro-sociales, además de orgánicas, contribuyendo así al con",
+"facts": {
+"duration": "CNA | 5 años | desde 19 octubre 2023 hasta 19 octubre 2028",
+"tuition": "Arancel Total: $17.500.000",
+"funding": "Se ofrecerán becas completas de arancel y mantención."
+},
+"hash": "8eeb16e4724692eb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "85bec1bc2835",
+"url": "https://postgrados.uahurtado.cl/programa/doctorado-en-sociologia",
+"title": "Doctorado en Sociología – Postgrados UAH",
+"uni": "I3129804457",
+"uni_name": "Universidad Alberto Hurtado",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Inicio: 15 marzo 2027",
+"Desde 15 marzo 2027 hasta 31 marzo 2031"
+],
+"summary": "Es el primer programa en la disciplina en Chile, el primero en obtener acreditación y el que graduó al primer doctor y a la primera doctora en sociología en el país. Con su creación, en 2006, nos motivaba producir una decisiva contribución a la sociología del siglo XXI. La expansión continua de prof",
+"facts": {
+"duration": "Acreditado CNA | 6 años | desde 03 abril 2024 hasta 03 abril 2030",
+"tuition": "Arancel Total por los 4 años: $17.500.000.-",
+"funding": "Becas y beneficios:"
+},
+"hash": "bb9969dbb0283bd3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "ec724447b1dc",
+"url": "https://postgrados.uahurtado.cl/programa/doctorado-en-trabajo-social",
+"title": "Doctorado en Trabajo Social – Postgrados UAH",
+"uni": "I3129804457",
+"uni_name": "Universidad Alberto Hurtado",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Inicio: marzo 2027"
+],
+"summary": "El Doctorado en Trabajo Social de la Universidad Alberto Hurtado es el primero en Chile. Busca otorgar un espacio para el desarrollo de propuestas comprensivas y de transformación social acordes a los complejos escenarios que vivimos.",
+"facts": {
+"duration": "Agencia CNA | 4 años | desde 22 julio 2026 hasta 22 julio 2030",
+"tuition": "Arancel Total: $ 17.500.000 (pesos chilenos)",
+"funding": "Contaremos con becas de matrícula, y arancel."
+},
+"hash": "128e615588a9cff9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "e6cd277af9dc",
+"url": "https://www.academia.cl/docente-de-esc-de-historia-se-adjudica-beca-de-movilidad-doctoral-2015-en-francia",
+"title": "Docente de Esc. de Historia se adjudica beca de Movilidad Doctoral 2015 en Francia",
+"uni": "I3131036702",
+"uni_name": "Universidad Academia de Humanismo Cristiano",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "La Escuela de Historia, con mucha satisfacción, informó que la profesora Viviana Gallardo Porras ha sido beneficiada con una beca del Programa de Movilidad Doctoral convocatoria 2015, auspiciada por el Instituto Francés y la Embajada de Francia, la cual se inscribe en el marco del Laboratoire Intern",
+"facts": {
+"funding": "de Historia se adjudica beca de Movilidad Doctoral 2015 en Francia"
+},
+"hash": "ad44f0369bcda98f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "f2aeabc3c454",
+"url": "https://www.academia.cl/plazo-hasta-el-miercoles-3-de-abril_abierta-postulacion-a-becas-de-postgrado-tutor-ex-alumno-indigena-extranjero-y-doctoral",
+"title": "Plazo hasta el miércoles 3 de abril_Abierta postulación a Becas de Postgrado Tutor ex Alumno, Indígena, Extranjero y Doctoral",
+"uni": "I3131036702",
+"uni_name": "Universidad Academia de Humanismo Cristiano",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Plazo hasta el miércoles 3 de abril_Abierta postulación a Becas de Postgrado Tutor ex Alumno, Indígena, Extranjero y Doctoral",
+"facts": {
+"funding": "Plazo hasta el miércoles 3 de abril_Abierta postulación a Becas de Postgrado Tutor ex Alumno, Indígena, Extranjero y Doctoral"
+},
+"hash": "ed318190eed52523",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "aa6de84a83fb",
+"url": "https://www.academia.cl/profesores-de-la-carrera-de-geografia-obtienen-becas-de-doctorado",
+"title": "Profesores de la Carrera de Geografía obtienen becas de doctorado",
+"uni": "I3131036702",
+"uni_name": "Universidad Academia de Humanismo Cristiano",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Johan García Valdés, han obtenido becas para la continuidad de estudios postgraduales en el nivel de doctorado en prestigiosas universidades del extranjero.",
+"facts": {
+"funding": "Profesores de la Carrera de Geografía obtienen becas de doctorado"
+},
+"hash": "6ddf034e33d9b0e8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "fad4309b6a93",
+"url": "https://www.academia.cl/resultados-beca-tutor-doctoral-continuidad-y-beca-tutor-doctoral",
+"title": "Resultados Beca Tutor Doctoral Continuidad y Beca Tutor Doctoral",
+"uni": "I3131036702",
+"uni_name": "Universidad Academia de Humanismo Cristiano",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "La Dirección de Investigación y Postgrados informa sobre los resultados de la BECA TUTOR DOCTORAL – CONTINUIDAD y BECA TUTOR DOCTORAL que financiará el 50% del postgrado y del pago de matrícula de los y las beneficiarios/as; y el 100% del postgrado y la exención del pago de matrícula respectivamente",
+"facts": {
+"funding": "Resultados Beca Tutor Doctoral Continuidad y Beca Tutor Doctoral"
+},
+"hash": "0b4a3aafb894d97c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "9edd0188b03c",
+"url": "https://www.academia.cl/resultados-de-las-becas-tutor-becario-tutor-indigena-y-tutor-extranjero",
+"title": "Resultados de las becas Tutor Becario, Tutor Indígena y Tutor Extranjero",
+"uni": "I3131036702",
+"uni_name": "Universidad Academia de Humanismo Cristiano",
 "country": "CL",
 "kind": "scholarship",
 "degrees": [
@@ -105,61 +1234,517 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "8aa1724b72396b42",
+"summary": "La Dirección de Investigación y Postgrados de la Universidad Academia de Humanismo Cristiano, informa sobre los resultados de las becas Tutor Becario, Tutor Indígena y Tutor Extranjero, que financiará el 100% del postgrado y la exención del pago de matrícula.",
+"facts": {
+"funding": "Resultados de las becas Tutor Becario, Tutor Indígena y Tutor Extranjero"
+},
+"hash": "86156489a35cfb2f",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "b24dd8f82c8a",
-"url": "https://uchile.cl/admision2027",
-"title": "Proceso de admisión 2027 - Universidad de ChileCompartir vía XCompartir vía FacebookCompartir por LinkedInCompartir por WhatsApp",
-"uni": "I69737025",
-"uni_name": "Universidad de Chile",
+"id": "08fefd9ae6e7",
+"url": "https://www.academia.cl/seis-becarios-se-acogen-a-beneficio_becas-de-movilidad-internacional-suman-a-estudiantes-de-postgrado-por-primera-vez",
+"title": "Seis becarios se acogen a beneficio_Becas de movilidad internacional suman a estudiantes de postgrado por primera vez",
+"uni": "I3131036702",
+"uni_name": "Universidad Academia de Humanismo Cristiano",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Seis becarios se acogen a beneficio_Becas de movilidad internacional suman a estudiantes de postgrado por primera vez",
+"facts": {
+"funding": "Esta nueva camada de beneficiados de la política de movilidad internacional de la Dirección de Vinculación con el Medio, presenta como novedad la suma de dos estudiantes de postgrado al sistema de becas."
+},
+"hash": "bbae38ddb3963a42",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "9f3de5b443ad",
+"url": "https://www.uvm.cl/doctorado-inclusion-social",
+"title": "Universidad Viña del Mar (UVM) 🏛 Doctorado en Inclusión Social",
+"uni": "I3132875200",
+"uni_name": "Universidad Viña del Mar",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "El Doctorado en Inclusión Social busca comprender los procesos de inclusión y exclusión que afectan a personas y grupos diversos, poniendo énfasis en el acceso a recursos, servicios, participación y construcción de identidades. Aborda la inclusión como un proceso dinámico sustentado en la redistribu",
+"facts": {
+"tuition": "Información de Becas: La universidad otorgará becas de arancel y 1 beca de manutención.",
+"funding": "Información de Becas: La universidad otorgará becas de arancel y 1 beca de manutención."
+},
+"hash": "d3ec7bce0123391e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "45adacea620f",
+"url": "https://ucsc.cl/medios-ucsc/noticias/2010/11/aur-abrio-convocatoria-de-becas-de-doctorado-y-magister",
+"title": "AUR abrió convocatoria para becas de Doctorado y Magíster",
+"uni": "I38685851",
+"uni_name": "Universidad Católica de la Santísima Concepción",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Comunidad avanza en Plan de Desarrollo Estratégico UCSC 2027-3031"
+],
+"summary": "Hasta diciembre está abierta la convocatoria para postular a las becas de estudio de Magíster y Doctorado en los planteles integrantes de la Agrupación de Universidades Regionales de Chile. La Agrupación de Universidades Regionales de Chile otorga financiamiento para estudios de postgrado en las ins",
+"facts": {
+"funding": "AUR abrió convocatoria para becas de Doctorado y Magíster"
+},
+"hash": "f57220e496f2b27f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "6e67cb5ee5fd",
+"url": "https://ucsc.cl/medios-ucsc/noticias/2011/03/academico-de-trabajo-social-obtuvo-financiamiento-conicyt-y-beca-para-cursar-doctorado",
+"title": "Académico de Trabajo Social obtuvo financiamiento para cursar Doctorado",
+"uni": "I38685851",
+"uni_name": "Universidad Católica de la Santísima Concepción",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Un financiamiento CONICYT y una Beca Interna de Perfeccionamiento Académico le permitirán al docente Marco Rojas cursar un postgrado en Sociología. Gracias a este apoyo el docente podrá realizar estudios de postgrado en Sociología. Un nuevo logro en el fortalecimiento del equipo académico de esta Ca",
+"facts": {
+"funding": "Un financiamiento CONICYT y una Beca Interna de Perfeccionamiento Académico le permitirán al docente Marco Rojas cursar un postgrado en Sociología."
+},
+"hash": "f9cec5ac94483949",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "fe4cefb7cabc",
+"url": "https://www.ubo.cl/inicio/estudiante-del-doctorado-en-educacion-de-la-ubo-se-adjudica-beca-anid",
+"title": "Estudiante del Doctorado en Educación de la UBO se adjudica beca ANID",
+"uni": "I4210086410",
+"uni_name": "Universidad Bernardo O'Higgins",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Gianina Flores, estudiante del programa de Doctorado en Educación de la Universidad Bernardo O’Higgins (UBO), se adjudicó la beca de estudios otorgada por la Agencia Nacional de Investigación y Desarrollo (ANID). La adjudicación de esta beca reconoce su dedicación y proporciona los recursos necesari",
+"facts": {
+"funding": "Estudiante del Doctorado en Educación de la UBO se adjudica beca ANID"
+},
+"hash": "dd1586aea2ce6a49",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "62ad63b56b82",
+"url": "https://www.ubo.cl/inicio/estudiantes-del-doctorado-en-ciencias-de-la-ubo-se-adjudican-beca-anid-2024",
+"title": "Estudiantes del Doctorado en Ciencias de la UBO se adjudican beca ANID 2024",
+"uni": "I4210086410",
+"uni_name": "Universidad Bernardo O'Higgins",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Estudiantes del Programa de Doctorado en Ciencias con Mención en Materiales Funcionales de la Universidad Bernardo O’Higgins (UBO), han sido beneficiadas con la Beca de Doctorado Nacional ANID 2024. Este reconocimiento destaca el compromiso y la excelencia académica de los estudiantes, así como el a",
+"facts": {
+"funding": "Estudiantes del Doctorado en Ciencias de la UBO se adjudican beca ANID 2024",
+"duration": "Por su parte, Paulina Soto cuenta con más de 10 años de experiencia en investigación en enfermedades neurodegenerativas."
+},
+"hash": "720aa91a077dad7a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "a49944581ee5",
+"url": "https://www.upacifico.cl/becas-para-chilenos",
+"title": "Becas para chilenos – Cursos Online en Chile: Carreras, Certificaciones y Capacitación Profesional",
+"uni": "I4210089208",
+"uni_name": "University of the Pacific",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "En el exterior se encuentran muchos convenios que sirven para garantizar oportunidades a los chilenos.",
+"facts": {
+"funding": "Existe una buena variedad de becas",
+"duration": "Está destinado para todos aquellos jóvenes mayores de 18 años que ya"
+},
+"hash": "bd8d9bc7f3ddb780",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "95059dffa27c",
+"url": "https://www.upacifico.cl/becas-para-estudios-de-postgrado-en-chile",
+"title": "Becas para Estudios de Postgrado en Chile – Cursos Online en Chile: Carreras, Certificaciones y Capacitación Profesional",
+"uni": "I4210089208",
+"uni_name": "University of the Pacific",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Chile se ha convertido en un destino atractivo para estudiantes que buscan realizar estudios de postgrado.",
+"facts": {
+"funding": "Además, el país cuenta con una amplia gama de becas para apoyar financieramente a los estudiantes que desean cursar un magíster o doctorado."
+},
+"hash": "dbe89ce73020357f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "0961bb85a8a8",
+"url": "https://udalba.cl/admision/admision-postgrados",
+"title": "Admisión postgrados",
+"uni": "I4210112547",
+"uni_name": "Universidad del Alba",
 "country": "CL",
 "kind": "admission",
 "degrees": [
 "masters"
 ],
 "subjects": [],
-"intake_2027": true,
-"snippets": [
-"Oferta de carreras 2027",
-"Requisitos generales de postulación 2027",
-"Proceso de admisión 2027",
-"Proceso de Admisión 2027"
-],
-"hash": "0a8b81246799cf87",
+"intake_2027": false,
+"snippets": [],
+"summary": "Descubre cómo postular a postgrados y programas de educación continua para potenciar tu desarrollo profesional.",
+"facts": {},
+"hash": "822f79c16c635c20",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "a8a73f73b18e",
-"url": "https://uchile.cl/presentacion/vicerrectoria-de-asuntos-estudiantiles-y-comunitarios/direccion-de-bienestar-y-desarrollo-estudiantil/becas-y-beneficios/becas-y-beneficios-para-estudiantes",
-"title": "Becas y beneficios estudiantiles - Universidad de ChileCompartir vía XCompartir vía FacebookCompartir por LinkedInCompartir por WhatsApp",
-"uni": "I69737025",
-"uni_name": "Universidad de Chile",
+"id": "2b624e0ff1d7",
+"url": "https://finis.cl/noticias/facultades/profesor-julio-rojas-obtiene-beca-para-cursar-programa-de-doctorado",
+"title": "Profesor Julio Rojas obtiene beca para cursar programa de doctorado",
+"uni": "I4210113179",
+"uni_name": "Universidad Finis Terrae",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "El docente, Director de Postgrado de la Facultad cursará su beca en la U. de los Andes",
+"facts": {
+"funding": "Profesor Julio Rojas obtiene beca para cursar programa de doctorado"
+},
+"hash": "4ce311a37334df0c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "929e083bad1b",
+"url": "https://finis.cl/noticias/investigacion-creacion-doctorado/gonzalo-letelier-se-une-al-comite-evaluador-de-becas-de-postgrado-otorgadas-por-la-anid",
+"title": "Gonzalo Letelier se une al comité evaluador de becas de postgrado otorgadas por la ANID",
+"uni": "I4210113179",
+"uni_name": "Universidad Finis Terrae",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "El Director de Filosofía y Formación General de la Universidad Finis Terrae formará parte del Comité de Evaluación de la Subdirección de Capital Humano de la Agencia Nacional de Investigación y Desarrollo (ANID).",
+"facts": {
+"funding": "Gonzalo Letelier se une al comité evaluador de becas de postgrado otorgadas por la ANID"
+},
+"hash": "35b6ba8114763176",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "8d1edcf177bc",
+"url": "https://www.uoh.cl/postgrado-uoh-inicia-su-convocatoria-2025",
+"title": "Postgrado UOH inicia su convocatoria 2025",
+"uni": "I4210144665",
+"uni_name": "Universidad de O'Higgins",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "La casa de estudios ofrece dos doctorados y cuatro magísteres para el nuevo proceso de postulación",
+"facts": {
+"funding": "Cabe destacar que la Universidad de O’Higgins cuenta con diferentes Becas para apoyar e incentivar los estudios de Postgrado.",
+"duration": "Duración: 2 años"
+},
+"hash": "f4d64ce26186d8bd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "40b7d140cb62",
+"url": "https://www.uoh.cl/postgrado-uoh-realizo-su-bienvenida-2024",
+"title": "Postgrado UOH realizó su Bienvenida 2024",
+"uni": "I4210144665",
+"uni_name": "Universidad de O'Higgins",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Más de 40 estudiantes se suman este año a los seis programas de magister y doctorado y a las dos especialidades médicas que ofrece la casa de estudios regional.",
+"facts": {
+"funding": "En la ceremonia de Bienvenida de los Programas 2024, se realizó el lanzamiento del Programa de Becas de Apoyo a la Investigación, destinado a los estudiantes que cursan actualmente los programas de Magister y Doctorado.",
+"duration": "Duración: 2 años"
+},
+"hash": "5a320603082e857a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "7f74005a22aa",
+"url": "https://www.uoh.cl/uoh-realizo-lanzamiento-de-su-primer-doctorado",
+"title": "UOH realizó lanzamiento de su primer Doctorado",
+"uni": "I4210144665",
+"uni_name": "Universidad de O'Higgins",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Con un seminario, la casa de estudios recibió a las/os primeros estudiantes del programa, destacando la Bioingeniería como un área importante para el futuro de la humanidad y de nuestro país.",
+"facts": {
+"duration": "Duración: 2 años"
+},
+"hash": "18df6ab2ce8756a0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "1863439b86a0",
+"url": "https://www.uoh.cl/uoh-suma-a-la-oferta-de-postgrados-su-primer-doctorado-y-el-tercer-magister-academico",
+"title": "UOH inicia las postulaciones a sus Programas de Postgrado 2023",
+"uni": "I4210144665",
+"uni_name": "Universidad de O'Higgins",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "En total, son cuatro los Magíster y un Doctorado los que impartirá la UOH en el 2023. Las postulaciones se extenderán hasta el 10 de marzo.",
+"facts": {
+"funding": "Esta beca estará vigente por los primeros años del programa y será otorgada a los/as estudiantes que cumplan con todos los requisitos de admisibilidad y compatibilidad y con los requerimientos de la postulación a becas.",
+"duration": "Duración: 2 años"
+},
+"hash": "2ee5a59bc924ef68",
+"status": "unverified_discovery",
+"first_seen": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "46912ca61a6b",
+"url": "https://www.ulagos.cl/becaspostgrado/beca-nibaldo-bahamonde",
+"title": "Universidad de Los Lagos",
+"uni": "I4210154195",
+"uni_name": "Universidad de Los Lagos",
 "country": "CL",
 "kind": "scholarship",
 "degrees": [
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "28b36118106a46df",
+"intake_2027": true,
+"snippets": [
+"Enfermería, Construcción y Educación Parvularia lideran las matrículas técnicas 2027 en la ULagos Chiloé"
+],
+"summary": "Acreditación de Programas Acreditacion Institucional Artículo Autoevaluacion Campus Osorno Campus Pto Montt Estudiantes Investigación Opinión Postgrado Revistas Científicas Sede Chiloé Sede Santiago Sin categoría Sistema Aseguramiento de la Calidad Vinculación con el Medio",
+"facts": {
+"funding": "Beca “Nibaldo Bahamonde”"
+},
+"hash": "a241e7f1b9e5f02a",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "e8c5b68efc4d",
+"url": "https://www.ulagos.cl/becaspostgrado/becas-chile",
+"title": "Universidad de Los Lagos",
+"uni": "I4210154195",
+"uni_name": "Universidad de Los Lagos",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Enfermería, Construcción y Educación Parvularia lideran las matrículas técnicas 2027 en la ULagos Chiloé"
+],
+"summary": "Acreditación de Programas Acreditacion Institucional Artículo Autoevaluacion Campus Osorno Campus Pto Montt Estudiantes Investigación Opinión Postgrado Revistas Científicas Sede Chiloé Sede Santiago Sin categoría Sistema Aseguramiento de la Calidad Vinculación con el Medio",
+"facts": {},
+"hash": "48c28c86030703c8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "b29cbfbacd29",
+"url": "https://www.ulagos.cl/becaspostgrado/becas-conicyt",
+"title": "Universidad de Los Lagos",
+"uni": "I4210154195",
+"uni_name": "Universidad de Los Lagos",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Enfermería, Construcción y Educación Parvularia lideran las matrículas técnicas 2027 en la ULagos Chiloé"
+],
+"summary": "Acreditación de Programas Acreditacion Institucional Artículo Autoevaluacion Campus Osorno Campus Pto Montt Estudiantes Investigación Opinión Postgrado Revistas Científicas Sede Chiloé Sede Santiago Sin categoría Sistema Aseguramiento de la Calidad Vinculación con el Medio",
+"facts": {},
+"hash": "27036ee0e3a0a48b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "7ada8a9094b1",
+"url": "https://www.ucentral.cl/fondos-investigacion/beca-de-doctorado-nacional-ano-academico-2027",
+"title": "Beca de Doctorado Nacional, Año Académico 2027",
+"uni": "I4210156023",
+"uni_name": "Universidad Central de Chile",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Beca de Doctorado Nacional, Año Académico 2027"
+],
+"summary": "Esta beca tiene por objetivo apoyar financieramente los estudios de doctorado en todas las áreas del conocimiento, en programas acreditados en conformidad con la Ley Nº 20.129 e impartidos por universidades chilenas, por un plazo máximo de cuatro años, contados desde la fecha de inicio del programa ",
+"facts": {
+"funding": "Beca de Doctorado Nacional, Año Académico 2027"
+},
+"hash": "fc8a0aaa7e607a4e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "27af6f048c74",
+"url": "https://www.ucentral.cl/fondos-investigacion/beca-de-magister-nacional-ano-academico-2027",
+"title": "Beca de Magíster Nacional, Año Académico 2027",
+"uni": "I4210156023",
+"uni_name": "Universidad Central de Chile",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Beca de Magíster Nacional, Año Académico 2027"
+],
+"summary": "La Beca de Magíster Nacional tiene por objetivo apoyar financieramente la obtención del grado académico de magíster, en programas acreditados en conformidad con la Ley Nº 20.129 e impartidos por universidades chilenas, por un plazo máximo de dos años, contados desde la fecha de inicio del programa d",
+"facts": {
+"funding": "Beca de Magíster Nacional, Año Académico 2027"
+},
+"hash": "186f0a73d5226bb7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "6badb966158a",
 "url": "https://usm.cl/admision/becas",
-"title": "Becas Admisión 2026 - Universidad Técnica Federico Santa María",
+"title": "Becas Admisión 2026",
 "uni": "I75778554",
 "uni_name": "Universidad Técnica Federico Santa María",
 "country": "CL",
@@ -176,16 +1761,21 @@
 "Estar seleccionado en la USM vía Admisión Centralizada en el proceso de Admisión 2027.",
 "La tabla de puntajes ponderados USM requeridos para acceder al Premio a la Excelencia para Primer Año se publicará en enero de 2027."
 ],
+"summary": "Universidad Técnica Federico Santa María Becas Admisión 2026",
+"facts": {
+"funding": "Premios y Becas Admisión 2027",
+"tuition": "Puntaje Ponderado USM carrera de selecciónExención Arancel 1er Año"
+},
 "hash": "fd20d1aea228568c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "53451cff9d95",
 "url": "https://usm.cl/en/2022-admission-process/2021-admission-process-scholarship",
-"title": "2022 Admission Process Scholarship - Universidad Técnica Federico Santa María",
+"title": "2022 Admission Process Scholarship",
 "uni": "I75778554",
 "uni_name": "Universidad Técnica Federico Santa María",
 "country": "CL",
@@ -197,16 +1787,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Scholarships for the 2022 Admission Process The Universidad Técnica Federico Santa María offers the following Scholarships for the 2022 Admission Process: National Score Scholarship Benefits: Scholarship for tuition and enrollment fee for the nominal duration of the career that benefits those who ha",
+"facts": {
+"funding": "Scholarships for the 2022 Admission Process"
+},
 "hash": "6dac896bba9cc434",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "d3ed723c7088",
 "url": "https://usm.cl/en/2022-admission-process/central-admission-paes",
-"title": "Central Admission - PAES - Universidad Técnica Federico Santa María",
+"title": "Central Admission",
 "uni": "I75778554",
 "uni_name": "Universidad Técnica Federico Santa María",
 "country": "CL",
@@ -222,16 +1816,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Admission via Transition Test for University Admission – PDT The traditional admission process to the first year of the study programs offered by the Universidad Técnica Federico Santa María is done annually through the National Admission Process for the Universities affiliated to the Council of Rec",
+"facts": {},
 "hash": "5d02b12e32d5a9a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "b3c2e6314e38",
 "url": "https://usm.cl/en/2022-admission-process/direct-admission-to-technical-university-study-programs",
-"title": "Direct Admission to Technical University Study Programs - Universidad Técnica Federico Santa María",
+"title": "Direct Admission to Technical University Study Programs",
 "uni": "I75778554",
 "uni_name": "Universidad Técnica Federico Santa María",
 "country": "CL",
@@ -247,16 +1843,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Universidad Tecnica Federico Santa Maria has a direct admission route for its technical university study programs, whose objective is to promote access and articulation towards higher education. In this admission route, there is no minimum score required in the Transition Test for University Adm",
+"facts": {},
 "hash": "c6cb58dbe15ed88f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "bc64b50dff0d",
 "url": "https://usm.cl/en/2022-admission-process/evening-study-programs/tuition",
-"title": "Tuition - Universidad Técnica Federico Santa María",
+"title": "Tuition",
 "uni": "I75778554",
 "uni_name": "Universidad Técnica Federico Santa María",
 "country": "CL",
@@ -271,16 +1869,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Enrollment fee and annual tuition for first-year students According to USM, the tuition fee fQor 2021 is $186,000 per year, which can be paid in two semester installments of $93,000. In the case of quarterly study programs, the aforementioned annual amount will be paid in three installments of $62,0",
+"facts": {
+"duration": "According to USM, the tuition fee fQor 2021 is $186,000 per year, which can be paid in two semester installments of $93,000. In the case of quarterly study programs, the aforementioned annual amount will be paid in three installments of $62,000 each quarter.",
+"tuition": "According to USM, the tuition fee fQor 2021 is $186,000 per year, which can be paid in two semester installments of $93,000. In the case of quarterly study programs, the aforementioned annual amount will be paid in three installments of $62,000 each quarter."
+},
 "hash": "d1a61a95b6c74cd8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "d32f5370f3a5",
 "url": "https://usm.cl/en/2022-admission-process/scholarships-from-the-ministry-of-education",
-"title": "Scholarships from the Ministry of Education - Universidad Técnica Federico Santa María",
+"title": "Scholarships from the Ministry of Education",
 "uni": "I75778554",
 "uni_name": "Universidad Técnica Federico Santa María",
 "country": "CL",
@@ -294,16 +1897,22 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Scholarships and loans from the Ministry of Education The students of Universidad Técnica Federico Santa María, a 6-year accredited institution, are eligible for the different financing alternatives granted by the Ministry of Education (Mineduc), which are detailed below: Gratuity This benefit is ai",
+"facts": {
+"funding": "Scholarships from the Ministry of Education",
+"duration": "The students of Universidad Técnica Federico Santa María, a 6-year accredited institution, are eligible for the different financing alternatives granted by the Ministry of Education (Mineduc), which are detailed below:",
+"tuition": "Covers part or all of your fee of reference at traditional universities, if you score 475 or higher on the University Admission Transition Test."
+},
 "hash": "13c38a5794839464",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "f35ca46ff482",
 "url": "https://usm.cl/en/2022-admission-process/special-admission-process",
-"title": "Special Admission Process - Universidad Técnica Federico Santa María",
+"title": "Special Admission Process",
 "uni": "I75778554",
 "uni_name": "Universidad Técnica Federico Santa María",
 "country": "CL",
@@ -318,16 +1927,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "USM recognizes the diversity of talents and merits of its applicants, therefore the USM enabled the admission via a Special Admission Process, which allows access to a study program without the need to obtain a score in the University Transition Test. It should be noted that our University recommend",
+"facts": {
+"duration": "5.2 for 4-year engineering programs..",
+"funding": "Academic Excellence Scholarship (BEA) Admission"
+},
 "hash": "2af822691ff99161",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "bbf328e5c240",
 "url": "https://usm.cl/en/2022-admission-process/tuition",
-"title": "Tuition - Universidad Técnica Federico Santa María",
+"title": "Tuition",
 "uni": "I75778554",
 "uni_name": "Universidad Técnica Federico Santa María",
 "country": "CL",
@@ -343,10 +1957,189 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Tuition and enrollment fees for first-year students According to USM, the 2023 tuition fee is $229,000 CLP per year, which can be paid in two semi-annual installments of $114,500 CLP. More información about annual value per career here (Spanish). Study Program Code Campus where it is taught Tuition ",
+"facts": {
+"tuition": "According to USM, the 2023 tuition fee is $229,000 CLP per year, which can be paid in two semi-annual installments of $114,500 CLP."
+},
 "hash": "a575594cd4166490",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "545db78145d9",
+"url": "https://postgrados.uv.cl/",
+"title": "Posgrados y Postítulos – postgrados.uv.cl",
+"uni": "I79274474",
+"uni_name": "Universidad de Valparaíso",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Magíster Acreditado 3 años, hasta 8 de agosto de 2027, Comisión Nacional de Acreditación CNA Chile.",
+"Magíster Acreditado por 3 años, hasta el 18 de julio de 2027. Comisión Nacional de Acreditación CNA Chile.",
+"Magíster Acreditado 5 años, hasta el 14 de diciembre de 2027. Comisión Nacional de Acreditación CNA Chile.",
+"Magíster Acreditado 4 años, hasta el 8 de noviembre de 2027, Comisión Nacional de Acreditación CNA Chile."
+],
+"summary": "Toda nuestra oferta en programas de Doctorados, Magíster, Especialidades Médicas y postítulos, postula online, registra tu interés, toma contacto.",
+"facts": {
+"duration": "Magíster Acreditado por 4 años, hasta el 18 de julio de 2028. Comisión Nacional de Acreditación CNA Chile."
+},
+"hash": "0d123158bc1ae5d4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "6f98afd75a58",
+"url": "https://www.udp.cl/cinco-nuevas-doctoras-y-doctores-en-derecho-se-graduan-en-la-primera-titulacion-del-doctorado-udp",
+"title": "Cinco nuevas doctoras y doctores en Derecho se gradúan en la primera titulación del doctorado UDP",
+"uni": "I911713783",
+"uni_name": "Universidad Diego Portales",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "UDP – Universidad Diego Portales - Universidad Diego Portales",
+"facts": {},
+"hash": "c24c7c3a7b81a0bc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "72020b27cc3c",
+"url": "https://www.udp.cl/cuatro-nuevas-doctoras-y-doctores-se-graduan-del-doctorado-en-psicologia-udp",
+"title": "Cuatro nuevas doctoras y doctores se gradúan del Doctorado en Psicología UDP",
+"uni": "I911713783",
+"uni_name": "Universidad Diego Portales",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "UDP – Universidad Diego Portales - Universidad Diego Portales",
+"facts": {},
+"hash": "2a7085012e5f3ce1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "2f486da9b736",
+"url": "https://www.udp.cl/doctorado-en-educacion-superior-udp-realizo-ceremonia-de-graduacion-para-cuatro-nuevos-doctores-y-doctoras-udp",
+"title": "Doctorado en Educación Superior UDP realizó ceremonia de graduación para cuatro nuevos Doctores y Doctoras UDP",
+"uni": "I911713783",
+"uni_name": "Universidad Diego Portales",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "UDP – Universidad Diego Portales - Universidad Diego Portales",
+"facts": {},
+"hash": "b7832b7ee46b0129",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "8930e4291d7f",
+"url": "https://www.udp.cl/doctorado-en-educacion-uah-udp-graduo-a-tres-nuevas-doctoras-y-doctores",
+"title": "Doctorado en Educación UAH/UDP graduó a tres nuevas Doctoras y Doctores",
+"uni": "I911713783",
+"uni_name": "Universidad Diego Portales",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "UDP – Universidad Diego Portales - Universidad Diego Portales",
+"facts": {},
+"hash": "8246f67bff38a5a6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "a3545017f718",
+"url": "https://www.unap.cl/prontus_unap/site/edic/base/port/doctorado_estudios_culturales.html",
+"title": "Doctorado en Estudios Culturales",
+"uni": "I94256465",
+"uni_name": "Universidad Arturo Prat",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Año 2024-2027 Su trayectoria académica se ha orientado al estudio y participación de equipos de trabajo vinculados a las migraciones, el fenómeno religioso y su participación en los espacios políticos y político-partidarios."
+],
+"summary": "Universidad Arturo Prat, una Universidad Estatal, de carácter regional",
+"facts": {
+"duration": "Artículos indexados en WoS, Scopus, Erih plus o Scielo y capítulos de libros o libros con referato en los últimos 5 años.",
+"tuition": "El sistema de admisión del programa considera las etapas de requisitos de postulación, proceso de postulación, proceso de selección, proceso de admisión y proceso de matrícula (Titulo IV, artículo 14 del Reglamento interno del programa).",
+"funding": "También, deberá indicar si va a postular a las becas de postgrado de arancel y manutención, según se oferte en el correspondiente año de postulación."
+},
+"hash": "b9f03d179dc5bf08",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "65d824bab4b1",
+"url": "https://www.unap.cl/prontus_unap/site/edic/base/port/doctorado_estudios_transfronterizos.html",
+"title": "Doctorado en Estudios Transfronterizos",
+"uni": "I94256465",
+"uni_name": "Universidad Arturo Prat",
+"country": "CL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Cohorte 2024-2027",
+"La Universidad Arturo Prat (UNAP) dio inicio al año académico de la segunda Cohorte 2024-2027 del Doctorado en Estudios Transfronterizos (DOET),..."
+],
+"summary": "Universidad Arturo Prat, una Universidad Estatal, de carácter regional",
+"facts": {
+"duration": "- Curriculum vitae que dé cuenta de la experiencia académica y/o en investigación de los últimos 5 años.",
+"tuition": "Deberán pagar únicamente la matrícula ($200.000 CLP) una vez notificada la selección.",
+"funding": "Los/as estudiantes seleccionados deberán postular participando a los concursos de becas estatales o becas externas a la UNAP."
+},
+"hash": "aa67f9a8b0cab218",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-16T15:37:50+00:00"
 }
 ]
