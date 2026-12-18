@@ -126,5 +126,7 @@ def test_degree_words_are_whole_words_and_acronym_suffixes_dropped():
     assert not DEGREE["masters"].search("Doctorado en Física Matemática, Management and Marine studies")
     assert DEGREE["masters"].search("Maestría en Ingeniería") and DEGREE["masters"].search("MA in History")
     assert not DEGREE["masters"].search("ma questo è")  # lower-case Italian "ma" is not an MA
+    for t in ("Documents Required for Graduate Studies", "Программа магистратуры", "硕士研究生招生", "Postgraduate admissions"):
+        assert DEGREE["masters"].search(t), t
     assert clean_title("Full Scholarships Available - AUBG", "", "American University in Bulgaria") == "Full Scholarships Available"
     assert clean_title("Apply Now - Admissions | AUBG", "Executive MBA admissions", "American University in Bulgaria") == "Executive MBA admissions"

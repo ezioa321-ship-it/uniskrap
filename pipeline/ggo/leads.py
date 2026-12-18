@@ -12,9 +12,9 @@ from ggo.paths import DATA
 INTAKE = re.compile(r"\b(?:20(?:26|27)\s*[/–-]\s*(?:20)?2[78]|(?:fall|autumn|spring|winter|summer|intake)\s+2027|2027)\b", re.I)
 DEGREE = {
     # word-bounded: "Matemática" and "Management" are not master's degrees
-    "masters": re.compile(r"\b(?:master\w*|m\.?sc|mres|mphil|mba|llm|maestr[ií]a|mag[ií]ster|m[aá]ster|mestrado|postgraduate taught|graduate program)\b"
-                          r"|(?-i:\bM\.?A\b)", re.I),
-    "doctoral": re.compile(r"(?:\b(?:ph\.?d|doctoral|doctorate|dphil|promotion|doktorand\w*|doctorat|doctorado|dottorato)\b|博士|박사)", re.I),
+    "masters": re.compile(r"\b(?:master\w*|m\.?sc|mres|mphil|mba|llm|maestr[ií]a|mag[ií]ster|m[aá]ster|mestrado|postgraduate\w*"
+                          r"|graduate (?:program\w*|studies|school|admissions?|degrees?)|магистр\w*)\b|(?-i:\bM\.?A\b)|硕士|碩士|修士|석사", re.I),
+    "doctoral": re.compile(r"(?:\b(?:ph\.?d|doctoral|doctorate|dphil|promotion|doktorand\w*|doctorat|doctorado|dottorato|аспирантур\w*)\b|博士|박사)", re.I),
 }
 KIND = {
     "scholarship": re.compile(r"(?:\b(?:scholarships?|bursar(?:y|ies)|tuition (?:fee )?waivers?|stipends?|fellowships?|financial aid|funding opportunit"
