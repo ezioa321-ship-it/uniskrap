@@ -127,7 +127,9 @@ FACTS = {
                            r"|\b\d{2,3}\s*(?:ECTS|credits|credit points)\b", re.I),
     "language": re.compile(r"\b(?:taught (?:entirely |fully |completely )?in|language of instruction|teaching language|instruction language"
                            r"|unterrichtssprache|lengua de instrucci[oó]n|langue d'enseignement)\b", re.I),
-    "tuition": re.compile(r"\b(?:tuition|fees?|arancel|matr[ií]cula|studiengebühr\w*|frais de scolarit[ée])\b.{0,80}\d", re.I),
+    # a fee sentence names an amount: a currency sign or code next to a number (a year alone is not a fee)
+    "tuition": re.compile(r"\b(?:tuition|fees?|arancel|matr[ií]cula|studiengebühr\w*|frais de scolarit[ée])\b.{0,80}"
+                          r"(?:(?:[€$£¥₹৳]|\b(?:EUR|USD|GBP|CHF|SEK|NOK|DKK|CAD|AUD|NZD|JPY|INR|BDT)\b)\s?\d|\d[\d.,\s]*\s?(?:€|EUR|USD|GBP|CHF|SEK|NOK|DKK|CAD|AUD|NZD|JPY|INR|BDT|UF|euros?|dollars?|pounds?)\b)", re.I),
     "funding": re.compile(r"\b(?:fully[- ]funded|scholarships?|stipends?|tuition waivers?|funded (?:position|place)s?|becas?|bourses?|stipendi\w*)\b", re.I),
 }
 
@@ -137,7 +139,7 @@ def facts(text: str) -> dict:
     out = {}
     for s in sentences(text):
         for k, rx in FACTS.items():
-            if k not in out and len(s) <= 260 and rx.search(s) and not (k == "duration" and re.search(r"experience|ago|since|founded", s, re.I)):
+            if k not in out and len(s) <= 260 and rx.search(s) and not (k == "duration" and re.search(r"experience|ago|since|founded|aged?\b|older|mayores|edad|alter", s, re.I)):
                 out[k] = s
     return out
 
