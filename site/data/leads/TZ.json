@@ -26,6 +26,51 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "ae87ef800743",
+"url": "https://www.saut.ac.tz/admission-info",
+"title": "The Saint Augustine University of Tanzania | SAUT",
+"uni": "I158990150",
+"uni_name": "St. Augustine University of Tanzania",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "e5387a0e86794325",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "fb774efa59ac",
+"url": "https://www.saut.ac.tz/programmme-category/Postgraduate",
+"title": "The Saint Augustine University of Tanzania | SAUT",
+"uni": "I158990150",
+"uni_name": "St. Augustine University of Tanzania",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "92bba0bc2dff6fff",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
 "id": "a15a91e58dc3",
 "url": "https://www.udsm.ac.tz/announcement/invitation-apply-university-dar-es-salaam-merit-scholarships-academic-year-20262027",
 "title": "INVITATION TO APPLY FOR THE UNIVERSITY OF DAR ES SALAAM MERIT SCHOLARSHIPS FOR THE ACADEMIC YEAR 2026/2027 | University of Dar es Salaam",
@@ -482,6 +527,190 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "add8b6df0a27",
+"url": "https://ifm.ac.tz/admission",
+"title": "Admissions | Institute of Finance Management",
+"uni": "I4210142187",
+"uni_name": "Institute of Finance Management",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Applications close",
+"Applications open",
+"When do applications open and close?"
+],
+"hash": "aa237f12004a3c44",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "940df33da70e",
+"url": "https://ifm.ac.tz/programmes/master-of-science-in-applied-data-analytics",
+"title": "Master of Science in Applied Data Analytics | IFM",
+"uni": "I4210142187",
+"uni_name": "Institute of Finance Management",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "7048ae4e93f1e0b0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "117092334f57",
+"url": "https://ifm.ac.tz/programmes/master-of-science-in-cyber-security",
+"title": "Master of Science in Cyber Security | IFM",
+"uni": "I4210142187",
+"uni_name": "Institute of Finance Management",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "72662889d0d5f040",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "bd8b1dff120c",
+"url": "https://ifm.ac.tz/programmes/master-of-science-in-finance-and-investment",
+"title": "Master of Science in Finance and Investment | IFM",
+"uni": "I4210142187",
+"uni_name": "Institute of Finance Management",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "edce52a3f2f2a775",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "8af8e145c826",
+"url": "https://ifm.ac.tz/programmes/master-of-science-in-taxation",
+"title": "Master of Science in Taxation | IFM",
+"uni": "I4210142187",
+"uni_name": "Institute of Finance Management",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "aa49f3b70ab89c8c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "a7a803fcf954",
+"url": "https://ifm.ac.tz/programmes/phd-in-management",
+"title": "PhD in Management | Institute of Finance Management",
+"uni": "I4210142187",
+"uni_name": "Institute of Finance Management",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "a985a55411848e43",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "89a28fb7c464",
+"url": "https://ifm.ac.tz/programmes/postgraduate-diploma-in-accountancy",
+"title": "Postgraduate Diploma in Accountancy | IFM",
+"uni": "I4210142187",
+"uni_name": "Institute of Finance Management",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "6e5f3e043b4b5dec",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "fa611f5f492c",
+"url": "https://ifm.ac.tz/programmes/postgraduate-diploma-in-tax-management",
+"title": "Postgraduate Diploma In Tax Management | IFM",
+"uni": "I4210142187",
+"uni_name": "Institute of Finance Management",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"hash": "e4aec925885acfc1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "98921cd41ea0",

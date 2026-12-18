@@ -4041,6 +4041,52 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "9cc20c70ab2c",
+"url": "https://www.kurume-it.ac.jp/doctor",
+"title": "久留米工業大学 博士後期課程",
+"uni": "I177436981",
+"uni_name": "Kurume Institute of Technology",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"令和9（2027）年度入学者選抜の募集人員は、一般選抜・社会人選抜あわせて2名です。出願前に、志望する専門領域の教員と研究計画・履修計画・出願資格について相談できます。",
+"令和9（2027）年度 入試日程"
+],
+"hash": "bffa15f308ba68d1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "6a5bbd573ae4",
+"url": "https://www.kurume-it.ac.jp/future/masters-degree",
+"title": "在籍者多数！価値の高まる工学修士を取得するメリット、入学方法や就職先について解説 | 工学の今とこれから",
+"uni": "I177436981",
+"uni_name": "Kurume Institute of Technology",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "7ec52f437fa1ff7b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
 "id": "b246a2e7efee",
 "url": "https://www.otaru-uc.ac.jp/student/tuition",
 "title": "入学料・授業料 | 国立大学法人 北海道国立大学機構 小樽商科大学",
@@ -4526,6 +4572,33 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "d39a9c5f22b7",
+"url": "https://www.reitaku-u.ac.jp/en/admissions/tuition",
+"title": "Admission fees/tuition, school fees, scholarship system | Reitaku University",
+"uni": "I193758575",
+"uni_name": "Reitaku University",
+"country": "JP",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"School fees for the 2027 academic year (annual amount/estimated amount)",
+"Delivery deadline",
+"Starting in the 2025 academic year, families with three or more dependent children will be eligible for tuition and entrance fee reductions up to a certain amount, regardless of income (this will be handled as an application when applying for a grant scholarship)."
+],
+"hash": "744c3b72009d14ae",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "7a74727354d1",
@@ -6648,6 +6721,66 @@
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
+"id": "c7e099db8bfe",
+"url": "https://www.shotoku.ac.jp/academics/postgraduate",
+"title": "大学院 | 学部・大学院 | 岐阜聖徳学園大学",
+"uni": "I24286346",
+"uni_name": "Gifu Shotoku Gakuen University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "21fac00cd95c2dee",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "a66d4ef2f869",
+"url": "https://www.shotoku.ac.jp/academics/postgraduate/admission-policy.html",
+"title": "アドミッション・ポリシー | 岐阜聖徳学園大学",
+"uni": "I24286346",
+"uni_name": "Gifu Shotoku Gakuen University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "945faca409996047",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "5aae2247a94c",
+"url": "https://www.shotoku.ac.jp/student-life/tuition.html",
+"title": "学費・奨学金 | 岐阜聖徳学園大学",
+"uni": "I24286346",
+"uni_name": "Gifu Shotoku Gakuen University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "05e71ad36e84ba5b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
 "id": "5e646661f995",
 "url": "https://www.kyoto-phu.ac.jp/admission/graduate",
 "title": "大学院 アドミッションポリシー｜京都薬科大学",
@@ -7014,6 +7147,26 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-17T06:13:13+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "2cbe78fe3ae8",
+"url": "https://www.tokiwa.ac.jp/admission",
+"title": "入試情報 | 常磐大学・常磐短期大学",
+"uni": "I28631974",
+"uni_name": "Tokiwa University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "d25dc53d688a5e7c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "274a4f52e059",
@@ -7458,6 +7611,166 @@
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
+"id": "6232426d43dd",
+"url": "https://www.heian.ac.jp/exam/admission",
+"title": "入学者選抜について | 入試情報 | 平安女学院大学 公式サイト",
+"uni": "I314935261",
+"uni_name": "St. Agnes University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "1e56aa52045b0ece",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "2325fcbd060c",
+"url": "https://www.heian.ac.jp/exam/scholarship2026",
+"title": "2026年度入試 奨学金制度| 入試情報 | 平安女学院大学 公式サイト",
+"uni": "I314935261",
+"uni_name": "St. Agnes University",
+"country": "JP",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "bf0f40c5d4d42478",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "93b7071463e9",
+"url": "https://www.heian.ac.jp/exam/tuition",
+"title": "学費・奨学金 | 入試情報 | 平安女学院大学 公式サイト",
+"uni": "I314935261",
+"uni_name": "St. Agnes University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "3ce61e83381ab3e5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "d2b208e85326",
+"url": "https://www.heian.ac.jp/exam/tuition_ago",
+"title": "学費・奨学金 | 入試情報 | 平安女学院大学 公式サイト",
+"uni": "I314935261",
+"uni_name": "St. Agnes University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "35445d94c65dddf3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "c4670e6a4149",
+"url": "https://www.heian.ac.jp/graduate",
+"title": "卒業生の方 | 平安女学院大学 公式サイト",
+"uni": "I314935261",
+"uni_name": "St. Agnes University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "4f44d947ffe0f6d1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "4a013699236f",
+"url": "https://www.heian.ac.jp/student/tuition",
+"title": "学費・奨学金 | 在学生の方 | 平安女学院大学 公式サイト",
+"uni": "I314935261",
+"uni_name": "St. Agnes University",
+"country": "JP",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "00ff70780b4beccb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "d59b97bc0e2a",
+"url": "https://www.heian.ac.jp/topics/admission-09-629",
+"title": "2025年度 日本学生支援機構奨学金 在学採用手続きの遅延について  | 平安女学院大学 公式サイト",
+"uni": "I314935261",
+"uni_name": "St. Agnes University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "743c2e8496b94439",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "7075271dc0b9",
+"url": "https://www.heian.ac.jp/topics/admission-090801",
+"title": "【岡山・福井】出張個別相談会を開催します  | 平安女学院大学 公式サイト",
+"uni": "I314935261",
+"uni_name": "St. Agnes University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "831846f6dc21376a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
 "id": "dce050de563a",
 "url": "https://www.fukuoka-u.ac.jp/admissions/graduate",
 "title": "大学院入試 | 入試情報 | 福岡大学",
@@ -7538,6 +7851,26 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-14T09:14:20+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "7bd00e736e24",
+"url": "https://www.do-bunkyodai.ac.jp/outline/promotion",
+"title": "国際化推進ビジョン – 北海道文教大学",
+"uni": "I33070275",
+"uni_name": "Hokkaido Bunkyo University",
+"country": "JP",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "786da1d92f6722d2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "ce5f6bd4641c",
@@ -7778,6 +8111,69 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "f9353ba778e8",
+"url": "https://www.jumonji-u.ac.jp/department/graduate-school/admissions",
+"title": "入試情報【修士課程】 | 学部・学科・大学院 | 十文字学園女子大学",
+"uni": "I36475266",
+"uni_name": "Jumonji University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "ef79bfa3238039de",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "c3782b520ee1",
+"url": "https://www.jumonji-u.ac.jp/department/graduate-school/admissions_phd",
+"title": "入試情報【博士後期課程】 | 学部・学科・大学院 | 十文字学園女子大学",
+"uni": "I36475266",
+"uni_name": "Jumonji University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"hash": "00c7a2af8120b6f9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "346d752a7af0",
+"url": "https://www.jumonji-u.ac.jp/scholarship/scholarship_gakugai",
+"title": "民間団体・地方公共団体等の奨学金 | 修学支援制度（奨学金） | 十文字学園女子大学",
+"uni": "I36475266",
+"uni_name": "Jumonji University",
+"country": "JP",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"奨学金の支給は１年間（2027/04～2028/03）、奨学金額は月額25万。なお、継続は認められません。",
+"2026/8/3～2027/9/26まで募集。"
+],
+"hash": "0eaf69298b015a5c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "db6c0c0235be",
@@ -8211,6 +8607,46 @@
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
+"id": "dcbb9f1b2c24",
+"url": "https://www.sus.ac.jp/admissions/ad_graduate",
+"title": "大学院　2027年度入学者選抜方法 | 公立諏訪東京理科大学",
+"uni": "I4405254930",
+"uni_name": "Suwa University of Science",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "5e576b65f47b5570",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "2291d35bf810",
+"url": "https://www.sus.ac.jp/admissions/ad_graduate/graduate_zennen",
+"title": "前年度入試結果 | 公立諏訪東京理科大学",
+"uni": "I4405254930",
+"uni_name": "Suwa University of Science",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "25ab9fc967e74001",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
 "id": "be2f8eb41a60",
 "url": "https://www.iae.kyoto-u.ac.jp/prospective-students/admissions",
 "title": "Admissions | 京都大学　エネルギー理工学研究所",
@@ -8584,6 +9020,26 @@
 "first_seen": "2026-12-17T23:53:25+00:00",
 "last_checked": "2026-12-17T23:53:25+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "54b6faac38d3",
+"url": "https://www.tachibana-u.ac.jp/admission/faculty/graduate_engineering",
+"title": "工学研究科 │ 京都橘大学 受験生サイト",
+"uni": "I52765264",
+"uni_name": "Kyoto Tachibana University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "ae16109c2706d243",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "ac3e8ba90e4b",
@@ -9585,6 +10041,86 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "4ae2d2022330",
+"url": "https://aiit.ac.jp/admission/qa.html",
+"title": "大学Q&A | 入学案内 | AIIT東京都立産業技術大学院大学",
+"uni": "I74640424",
+"uni_name": "Advanced Institute of Industrial Technology",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "345905d6ead8a59d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "79d7946e7ba1",
+"url": "https://aiit.ac.jp/master_program/bsde",
+"title": "事業設計工学コース | 専攻・コース | AIIT東京都立産業技術大学院大学",
+"uni": "I74640424",
+"uni_name": "Advanced Institute of Industrial Technology",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "389acf1c34617cc6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "cbf744f524f7",
+"url": "https://aiit.ac.jp/master_program/ide",
+"title": "創造技術コース | 専攻・コース | AIIT東京都立産業技術大学院大学",
+"uni": "I74640424",
+"uni_name": "Advanced Institute of Industrial Technology",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "568c1a9b242c7d65",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "bd6ea15843ac",
+"url": "https://aiit.ac.jp/master_program/isa",
+"title": "情報アーキテクチャコース | 専攻・コース | AIIT東京都立産業技術大学院大学",
+"uni": "I74640424",
+"uni_name": "Advanced Institute of Industrial Technology",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "cdb3a1afca088c8d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
 "id": "ee18b5ee6ec0",
 "url": "https://www.naist.jp/admission/exam/admissionpolicy.html",
 "title": "アドミッション・ポリシー（入学者受入方針）｜奈良先端科学技術大学院大学",
@@ -10241,6 +10777,46 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "7d9600986da0",
+"url": "https://www.aut.ac.jp/department/graduate/expenses",
+"title": "学費・学生支援 | 大学院 |愛知工科大学",
+"uni": "I88019430",
+"uni_name": "Aichi University of Technology",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "14929fba347071c3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "16f89de35b0d",
+"url": "https://www.aut.ac.jp/exam/graduate_exam",
+"title": "大学院学生募集要項 | 入試情報 |愛知工科大学",
+"uni": "I88019430",
+"uni_name": "Aichi University of Technology",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "b2c7cf50c4e98c99",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
 "id": "208ed25436b3",
 "url": "http://www.shoyaku.ac.jp/admission/doctor_outline",
 "title": "入試概要（博士課程） | 昭和薬科大学",
@@ -10552,6 +11128,26 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "228d403e31dc",
+"url": "https://www.beppu-u.ac.jp/exam/exam2027",
+"title": "2027年度入試情報 | 別府大学・別府大学短期大学部",
+"uni": "I9250283",
+"uni_name": "Beppu University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "b5f5e9ce4ad0e497",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
 "id": "ae6b3448064e",
 "url": "https://www.tuat.ac.jp/admission/nyushi_daigakuin/admission_policy",
 "title": "アドミッション・ポリシー | 大学院：入試情報 | 入試情報 | 国立大学法人 東京農工大学",
@@ -10612,6 +11208,66 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "097ab502ab38",
+"url": "https://www3.nishitech.ac.jp/juken/exam2027",
+"title": "西工大が併願先に選ばれる理由｜西日本工業大学 受験生サイト",
+"uni": "I94146642",
+"uni_name": "Nishinippon Institute of Technology",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "c9e81924b35904b9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "24e43e94c23b",
+"url": "https://www.yachts.ac.jp/admission/graduate/overview2",
+"title": "入試概要（大学院） | 入試案内 | 山形県立保健医療大学｜山形県立保健医療大学",
+"uni": "I94636976",
+"uni_name": "Yamagata Prefectural University of Health Sciences",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "ba22a35f35ea9601",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "047375ee422b",
+"url": "https://www.yachts.ac.jp/admission/graduate/result2",
+"title": "入試結果（大学院） | 入試結果（大学院） | 入試案内 | 山形県立保健医療大学｜山形県立保健医療大学",
+"uni": "I94636976",
+"uni_name": "Yamagata Prefectural University of Health Sciences",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "55c7fe5a3823b321",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T13:05:09+00:00",
+"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "6d735c464034",
