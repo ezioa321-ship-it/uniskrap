@@ -100,3 +100,14 @@ def test_research_position_must_be_tied_to_enrolment():
     with pytest.raises(ValidationError):
         ExtractedResearchPosition(**base, linked_to_enrolment="yes")
     ExtractedResearchPosition(**base, linked_to_enrolment="yes", enrolment_evidence=EV)
+
+
+def test_employment_claim_and_duration_need_evidence():
+    base = dict(title="Doctoral researcher in food safety", degree_level="doctoral", position_type="phd_studentship",
+                official_source_url="https://example.edu/v", confidence=0.8, linked_to_enrolment="yes", enrolment_evidence=EV)
+    with pytest.raises(ValidationError):
+        ExtractedResearchPosition(**base, employment_contract="yes")
+    ExtractedResearchPosition(**base, employment_contract="yes", employment_evidence=EV)
+    with pytest.raises(ValidationError):
+        ExtractedResearchPosition(**base, duration={"status": "confirmed", "value": "4 years"})
+    assert ExtractedResearchPosition(**base).duration.status == "not_specified"

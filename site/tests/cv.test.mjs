@@ -95,3 +95,67 @@ test("GPA without a scale is guessed and flagged", () => {
   const p = parseCV("M.Sc. in Microbiology, University of Dhaka\nCGPA 3.71", subjects);
   assert.deepEqual([p.gpa, p.gpaScale, p.gpaScaleGuessed], [3.71, 4, true]);
 });
+
+test("requirement checks give evidence-backed outcomes, never a score", async () => {
+  const { checkRequirements } = await import("../cv.js");
+  const rec = { eligible_nationalities: ["BD"], requirements: [
+    { kind: "english_test", name: "IELTS Academic", level: "required", min_value: "6.5" },
+    { kind: "age_limit", name: "Age limit", level: "required", min_value: "up to 29 (master's), up to 35 (PhD)" },
+    { kind: "work_experience", name: "Work experience", level: "required", min_value: "3 years" },
+    { kind: "other", name: "Leadership", level: "required" },
+    { kind: "document", name: "CV", level: "not_required" }] };
+  const p = { iso2: "BD", target: "masters", englishTest: "IELTS", englishScore: 7, birthYear: 2000, workMonths: 24 };
+  const out = checkRequirements(rec, p, undefined, 2026).map(r => r.outcome);
+  assert.deepEqual(out, ["meets", "meets", "meets", "fails", "manual"]);
+  const empty = checkRequirements(rec, {}, undefined, 2026).map(r => r.outcome);
+  assert.deepEqual(empty, ["missing", "missing", "missing", "missing", "manual"]);
+  // PhD target uses the PhD limit (35): 36 is too close to call, 41 is over.
+  assert.equal(checkRequirements(rec, { ...p, target: "doctoral", birthYear: 1990 }, undefined, 2026)[2].outcome, "manual");
+  assert.equal(checkRequirements(rec, { ...p, target: "doctoral", birthYear: 1985 }, undefined, 2026)[2].outcome, "fails");
+});
+
+test("requirement checks: per-test minimums, units, documents and blank vs zero", async () => {
+  const { checkRequirements } = await import("../cv.js");
+  const out = (reqs, p) => checkRequirements({ requirements: reqs }, p, undefined, 2026).slice(1).map(r => `${r.requirement}:${r.outcome}`);
+  const eng = [{ kind: "english_test", name: "English proficiency", level: "required", min_value: "IELTS 6.5 / TOEFL iBT 90" }];
+  assert.deepEqual(out(eng, { englishTest: "TOEFL", englishScore: 70 }), ["English proficiency:fails"]);
+  assert.deepEqual(out(eng, { englishTest: "TOEFL", englishScore: 95 }), ["English proficiency:meets"]);
+  assert.deepEqual(out(eng, { englishTest: "PTE", englishScore: 70 }), ["English proficiency:manual"]);
+  const work = [{ kind: "work_experience", name: "Work", level: "required", min_value: "24 months (2 years)" }];
+  assert.deepEqual(out(work, { workMonths: 30 }), ["Work:meets"]);
+  assert.deepEqual(out(work, { workMonths: 0 }), ["Work:fails"]);
+  assert.deepEqual(out(work, {}), ["Work:missing"]);
+  const docs = [{ kind: "document", name: "Portfolio", level: "not_required" }, { kind: "english_test", name: "IELTS", level: "required", min_value: "6.5" },
+    { kind: "document", name: "CV", level: "required" }];
+  assert.deepEqual(out(docs, { englishTest: "IELTS", englishScore: 7 }), ["IELTS:meets"]);
+});
+
+test("requirement checks: ranges, birth-date limits, scales and test names", async () => {
+  const { checkRequirements } = await import("../cv.js");
+  const o = (q, p) => checkRequirements({ requirements: [{ level: "required", name: "R", ...q }] }, p, undefined, 2026)[1].outcome;
+  for (const v of ["3+ years", "two (2) years", "2–3 years"]) assert.equal(o({ kind: "work_experience", min_value: v }, { workMonths: 6 }), "fails", v);
+  assert.equal(o({ kind: "english_test", name: "IELTS Academic / TOEFL iBT", min_value: "6.5 / 90" }, { englishTest: "TOEFL", englishScore: 60 }), "manual");
+  assert.equal(o({ kind: "english_test", name: "Tests accepted", min_value: "IELTS 6.5" }, { englishTest: "PTE", englishScore: 70 }), "manual");
+  const born = { kind: "age_limit", min_value: "born on or after April 2, 1992" };
+  assert.equal(o(born, { birthYear: 1995 }), "meets");
+  assert.equal(o(born, { birthYear: 1990 }), "fails");
+  assert.equal(o(born, { birthYear: 1992 }), "manual");
+  const grade = { kind: "min_grade", min_value: "2:1 or 60%" };
+  assert.equal(o(grade, { gpa: 3.9, gpaScale: 4 }), "manual");
+  assert.equal(o(grade, { gpa: 55, gpaScale: 100 }), "fails");
+});
+
+test("requirement checks: age ranges, test formats, band minimums, compound durations, rank grades", async () => {
+  const { checkRequirements } = await import("../cv.js");
+  const o = (q, p) => checkRequirements({ requirements: [{ level: "required", name: "R", ...q }] }, p, undefined, 2026)[1].outcome;
+  assert.equal(o({ kind: "age_limit", min_value: "between 18 and 35" }, { birthYear: 2000 }), "meets");
+  assert.equal(o({ kind: "age_limit", min_value: "18–35" }, { birthYear: 1980 }), "fails");
+  assert.equal(o({ kind: "age_limit", min_value: "at least 21 years old" }, { birthYear: 1990 }), "meets");
+  assert.equal(o({ kind: "age_limit", min_value: "at least 21 years old" }, { birthYear: 2010 }), "fails");
+  assert.equal(o({ kind: "english_test", name: "TOEFL", min_value: "TOEFL PBT 550 / iBT 80" }, { englishTest: "TOEFL", englishScore: 100 }), "manual");
+  assert.equal(o({ kind: "english_test", name: "IELTS", min_value: "6.5 overall, no band below 6.0" }, { englishTest: "IELTS", englishScore: 7 }), "manual");
+  assert.equal(o({ kind: "english_test", name: "IELTS", min_value: "6.5 overall, no band below 6.0" }, { englishTest: "IELTS", englishScore: 6 }), "fails");
+  assert.equal(o({ kind: "work_experience", min_value: "1 year and 6 months" }, { workMonths: 12 }), "fails");
+  assert.equal(o({ kind: "work_experience", min_value: "2 years 6 months" }, { workMonths: 30 }), "meets");
+  assert.equal(o({ kind: "min_grade", min_value: "top 10% of the graduating class" }, { gpa: 55, gpaScale: 100 }), "manual");
+});

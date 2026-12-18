@@ -82,7 +82,16 @@ class MoneyFact(Fact):
         return self
 
 
+class TextFact(Fact):
+    """Free text as published, e.g. a programme duration of "2 years (120 ECTS)"."""
+    value: str | None = None
+
+    def _value(self):
+        return self.value
+
+
 NOT_ANNOUNCED = DateFact(status=ValueStatus.not_announced)
+NOT_SPECIFIED_TEXT = TextFact(status=ValueStatus.not_specified)
 NOT_SPECIFIED_MONEY = MoneyFact(status=ValueStatus.not_specified)
 
 
@@ -153,6 +162,7 @@ class _Record(Strict):
     requirements: list[ExtractedRequirement] = []
     international_eligible: TriState = TriState.unknown
     subjects: list[str] = []  # slugs from site/data/subjects.json
+    duration: TextFact = NOT_SPECIFIED_TEXT
     confidence: float = Field(ge=0, le=1)
 
 
@@ -220,10 +230,19 @@ class ExtractedResearchPosition(_Record):
     supervisor_name: str | None = None
     research_group: str | None = None
     funding: FundingClaim = FundingClaim()
+    benefits: list[ExtractedBenefit] = []  # salary / stipend, tuition, travel ...
+    employment_contract: TriState = TriState.unknown  # yes = salaried employee, no = studentship / scholarship
+    employment_evidence: Evidence | None = None
+    start_date: DateFact = NOT_ANNOUNCED
+    research_topics: list[str] = []  # as published
+    skills: list[str] = []  # required or desired skills, as published
+    contact_url: HttpUrl | None = None
 
     @model_validator(mode="after")
     def _is_a_degree_opportunity(self):
         # An ordinary job is not a PhD opportunity unless the ad ties it to enrolment.
         if self.linked_to_enrolment != TriState.yes or self.enrolment_evidence is None:
             raise ValueError("research positions must be evidenced as linked to degree enrolment")
+        if self.employment_contract != TriState.unknown and self.employment_evidence is None:
+            raise ValueError("employment contract yes/no needs an evidence excerpt")
         return self
