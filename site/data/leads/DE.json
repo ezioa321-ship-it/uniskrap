@@ -4708,7 +4708,7 @@
 "hash": "0e46d41d0fbe42fb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4732,7 +4732,7 @@
 "hash": "1fbbfa2b4941a7c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -7140,6 +7140,103 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "3dcb44d311c9",
+"url": "https://www.mh-freiburg.de/studium/studienplaene-und-ordnungen/master-musik/studien-und-pruefungsordnung-master-musik",
+"title": "Studien- und Prüfungsordnung Master Musik",
+"uni": "I3131433586",
+"uni_name": "Hochschule für Musik Freiburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "§ 14 Anrechnung von Studienzeiten und Anerkennung von Studien- und Prüfungsleistungen",
+"facts": {
+"duration": "Die Regelstudienzeit beträgt 4 Semester."
+},
+"hash": "98bedacb1caa5c07",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "6ae8630d5785",
+"url": "https://www.mh-freiburg.de/studium/studienplaene-und-ordnungen/master-musik/studien-und-pruefungsordnung-master-musik-2",
+"title": "Studien- und Prüfungsordnung Master Musik",
+"uni": "I3131433586",
+"uni_name": "Hochschule für Musik Freiburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "1) geändert durch das Gesetz zur Umsetzung der Föderalismusreform im Hochschulbereich vom 20. November 2007 (GBl.",
+"facts": {
+"duration": "Die Regelstudienzeit beträgt 4 Semester."
+},
+"hash": "2b94a508a8a964a1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "30be45b52120",
+"url": "https://www.mh-freiburg.de/studium/studienplaene-und-ordnungen/master-musik/studien-und-pruefungsordnung-master-musik-3",
+"title": "Studien- und Prüfungsordnung Master Musik",
+"uni": "I3131433586",
+"uni_name": "Hochschule für Musik Freiburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "1) geändert durch das Gesetz zur Umsetzung der Föderalismusreform im Hochschulbereich vom 20. November 2007 (GBl.",
+"facts": {
+"duration": "Die Regelstudienzeit beträgt 4 Semester."
+},
+"hash": "02ca6424e085f914",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "6ab997526f8e",
+"url": "https://www.mh-freiburg.de/studium/studienplaene-und-ordnungen/promotionsstudium/promotionsordnung",
+"title": "Promotionsordnung",
+"uni": "I3131433586",
+"uni_name": "Hochschule für Musik Freiburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "1), geändert durch das Gesetz zur Umsetzung der Föderalismusreform im Hochschulbereich vom 20. November 2007 (GBl.",
+"facts": {},
+"hash": "639d974403c3cbc0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "032c0523fa48",
 "url": "https://www.alanus.edu/studiengang/architektur-master",
 "title": "Im Master Architektur studieren zwischen Köln und Bonn",
@@ -7878,6 +7975,247 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "59b6f5d57bf5",
+"url": "https://www.munich-business-school.de/master/master-ai-transformation",
+"title": "Master AI Transformation & Entrepreneurship",
+"uni": "I37101380",
+"uni_name": "Munich Business School",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Early Bird: Bewerben bis 15.02. für Fall 2027"
+],
+"summary": "Master AI Transformation in München: KI-getriebene Geschäftsmodelle, Ventures und Transformation gestalten. Innovation & Entrepreneurship, 100% Englisch.",
+"facts": {
+"funding": "Entdecke unsere Stipendien und die 100%ige Studienfinanzierung mit Brain Capital.",
+"duration": "Wenn dies genehmigt wird, muss in diesem Zeitraum ein 15-wöchiges Vollzeitpraktikum für 15 ECTS absolviert werden."
+},
+"hash": "3b2c355959920f19",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "78c987a54a55",
+"url": "https://www.munich-business-school.de/master/master-in-finance",
+"title": "Master in Finance München: Bewertung, Risiko & KI",
+"uni": "I37101380",
+"uni_name": "Munich Business School",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Early Bird: Bewerben bis 15.02. für Fall 2027"
+],
+"summary": "Lerne Unternehmen zu bewerten, Risiken zu steuern und KI kritisch zu nutzen: Master in Finance an der MBS München, 18 Monate, 100 % Englisch.",
+"facts": {
+"funding": "Entdecke unsere Stipendien und die 100%ige Studienfinanzierung mit Brain Capital.",
+"duration": "Wenn dies genehmigt wird, muss in diesem Zeitraum ein 15-wöchiges Vollzeitpraktikum für 15 ECTS absolviert werden."
+},
+"hash": "9978870224053bc2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "6bb90b482d27",
+"url": "https://www.munich-business-school.de/master/master-international-business",
+"title": "Master International Business – Global studieren an der MBS",
+"uni": "I37101380",
+"uni_name": "Munich Business School",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Early Bird: Bewerben bis 15.02. für Fall 2027",
+"Jetzt noch schnell bewerben: Reiche bis zum 15. Januar 2027 deine vollständige Online-Bewerbung ein und starte dein Studium direkt mit dem Spring-Intake 2027 im Februar."
+],
+"summary": "Starte deine internationale Karriere: Der Master International Business an der Munich Business School verbindet Management, Praxis und globale Perspektiven.",
+"facts": {
+"duration": "Wenn dies genehmigt wird, muss in diesem Zeitraum ein 15-wöchiges Vollzeitpraktikum für 15 ECTS absolviert werden.",
+"funding": "Ergänzt wird das Programm durch attraktive Stipendien, die gezielt in den entscheidenden Phasen des Studiums unterstützen – kompakt, praxisnah und international ausgerichtet."
+},
+"hash": "3781a1325bf44362",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "54617f83eee3",
+"url": "https://www.munich-business-school.de/master/master-international-business/corporate-finance",
+"title": "Corporate Finance – Finanzstrategie im internationalen Business",
+"uni": "I37101380",
+"uni_name": "Munich Business School",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Early Bird: Bewerben bis 15.02. für Fall 2027",
+"Jetzt noch schnell bewerben: Reiche bis zum 15. Januar 2027 deine vollständige Online-Bewerbung ein und starte dein Studium direkt mit dem Spring-Intake 2027 im Februar."
+],
+"summary": "Corporate Finance ist ein Schwerpunkt im Master International Business der Munich Business School mit Fokus auf Unternehmensfinanzierung, Bewertung und Wachstum.",
+"facts": {
+"duration": "/Dauer: 3 Semester",
+"funding": "Ergänzt wird das Programm durch attraktive Stipendien, die gezielt in den entscheidenden Phasen des Studiums unterstützen – kompakt, praxisnah und international ausgerichtet."
+},
+"hash": "f149040248ab6c35",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "37f5972586d5",
+"url": "https://www.munich-business-school.de/master/master-international-business/luxury-management",
+"title": "Luxury Management – Exzellenz im internationalen Markenmanagement",
+"uni": "I37101380",
+"uni_name": "Munich Business School",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Early Bird: Bewerben bis 15.02. für Fall 2027",
+"Jetzt noch schnell bewerben: Reiche bis zum 15. Januar 2027 deine vollständige Online-Bewerbung ein und starte dein Studium direkt mit dem Spring-Intake 2027 im Februar."
+],
+"summary": "Luxury Management ist ein Schwerpunkt im Master International Business der Munich Business School und fokussiert sich auf globale Premium- und Luxusmärkte.",
+"facts": {
+"duration": "/Dauer: 3 Semester",
+"funding": "Ergänzt wird das Programm durch attraktive Stipendien, die gezielt in den entscheidenden Phasen des Studiums unterstützen – kompakt, praxisnah und international ausgerichtet."
+},
+"hash": "4e7e54b18fe81567",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b8db0386f8aa",
+"url": "https://www.munich-business-school.de/master/master-international-business/sustainable-business",
+"title": "Sustainable Business – Nachhaltigkeit im internationalen Management",
+"uni": "I37101380",
+"uni_name": "Munich Business School",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Early Bird: Bewerben bis 15.02. für Fall 2027",
+"Jetzt noch schnell bewerben: Reiche bis zum 15. Januar 2027 deine vollständige Online-Bewerbung ein und starte dein Studium direkt mit dem Spring-Intake 2027 im Februar."
+],
+"summary": "Sustainable Business ist ein Schwerpunkt im Master International Business der Munich Business School und verbindet Nachhaltigkeit mit globalem Management.",
+"facts": {
+"duration": "/Dauer: 3 Semester",
+"funding": "Ergänzt wird das Programm durch attraktive Stipendien, die gezielt in den entscheidenden Phasen des Studiums unterstützen – kompakt, praxisnah und international ausgerichtet."
+},
+"hash": "9efd7a440feaefc5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "32dd9edbc4da",
+"url": "https://www.munich-business-school.de/master/master-sports-management-and-media",
+"title": "Master Sports Management and Media – Karriere im Sportbusiness starten",
+"uni": "I37101380",
+"uni_name": "Munich Business School",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Early Bird: Bewerben bis 15.02. für Fall 2027"
+],
+"summary": "Studiengangspezifische Module✓ Business Projekte✓ Internationaler Fokus✓ | Studiere in München den Master Sports Management and Media an der MBS!",
+"facts": {
+"duration": "Wenn dies genehmigt wird, muss in diesem Zeitraum ein 15-wöchiges Vollzeitpraktikum für 15 ECTS absolviert werden.",
+"funding": "Entdecke unsere Stipendien und die 100%ige Studienfinanzierung mit Brain Capital."
+},
+"hash": "9bf62395181eaf0b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "12426a6b6ca6",
+"url": "https://www.munich-business-school.de/master/pre-master",
+"title": "Pre-Master: Quereinstieg in den BWL-Master",
+"uni": "I37101380",
+"uni_name": "Munich Business School",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Early Bird: Bewerben bis 15.02. für Fall 2027",
+"Jetzt noch schnell bewerben: Reiche bis zum 15. Januar 2027 deine vollständige Online-Bewerbung ein und starte dein Studium direkt mit dem Spring-Intake 2027 im Februar."
+],
+"summary": "Ohne BWL-Bachelor in den Master: Im Pre-Master der MBS lernst du in 3 Monaten live online die BWL-Grundlagen für deinen nicht-konsekutiven Master.",
+"facts": {
+"duration": "30 ECTS + 6 ECTS Deutsch (optional, kostenlos)",
+"funding": "bei Interesse an Stipendienprogrammen: Persönliches Anschreiben (1 Seite)"
+},
+"hash": "fecbd10bae3754b8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "29f8b2c16f61",
 "url": "https://www.th-wildau.de/studieren-und-weiterbilden-1/bewerbung",
 "title": "Bewerbung – Alle Informationen zur Bewerbung an der TH Wildau",
@@ -8280,8 +8618,105 @@
 "hash": "e95fa89fb2728e17",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "6d6ec1fc5873",
+"url": "https://www.nordakademie.de/studium/master-berufsbegleitend/faqs/bewerbung-masterstudium",
+"title": "7 Schritte zur erfolgreichen Bewerbung für ein Masterstudium",
+"uni": "I4210088491",
+"uni_name": "Nordakademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Wie bewerbe ich mich für ein berufsbegleitendes Masterstudium an der NORDAKADEMIE in Hamburg?",
+"facts": {},
+"hash": "64638c004ba9e036",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "1479e3565d25",
+"url": "https://www.nordakademie.de/studium/master-berufsbegleitend/faqs/zulassungsvoraussetzungen-masterstudium",
+"title": "Wichtige Zulassungsvoraussetzungen für ein Masterstudium",
+"uni": "I4210088491",
+"uni_name": "Nordakademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Was sind die Zulassungsvoraussetzungen für ein berufsbegleitendes Masterstudium an der NORDAKADEMIE in Hamburg?",
+"facts": {
+"duration": "Diplomstudiengänge mit mindestens sieben Semestern Studiendauer ermöglichen in der Regel die Anrechnung von 210 Credits."
+},
+"hash": "1cf4cfd304dc72a5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "083feec39e71",
+"url": "https://www.nordakademie.de/studium/master-berufsbegleitend/master-of-business-administration-mba",
+"title": "Master of Business Administration – Berufsbegleitend in Hamburg",
+"uni": "I4210088491",
+"uni_name": "Nordakademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Master of Business Administration: in Hamburg & berufsbegleitend im Blended Learning, Module nacheinander. Start Oktober. Jetzt informieren",
+"facts": {
+"duration": "90 (insgesamt werden für den Masterabschluss 300 ECTS-Punkte benötigt)."
+},
+"hash": "4bc5ac4d2d80f30e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "96e4e22eb23a",
+"url": "https://www.nordakademie.de/studium/promotion",
+"title": "Berufsbegleitendes",
+"uni": "I4210088491",
+"uni_name": "Nordakademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Promotion an der NORDAKADEMIE Campus Hamburg: Ihr nächster Karriereschritt an einer forschungsstarken Hochschule. Jetzt über freie Plätze informieren!",
+"facts": {
+"tuition": "Die Studiengebühren betragen 5000 Euro pro Jahr."
+},
+"hash": "a9c11411a4ebf514",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "543b1bc44e1b",
@@ -8487,7 +8922,7 @@
 "hash": "b970996fd869c543",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -9132,6 +9567,79 @@
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
+"id": "a01cc9bc7135",
+"url": "https://www.ksh-muenchen.de/angewandte-versorgungsforschung-msc",
+"title": "Angewandte Versorgungsforschung (M.Sc.) – KSH München",
+"uni": "I4210109483",
+"uni_name": "Katholische Stiftungshochschule München",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ihr Master in Versorgungsforschung an der KSH: Jetzt fachübergreifend und berufsbegleitend studieren. ⛪ Angewandte Versorgungsforschung, M.Sc.",
+"facts": {
+"duration": "4 Semester in Teilzeit"
+},
+"hash": "14c8e8461ed8df9c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "6d5243631675",
+"url": "https://www.ksh-muenchen.de/digitale-infotage-zu-unseren-masterstudiengaengen",
+"title": "Digitale Infotage zu Masterstudiengängen – KSH München",
+"uni": "I4210109483",
+"uni_name": "Katholische Stiftungshochschule München",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Digitaler Infotag 2027: Programm",
+"Digitaler Infotag, Dienstag, 09.11.2027"
+],
+"summary": "Bei den Digitalen Infotagen stellen wir unsere Masterstudiengänge vor. Gewinnen Sie einen Eindruck von unserer Hochschule (keine Anmeldung notwendig).",
+"facts": {},
+"hash": "a403979143df8929",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "e3847ba75494",
+"url": "https://www.ksh-muenchen.de/studienorganisation/studienberatung-und-bewerbung",
+"title": "Studienberatung – KSH München",
+"uni": "I4210109483",
+"uni_name": "Katholische Stiftungshochschule München",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die Wahl des richtigen Studiengangs ist nicht immer einfach. Unsere Studienberatung hilft weiter! ✓ persönliche Beratung ✓ digitale Infotage ✓ Messen ✓ FAQ",
+"facts": {},
+"hash": "90e633ca40c0bd34",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "465894a67c84",
 "url": "https://www.hs-niederrhein.de/bewerbung-und-einschreibung",
 "title": "Bewerbung und Einschreibung",
@@ -9744,6 +10252,140 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "228043add8ef",
+"url": "https://www.thga.de/studienangebot/master/betriebssicherheitsmanagement",
+"title": "Master Betriebssicherheitsmanagement in Bochum – TH Georg Agricola",
+"uni": "I4210126259",
+"uni_name": "Technische Hochschule Georg Agricola",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Der Studiengang bündelt Arbeits- & Gesundheitsschutz, Risiko- & Qualitätsmanagement, Umweltschutz, IT- und Brandschutz – kostenpflichtig.",
+"facts": {
+"duration": "Teilzeitstudium: 2 Semester + Masterarbeit",
+"tuition": "Die Studiengebühren betragen 12.500,00 Euro zzgl."
+},
+"hash": "828254baa201cba1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "94ec8140ded7",
+"url": "https://www.thga.de/studienangebot/master/georesource-engineering",
+"title": "Master Georesource Engineering an der THGA in Bochum studieren – TH Georg Agricola",
+"uni": "I4210126259",
+"uni_name": "Technische Hochschule Georg Agricola",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Bewerbung und Einschreibung zum Sommersemester 2027"
+],
+"summary": "Geotechnik, Nachbergbau oder Mineral Resource: Wähle deinen Schwerpunkt und vertiefe dein Wissen über Rohstoffe, Ressourcen und nachhaltige Technologien.",
+"facts": {
+"duration": "Vollzeit: 4 Semester (in Abendform)"
+},
+"hash": "097fd751028b2f20",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "a829b3498b9c",
+"url": "https://www.thga.de/studienangebot/master/maschinenbau",
+"title": "Master Maschinenbau in Bochum studieren – TH Georg Agricola",
+"uni": "I4210126259",
+"uni_name": "Technische Hochschule Georg Agricola",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Bewerbung und Einschreibung zum Sommersemester 2027"
+],
+"summary": "Praxisnah und anwendungsorientiert: Der Master Maschinenbau an der THGA verbindet spezialisierte Schwerpunkte mit englischsprachigen Modulen.",
+"facts": {
+"duration": "Teilzeitstudium: 6 Semester"
+},
+"hash": "9664c416935a0737",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "74e8e3eac3c6",
+"url": "https://www.thga.de/studienangebot/master/verfahrens-und-umwelttechnik",
+"title": "Master Verfahrens- und Umwelttechnik studieren – TH Georg Agricola",
+"uni": "I4210126259",
+"uni_name": "Technische Hochschule Georg Agricola",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Bewerbung und Einschreibung zum Sommersemester 2027"
+],
+"summary": "An der THGA in Bochum können Sie Verfahrenstechnik und Umwelttechnik Vollzeit oder Teilzeit in Abendform studieren. Gebührenfrei und flexibel.",
+"facts": {
+"duration": "Vollzeitstudium: 4 Semester"
+},
+"hash": "b23cfb5025a5c6d5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "82be7b1cd486",
+"url": "https://www.thga.de/studienangebot/master/wirtschaftsingenieurwesen",
+"title": "Master Wirtschaftsingenieurwesen in Bochum studieren – TH Georg Agricola",
+"uni": "I4210126259",
+"uni_name": "Technische Hochschule Georg Agricola",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Bewerbung und Einschreibung zum Sommersemester 2027"
+],
+"summary": "Ziel des Studienganges ist, bei zukünftigen Führungskräften ein Verständnis für technische, wirtschaftliche und soziale Zusammenhänge zu vermitteln.",
+"facts": {
+"duration": "4 Semester (Vollzeit) oder 6 Semester (Teilzeit)",
+"language": "Unterrichtssprache"
+},
+"hash": "bdd601a1bd23ba5a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "2ceab1bb0bfb",
 "url": "https://www.ph-weingarten.de/de/studium/masterstudiengaenge/logopaedie-master-of-science",
 "title": "Logopädie – Master of Science",
@@ -10344,6 +10986,153 @@
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
+"id": "c0c4bbbfaba3",
+"url": "https://www.filmuniversitaet.de/forschung-transfer-alt/nachwuchsfoerderung-alt/promotion/bewerbung",
+"title": "Bewerbungsprozess",
+"uni": "I4210135180",
+"uni_name": "Filmuniversität Babelsberg KONRAD WOLF",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Um unsere Website für Sie optimal zu gestalten und fortlaufend verbessern zu können, verwenden wir Cookies.",
+"facts": {
+"duration": "Die Annahme erfolgt in der Regel für 3 Jahre und einer einmaligen Verlängerung von bis zu 3 Jahren nach Prüfung."
+},
+"hash": "f4e95740b37048d5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "6c81f5444d6b",
+"url": "https://www.filmuniversitaet.de/studium/bewerbung/bewerbungsfristen",
+"title": "Bewerbungsfristen",
+"uni": "I4210135180",
+"uni_name": "Filmuniversität Babelsberg KONRAD WOLF",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Zum Wintersemester 2027/2028",
+"01.01. bis 28.01.2027",
+"01.03. bis 31.03.2027",
+"12.04. bis 18.05.2027"
+],
+"summary": "Um unsere Website für Sie optimal zu gestalten und fortlaufend verbessern zu können, verwenden wir Cookies.",
+"facts": {},
+"hash": "b6dc40297cc3f949",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "e57c250dd78e",
+"url": "https://www.filmuniversitaet.de/studium/studienangebot/masterstudiengaenge/filmmusik/bewerbung",
+"title": "Bewerbung",
+"uni": "I4210135180",
+"uni_name": "Filmuniversität Babelsberg KONRAD WOLF",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Die Bewerbungsfrist vom 01.03. bis 31.03.2027 ist eine Ausschlussfrist."
+],
+"summary": "Um unsere Website für Sie optimal zu gestalten und fortlaufend verbessern zu können, verwenden wir Cookies.",
+"facts": {},
+"hash": "fe87a885facb16db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "980bbd694bdb",
+"url": "https://www.filmuniversitaet.de/studium/studienangebot/masterstudiengaenge/montage/bewerbung",
+"title": "Bewerbung",
+"uni": "I4210135180",
+"uni_name": "Filmuniversität Babelsberg KONRAD WOLF",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Die Bewerbungsfrist vom 12.04. bis 18.05.2027 ist eine Ausschlussfrist."
+],
+"summary": "Um unsere Website für Sie optimal zu gestalten und fortlaufend verbessern zu können, verwenden wir Cookies.",
+"facts": {},
+"hash": "591f0da6666084b6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "7e5310ce2c0e",
+"url": "https://www.filmuniversitaet.de/studium/studienangebot/masterstudiengaenge/regie/bewerbung",
+"title": "Bewerbung",
+"uni": "I4210135180",
+"uni_name": "Filmuniversität Babelsberg KONRAD WOLF",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Die Bewerbungsfrist vom 12.04. bis 18.05.2027 ist eine Ausschlussfrist."
+],
+"summary": "Um unsere Website für Sie optimal zu gestalten und fortlaufend verbessern zu können, verwenden wir Cookies.",
+"facts": {},
+"hash": "2964500c3ece076d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "9245b8414ba4",
+"url": "https://www.filmuniversitaet.de/studium/studienangebot/masterstudiengaenge/szenografie/bewerbung",
+"title": "Bewerbung",
+"uni": "I4210135180",
+"uni_name": "Filmuniversität Babelsberg KONRAD WOLF",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Die Bewerbungsfrist vom 12.04. bis 18.05.2027 ist eine Ausschlussfrist."
+],
+"summary": "Um unsere Website für Sie optimal zu gestalten und fortlaufend verbessern zu können, verwenden wir Cookies.",
+"facts": {},
+"hash": "894e3ad2a0c6c7aa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "f1a4cbf0b08f",
 "url": "https://www.hs-fresenius.com/admission-requirements",
 "title": "Admission requirements – Fresenius University of Applied Sciences",
@@ -10620,6 +11409,175 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "66b68a6855d0",
+"url": "https://www.hs-doepfer.de/en/studies/msc-psychology",
+"title": "M.Sc. Psychology",
+"uni": "I4210136771",
+"uni_name": "HSD Hochschule Döpfer",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"in the summer term 2027"
+],
+"summary": "✓Four semesters standard period of study, ✓Full-time degree programme in the winter semester ✓Regensburg or Cologne ►Apply now to HSD Hochschule Döpfer!",
+"facts": {
+"duration": "During the four-semester full-time course, a strong practical orientation is realised based on the provision of sound theoretical knowledge.",
+"funding": "Financing / Scholarships",
+"tuition": "Tuition fees: 699 euros per month."
+},
+"hash": "aacb1d78f1db6857",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "ecdaa650bf53",
+"url": "https://www.hs-doepfer.de/master/msc-advanced-nursing-practice",
+"title": "M.Sc. Advanced Nursing Practice",
+"uni": "I4210136771",
+"uni_name": "HSD Hochschule Döpfer",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Start ab Wintersemester 2027 – Masterstudium Pflege an der HSD Hochschule Döpfer",
+"Die Kooperationspartner medbo und HSD laden am Dienstag, 02. Februar 2027, zu einem Fachtag zur Akademisierung in der psychiatrischen Pflege nach Regensburg ein.",
+"Studienort und -beginn: Regensburg, Potsdam – jeweils zum SoSe (01.03. – ab SoSe 2028) und WiSe (01.09. – ab WiSe 2027)."
+],
+"summary": "Studieren Sie den M.Sc. Advanced Nursing Practice berufsbegleitend in 5 Semestern. Bringen Sie Evidenz & Clinical Leadership in die Pflegepraxis. Mehr erfahren!",
+"facts": {
+"language": "Unterrichtssprache: Deutsch",
+"duration": "Regelstudienzeit: 5 Semester berufsbegleitend (Individuelle Verkürzungen der Regelstudienzeit sind möglich – bitte sprechen Sie uns an!)"
+},
+"hash": "5b39e396397dde04",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "3fbbe5504b95",
+"url": "https://www.hs-doepfer.de/master/msc-advanced-paramedic-practice",
+"title": "M.Sc. Advanced Paramedic Practice",
+"uni": "I4210136771",
+"uni_name": "HSD Hochschule Döpfer",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Studienstart: Wintersemester 2027/28"
+],
+"summary": "Advanced Paramedic Practice richtet sich an Notfallsanitäter*innen mit klinisch ausgerichtetem Bachelorabschluss, die ihre Kompetenzen in der erweiterten Patient*innenversorgung vertiefen möchten.",
+"facts": {
+"duration": "Regelstudienzeit: 5 Semester Teilzeit"
+},
+"hash": "393ed58689a82540",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "d311def1cc8e",
+"url": "https://www.hs-doepfer.de/master/msc-rettungswissenschaften",
+"title": "M.Sc. Rettungswissenschaften",
+"uni": "I4210136771",
+"uni_name": "HSD Hochschule Döpfer",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Studienstart: Wintersemester 2027/28"
+],
+"summary": "Der berufsbegleitende Masterstudiengang Rettungswissenschaften – Forschung und Versorgungsentwicklung vermittelt wissenschaftliche Kompetenzen zur Analyse, Evaluation und Weiterentwicklung der rettungsdienstlichen Versorgung.",
+"facts": {
+"duration": "Regelstudienzeit: 4 Semester Teilzeit"
+},
+"hash": "c011880731cc23bc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "576a65db636a",
+"url": "https://www.hs-doepfer.de/studium/msc-psychologie",
+"title": "M.Sc. Psychologie studieren",
+"uni": "I4210136771",
+"uni_name": "HSD Hochschule Döpfer",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"01.03.2027 bis 31.08.2027",
+"05.04.2027 bis 30.07.2027",
+"01.09.2027 bis 28.02.2028",
+"20.09.2027 bis 04.02.2028"
+],
+"summary": "M.Sc. Psychologie an der HSD Hochschule Döpfer: Qualifizieren Sie sich für anspruchsvolle Aufgaben in der klinischen Psychologie, Forschung, Beratung & Wirtschaft. Mehr erfahren!",
+"facts": {
+"duration": "4 Semester Vollzeit",
+"language": "Unterrichtssprache: Deutsch oder Englisch"
+},
+"hash": "d08475f081abd4a6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "085d9697578e",
+"url": "https://www.hs-doepfer.de/studium/msc-sportpsychologie",
+"title": "M.Sc. Sportpsychologie",
+"uni": "I4210136771",
+"uni_name": "HSD Hochschule Döpfer",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Studieren Sie den M.Sc. Sportpsychologie an der HSD Hochschule Döpfer. Verbinden Sie Psychologie & Sport für Ihre Karriere im Leistungs- und Breitensport. Jetzt informieren!",
+"facts": {
+"duration": "4 Semester Vollzeit",
+"language": "Unterrichtssprache: Deutsch"
+},
+"hash": "009af11d49577870",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "ac3c554aafd5",
 "url": "https://www.hs-aalen.de/bewerbung-studium/bewerbungsprozess",
 "title": "Bewerbung, Zulassung und Einschreibung",
@@ -10667,6 +11625,244 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "4f1f9d2fa845",
+"url": "https://dhfpg.de/anmeldung-und-einschreiben-master",
+"title": "Masterstudium an der DHfPG: Immatrikulation in 3 Schritten",
+"uni": "I4210136966",
+"uni_name": "Deutsche Hochschule für Prävention und Gesundheitsmanagement",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "So schreibst du dich in dein Masterstudium an der DHfPG ein: Zulassung prüfen, Unterlagen einreichen, Beratungsbogen ausfüllen",
+"facts": {
+"tuition": "Für die Masterstudiengänge betragen die Studiengebühren monatlich 440 EUR."
+},
+"hash": "6055513f4a297333",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "7421bd5774d9",
+"url": "https://dhfpg.de/immatrikulation-masterstudium",
+"title": "Masterstudium an der DHfPG: Immatrikulation in 3 Schritten",
+"uni": "I4210136966",
+"uni_name": "Deutsche Hochschule für Prävention und Gesundheitsmanagement",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "So schreibst du dich in dein Masterstudium an der DHfPG ein: Zulassung prüfen, Unterlagen einreichen, Beratungsbogen ausfüllen",
+"facts": {
+"tuition": "Für die Masterstudiengänge betragen die Studiengebühren monatlich 440 EUR."
+},
+"hash": "6055513f4a297333",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b140eaf863df",
+"url": "https://dhfpg.de/master-studium-fitnessoekonomie",
+"title": "Master Studium Fitnessökonomie: praxisnah für deine Karriere",
+"uni": "I4210136966",
+"uni_name": "Deutsche Hochschule für Prävention und Gesundheitsmanagement",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Fitnessökonomie studieren: Master-Studium an der DHfPG eröffnet dir Führungschancen in Fitness- und Gesundheitsunternehmen. Starte jetzt!",
+"facts": {
+"duration": "4 Semester/24 Monate mit Lehrveranstaltungen an insgesamt 32 Tagen – vor Ort oder digital"
+},
+"hash": "9dbac68ad8421575",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "31181b0663bf",
+"url": "https://dhfpg.de/master-studium-praevention-gesundheitsmanagement",
+"title": "Master in Prävention und Gesundheitsmanagement studieren",
+"uni": "I4210136966",
+"uni_name": "Deutsche Hochschule für Prävention und Gesundheitsmanagement",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Master-Studium Prävention und Gesundheitsmanagement: Wähle flexible Studienschwerpunkte und qualifiziere dich für die Gesundheitsbranche",
+"facts": {
+"duration": "4 Semester/24 Monate mit Lehrveranstaltungen an insgesamt 31–34 Tagen – vor Ort oder digital"
+},
+"hash": "6413c5af5fd81396",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "5b8c589bc55e",
+"url": "https://dhfpg.de/master-studium-sportoekonomie",
+"title": "Master-Studium Sportökonomie: deine Karriere im Sportmarkt",
+"uni": "I4210136966",
+"uni_name": "Deutsche Hochschule für Prävention und Gesundheitsmanagement",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Master Sportökonomie an der DHfPG: Erwirb Kompetenzen für anspruchsvolle Führungsrollen in Vereinen, Verbänden und Sportunternehmen.",
+"facts": {
+"duration": "4 Semester/24 Monate mit Lehrveranstaltungen an insgesamt 32 Tagen – vor Ort oder digital"
+},
+"hash": "fe972e885dc109ea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "dc35a4ac8db1",
+"url": "https://www.eh-freiburg.de/bewerbung/auswahlverfahren",
+"title": "Auswahlverfahren – Evangelische Hochschule Freiburg",
+"uni": "I4210139880",
+"uni_name": "Protestant University of Applied Sciences Freiburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Das Auswahlverfahren der Bewerber*innen an der EH Freiburg basiert für die Bachelor-Studiengänge Soziale Arbeit und Kindheitspädagogik auf einem Punktesystem.",
+"facts": {},
+"hash": "4a30a46ec0ff42de",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "c0bcbf2c83f4",
+"url": "https://www.eh-freiburg.de/bewerbung/bewerben",
+"title": "Checkliste – Evangelische Hochschule Freiburg",
+"uni": "I4210139880",
+"uni_name": "Protestant University of Applied Sciences Freiburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die Bewerbung an unserer Hochschule erfolgt ausschließlich über unser Bewerbungsportal. Nur wenn alle erforderlichen Unterlagen eingereicht wurden…",
+"facts": {},
+"hash": "9eb64e4e4fdffa01",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "a7e58c11e195",
+"url": "https://www.eh-freiburg.de/bewerbung/fristen",
+"title": "Fristen – Evangelische Hochschule Freiburg",
+"uni": "I4210139880",
+"uni_name": "Protestant University of Applied Sciences Freiburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Für die Bachelor-Studiengänge sind Bewerbungen ab Mitte März eines Jahres möglich. Sie starten ausschließlich zum Wintersemester. Beachten Sie bitte die…",
+"facts": {},
+"hash": "cf98680ce71f36da",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b87e191212fb",
+"url": "https://www.eh-freiburg.de/bewerbung/zulassung",
+"title": "Zulassung – Evangelische Hochschule Freiburg",
+"uni": "I4210139880",
+"uni_name": "Protestant University of Applied Sciences Freiburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Zulassungsvoraussetzungen für Bachelor- und Master-Studiengänge Zulassungsvoraussetzungen für Bachelor- und Master-Studiengänge Die Zulassungsvoraussetzungen…",
+"facts": {},
+"hash": "3e2f9c74a6ccf8c5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b5b34041d822",
+"url": "https://www.eh-freiburg.de/studienpreise-und-stipendien",
+"title": "Studienpreise und Stipendien – Evangelische Hochschule Freiburg",
+"uni": "I4210139880",
+"uni_name": "Protestant University of Applied Sciences Freiburg",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die Evangelische Hochschule selbst und ihre Partner*innen vergeben Studienpreise an Studierende aller drei Fachbereiche nach unterschiedlichen…",
+"facts": {
+"funding": "Bewerben lohnt sich: Studienpreise und Stipendien"
+},
+"hash": "e7a86681f7d24bea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "204b3f61e7aa",
@@ -12610,6 +13806,187 @@
 "first_seen": "2026-12-18T13:05:09+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "9b3136fb3c5d",
+"url": "https://photonics.maxplanckschools.org/326441/bewerbung-study-phase",
+"title": "Bewerbung Study Phase",
+"uni": "I4405263723",
+"uni_name": "Max Planck School of Photonics",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Bewerbungen für den Start im Herbst 2028 sind ab September 2027."
+],
+"summary": "Das Bewerbungsverfahren für die Research Phase für den Studienstart in 2028 ist ebenfalls geschlossent.",
+"facts": {},
+"hash": "e3f102af10828ddd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "d8b5d18c8b33",
+"url": "https://photonics.maxplanckschools.org/552027/Spring-School-2026",
+"title": "Spring School 2026",
+"uni": "I4405263723",
+"uni_name": "Max Planck School of Photonics",
+"country": "DE",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The MPSP Spring School took us this year to Berlin in the Harnack House – a conference venue of the Max Planck Society in the center of the German Oxford with a long scientific history.",
+"facts": {},
+"hash": "38bfd94a86188d71",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "0160f8de13c6",
+"url": "https://photonics.maxplanckschools.org/apply-now",
+"title": "SHAPE THE FUTURE OF LIGHT",
+"uni": "I4405263723",
+"uni_name": "Max Planck School of Photonics",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "We’re looking for ambitious Bachelor’s or Master’s graduates with a strong background in physics, engineering, or related subjects – and a passion for pushing the boundaries of science.",
+"facts": {
+"funding": "Fully Funded MSc & PhD in Photonics",
+"duration": "Depending on your prior knowledge, you can join our 3-year PhD program or our 5-year Master+PhD program."
+},
+"hash": "4d341bfbe2b8c8d5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "125985de405c",
+"url": "https://photonics.maxplanckschools.org/bewerbung",
+"title": "Bewerbung",
+"uni": "I4405263723",
+"uni_name": "Max Planck School of Photonics",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Bewerbungen für den Start im Herbst 2028 werden wieder ab September 2027 angenommen."
+],
+"summary": "Bewerbungen für den Start im Herbst 2028 werden wieder ab September 2027 angenommen.",
+"facts": {},
+"hash": "ac44208a101ce78f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "c935ae6056dd",
+"url": "https://photonics.maxplanckschools.org/en/phd-candidates",
+"title": "PhD candidates",
+"uni": "I4405263723",
+"uni_name": "Max Planck School of Photonics",
+"country": "DE",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"humanities",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Here you find our current Study and Research Phase candidates, which partner institution they where partnered with and in the case of the PhD candidates, their PhD thesis subject.",
+"facts": {},
+"hash": "da765ca4fb50bde5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b06ae00358c2",
+"url": "https://photonics.maxplanckschools.org/jetzt-bewerben",
+"title": "Jetzt bewerben!",
+"uni": "I4405263723",
+"uni_name": "Max Planck School of Photonics",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"BEWIRB DICH JETZT FÜR DEN PROGRAMMSTART IM HERBST 2027"
+],
+"summary": "Du studierst Physik, Elektrotechnik oder ein verwandtes Fach im Bachelor oder Master und gehörst zu den besten deines Jahrgangs?",
+"facts": {
+"funding": "Großzügige Stipendien, damit du dich komplett aufs Lernen udn Forschen konzentrieren kannst."
+},
+"hash": "c8de213c5e651f32",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "8c3beedc4a4d",
+"url": "https://photonics.maxplanckschools.org/promotionsthemen",
+"title": "Promotionsthemen",
+"uni": "I4405263723",
+"uni_name": "Max Planck School of Photonics",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"humanities",
+"engineering",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Promotionsthemen, Max Planck School of Photonics",
+"facts": {
+"duration": "In crystals (periodic arrangement of atomic or molecular constituents) x-ray diffraction is successfully used over more than 100 years to unravel the atomic and electronic structure with applications ranging from simple materials to large biological complexes."
+},
+"hash": "9e475b780853c77f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "54046db1a8f1",

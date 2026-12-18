@@ -86,6 +86,121 @@
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
+"id": "fd4abdf439aa",
+"url": "https://www.turiba.lv/en/admission/admission",
+"title": "Admission",
+"uni": "I4210095761",
+"uni_name": "Turība University",
+"country": "LV",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application deadline: From February 1 to August 1",
+"Application deadline: From August 2 to December 1"
+],
+"summary": "Turiba University has been awarded a certificate for observing best practice and ethical principles and providing high-quality services to foreign students.",
+"facts": {
+"tuition": "4. After successfully passed entrance test(s), the applicant shall pay the application fee EUR 250, which is non-refundable."
+},
+"hash": "fdcf07be09f903bb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "7ed98816d5d3",
+"url": "https://www.turiba.lv/en/admission/scholarships",
+"title": "Scholarships for international students",
+"uni": "I4210095761",
+"uni_name": "Turība University",
+"country": "LV",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Turība University offers scholarships for both - local students, as well as international students in Latvia. Find the most convenient way to finance your degree!",
+"facts": {
+"funding": "Scholarships for international students provided by Turība University",
+"tuition": "Turība University highly values ​​students’ achievements in studies, thus, the students who have the best results in their studies have an opportunity to get a budget place that covers 100% tuition fee or 600 EUR scholarship.",
+"duration": "Scholarships for students of Bachelor and Master level studies are granted for one academic year – a time period up to 10 months, for PhD-students – up to 11 months."
+},
+"hash": "dd1accfbfcb52b6f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "853f13778563",
+"url": "https://www.turiba.lv/en/admission/study-programs/doctoral-studies/law-science",
+"title": "Doctoral Program in Law Science",
+"uni": "I4210095761",
+"uni_name": "Turība University",
+"country": "LV",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"law",
+"humanities",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"The study program is accredited until August 26, 2027."
+],
+"summary": "English-language doctoral program in law science at Turība University. Obtain a PhD in law to advance your professional and research competencies!",
+"facts": {
+"duration": "Duration: 3 years"
+},
+"hash": "33cbe95b7ae9c147",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "8523eb377ec2",
+"url": "https://www.turiba.lv/en/admission/study-programs/doctoral-studies/management-science",
+"title": "PhD in Management Science",
+"uni": "I4210095761",
+"uni_name": "Turība University",
+"country": "LV",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"The study program is accredited until August 5, 2027."
+],
+"summary": "Obtain a PhD in management science to advance your career! Economics and business doctoral program at Turība University. Visit our website to find out more!",
+"facts": {
+"duration": "Duration: 3 years"
+},
+"hash": "4029ca20f5a2d259",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "3fef54b350a8",
 "url": "https://riseba.lv/en/come-study/tuition-fee-discounts",
 "title": "RISEBA Tuition Fee Discounts and Scholarships",

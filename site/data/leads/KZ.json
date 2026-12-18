@@ -1,5 +1,27 @@
 [
 {
+"id": "b7444f49f5d2",
+"url": "https://almau.edu.kz/admission",
+"title": "Высшее образованиеПриемная комиссия",
+"uni": "I105208703",
+"uni_name": "Almaty Management University",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Перевод обучающихся осуществляется в каникулярный период из одной организации образования в другие, с одной формы обучения на другую, с одного языкового отделения на другое, с одной образовательной программы на другую, с платной основы на обучение по государственному образовательному заказу, в том ч",
+"facts": {},
+"hash": "9f4208c4256a18ea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "d72fb426a01a",
 "url": "https://kaznmu.edu.kz/en/doctoral-studies-phd",
 "title": "Doctoral studies PhD – Kaznmu",
@@ -165,6 +187,69 @@
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
+"id": "ded99e4dfd62",
+"url": "https://mnu.kz/en/studying/transfer-readmission",
+"title": "Transfer from another University, readmission and academic leave",
+"uni": "I4210134323",
+"uni_name": "Maqsut Narikbayev University",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"physical-sciences",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"The application should be submitted before the beginning of upcoming academic period via the mobile app.",
+"The application is submitted before the academic period in the mobile app."
+],
+"summary": "the head of a university where an applicant (undergraduate / master / doctoral (PhD)",
+"facts": {
+"duration": "Readmission to the bachelor’s program is allowed over the course of 5 years from the date of expulsion, readmission to the master’s program is allowed over the course of 2 years from the date of expulsion.",
+"language": "English Language Proficiency Requirements for Students Transferring to Educational Programs such as 6В11101 – Hospitality and 6B11102 – Tourism (with English as Language of Instruction)."
+},
+"hash": "4993337c95e80320",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "c9dd23b3cd14",
+"url": "https://mnu.kz/en/vacancy-cat/archive-en",
+"title": "Archive",
+"uni": "I4210134323",
+"uni_name": "Maqsut Narikbayev University",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"law",
+"humanities",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "We are looking for an ambitious and highly qualified PA Expert to strengthen the work of the MIND Centre in developing strategic partnerships, engaging with stakeholders, attracting funding, and externally positioning the Centre and MNU as a leading research university.",
+"facts": {
+"language": "• Language of instruction – English;"
+},
+"hash": "a611cda466ac291c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "940286b3ab4e",
 "url": "https://smu.edu.kz/en/2024/06/05/master-class-on-the-triage-system-for-sorting-patients",
 "title": "Master class on the triage system for sorting patients",
@@ -295,6 +380,208 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "00a3d910cc42",
+"url": "https://ksu.edu.kz/en/conferences/innova-2027",
+"title": "INNOVA–2027 International Conference on Research and Teaching Methodology – КРУ имени Ахмет Байтұрсынұлы",
+"uni": "I4210159690",
+"uni_name": "Kostanay State University A Baitursynov",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business",
+"computer-science",
+"agriculture"
+],
+"intake_2027": true,
+"snippets": [
+"Home / Conferences / INNOVA–2027 International Conference on Research and Teaching Methodology /",
+"Akhmet Baitursynuly Kostanay Regional University invites you to participate in its annual International Conference on Research and Teaching Methodology, “INNOVA–2027. The Next-Generation University: People, Artificial Intelligence and Education for the Knowledge Economy”.",
+"Dates: January 13–14, 2027.",
+"Paper submission deadline: January 10, 2027."
+],
+"summary": "Schedule of personal reception of individuals and representatives of legal entities for 2026",
+"facts": {
+"funding": "Scholarship programs"
+},
+"hash": "a3a1499a6ad67a35",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "4e7594d30ab7",
+"url": "https://ksu.edu.kz/en/granty-stipendii-lgoty-po-oplate/obyavlyaetsya-konkurs-na-poluchenie-stipendii-prezidenta-rk-v-pervom-polugodii-2027-kalendarnogo-goda",
+"title": "Applications Open for the Presidential Scholarship of the Republic of Kazakhstan for the First Half of 2027 – КРУ имени Ахмет Байтұрсынұлы",
+"uni": "I4210159690",
+"uni_name": "Kostanay State University A Baitursynov",
+"country": "KZ",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business",
+"agriculture",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Home / Grants, discounts, dormitory / Applications Open for the Presidential Scholarship of the Republic of Kazakhstan for the First Half of 2027 /",
+"Dear students, applications are being accepted until December 30, 2026, for the Presidential Scholarship of the Republic of Kazakhstan for the first half of 2027.",
+"An academic transcript covering the entire period of study, including the results of all examinations in the winter examination session of the 2026–2027 academic year."
+],
+"summary": "Schedule of personal reception of individuals and representatives of legal entities for 2026",
+"facts": {
+"funding": "Scholarship programs"
+},
+"hash": "17d30a71fd192b3d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "fbf94e5c7b37",
+"url": "https://ksu.edu.kz/en/granty-stipendii-lgoty-po-oplate/priem-zayavlenij-i-dokumentov-na-skidki-po-oplate-za-obuchenie-na-2026-2027-uchebnyj-god",
+"title": "Applications and Documents for Tuition Fee Discounts for the 2026–2027 Academic Year – КРУ имени Ахмет Байтұрсынұлы",
+"uni": "I4210159690",
+"uni_name": "Kostanay State University A Baitursynov",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business",
+"agriculture",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Home / Grants, discounts, dormitory / Applications and Documents for Tuition Fee Discounts for the 2026–2027 Academic Year /"
+],
+"summary": "Schedule of personal reception of individuals and representatives of legal entities for 2026",
+"facts": {
+"funding": "Scholarship programs",
+"duration": "Children of university employees with at least five years of service at the university"
+},
+"hash": "e987d0ee1dd14c61",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "9305d4c6affe",
+"url": "https://ksu.edu.kz/granty-stipendii-lgoty-po-oplate/obyavlyaetsya-konkurs-na-poluchenie-stipendii-prezidenta-rk-v-pervom-polugodii-2027-kalendarnogo-goda",
+"title": "Объявляется конкурс на получение стипендии Президента РК в первом полугодии 2027 календарного года – КРУ имени Ахмет Байтұрсынұлы",
+"uni": "I4210159690",
+"uni_name": "Kostanay State University A Baitursynov",
+"country": "KZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Главная / Гранты и скидки / Объявляется конкурс на получение стипендии Президента РК в первом полугодии 2027 календарного года /",
+"Уважаемые обучающиеся, до 30 декабря 2026 года ведется прием документов на конкурс на получение стипендии Президента Республики Казахстан в первом полугодии 2027 года.",
+"Транскрипт за весь период обучения (в том числе результаты всех экзаменов зимней сессии 2026-2027 у.г.)."
+],
+"summary": "График личного приема физических лиц и представителей юридических лиц на 2026 год",
+"facts": {},
+"hash": "5824f7d281777066",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "fde5ec2cf3cb",
+"url": "https://ksu.edu.kz/granty-stipendii-lgoty-po-oplate/priem-zayavlenij-i-dokumentov-na-skidki-po-oplate-za-obuchenie-na-2026-2027-uchebnyj-god",
+"title": "Прием заявлений и документов на скидки по оплате за обучение на 2026-2027 учебный год – КРУ имени Ахмет Байтұрсынұлы",
+"uni": "I4210159690",
+"uni_name": "Kostanay State University A Baitursynov",
+"country": "KZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Главная / Гранты и скидки / Прием заявлений и документов на скидки по оплате за обучение на 2026-2027 учебный год /"
+],
+"summary": "График личного приема физических лиц и представителей юридических лиц на 2026 год",
+"facts": {},
+"hash": "1349b03aad04f18f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "f5a165aa6731",
+"url": "https://ksu.edu.kz/kz/granty-stipendii-lgoty-po-oplate/obyavlyaetsya-konkurs-na-poluchenie-stipendii-prezidenta-rk-v-pervom-polugodii-2027-kalendarnogo-goda",
+"title": "2027 КҮНТІЗБЕЛІК ЖЫЛДЫҢ БІРІНШІ ЖАРТЫЖЫЛДЫҒЫНДА ҚР ПРЕЗИДЕНТІНІҢ СТИПЕНДИЯСЫН АЛУҒА КОНКУРС ЖАРИЯЛАНАДЫ – КРУ имени Ахмет Байтұрсынұлы",
+"uni": "I4210159690",
+"uni_name": "Kostanay State University A Baitursynov",
+"country": "KZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Басты бет / Гранттар мен жеңілдіктер / 2027 КҮНТІЗБЕЛІК ЖЫЛДЫҢ БІРІНШІ ЖАРТЫЖЫЛДЫҒЫНДА ҚР ПРЕЗИДЕНТІНІҢ СТИПЕНДИЯСЫН АЛУҒА КОНКУРС ЖАРИЯЛАНАДЫ /",
+"Құрметті білім алушылар, 30 желтоқсанға дейін 2026 жылдың 2027 жылдың бірінші жартыжылдығында Қазақстан Республикасы Президентінің стипендиясын алуға арналған конкурсқа құжаттарды қабылдау жүргізіледі.",
+"Оқытудың барлық кезеңіндегі Транскрипт (оның ішінде 2026-2027 ж.ж."
+],
+"summary": "Жеке тұлғаларды және заңды тұлғалардың өкілдерін жеке қабылдаудың 2026 жылға арналған кестесі",
+"facts": {},
+"hash": "f1967065adf4fed8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "403bdeac66ac",
+"url": "https://ksu.edu.kz/kz/granty-stipendii-lgoty-po-oplate/priem-zayavlenij-i-dokumentov-na-skidki-po-oplate-za-obuchenie-na-2026-2027-uchebnyj-god",
+"title": "2026–2027 оқу жылына оқу ақысын төлеу бойынша жеңілдіктерге өтініштер мен құжаттарды қабылдау – КРУ имени Ахмет Байтұрсынұлы",
+"uni": "I4210159690",
+"uni_name": "Kostanay State University A Baitursynov",
+"country": "KZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Басты бет / Гранттар мен жеңілдіктер / 2026–2027 оқу жылына оқу ақысын төлеу бойынша жеңілдіктерге өтініштер мен құжаттарды қабылдау /"
+],
+"summary": "Жеке тұлғаларды және заңды тұлғалардың өкілдерін жеке қабылдаудың 2026 жылға арналған кестесі",
+"facts": {},
+"hash": "0189124d5dd98470",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "5ca5fb5341a1",

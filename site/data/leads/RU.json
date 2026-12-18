@@ -845,7 +845,7 @@
 "hash": "aae8b93f39bdd049",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1520,6 +1520,229 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "d37dd13350ee",
+"url": "https://ystu.ru/admissions",
+"title": "Поступающим – Ярославский государственный технический университет",
+"uni": "I4210112073",
+"uni_name": "Yaroslavl State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ярославский государственный технический университет",
+"facts": {},
+"hash": "e5ec2c187f582f46",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b5a9b11d38a7",
+"url": "https://ystu.ru/admissions/faculties",
+"title": "Институты – Ярославский государственный технический университет",
+"uni": "I4210112073",
+"uni_name": "Yaroslavl State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ярославский государственный технический университет",
+"facts": {},
+"hash": "45fe98f93f96743d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "535af1976186",
+"url": "https://ystu.ru/admissions/faculties/tsifrovykh-sistem",
+"title": "Институты – Ярославский государственный технический университет",
+"uni": "I4210112073",
+"uni_name": "Yaroslavl State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ярославский государственный технический университет",
+"facts": {},
+"hash": "45fe98f93f96743d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "748ea8765a25",
+"url": "https://ystu.ru/admissions/programms",
+"title": "Программы – Ярославский государственный технический университет",
+"uni": "I4210112073",
+"uni_name": "Yaroslavl State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ярославский государственный технический университет",
+"facts": {},
+"hash": "206f3586dd26414c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "78b3c21a60b0",
+"url": "https://ystu.ru/admissions/programms/bakalavriat/dizayn",
+"title": "Программы – Ярославский государственный технический университет",
+"uni": "I4210112073",
+"uni_name": "Yaroslavl State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ярославский государственный технический университет",
+"facts": {},
+"hash": "206f3586dd26414c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "fb092bf04182",
+"url": "https://ystu.ru/admissions/programms/bakalavriat/ekonomika-",
+"title": "Программы – Ярославский государственный технический университет",
+"uni": "I4210112073",
+"uni_name": "Yaroslavl State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ярославский государственный технический университет",
+"facts": {},
+"hash": "206f3586dd26414c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "92619e6a4101",
+"url": "https://ystu.ru/admissions/programms/magistratura/ekonomika-m",
+"title": "Программы – Ярославский государственный технический университет",
+"uni": "I4210112073",
+"uni_name": "Yaroslavl State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ярославский государственный технический университет",
+"facts": {},
+"hash": "206f3586dd26414c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "94e45358bfe7",
+"url": "https://ystu.ru/admissions/programms/students/khimiya-m",
+"title": "Программы – Ярославский государственный технический университет",
+"uni": "I4210112073",
+"uni_name": "Yaroslavl State Technical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ярославский государственный технический университет",
+"facts": {},
+"hash": "206f3586dd26414c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "92d01190936e",
+"url": "https://skgmi-gtu.ru/ru/abitur/admission-committee",
+"title": "Приёмная комиссия – СКГМИ (ГТУ)",
+"uni": "I4210114666",
+"uni_name": "North-Caucasian Mining and Metallurgical Institute",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Приемная комиссия: график работы, телефон (call-центр) 8 (800) 200-38-72, почта abit@skgmi-gtu.ru, адрес РСО-Алания, г. Владикавказ, ул. Николаева, 44, задать вопрос.",
+"facts": {},
+"hash": "ee09b1cb99cfcf08",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "fa649fb13381",
+"url": "https://www.sseu.ru/studenchestvo/stipendii-i-inye-mery-podderzhki.php",
+"title": "Стипендии и иные меры поддержки",
+"uni": "I4210126748",
+"uni_name": "Samara State University of Economics",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Назначается на семестр по итогам промежуточной аттестации (сессии), в первом семестре всем первокурсникам очной формы бюджетной основы обучения",
+"facts": {},
+"hash": "3d8962ec63a91f82",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "48e1ed0813f9",
 "url": "https://en.nntu.ru/content/education/postgraduate-study-department",
 "title": "Postgraduate Study Department – NNSTU n.a. R.E. Alekseev",
@@ -1545,6 +1768,30 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "7aada12a3086",
+"url": "https://www.irgups.ru/en/admission-higher-education-programs-masters-degree-programs",
+"title": "Admission to higher education programs (Master's degree programs) – ИрГУПС",
+"uni": "I4210162507",
+"uni_name": "Irkutsk State Transport University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Единственный транспортный университет в Восточной Сибири",
+"facts": {},
+"hash": "c5047c7de559626e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "3dbe00946078",
@@ -1890,6 +2137,30 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "1ad656552af9",
+"url": "https://angtu.ru/applicants/admission",
+"title": "Правила приема",
+"uni": "I898784822",
+"uni_name": "Angarsk State Technical Academy",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"в федеральное государственное бюджетное образовательное учреждение высшего образования «Ангарский государственный технический университет» на 2026/2027 учебный год"
+],
+"summary": "Сегодня Современный Государственный Университет - это один из самых крупных многопрофильных вузов Поволжья, обеспечивающий формирование интеллектуального потенциала и способствующий социально-экономическому развитию региона.",
+"facts": {},
+"hash": "551c0c5ff5f5b624",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "763e6e8018fc",

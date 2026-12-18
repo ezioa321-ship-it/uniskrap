@@ -1026,30 +1026,7 @@
 {
 "id": "acc07f33bc89",
 "url": "https://www.aun.edu.eg/main/students/Postgraduate",
-"title": "Postgraduate students | Assiut University",
-"uni": "I91041137",
-"uni_name": "Assiut University",
-"country": "EG",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "a72ea292936efb83",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "9e09f7c4e8a9",
-"url": "https://www.aun.edu.eg/main/students/undergraduate",
-"title": "Students | Assiut University",
+"title": "Postgraduate students",
 "uni": "I91041137",
 "uni_name": "Assiut University",
 "country": "EG",
@@ -1062,10 +1039,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "2f22127f8ebb4d67",
+"summary": "1-DiplomasDiplomas are studies dealing with courses of practical or academic nature and their duration is limited to one year in colleges such as: Physical Education, Law, Science, Pharmacy, Veterinary Medicine,",
+"facts": {
+"duration": "There are also two-year diplomas in faculties such as: Commerce, Arts, Engineering, and the Institute of Research and Technology of Sugar industry."
+},
+"hash": "a72ea292936efb83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]

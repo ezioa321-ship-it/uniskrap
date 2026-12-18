@@ -1599,7 +1599,7 @@
 "hash": "712bb19777812666",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -1627,7 +1627,7 @@
 "hash": "49090d79e0b7de18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -1653,7 +1653,7 @@
 "hash": "5aba5682aecfb619",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -1679,7 +1679,7 @@
 "hash": "1c939238f1e96056",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -1705,7 +1705,7 @@
 "hash": "b45b3ac2a66dca75",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -1731,7 +1731,7 @@
 "hash": "61d204cdc4c78d8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -1758,7 +1758,7 @@
 "hash": "ff1ddf9c4d89bd06",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -1786,7 +1786,7 @@
 "hash": "ab683e5641216748",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -12038,6 +12038,52 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "b918da4d31ff",
+"url": "https://www.mgsubikaner.ac.in/notification/admission",
+"title": "Maharaja Ganga Singh University",
+"uni": "I220911346",
+"uni_name": "Maharaja Ganga Singh University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "LE), PGDCA, after admission counseling held on 23rd Oct 2026 (Dept of Computer Sc, session 2026-27).",
+"facts": {},
+"hash": "a0bfc3d3996c1a84",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "9a08cce72178",
+"url": "https://www.mgsubikaner.ac.in/phd-2025",
+"title": "Maharaja Ganga Singh University",
+"uni": "I220911346",
+"uni_name": "Maharaja Ganga Singh University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "d40be11b2765ee96",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "d68356f8ffd6",
 "url": "https://kufos.ac.in/vacancy-m-sc-spot-admission-2",
 "title": "Vacancy position of M.Sc Programmes for second spot admission – Kufos",
@@ -15716,6 +15762,65 @@
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
+"id": "5755fdeec9e8",
+"url": "https://dsvv.ac.in/international-admissions",
+"title": "International Admissions",
+"uni": "I2801450391",
+"uni_name": "Dev Sanskriti Vishwavidyalaya",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [
+"You can apply by filling out an online application form, which can be found here .",
+"For your application to be considered for admission, the University requires you to submit a minimum of two references by the prescribed deadline for the respective course.",
+"It remains your responsibility to ensure your referees have submitted their references by the deadline."
+],
+"summary": "Admission Information Criteria for International Applicants Eligibility Fees Structure An international student is a foreign-born person who is not a citizen, national, or permanent resident of the Republic of India but holds valid statutory document as proof of citizenship of the issuing country. A",
+"facts": {
+"duration": "For graduation and 6 months Certificate courses, a candidate must have completed an intermediate degree from recognized school/college of their country.",
+"tuition": "Opted Course Semester Fee + $150 (Application and Admission Procedure Fees) is the payable amount for each semester.",
+"funding": "Dev Sanskriti Vishwavidyalaya also offers following scholarship to the International applicants:"
+},
+"hash": "f806aa40ab91e5f1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b2511bd509df",
+"url": "https://dsvv.ac.in/international-ph-d-admissions",
+"title": "International Ph.D. Admissions",
+"uni": "I2801450391",
+"uni_name": "Dev Sanskriti Vishwavidyalaya",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ph.D. Admission Information Who is a “Foreign National”Candidates who holds a passport/citizenship of a country Other than IndiaCandidate who has an OCI/PIO card and also holds a passport of a country other than India Categories of Applicants Eligibility Duration of Ph.D. Selection Process AIU Addre",
+"facts": {
+"funding": "(b) Scholarship schemes of any Funding Institutes",
+"duration": "programme shall be for a minimum duration of three years, including course work and a maximum of six years."
+},
+"hash": "7dca3f81375c7fbf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "dc20cee0bf4d",
 "url": "https://iilm.edu/admissions",
 "title": "IILM Admissions 2027: Apply Online for UG, PG & PhD",
@@ -16078,6 +16183,30 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "dd02b1eb7c5a",
+"url": "https://vciwu.ac.in/admission-process.php",
+"title": "Veeranari Chakali Ilamma Women's University",
+"uni": "I2802287669",
+"uni_name": "University College for Women",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admissions to all programmes of Veeranari Chakali Ilamma Women’s University are conducted in a transparent and merit-based manner, strictly in accordance with the rules and guidelines prescribed by the Telangana State Council of Higher Education (TGCHE) and the Government of Telangana.",
+"facts": {
+"funding": "Reimbursement of Tuition Fee(RTF) and scholarship facilities are available for eligible students as per Telangana Government rules."
+},
+"hash": "871f4ca389ba6ba3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "5b5a703279a6",
@@ -16767,6 +16896,127 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "cde2843d53b2",
+"url": "https://www.jpv.ac.in/post/admission-pg-2026-27",
+"title": "Spot Admission Round for Admission in PG-CBCS (M.A., M.Sc., M.Com.)—Session: 2026-28 (Academic Year: 2026-27)",
+"uni": "I2914622271",
+"uni_name": "Jai Prakash University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "2026-2028 PG -CBCS (M.A., M.Sc., M.Com.) Online Admission Application Form",
+"facts": {},
+"hash": "4c2c7863ea2953fe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "ee57e2403011",
+"url": "https://www.jpv.ac.in/post/pg-admission-2025",
+"title": "Online Application for Admission in PG-CBCS (M.A., M.Sc., M.Com.)—Session: 2025-27",
+"uni": "I2914622271",
+"uni_name": "Jai Prakash University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2025-2027 PG (M.A.,M.Sc.,M.Com.) Online Admission Application Form :"
+],
+"summary": "Online Application for Admission in PG-CBCS (M.A., M.Sc., M.Com.)—Session: 2025-2027",
+"facts": {},
+"hash": "a852320707fca9b7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "da3f3f80098e",
+"url": "https://www.jpv.ac.in/post/phd-2023",
+"title": "Interview Schedule for Ph.D. admission (PAT-2023) in University Departments",
+"uni": "I2914622271",
+"uni_name": "Jai Prakash University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"social-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Interview Schedule for Ph.D. admission (PAT-2023) in P.G. Departments",
+"facts": {},
+"hash": "8b7bdfbcacbf9cc1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "3564a7047668",
+"url": "https://www.jpv.ac.in/post/phd-admission-2024-2025-2026",
+"title": "NOTIFICATION FOR ADMISSION IN Ph.D PROGRAMMES ACADEMIC YEAR 2024, 2025 & 2026",
+"uni": "I2914622271",
+"uni_name": "Jai Prakash University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ph.D. Admission 2024, 2025 & 2026 (For Academic Year 2024, 2025 & 2026)",
+"facts": {
+"duration": "The test scores (NET, except for Category 1 above) obtained by candidates shall be valid for a period of one year from the date of declaration of their results for admission to the PhD Programme."
+},
+"hash": "21b794fe30c54d0b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "8d2cdadc3fa4",
+"url": "https://www.jpv.ac.in/post/phd-coursework-admission",
+"title": "PAT-2023 से संबंधित Ph.D. Coursework में नामांकन लेने के संबंध में:",
+"uni": "I2914622271",
+"uni_name": "Jai Prakash University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "PAT-2023 से संबंधित Ph.D. Coursework में नामांकन लेने के संबंध में",
+"facts": {},
+"hash": "4b20f77fa68f28a4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "c90e6e8edc9f",
@@ -20532,6 +20782,104 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "b0181447995a",
+"url": "https://dknmu.org/page/Admission-Procedure",
+"title": "Top Ranked Engineering Colleges of India",
+"uni": "I3133069541",
+"uni_name": "Dr. K.N.Modi University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"business",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Dr. K.N. Modi University - Top Ranked Engineering Colleges of India",
+"facts": {
+"duration": "Candidate must have passed 10+2 in any stream, or 2 years ITI in Relevant Discipline or 3 year Diploma in Relevant Discipline"
+},
+"hash": "a6893c918f99dfe2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "4877275935f8",
+"url": "https://dknmu.org/page/Courses-View/master-of-science-msc-it-in-cyber-security",
+"title": "M.Sc IT In Cyber Security Course Admission,Fee Structure,Eligibility",
+"uni": "I3133069541",
+"uni_name": "Dr. K.N.Modi University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Master of Science or MSc IT in Cyber Security is a Two years postgraduate degree course in which students study about different cyber security issues and cyber laws.inculcating the study of cyber laws and cyber security. The students also learn about different network technologies along with ethical",
+"facts": {},
+"hash": "1b200818b77480dd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "29c7f0d5b3a1",
+"url": "https://dknmu.org/page/Courses-View/msc-it",
+"title": "M.Sc. IT Program in Rajasthan",
+"uni": "I3133069541",
+"uni_name": "Dr. K.N.Modi University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Accelerate your tech career with an M.Sc. in IT at DKNMU, Rajasthan. Learn software development, cloud systems, and data analytics.",
+"facts": {},
+"hash": "37792ffa52e2b25f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "37e356df32bc",
+"url": "https://dknmu.org/page/PhDSelectionFees",
+"title": "Top Ranked Engineering Colleges of India",
+"uni": "I3133069541",
+"uni_name": "Dr. K.N.Modi University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Dr. K.N. Modi University - Top Ranked Engineering Colleges of India",
+"facts": {},
+"hash": "d3b0b2a3560b5780",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "4689a14864ed",
 "url": "https://spiher.ac.in/ph-d-admission",
 "title": "Ph.D Admission – St. Peters Institute of Higher Education and Research (formerly known as St. Peters Univesity)",
@@ -22525,6 +22873,35 @@
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
+"id": "c4469052f789",
+"url": "https://www.gnauniversity.edu.in/phd",
+"title": "Ph.D in Physics, Chemistry, Maths & Engineering Admissions at GNA University",
+"uni": "I4210097606",
+"uni_name": "GNA University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"business",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Get admission in Ph.D Physics, Chemistry, Mathematics, Mechanical Engineering, Computer Science Engineering, Electronics & Communication Engineering, Computer Applications, Business Management & Commerce and Physical Education at GNA University.",
+"facts": {
+"funding": "The candidates who qualify for Fellowship/scholarship in UGC-NET/UGC-CSIR NET/GATE/CEED and"
+},
+"hash": "4333761ccfb87192",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "ccffc2e3982a",
 "url": "https://www.srmap.edu.in/admission/eas-admission-tuition-fee-msc-applied-data-science",
 "title": "EAS Admission Tuition Fee MSc Applied Data Science",
@@ -22549,7 +22926,7 @@
 "hash": "a6f98093c3ad99bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -22573,8 +22950,107 @@
 "hash": "64c60f5c65554a2a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "821ae72970ac",
+"url": "https://iiitvadodara.ac.in/news.php?tab=admissions",
+"title": "News & Announcements – IIIT Vadodara",
+"uni": "I4210100893",
+"uni_name": "Indian Institute of Information Technology Vadodara",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Latest announcements, news & events, and admissions updates from IIIT Vadodara.",
+"facts": {},
+"hash": "bcf011a6953d4627",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "143774cc1124",
+"url": "https://iiitvadodara.ac.in/page.php?slug=pgadmission",
+"title": "Postgraduate (M.Tech./Ex. M.Tech./M.C.A.) – IIIT Vadodara",
+"uni": "I4210100893",
+"uni_name": "Indian Institute of Information Technology Vadodara",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Postgraduate (M.Tech./Ex. M.Tech./M.C.A.)",
+"facts": {
+"duration": "Any UG programme of minimum three years with at least Mathematics/Statistics/equivalent as one of the subjects."
+},
+"hash": "0ab7fe3e01ffe187",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "8c8877dd930a",
+"url": "https://iiitvadodara.ac.in/page.php?slug=phdadmissions",
+"title": "Ph.D. – IIIT Vadodara",
+"uni": "I4210100893",
+"uni_name": "Indian Institute of Information Technology Vadodara",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Application Deadline: December 13, 2026"
+],
+"summary": "Applications are invited from highly motivated students for admission to PhD programmes.",
+"facts": {
+"duration": "/ MCA / BS (4 Years)",
+"tuition": "Pay the application fee of ₹590 (inclusive of GST) through:"
+},
+"hash": "233d6c4a77defa47",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "2e551e617546",
+"url": "https://iiitvadodara.ac.in/page.php?slug=postgraduatediu",
+"title": "Postgraduate(MTech/MCA) – IIIT Vadodara",
+"uni": "I4210100893",
+"uni_name": "Indian Institute of Information Technology Vadodara",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Students admitted through CCMT as well as Institute Round (Non-CCMT) are eligible for institute financial assistance through teaching assistantships.",
+"facts": {
+"duration": "Any UG programme of minimum three years with at least Mathematics/Statistics/equivalent as one of the subjects."
+},
+"hash": "cd1bbea38c9dda11",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "42624804f60b",
@@ -23799,7 +24275,7 @@
 "hash": "8c6085c97c7d36bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -23824,7 +24300,7 @@
 "hash": "061b7710722dcb76",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -23851,7 +24327,7 @@
 "hash": "e4959f9794fba3d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -23869,13 +24345,11 @@
 "intake_2027": true,
 "snippets": [],
 "summary": "",
-"facts": {
-"tuition": "Fee Structure for PG Self-Financing Courses — Admissions 2026 Onwards"
-},
+"facts": {},
 "hash": "b550cef24dfe7caf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -29324,6 +29798,271 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "d28e802b86ca",
+"url": "https://nuv.ac.in/apply-online",
+"title": "Apply Online – NUV Admission Portal",
+"uni": "I4387152184",
+"uni_name": "Navrachana University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law",
+"business",
+"humanities",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Admission Enquiry for 2027-28",
+"Registration start Date"
+],
+"summary": "Apply online for admissions at NUV. Complete your application easily through our secure portal and take the first step toward your future today!",
+"facts": {
+"funding": "Scholarships and Financial Aid",
+"tuition": "The scholarships pay for part of the tuition to scholastic students whose parents' combined income does not exceed INR 8 lakh per year."
+},
+"hash": "9601911abdfb4d3e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "c59761dd0589",
+"url": "https://nuv.ac.in/e-brochure/msc-microbiology",
+"title": "MSc Microbiology at Navrachana – Explore Micro World",
+"uni": "I4387152184",
+"uni_name": "Navrachana University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"microbiology",
+"law",
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Admission Enquiry for 2027-28",
+"Registration start Date"
+],
+"summary": "Do MSc Microbiology from Navrachana University. Do Masters in Infectious Diseases, Biotechnology and Lab Research with expert guidance. Apply Now!",
+"facts": {
+"funding": "Scholarships and Financial Aid",
+"duration": "The MSc in Microbiology is a distinctive two-year postgraduate program designed to prepare students for the dynamic and ever-expanding field of Microbiology.",
+"tuition": "Debate Competition (from 11:00 AM at Admission cell) – conducted in pairs, registration fees will be ₹120 per pair (₹60 per person)."
+},
+"hash": "f1773ef402a67de1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "7aa189a5222c",
+"url": "https://nuv.ac.in/e-brochure/phd",
+"title": "PhD Admission in Vadodara, Gujarat at NUV in 2026",
+"uni": "I4387152184",
+"uni_name": "Navrachana University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"law",
+"business",
+"humanities",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Admission Enquiry for 2027-28",
+"Registration start Date"
+],
+"summary": "Discover unparalleled opportunities for PhD admission in Vadodara, Gujarat at NUV. Secure your future in higher education at best university",
+"facts": {
+"funding": "Scholarships and Financial Aid",
+"duration": "It will be conducted over a period of 2 semesters and includes:",
+"tuition": "Debate Competition (from 11:00 AM at Admission cell) – conducted in pairs, registration fees will be ₹120 per pair (₹60 per person)."
+},
+"hash": "89c547828b74fbf3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "0177768e1ddd",
+"url": "https://nuv.ac.in/msc-microbiology-curriculum",
+"title": "M.Sc. Microbiology Curriculum",
+"uni": "I4387152184",
+"uni_name": "Navrachana University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"microbiology",
+"law",
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Registration start Date"
+],
+"summary": "Explore the M.Sc. Microbiology curriculum at Navrachana University, designed to provide in-depth knowledge, research skills, and industry-ready expertise.",
+"facts": {
+"funding": "Scholarships and Financial Aid",
+"tuition": "Debate Competition (from 11:00 AM at Admission cell) – conducted in pairs, registration fees will be ₹120 per pair (₹60 per person)."
+},
+"hash": "2edc9cf31f567fb1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "40c54472d46f",
+"url": "https://nuv.ac.in/programs/phd-program",
+"title": "PhD Program – Advance Your Research & Career",
+"uni": "I4387152184",
+"uni_name": "Navrachana University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"law",
+"business",
+"humanities",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"PhD ADMISSIONS – Spring Semester Intake (2026-2027)",
+"Registration start Date"
+],
+"summary": "Explore the PhD programs at Navrachana University, offering research opportunities in multiple disciplines with expert faculty guidance and resources.",
+"facts": {
+"funding": "Scholarships and Financial Aid",
+"tuition": "Debate Competition (from 11:00 AM at Admission cell) – conducted in pairs, registration fees will be ₹120 per pair (₹60 per person)."
+},
+"hash": "59788d3007fc9af8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "ec3325708b10",
+"url": "https://nuv.ac.in/scholarship-policy",
+"title": "Scholarship Policy",
+"uni": "I4387152184",
+"uni_name": "Navrachana University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law",
+"business",
+"humanities",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Registration start Date"
+],
+"summary": "Explore Navrachana University's Scholarship Policy to learn about eligibility, benefits, and application procedures for financial assistance.",
+"facts": {
+"funding": "Scholarships and Financial Aid",
+"duration": "In case of Service (All Documents are Mandatory): Copy of Parent’s IT Return with Acknowledge, Computation and Full Schedules (last 3 Yrs), Copy of Form 16 (Last 3 Yrs), Copy of Bank Statement where Salary is credited (last 1 year).",
+"tuition": "Debate Competition (from 11:00 AM at Admission cell) – conducted in pairs, registration fees will be ₹120 per pair (₹60 per person)."
+},
+"hash": "e1400c23edac6eda",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "6cacd42bc9c1",
+"url": "https://nuv.ac.in/schools/graduate_school",
+"title": "Graduate School at Navrachana – Elevate Your Career",
+"uni": "I4387152184",
+"uni_name": "Navrachana University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law",
+"business",
+"physical-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Registration start Date"
+],
+"summary": "Advance your career with master programs at Navrachana University. Gain industry-relevant skills and leadership capabilities. Enroll today!",
+"facts": {
+"funding": "Scholarships and Financial Aid",
+"tuition": "Debate Competition (from 11:00 AM at Admission cell) – conducted in pairs, registration fees will be ₹120 per pair (₹60 per person)."
+},
+"hash": "43218ea5917ee1d1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "702d20b86cf0",
+"url": "https://nuv.ac.in/schools/science/msc-organic-chemistry-msc-analytical-chemistry-faqs",
+"title": "M.Sc. Organic and Analytical Chemistry FAQs – Eligibility & Career",
+"uni": "I4387152184",
+"uni_name": "Navrachana University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"law",
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Registration start Date"
+],
+"summary": "Find answers to M.Sc. Organic and Analytical Chemistry FAQs, including eligibility, scope, career options, and opportunities in research and industry.",
+"facts": {
+"funding": "Scholarships and Financial Aid",
+"tuition": "Debate Competition (from 11:00 AM at Admission cell) – conducted in pairs, registration fees will be ₹120 per pair (₹60 per person)."
+},
+"hash": "52661c9ab14cdf52",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "9338f5eb1517",
 "url": "https://www.vaagdevi.edu.in/admission",
 "title": "admission",
@@ -29736,6 +30475,34 @@
 "first_seen": "2026-12-18T05:41:42+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "fd29c8ab5c0f",
+"url": "https://srmcem.ac.in/admissions/course-offered",
+"title": "Courses Offered – Degree Programs & Specializations",
+"uni": "I4387153023",
+"uni_name": "Shri Ramswaroop Memorial College of Engineering and Management",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Compare various B.Tech branches (CSE, IT, ECE, EE, ME, Civil), MBA, and MCA programs available at SRMCEM Lucknow.",
+"facts": {
+"funding": "I authorize SRM Group and its representatives to Call, SMS, Email or Whatsapp me about the programs and scholarships offered."
+},
+"hash": "766c88d483eb16d4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "186063a66dc4",
@@ -30764,8 +31531,117 @@
 "hash": "47c6e52d84320b95",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "6852d038f8a1",
+"url": "https://gbu.edu.in/admission",
+"title": "Admission – Gujarat Biotechnology University",
+"uni": "I4387156106",
+"uni_name": "Gujarat Biotechnology University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Gujarat Biotechnology University (GBU) is the World’s First Biotechnology University spread over 28 acres near GIFT City, Gandhinagar, Gujarat.",
+"facts": {
+"duration": "The Gujarat Biotechnology University currently offers two-year MSc programmes in Animal Biotechnology, Environmental Biotechnology, Industrial Biotechnology, Medical Biotechnology and Plant Biotechnology."
+},
+"hash": "f4a02b1a5e9edf4b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "3a322f2c5f97",
+"url": "https://gbu.edu.in/msc-admission",
+"title": "MSc Admission in Biotechnology 2026",
+"uni": "I4387156106",
+"uni_name": "Gujarat Biotechnology University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"biotechnology"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2026 (Application deadline- 12th July 2026) (Dated: 15-06-26)",
+"Biotechnology Admission 2025 – Extended Deadline and Tentative Schedule (Extended Till 30 June 2025) (Dated: 16-06-25)",
+"Admission 2025 (Application deadline- 15th June 2025) (Dated: 16-05-25)",
+"Admission 2024 (Application deadline- 10th June 2024) (Dated: 27-05-24)"
+],
+"summary": "Gujarat Biotechnology University (GBU) is the World’s First Biotechnology University spread over 28 acres near GIFT City, Gandhinagar, Gujarat.",
+"facts": {},
+"hash": "0c3d08dbc31b76c9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "e05e5813adc5",
+"url": "https://gbu.edu.in/phd-admission",
+"title": "PhD Admission",
+"uni": "I4387156106",
+"uni_name": "Gujarat Biotechnology University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [
+"Online application start date: 19.03.2025",
+"Online application start date: 07 Sept 2024"
+],
+"summary": "Gujarat Biotechnology University (GBU) is the World’s First Biotechnology University spread over 28 acres near GIFT City, Gandhinagar, Gujarat.",
+"facts": {},
+"hash": "9de7e7fc1110708e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "f821b0a4ce1e",
+"url": "https://gbu.edu.in/phd-programme",
+"title": "PHD Programme",
+"uni": "I4387156106",
+"uni_name": "Gujarat Biotechnology University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Gujarat Biotechnology University (GBU) is the World’s First Biotechnology University spread over 28 acres near GIFT City, Gandhinagar, Gujarat.",
+"facts": {
+"duration": "students for 5 years for sustenance."
+},
+"hash": "d1d0fa8de9eafc13",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "8e683ad0a5a1",
@@ -31787,6 +32663,111 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
+"id": "070a01164250",
+"url": "https://www.riemysore.ac.in/master-education-med",
+"title": "Master of Education (MEd.)",
+"uni": "I4400573298",
+"uni_name": "Regional Institute of Education, Mysuru",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of education is of one academic year with two semesters of 18 weeks each.",
+"facts": {
+"duration": "The Master of education is of one academic year with two semesters of 18 weeks each."
+},
+"hash": "627f7b542805274e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "770837074ee4",
+"url": "https://www.riemysore.ac.in/msced-chemistry",
+"title": "MSc.Ed. – Chemistry",
+"uni": "I4400573298",
+"uni_name": "Regional Institute of Education, Mysuru",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"education"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Integrated Programme of Teacher Education titled ‘Master of Science Education’ (Chemistry) leading to the post-graduate degree, M.Sc.Ed.",
+"facts": {
+"duration": "The programme will be of six years duration organized on the semester pattern with 2 semesters in a year."
+},
+"hash": "beb9dcbd853a1596",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "bfa0916805a7",
+"url": "https://www.riemysore.ac.in/msced-mathematics",
+"title": "MSc.Ed. -Mathematics",
+"uni": "I4400573298",
+"uni_name": "Regional Institute of Education, Mysuru",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"education"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Integrated Programme of Teacher Education titled ‘Master of Science Education’ (Mathematics) leading to the post-graduate degree, M.Sc.Ed.",
+"facts": {
+"duration": "The programme will be of six year duration organized on the semester pattern with 2 semesters in a year."
+},
+"hash": "ef3b762e437d722b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "2cd5d71fb785",
+"url": "https://www.riemysore.ac.in/msced-physics",
+"title": "MSc.Ed. -Physics",
+"uni": "I4400573298",
+"uni_name": "Regional Institute of Education, Mysuru",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"education"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Integrated Programme of Teacher Education titled ‘Master of Science Education’ (Physics) leading to the post-graduate degree, M.Sc.Ed.",
+"facts": {
+"duration": "The programme will be of six years duration organized on the semester pattern with 2 semesters in a year."
+},
+"hash": "a34db149e78cf643",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "48172f7bfbf0",
 "url": "https://www.outr.ac.in/admission",
 "title": "Admission",
@@ -32220,6 +33201,61 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
+"id": "524a611b7164",
+"url": "https://plaksha.edu.in/admissions/phd",
+"title": "PhD Admissions",
+"uni": "I4403928229",
+"uni_name": "Plaksha University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application deadline",
+"Submit the online  PhD application form  before the application deadline for the session for which you are applying.",
+"Application deadline: Apr 15, 2026 (Extended to Apr 30, 2026)",
+"Application deadline: Oct 15, 2026"
+],
+"summary": "Apply for a PhD at Plaksha: eligibility, monsoon & spring admission cycles, written test & interview, nominal fees, monthly fellowship, and financial support.",
+"facts": {
+"duration": "1-year/2-semester master's degree with at least 55% marks in aggregate or its equivalent grade after a 4-year/8-semester bachelor's degree program",
+"tuition": "Nominal Fees (One-time Admission Fee: ₹ 10,000, Registration Fee per semester: ₹ 5000, Tuition Fee per semester: ₹ 5000 (95% Tuition Fee Waiver in lieu of the Teaching Assistance responsibility of 10 hours per week)",
+"funding": "Opportunity for up to 6 months of international fellowship at reputed institutions across the world to undertake research, including the support of airfare, and a monthly stipend commensurate with living expenses at the host institute."
+},
+"hash": "49d9d941a0fdda35",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "e585adb97e6b",
+"url": "https://plaksha.edu.in/admissions/postgraduate",
+"title": "Postgraduate and Masters Admissions",
+"uni": "I4403928229",
+"uni_name": "Plaksha University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore postgraduate admissions for the Master of Science in AI, a one year full time program, and the Master of Science (Research) for working professionals",
+"facts": {
+"duration": "The program's 40 credits, 28 are research credits."
+},
+"hash": "8a5a29472e703f5f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "2cf1d8f18fa7",
 "url": "https://staloysius.edu.in/announcements/admission-for-phd-programs",
 "title": "Admission for PhD Programs",
@@ -32516,7 +33552,7 @@
 "hash": "9ee692e99a9316e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -32540,7 +33576,7 @@
 "hash": "d9a2b86e967f390b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -32562,7 +33598,7 @@
 "hash": "9f0dd6371aaf865b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -32596,7 +33632,7 @@
 "hash": "b2fd632206dc9df0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -32622,13 +33658,12 @@
 ],
 "summary": "Official website for Indian Institute of Management Sambalpur.",
 "facts": {
-"duration": "The student will be expected to complete the programme in four years, including a maximum of two years of course work.",
-"tuition": "Fees will be collected before the registration for Term 1 and at the beginning of each term later."
+"duration": "The student will be expected to complete the programme in four years, including a maximum of two years of course work."
 },
 "hash": "20026d2811748d50",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -32921,6 +33956,38 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "ff328cf701f1",
+"url": "https://prcop.in/admissions",
+"title": "Gateway to Prosperity",
+"uni": "I4405252546",
+"uni_name": "Pravara Rural College of Pharmacy Pravaranagar",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Income Certificate (Valid Up to 31st March 2027)",
+"Non-Creamy Layer (NCL) Certificate (Valid up to 31st March 2027)",
+"Non-Creamy Layer (NCL) Certificate – Valid up to 31 March 2027"
+],
+"summary": "Enter a world where students are nurtured into global citizens with local roots .",
+"facts": {
+"duration": "after a 4-year/8-semester Bachelor’s degree under NEP 2020: minimum 75% marks.",
+"funding": "Eligibility Criteria for Scholarship / Freeship (ONLY FOR CATEGORY STUDENTS)"
+},
+"hash": "92fed499cb988146",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "5e408651610d",
@@ -35679,6 +36746,282 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
+"id": "f970ed64e4c4",
+"url": "https://jaipur.uem.edu.in/admissions",
+"title": "UEM Jaipur",
+"uni": "I4405257789",
+"uni_name": "University of Engineering & Management, Jaipur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business",
+"computer-science",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Accredited by NAAC For admissions from home through online method, call at 9887313330 . You may make Whatsapp video call at 9887313330 for face to face counselling. Admissions may be taken online at admission.uem.edu.in with features of scanning all your documents, online payment and receipt generat",
+"facts": {},
+"hash": "c9dd006670aa7edb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "6c0c576d37b1",
+"url": "https://jaipur.uem.edu.in/department-phd",
+"title": "Top PHD College in Jaipur, Rajasthan – Best PHD College in Jaipur, Rajasthan",
+"uni": "I4405257789",
+"uni_name": "University of Engineering & Management, Jaipur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Uem Jaipur is one of the top phd college in Jaipur, Rajasthan. Being one of the best phd college in Jaipur (Rajasthan), it also offers various graduates and undergraduates courses like btech, bba, bca, bpt, mca, mpt.",
+"facts": {
+"duration": "program is for minimum 3 years."
+},
+"hash": "aa2d608255ba7a2b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "396aa8f8afe6",
+"url": "https://jaipur.uem.edu.in/department-phd/constitution-doctorate-committee",
+"title": "Constitution of Doctorate Committee – UEM Jaipur",
+"uni": "I4405257789",
+"uni_name": "University of Engineering & Management, Jaipur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Doctorate Committee of each researcher will comprise : (a) Vice Chancellor – Chairperson, (b) Pro-Vice Chancellor (R&D) – Vice-Chairperson (c) Pro-Vice Chancellor (Academic) – Vice-Chairperson (d) Dean of the concerned Faculty Council – Member (e) Head of the Department concerned – Member (f) Pr",
+"facts": {},
+"hash": "66a9fcf3e8233efe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b936d868156f",
+"url": "https://jaipur.uem.edu.in/department-phd/procedure-for-admission",
+"title": "Procedure for Admission – UEM Jaipur",
+"uni": "I4405257789",
+"uni_name": "University of Engineering & Management, Jaipur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Direct Admission: The University shall conduct an Entrance Test with qualifying marks as 50% (a relaxation of 5% of marks to be allowed for those belonging to the SC/ST/OBC/ Differently-abled and other categories of candidates as per the decision of the Commission from time to time). The syllabus fo",
+"facts": {
+"duration": "programme of the University provisionally subject to the fulfilment of the requirement for admission within one month of the date of provisional admission."
+},
+"hash": "90cda12bde5e1840",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "484354902741",
+"url": "https://jaipur.uem.edu.in/online-admission",
+"title": "Welcome to UEM Jaipur – UEM Jaipur",
+"uni": "I4405257789",
+"uni_name": "University of Engineering & Management, Jaipur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "UEM Jaipur was established in the year 2011 by Ordinance 11 of 2011 and Act No 5 of 2012 of Govt",
+"facts": {
+"funding": "Scholarships Available to"
+},
+"hash": "fce54f64c386b919",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "9b1ae09a3e67",
+"url": "https://rvu.edu.in/admissions",
+"title": "Admissions",
+"uni": "I4405257909",
+"uni_name": "RV University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"law",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"For the AY 2027-28 as per UGC guidelines letter dated 27th October 2025, Ref.",
+"UG & PG Programmes 2027-28",
+"Before 15 August 2027",
+"Between 16 August 2027 to 30 August 2027"
+],
+"summary": "We seek students with the zeal to discover new paths and invent new possibilities.",
+"facts": {
+"funding": "Through a robust merit scholarship framework, we recognise academic achievement, support holistic development and reduce financial barriers for students from diverse backgrounds."
+},
+"hash": "e93b38d30241e397",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "96763b909b9d",
+"url": "https://rvu.edu.in/fee-structure/fee-structure-ay-2027-28",
+"title": "Fee Structure AY 2027-28",
+"uni": "I4405257909",
+"uni_name": "RV University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science",
+"humanities",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Fee Structure AY 2027-28",
+"Home » Fee Structure » Fee Structure AY 2027-28",
+"Annual Tuition Fees AY 2027-28 in INR"
+],
+"summary": "● AIML – Artificial Intelligence and machine learning ● Data Science & Engineering ● Cloud computing ● Cyber security ● Robotics and Autonomous Systems ● Internet of Things ● Aerospace",
+"facts": {},
+"hash": "a74387af36bb7b25",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "3585eed0fa9f",
+"url": "https://rvu.edu.in/rvu-admissions-new",
+"title": "RVU Admissions New",
+"uni": "I4405257909",
+"uni_name": "RV University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"social-sciences",
+"computer-science",
+"law"
+],
+"intake_2027": false,
+"snippets": [
+"Scholarship deadline: 26 April 2026"
+],
+"summary": "Shaped by 8 decades of the RV Educational Institutions’ legacy, RV University (RVU), Bengaluru, is a modern university",
+"facts": {
+"funding": "Merit Scholarships worth up to",
+"duration": "4 year UG Programmes"
+},
+"hash": "41a57e31f0e321f1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "5810d0afa245",
+"url": "https://rvu.edu.in/scholarships/scholarship-for-children-of-rvei-staff",
+"title": "Scholarship for Children of RVEI Staff",
+"uni": "I4405257909",
+"uni_name": "RV University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Students whose parents are presently serving RSST / RVEI as full time employees are eligible to receive a scholarship of Rs.",
+"facts": {
+"funding": "Scholarship for Children of RVEI Staff"
+},
+"hash": "6fb3ae0f40adcd91",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "316fef57c8f9",
+"url": "https://rvu.edu.in/scholarships/sports-scholarships",
+"title": "Sports Scholarships",
+"uni": "I4405257909",
+"uni_name": "RV University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Merit Scholarships (AY 2027-28)",
+"Consolidated Scholarship Details AY 2027-28"
+],
+"summary": "Subsequent year scholarship is subjected to the outstanding academic performance based on the criteria which stands approved by the statutory committee.",
+"facts": {
+"funding": "Sports Scholarships"
+},
+"hash": "3678918ccea9b67c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "1e00f3ae9800",
 "url": "https://www.ctuniversity.in/admission",
 "title": "Apply Online Now",
@@ -35836,6 +37179,247 @@
 "first_seen": "2026-12-18T13:05:09+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "333ffc520ab3",
+"url": "https://madhavuniversity.edu.in/apply-now",
+"title": "Best University in Rajasthan",
+"uni": "I4405258338",
+"uni_name": "Madhav University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"agriculture"
+],
+"intake_2027": true,
+"snippets": [
+"Application for Admission Session 2026 - 2027",
+"Admission 2027 – Research Eligibility Test (RET) | Last Date: 15 Feb 2027"
+],
+"summary": "Submit an Application for admission at Madhav University Rajasthan. Learn more about undergraduate, postgraduate and doctoral Programmes by filling the online Application form today.",
+"facts": {},
+"hash": "ba2b908734ca5d56",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "9d01105639a6",
+"url": "https://madhavuniversity.edu.in/apply-now/testing",
+"title": "Best University in Rajasthan",
+"uni": "I4405258338",
+"uni_name": "Madhav University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"agriculture"
+],
+"intake_2027": true,
+"snippets": [
+"Application for Admission Session 2026 - 2027",
+"Admission 2027 – Research Eligibility Test (RET) | Last Date: 15 Feb 2027"
+],
+"summary": "Submit an Application for admission at Madhav University Rajasthan. Learn more about undergraduate, postgraduate and doctoral Programmes by filling the online Application form today.",
+"facts": {},
+"hash": "ba2b908734ca5d56",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "0388e93728ab",
+"url": "https://madhavuniversity.edu.in/doctoral-program",
+"title": "Doctoral Programme",
+"uni": "I4405258338",
+"uni_name": "Madhav University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2027 – Research Eligibility Test (RET) | Last Date: 15 Feb 2027"
+],
+"summary": "Doctoral Programme at Madhav University offer PhD research opportunities across multiple disciplines with expert supervision, advanced facilities and strong academic support in Rajasthan.",
+"facts": {},
+"hash": "991fc0eff6586bd1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "95fdf51bae2f",
+"url": "https://madhavuniversity.edu.in/faculty/law/phd/details",
+"title": "Ph.D",
+"uni": "I4405258338",
+"uni_name": "Madhav University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"law",
+"medicine",
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2027 – Research Eligibility Test (RET) | Last Date: 15 Feb 2027"
+],
+"summary": "Looking to hire skilled graduates or interns across Engineering, Management, Computer Applications, Pharmacy, Allied Health, Arts, Commerce, or Sciences?",
+"facts": {},
+"hash": "e5a78cb7cb08ab94",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "c58bfed00cad",
+"url": "https://madhavuniversity.edu.in/how-to-apply",
+"title": "How To Apply",
+"uni": "I4405258338",
+"uni_name": "Madhav University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Apply By Following Simple Steps Below",
+"Admission 2027 – Research Eligibility Test (RET) | Last Date: 15 Feb 2027"
+],
+"summary": "Learn how to apply for admission at Madhav University Rajasthan. Follow the simple step-by-step application process to apply for undergraduate, postgraduate and doctoral Programmes.",
+"facts": {},
+"hash": "984ebb3e2bb8b75b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "f3094e326db8",
+"url": "https://madhavuniversity.edu.in/masters-program",
+"title": "Master's Programmes",
+"uni": "I4405258338",
+"uni_name": "Madhav University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"law",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2027 – Research Eligibility Test (RET) | Last Date: 15 Feb 2027"
+],
+"summary": "Explore Master's Programmes at Madhav University including MBA, M.Tech, M.Sc, M.Com and other postgraduate courses with advanced learning, research opportunities and experienced faculty in Rajasthan.",
+"facts": {},
+"hash": "62902cc636529f64",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "fc7c7f4cd650",
+"url": "https://madhavuniversity.edu.in/phd-registration",
+"title": "Ph.D. Registration",
+"uni": "I4405258338",
+"uni_name": "Madhav University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"engineering",
+"business",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2027 – Research Eligibility Test (RET) | Last Date: 15 Feb 2027"
+],
+"summary": "We are excited to share with you the incredible opportunities that our esteemed university offers to all those aspiring for higher education. Established in 2014 and accredited by the University Grants Commission (UGC), Madhav University provides a wide range of Programmes in areas like Commerce & M",
+"facts": {},
+"hash": "212ea1e5eed4be30",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "ebc5345644f0",
+"url": "https://madhavuniversity.edu.in/scholarships",
+"title": "Shri Jagmal Singh & Smt. Kanti Devi",
+"uni": "I4405258338",
+"uni_name": "Madhav University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"law",
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Admission 2027 – Research Eligibility Test (RET) | Last Date: 15 Feb 2027"
+],
+"summary": "We are excited to share with you the incredible opportunities that our esteemed university offers to all those aspiring for higher education. Established in 2014 and accredited by the University Grants Commission (UGC), Madhav University provides a wide range of Programmes in areas like Commerce & M",
+"facts": {
+"funding": "Official Scholarship (2026-27)"
+},
+"hash": "a4db9e3243983fa0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "e13a1d222d94",
@@ -36004,13 +37588,12 @@
 ],
 "summary": "Sanskriti University, Mathura Uttar Pradesh invites applications to Ph.D. Programs in the following areas of Engineering & Technology, Basic & Applied Sciences, Management & Finance, Education & Pharmaceutical Science.",
 "facts": {
-"duration": "The Programme duration shall be minimum three years including course work and a maximum of 6 years.",
-"tuition": "6. Late Registration Fee Rupees 2000/-"
+"duration": "The Programme duration shall be minimum three years including course work and a maximum of 6 years."
 },
 "hash": "d5e23247644d3268",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -36036,7 +37619,7 @@
 "hash": "5d528a52021b1e5b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -36057,13 +37640,12 @@
 "snippets": [],
 "summary": "top PhD Physic college mathura, PhD Physic, Best university for PhD Physic, top PhD Physic colleges in mathura, PhD Physic college fees and course, best colleges for PhD Physic, Sanskriti university PhD Physic placement.",
 "facts": {
-"duration": "3 Years (Full-Time) or 4 Years (Part-Time)",
-"tuition": "* Extension Fees 50000.00 (If Thesis Not Submitted In The Stipulated Period ) On Both Part Time/ Full Time"
+"duration": "3 Years (Full-Time) or 4 Years (Part-Time)"
 },
 "hash": "36358902e4b5a404",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -36085,13 +37667,12 @@
 "snippets": [],
 "summary": "top Ph.D Zoology college mathura, Ph.D Zoology, Best university for Ph.D Zoology, top Ph.D Zoology colleges in mathura, Ph.D Zoology college fees and course, best colleges for Ph.D Zoology, Sanskriti university Ph.D Zoology placement.",
 "facts": {
-"duration": "3 Years (Full-Time) or 4 Years (Part-Time)",
-"tuition": "* Extension Fees 50000.00 (If Thesis Not Submitted In The Stipulated Period ) On Both Part Time/ Full Time"
+"duration": "3 Years (Full-Time) or 4 Years (Part-Time)"
 },
 "hash": "9dd3a5792165424e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -36292,6 +37873,84 @@
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
+"id": "98a82aad7fff",
+"url": "https://pim.ac.in/2023/07/20/admissions-open-for-mba-and-mca-apply-today",
+"title": "ADMISSIONS OPEN FOR MBA AND MCA....APPLY TODAY",
+"uni": "I4405259281",
+"uni_name": "Poornaprajna Institute of Management",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Report on Company Presentation under Prajna Vaibhavam organised on 10th Dec 2026",
+"facts": {},
+"hash": "beca18269e7fd8db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "e595a673f14b",
+"url": "https://pim.ac.in/ph-d-programme-admissions-2026-2027",
+"title": "Ph.D. Programme Admissions 2026–2027",
+"uni": "I4405259281",
+"uni_name": "Poornaprajna Institute of Management",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Ph D Programme Admissions 2026 2027",
+"Programme for the academic year 2026–2027.",
+"Important Deadline"
+],
+"summary": "Applications are invited from eligible candidates for admission to the Ph.D. Programme for the academic year 2026–2027. Admission Overview Eligible candidates are invited to apply for admission to the Ph.D. Programme offered through the Research Centre at Poornaprajna Institute of Management, Udupi.",
+"facts": {},
+"hash": "d55cad7ce0826cfe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b2a5ac0ff32c",
+"url": "https://pim.ac.in/post-doctoral-fellow",
+"title": "Post Doctoral Fellow Certificate Programme",
+"uni": "I4405259281",
+"uni_name": "Poornaprajna Institute of Management",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Post Doctoral Fellow Certificate Programme Admission Open PDFC 2026 Post Doctoral Fellow Certificate Programme Admission Open PROGRAMME REQUIREMENT Eligibility Candidates should have a PhD Degree from a Recognised University in India/Abroad. AREAS OF SPECIALISATION Subjects Business Management, Educ",
+"facts": {
+"duration": "One Year to Three Years."
+},
+"hash": "01e60a48e0f0654a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "2b5215f353f1",
 "url": "https://www.snuniv.ac.in/admission/scholarship-programs/38",
 "title": "Scholarship Programs",
@@ -36450,8 +38109,249 @@
 "hash": "ae63b3b47027a68f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "9deed720df29",
+"url": "https://www.gardencity.university/admissions",
+"title": "Admission Procedure",
+"uni": "I4405259915",
+"uni_name": "Garden City University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science",
+"education"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admissions at Garden City University GCU’s admissions process is streamlined, efficient, and welcoming to all applicants. Read Our FAQs Admission Procedure @ GCU 1 Register and verifyyour email. 2 Complete theapplication process. 3 Receive a conditionaloffer letter. 4 Meet the conditions specified i",
+"facts": {
+"funding": "Students are entitled to avail of a sports scholarship, talent scholarship, cultural scholarship, and alumni referral scholarship at the entry level.",
+"duration": "Garden City University is a 30-year-old institution and INTERDISCIPLINARY in nature."
+},
+"hash": "0a4ff61b032c8b1b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "9eed732f3c2f",
+"url": "https://www.gardencity.university/admissions/admission-procedure",
+"title": "Admission Procedure",
+"uni": "I4405259915",
+"uni_name": "Garden City University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science",
+"education"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admissions at Garden City University GCU’s admissions process is streamlined, efficient, and welcoming to all applicants. Read Our FAQs Admission Procedure @ GCU 1 Register and verifyyour email. 2 Complete theapplication process. 3 Receive a conditionaloffer letter. 4 Meet the conditions specified i",
+"facts": {
+"funding": "Students are entitled to avail of a sports scholarship, talent scholarship, cultural scholarship, and alumni referral scholarship at the entry level.",
+"duration": "Garden City University is a 30-year-old institution and INTERDISCIPLINARY in nature."
+},
+"hash": "0a4ff61b032c8b1b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "6bfb99d9280a",
+"url": "https://www.gardencity.university/admissions/faqs",
+"title": "FAQs",
+"uni": "I4405259915",
+"uni_name": "Garden City University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science",
+"education"
+],
+"intake_2027": false,
+"snippets": [
+"What is the deadline for admissions to students who have to appear for supplementary examinations?"
+],
+"summary": "Frequently Asked Questions Check out the FAQ section for answers to common inquiries. Contact for more Details General Questions Is it necessary to complete the registration process at this point of time? Yes, it is mandatory to complete the registration process now. Once you complete the admission ",
+"facts": {
+"funding": "(Hostel formalities and transportation facilities are addressed in this page) After enrolment the student shall voluntarily apply for GCU’s talent test which shall be the criteria for availing scholarship for the first year of study."
+},
+"hash": "f40fb405bba61e40",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "bffdbf55bf7d",
+"url": "https://www.gardencity.university/msc-cloud-computing-why-this-is-the-postgraduate-degree-everyone-is-suddenly-talking-about",
+"title": "MSc Cloud Computing – Why This Is the Postgraduate Degree Everyone Is Suddenly Talking About",
+"uni": "I4405259915",
+"uni_name": "Garden City University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science",
+"education"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Thinking about an MSc in Cloud Computing? See why this degree has become the top choice for techies looking to future-proof their careers.",
+"facts": {
+"duration": "MSc Cloud Computing is a two-year postgraduate programme built around exactly that gap — training graduates in cloud architecture, infrastructure, security, and platform management at a depth that general IT degrees rarely reach.",
+"funding": "This culminating experience enables them to demonstrate their mastery of literary scholarship and engage in meaningful discourse within the field."
+},
+"hash": "e69b371495f16ef2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "313b84816239",
+"url": "https://www.gardencity.university/phd-scholars",
+"title": "Ph.D Scholars Archive",
+"uni": "I4405259915",
+"uni_name": "Garden City University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science",
+"education"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Data Science and Analytics at Garden City University (GCU), these are some of the most trending career opportunities:",
+"facts": {
+"funding": "This culminating experience enables them to demonstrate their mastery of literary scholarship and engage in meaningful discourse within the field."
+},
+"hash": "be27678e48c866c3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "572e48a7a270",
+"url": "https://www.gardencity.university/research/phd",
+"title": "PhD Programs",
+"uni": "I4405259915",
+"uni_name": "Garden City University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Discover new gateway of knowledge with Garden City University's PhD in English, Biotechnology, Microbiology, IT, Psychology & more. Apply now",
+"facts": {
+"funding": "This culminating experience enables them to demonstrate their mastery of literary scholarship and engage in meaningful discourse within the field."
+},
+"hash": "a4e1423f6862658a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "92d3984d88f0",
+"url": "https://www.gardencity.university/research/phd/phd-fee-structure",
+"title": "PhD Fee Structure",
+"uni": "I4405259915",
+"uni_name": "Garden City University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science",
+"education"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore PhD fee structure at Garden City University, Bengaluru, for detailed info on tuition, registration, and research-related expenses.",
+"facts": {
+"duration": "Programme Minimum Duration 3 years (1st installment-6th Installment)",
+"funding": "This culminating experience enables them to demonstrate their mastery of literary scholarship and engage in meaningful discourse within the field."
+},
+"hash": "cf7d23426da4898c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "754082443e0d",
+"url": "https://www.gardencity.university/scholarship",
+"title": "Scholarship - Garden City University, Bengaluru",
+"uni": "I4405259915",
+"uni_name": "Garden City University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science",
+"education"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore scholarship opportunities at Garden City University empowering students with financial aid for academic excellence and career growth.",
+"facts": {
+"funding": "To support this belief, we provide scholarships and financial assistance to deserving students based on their academic accomplishments."
+},
+"hash": "d9159febd9b3d171",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "71d0f06bdfd9",
@@ -36506,6 +38406,147 @@
 "first_seen": "2026-12-18T05:41:42+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:28:51+00:00"
+},
+{
+"id": "d08e2a826801",
+"url": "https://www.iimtindia.net/admission-criteria.php",
+"title": "Admission Criteria – Admission Criteria at IIMT",
+"uni": "I4405260563",
+"uni_name": "IIMT College of Engineering, Greater Noida",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"computer-science",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "At IIMT, admission criterion is one of the key indicators of academic success. The purpose of admission process is to select best candidates for the particular program.",
+"facts": {
+"duration": "For 3 years- Passed 10th /SSC examination and obtained min."
+},
+"hash": "0ee7ad6dbbea6bf8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "cb75415e1fbe",
+"url": "https://www.iimtindia.net/admission-overview.php",
+"title": "Admission Overview – IIMT Group of Colleges Admission Overview",
+"uni": "I4405260563",
+"uni_name": "IIMT College of Engineering, Greater Noida",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"medicine",
+"law",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "IIMT's Admission Overview provides all the essential information to guide you through the application process, ensuring you understand the requirements, deadlines, and steps.",
+"facts": {
+"funding": "Scholarship to Meritorious Students - Scholarship to meritorious students worth Rs."
+},
+"hash": "33b44515ae553bb3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "8f552f918b4e",
+"url": "https://www.iimtindia.net/iimt-college-engineering/admission-criteria.php",
+"title": "IIMT Engineering College Admission Criteria – Admission Criteria at IIMT",
+"uni": "I4405260563",
+"uni_name": "IIMT College of Engineering, Greater Noida",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"computer-science",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "An admission criteria at IIMT is one of the key indicators of academic success. The purpose of admission process is to select best candidates for the particular program.",
+"facts": {
+"duration": "An aspirant must fulfill the following: 1.Three years Bachelors Degree in any discipline from a recognized University with atleast 50% aggregate marks."
+},
+"hash": "48a8628c400dded2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "cb17b9c068c8",
+"url": "https://www.iimtindia.net/iimt-college-engineering/master-computer-application.php",
+"title": "Best MCA college in Noida – mca college in Greater Noida, UP",
+"uni": "I4405260563",
+"uni_name": "IIMT College of Engineering, Greater Noida",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Enroll at IIMT College of Management, the leading MCA college in Noida and Greater Noida. Build a successful IT career with quality education and expert faculty. Apply today!",
+"facts": {
+"duration": "Course Durations - 2 Years"
+},
+"hash": "47adcbf854ef6593",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "f5d0fc71d8ae",
+"url": "https://www.iimtindia.net/iimt-scholarship.php",
+"title": "Scholarship for Shining Stars – IIMT Group of Colleges",
+"uni": "I4405260563",
+"uni_name": "IIMT College of Engineering, Greater Noida",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "IIMT is one of the best institutes that distribute around Rs. 3 crore scholarships every year to its academic achievement holders, who are the toppers of their particular course.",
+"facts": {
+"funding": "IIMT Scholarship",
+"duration": "Criteria and prizes for BCA / BJMC / LLB (5 YEAR) / BBA / B.COM (Yearly)"
+},
+"hash": "50edac134527f2c6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "218467699fbd",
@@ -37144,6 +39185,147 @@
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
+"id": "f571e32450eb",
+"url": "https://rathinamglobal.ac.in/after-you-graduate",
+"title": "After You Graduate – Rathinam College of Arts & Science",
+"uni": "I4405261075",
+"uni_name": "Rathinam Global Deemed to be University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Admissions 2026 - 2027"
+],
+"summary": "Graduation is a moment of pride for every student’s.Rathinam Group of Institutions offers counselling services; and advises them for better options.",
+"facts": {
+"duration": "India by NIRF ranking 2025, consecutively for 9 years | Rathinam"
+},
+"hash": "60b6ae9f028cdd35",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "ba1452420abd",
+"url": "https://rathinamglobal.ac.in/bba-full-form-career-salary-scope-admission-guide",
+"title": "BBA Full Form: Career, Salary, Scope & Admission Guide – Rathinam College of Arts & Science",
+"uni": "I4405261075",
+"uni_name": "Rathinam Global Deemed to be University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Admissions 2026 - 2027"
+],
+"summary": "The decision of the undergraduate course is one of the top 10 important decisions that students make post Higher Secondary Education. Are you searching for a BBA full form? If yes, then read on to know the scope and career benefits of BBA. BBA full form is Bachelor of Business Administration. It is ",
+"facts": {
+"duration": "India by NIRF ranking 2025, consecutively for 9 years | Rathinam"
+},
+"hash": "7b69dd0abf201baf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "af316295f73b",
+"url": "https://rathinamglobal.ac.in/master-the-molecular-biology-lab-skills",
+"title": "Master the Molecular Biology Lab Skills – Rathinam College of Arts & Science",
+"uni": "I4405261075",
+"uni_name": "Rathinam Global Deemed to be University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Admissions 2026 - 2027"
+],
+"summary": "Department of Bioscience (Biotechnology and Microbiology) organized one day industry connect workshop entitled ‘Master the Molecular Biology Lab Skills’ in association with Edubio skill and Bento labs Bangalore.",
+"facts": {
+"duration": "India by NIRF ranking 2025, consecutively for 9 years | Rathinam"
+},
+"hash": "c1fb06361d229af9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "df9eeb66e952",
+"url": "https://rathinamglobal.ac.in/msc-applied-psychology",
+"title": "Best M.Sc Psychology College in Coimbatore – RCAS Program",
+"uni": "I4405261075",
+"uni_name": "Rathinam Global Deemed to be University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Admissions 2026 - 2027"
+],
+"summary": "We teach with PhD Qualified Faculty and well equipped labs in Our college.A graduate degree that provides academic and practical knowledge in psychology.",
+"facts": {
+"duration": "India by NIRF ranking 2025, consecutively for 9 years | Rathinam"
+},
+"hash": "0e5249252913348b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "29c8f8cf1d89",
+"url": "https://rathinamglobal.ac.in/msc-bio-technology",
+"title": "M.Sc Bio-Technology – Rathinam College of Arts & Science",
+"uni": "I4405261075",
+"uni_name": "Rathinam Global Deemed to be University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"biotechnology",
+"life-sciences",
+"business",
+"microbiology"
+],
+"intake_2027": true,
+"snippets": [
+"Admissions 2026 - 2027"
+],
+"summary": "Study M.Sc Biotechnology at RCAS Campus, Coimbatore, with expert faculty, advanced labs, practical learning, research opportunities and industry exposure.",
+"facts": {
+"duration": "India by NIRF ranking 2025, consecutively for 9 years | Rathinam"
+},
+"hash": "c531ff3e98c1caa2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "3608649f3f22",
 "url": "https://www.sgrru.ac.in/best-masters-post-graduate-courses-dehradun",
 "title": "Top Postgraduate Courses in Dehradun – Best Master's Programs at SGRR University",
@@ -37292,6 +39474,35 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "aa83f6c55478",
+"url": "https://www.rcee.ac.in/admissions",
+"title": "Admissions | Ramachandra College of Engineering | RCEE",
+"uni": "I4405261846",
+"uni_name": "Ramachandra College of Engineering (A)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore the admissions process at Ramachandra College of Engineering (RCEE). Learn about our dynamic undergraduate engineering & management programs, industry interface, research, and consultancy. Join RCEE for a high-quality learning experience with state-of-the-art facilities and a serene campus.",
+"facts": {
+"duration": "have studied in schools located in Indiain the preceding two years.",
+"funding": "offer our range of scholarships."
+},
+"hash": "548122a0875639c3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "22ab67539c6e",
@@ -37983,6 +40194,59 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "9d276c2a4ad3",
+"url": "https://mdcrc.edu.in/admission.html",
+"title": "Apply To MDCRC",
+"uni": "I4405262175",
+"uni_name": "Malabar Dental College and Research Centre",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"duration": "(three year course) examination of the"
+},
+"hash": "d8f20cdca3559e8d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "d548afbc129c",
+"url": "https://mdcrc.edu.in/master-of-dental-surgery.html",
+"title": "Master of Dental Surgery",
+"uni": "I4405262175",
+"uni_name": "Malabar Dental College and Research Centre",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"microbiology",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "MDS course is a master level degree for student who have graduated in Dental Surgery.",
+"facts": {},
+"hash": "1b3315b346b69da5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "35cb02cf7ada",
 "url": "https://www.adityauniversity.in/admissions/admission-policy",
 "title": "Admission Policy",
@@ -38299,6 +40563,199 @@
 "first_seen": "2026-12-18T13:05:09+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "886290a7f2f2",
+"url": "https://sdmayurvedacollegeudupi.in/admission-apply",
+"title": "SDM College of Ayurveda, Udupi",
+"uni": "I4405262647",
+"uni_name": "Sri Dharmasthala Manjunatheshwara College of Ayurveda & Hospital Udupi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Foreign/NRI students can seek admission to course of Ayurveda provided, the University recognizes the basic qualification of that country and successful passing in the examination conducted by the University.",
+"facts": {
+"duration": "BAMS : 4.1/2 Years + 1 Year Internship"
+},
+"hash": "0e06275280385ea5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "1580aff574f5",
+"url": "https://sdmayurvedacollegeudupi.in/doctors-day-celebration",
+"title": "Doctors’ Day Celebration – SDM College of Ayurveda, Udupi",
+"uni": "I4405262647",
+"uni_name": "Sri Dharmasthala Manjunatheshwara College of Ayurveda & Hospital Udupi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Teaching faculty & R.M.O of SDM college & hospital were divided into 4 groups namely – Raaga, Taala, Naada&Laya& were allotted 15 minutes time to perform at least 3 events on the stage.",
+"facts": {},
+"hash": "f3f42b021d9967da",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "3d96caaa683c",
+"url": "https://sdmayurvedacollegeudupi.in/notice/vacancy",
+"title": "Inviting Applications for Janapada Vaidya Siri – SDM College of Ayurveda, Udupi",
+"uni": "I4405262647",
+"uni_name": "Sri Dharmasthala Manjunatheshwara College of Ayurveda & Hospital Udupi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "334cda50409c8003",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "684d547e8136",
+"url": "https://sdmayurvedacollegeudupi.in/phd",
+"title": "Ph.D – SDM College of Ayurveda, Udupi",
+"uni": "I4405262647",
+"uni_name": "Sri Dharmasthala Manjunatheshwara College of Ayurveda & Hospital Udupi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"duration": "Doctor of Philosophy (Ph.D) 4 or 5 Years"
+},
+"hash": "d9b5e8cdfb63b8e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "4857aefd44c8",
+"url": "https://sdmayurvedacollegeudupi.in/post-graduate",
+"title": "Post Graduate – SDM College of Ayurveda, Udupi",
+"uni": "I4405262647",
+"uni_name": "Sri Dharmasthala Manjunatheshwara College of Ayurveda & Hospital Udupi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "A person possessing the degree in Ayurveda of a University or Board or Medicine institution specified in the Second Schedule to the Act shall be eligible for admission in the Post-Graduate degree course.",
+"facts": {
+"duration": "The duration of the course is 3 years."
+},
+"hash": "377efaa1c0e735f1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "613e6815892e",
+"url": "https://sdmayurvedacollegeudupi.in/scholarship",
+"title": "SDM College of Ayurveda, Udupi",
+"uni": "I4405262647",
+"uni_name": "Sri Dharmasthala Manjunatheshwara College of Ayurveda & Hospital Udupi",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Lorem ipsum dolor sit amet, consectetur adipi sicing elit, sed do eiusmod tempor incididunt ut labore et.dolore magna aliquauis aute irure dolor.",
+"facts": {
+"funding": "We offer scholarships"
+},
+"hash": "74f9c8f71253cffb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "aa2810ccc289",
+"url": "https://sdmayurvedacollegeudupi.in/ug-pg-admission-notifications",
+"title": "UG & PG Admission Notifications – SDM College of Ayurveda, Udupi",
+"uni": "I4405262647",
+"uni_name": "Sri Dharmasthala Manjunatheshwara College of Ayurveda & Hospital Udupi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "92ec9a6fe5760f4b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "c90b3ee2df2f",
+"url": "https://sdmayurvedacollegeudupi.in/under-graduate",
+"title": "Under Graduate – SDM College of Ayurveda, Udupi",
+"uni": "I4405262647",
+"uni_name": "Sri Dharmasthala Manjunatheshwara College of Ayurveda & Hospital Udupi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Bachelor of Ayurveda in Medicine and Surgery (B A M S) course of 5 and 1/2 years duration which includes one year compulsory internship.",
+"facts": {
+"duration": "Bachelor of Ayurveda in Medicine and Surgery (B A M S) course of 5 and 1/2 years duration which includes one year compulsory internship."
+},
+"hash": "87cfb689acd4f069",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "dd1afa6d7687",
@@ -39208,6 +41665,172 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "6d784d09e747",
+"url": "https://fisat.ac.in/admission/mba-admission",
+"title": "MBA Admissions 2026",
+"uni": "I4405263975",
+"uni_name": "Federal Institute of Science and Technology",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"★ CISC 2027 – International Conference on Innovation in Open-Source Circuits"
+],
+"summary": "★ Reimagining the Future of Engineering Education: Join the FISAT Education Summit on Dec 17, 2026",
+"facts": {
+"funding": "★ Session on France Connect: Pathways to Higher Education, Scholarships & Research Opportunities"
+},
+"hash": "1160fa59ef845eb3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b254168c1c9f",
+"url": "https://jecassam.ac.in/admission-notice-masters-of-technology-2019-20",
+"title": "Admission notice Masters of Technology 2019-20",
+"uni": "I4405264314",
+"uni_name": "Jorhat Engineering College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "APPLICATIONS ARE INVITED FOR ADMISSION INTO THE TWO YEAR MASTER OF TECHNOLOGY UNDER THE DEPARTMENTS OF CIVIL ENGG.",
+"facts": {
+"duration": "APPLICATIONS ARE INVITED FOR ADMISSION INTO THE TWO YEAR MASTER OF TECHNOLOGY UNDER THE DEPARTMENTS OF CIVIL ENGG."
+},
+"hash": "c04812675ced4e11",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "3a1a3956d8d4",
+"url": "https://jecassam.ac.in/astu-phd-admission-test-result-2019",
+"title": "ASTU PhD Admission Test Result 2019",
+"uni": "I4405264314",
+"uni_name": "Jorhat Engineering College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "c1451edd708393ae",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "58c000dcfcfb",
+"url": "https://jecassam.ac.in/interview-for-phd-admission-session-2019-20",
+"title": "Interview for PhD admission (session 2019-20)",
+"uni": "I4405264314",
+"uni_name": "Jorhat Engineering College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The interview for PhD admission (session 2019-20) under Assam Science and Technology University at Jorhat Engineering College",
+"facts": {},
+"hash": "5b73ac654ac1bfe4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "bd37d69d25c1",
+"url": "https://jecassam.ac.in/phd-admission-2019-20-at-jec-under-astu",
+"title": "PhD Admission 2019-20 at JEC under ASTU",
+"uni": "I4405264314",
+"uni_name": "Jorhat Engineering College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "51c88887fceaa89e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b64e29330405",
+"url": "https://jecassam.ac.in/phd-interview-final-result-2019-for-admission",
+"title": "PhD interview final result 2019 for admission",
+"uni": "I4405264314",
+"uni_name": "Jorhat Engineering College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "07ced98a5d5ecff3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "92ee35b9c6fc",
+"url": "https://jecassam.ac.in/reschedule-of-admission-date-22-08-2019-into-the-phd-programme-2019-20-session-under-astu",
+"title": "Reschedule of admission date (22-08-2019) into the PhD programme (2019-20 session) under ASTU",
+"uni": "I4405264314",
+"uni_name": "Jorhat Engineering College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Reschedule of admission date (22-08-2019) into the PhD programme (2019-20 session) under ASTU",
+"facts": {},
+"hash": "1f4a3443f6892f95",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "71101490343b",
 "url": "https://ewit.edu.in/admissions",
 "title": "Admissions 2026 at EWIT Bangalore – KCET E106, COMEDK E048",
@@ -39687,6 +42310,293 @@
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
+"id": "dbf20884e0b6",
+"url": "https://www.seacomskillsuniversity.ac.in/academics/Phd-programs",
+"title": "Ph.D. Programs",
+"uni": "I4405265952",
+"uni_name": "Seacom Skills University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "program is designed to foster intellectual growth, encourage innovative thinking, and nurture the next generation of thought leaders.",
+"facts": {
+"funding": "program – a journey towards excellence in research and scholarship."
+},
+"hash": "9a1fd823625bc13c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "514b833fc61f",
+"url": "https://www.seacomskillsuniversity.ac.in/academics/notices-phd-programmes",
+"title": "Notices PhD Programmes – Best private university in West Bengal",
+"uni": "I4405265952",
+"uni_name": "Seacom Skills University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "a60c036f966417f5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b632e7679bb7",
+"url": "https://www.seacomskillsuniversity.ac.in/admission/fee-structure",
+"title": "Fee Structure at SSU",
+"uni": "I4405265952",
+"uni_name": "Seacom Skills University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"medicine",
+"engineering",
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"duration": "3 Years + 6 Months"
+},
+"hash": "463256f61d593034",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "d7bbeb47ff6f",
+"url": "https://www.seacomskillsuniversity.ac.in/admission/why-ssu",
+"title": "Why SSU",
+"uni": "I4405265952",
+"uni_name": "Seacom Skills University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Seacom Skiils University announces Research Eligibility Test 2018 on 8th September 2018.",
+"facts": {},
+"hash": "43199391f1c5d47c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "1046a32c458b",
+"url": "https://www.seacomskillsuniversity.ac.in/list-admission-enquiries",
+"title": "List of Enquiries",
+"uni": "I4405265952",
+"uni_name": "Seacom Skills University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"law",
+"agriculture",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "First NameLast NameEmail IdMobile NumberDate of BirthCourse NameLast QualificationLast %Pay Txn Ref NoDate of Enquiry",
+"facts": {
+"duration": "BSC TWO YEARS BIO SCIENCE"
+},
+"hash": "e351ff6c498f201b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "6509eba41b98",
+"url": "https://bgu.ac.in/admissions",
+"title": "Admissions",
+"uni": "I4405266038",
+"uni_name": "Birla Global University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"engineering",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The admission process for Birla Global University. Get details on eligibility, courses, and how to apply for a seamless admission experience.",
+"facts": {
+"duration": "The BBA program has a duration of 3 years."
+},
+"hash": "2113d11dbfe81c26",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "efbdcc8cacc9",
+"url": "https://bgu.ac.in/bgu-admissions-2027-28-full-guide-to-eligibility-dates-entrance-exam-application-process",
+"title": "BGU Admissions 2027–28: Full Guide to Eligibility, Dates, Entrance Exam & Application Process – BGU Bhubaneswar",
+"uni": "I4405266038",
+"uni_name": "Birla Global University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"law",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"BGU Admissions 2027–28: Full Guide to Eligibility, Dates, Entrance Exam & Application Process",
+"BGU admissions 2027-28 vary by course.",
+"MBA Admission 2027–28 — Eligibility, Entrance Exams and Selection Process",
+"Another major program included in BGU admissions 2027-28 is the MBA program."
+],
+"summary": "The Birla Global University (BGU) is a private university in Bhubaneswar, Odisha, that offers undergraduate, graduate, and doctoral courses in disciplines like management, commerce, law, communication, economics, computer science, and engineering. If you are looking for an Odisha university with var",
+"facts": {
+"duration": "Birla School of Management provides a two-year full-time MBA program, whereas BGU provides some specialised management programs like MBA Business Analytics, MBA Communication Management, and MBA FinTech.",
+"funding": "Scholarships and Financial Support at BGU"
+},
+"hash": "dc56294019712501",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "5e4bfaac4e91",
+"url": "https://bgu.ac.in/mba-entrance-exam-2027-complete-guide-to-cat-xat-gmat-cmat-mat-and-more",
+"title": "MBA Entrance Exam 2027: Complete Guide to CAT, XAT, GMAT, CMAT, MAT and More – BGU Bhubaneswar",
+"uni": "I4405266038",
+"uni_name": "Birla Global University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"MBA Entrance Exam 2027: Complete Guide to CAT, XAT, GMAT, CMAT, MAT and More",
+"Planning an MBA in 2027 starts with one important question: which entrance exam should you take?",
+"The MBA entrance exam 2027 landscape includes CAT, XAT, GMAT, CMAT, and MAT, as well as university-level tests such as BET.",
+"The choice of an MBA entrance exam India 2027 does not merely mean picking up the test which is popular."
+],
+"summary": "Planning an MBA in 2027 starts with one important question: which entrance exam should you take? The MBA entrance exam 2027 landscape includes CAT, XAT, GMAT, CMAT, and MAT, as well as university-level tests such as BET. These exams differ in their sections, eligibility, testing format, acceptance, ",
+"facts": {
+"duration": "9-12 months before admission",
+"funding": "B.Tech CSE AI & ML Fees at BGU: Total Cost, Hostel, Scholarships"
+},
+"hash": "e3d3742337042981",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "68f51e11a6fc",
+"url": "https://bgu.ac.in/scholarships-and-financial-aid-at-bgu-what-meritorious-students-need-to-know",
+"title": "Scholarships and Financial Aid at BGU: What Meritorious Students Need to Know",
+"uni": "I4405266038",
+"uni_name": "Birla Global University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [
+"Students need to first find out which scholarship is associated with the programme they have opted for and then know the marks needed, along with the deadline and how one can continue the scholarship after joining the university."
+],
+"summary": "Birla Global University offers the BK Birla and Sarala Birla Academic Merit Scholarships, program-specific tuition fee waivers of up to 30% for students scoring 90% or above in 10+2, Dean’s List recognition with a Certificate of Academic Excellence, and education loan facilitation through nationalis",
+"facts": {
+"funding": "Scholarships and Financial Aid at BGU: What Meritorious Students Need to Know"
+},
+"hash": "7b95e3c302f80cb5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "5dfd7c087336",
+"url": "https://bgu.ac.in/top-bca-universities-in-india-with-industry-integrated-curriculum-in-2027",
+"title": "Top BCA Universities in India With Industry-Integrated Curriculum in 2027 – BGU Bhubaneswar",
+"uni": "I4405266038",
+"uni_name": "Birla Global University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"computer-science",
+"business",
+"physical-sciences",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Top BCA Universities in India With Industry-Integrated Curriculum in 2027",
+"Future graduates in 2027 will need to find an educational system that integrates the basic principles of computer science with practical learning, internships, and industry-aligned technology.",
+"A BCA university industry integrated curriculum India 2027 should be such that classroom study is applied practically.",
+"BCA (Hons.) comes at ₹65,625 per semester as per the 2027-27 BGU fee structure."
+],
+"summary": "Selecting the top universities for BCA in India requires more than just comparing college names and tuition costs. Future graduates in 2027 will need to find an educational system that integrates the basic principles of computer science with practical learning, internships, and industry-aligned tech",
+"facts": {
+"duration": "BGU one of the top universities for BCA in India, which offers an industry-focused curriculum, professional electives, and a four-year elective program under the NEP 2020 curriculum format.",
+"funding": "Fees, Scholarship and Admission for BCA at Birla Global University",
+"tuition": "BCA total fee 3 93 750 BGU stands at ₹65,625 per semester for six semesters; thus, the total course fee becomes ₹3,93,750. Additional costs like health insurance and security deposit are also to be considered by the students."
+},
+"hash": "d45809ded05103c6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "31f8b862dcca",
 "url": "https://meu.edu.in/admission",
 "title": "Apply Today for Careers of The Future",
@@ -39944,7 +42854,7 @@
 "hash": "90595cbc92ce497f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -40259,13 +43169,11 @@
 "Provisional admission formality starts in the month of April every year."
 ],
 "summary": "Looking to join one of the top engineering colleges in Bangalore in 2024? Look no further than NMIT! Our admission process is designed to be simple, transparent, and student-friendly. With a wide range of undergraduate and postgraduate programs, state-of-the-art facilities, and experienced faculty, ",
-"facts": {
-"tuition": "3. Fee Payment Receipt +2 attested photocopies"
-},
+"facts": {},
 "hash": "b8c99b6d0327480b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -40293,7 +43201,7 @@
 "hash": "161e8616633c4d05",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -40322,7 +43230,7 @@
 "hash": "60b103fb7e90fc40",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -40355,6 +43263,86 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "f2ccbcf23013",
+"url": "https://audisankarauniversity.edu.in/admission-process-and-guidelines-2",
+"title": "Admission Process and Guidelines",
+"uni": "I4405268729",
+"uni_name": "Audisankara (Deemed to be University)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "admission guidelines and process ADMISSION GUIDELINES AND PROCESS: Audisankara Deemed to be University offers a comprehensive range of Undergraduate (UG),",
+"facts": {},
+"hash": "24b612f0e43985b8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "d00bdb3abedb",
+"url": "https://audisankarauniversity.edu.in/contact-admissions",
+"title": "Contact Admissions",
+"uni": "I4405268729",
+"uni_name": "Audisankara (Deemed to be University)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "contact us Admissions +91 9248748443 / 431 B.Tech | M.Tech | BBA | MBA | BCA | MCA | B.Des | B.HM&CT | Pharmacy | Diploma | Legal Studies | B.Ed | Ph.D",
+"facts": {},
+"hash": "30f3b8e9271cb0bf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "1bee68595a92",
+"url": "https://audisankarauniversity.edu.in/phd-admissions",
+"title": "Ph.D",
+"uni": "I4405268729",
+"uni_name": "Audisankara (Deemed to be University)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "admissions Ph.D Programmes Faculty of Engineering Faculty of Sciences and Management Admission Procedure Admission to Ph.D. Programme shall be based on",
+"facts": {
+"duration": "Master’s Degree in relevant disciplines with a minimum of 55% marks or equivalent / 4-year Bachelor’s Degree in relevant disciplines with a minimum of 60% marks or equivalent.",
+"funding": "(A few scholarships are available for te deserving candidates)."
+},
+"hash": "0d385190394f1262",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "e0ed3b80f79d",
@@ -40914,6 +43902,31 @@
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
+"id": "b693fdf5cc06",
+"url": "https://www.avcollege.ac.in/2026/06/fyugp-1st-semester-spot-admission-notice-2026-2027",
+"title": "FYUGP 1st Semester Spot Admission Notice (2026-2027)",
+"uni": "I4405271691",
+"uni_name": "Arya Vidyapeeth College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"FYUGP 1st Semester Spot Admission Notice (2026-2027)",
+"FYUGP 1st Semester Spot Admission Notice (2026-2027)Published on 13th June 2026"
+],
+"summary": "Spot Admission into FYUGP 1st Semester (Arts, Science and Commerce) for the Session 2026-27 (through Non-CUET mode) will be held as per the following policy:",
+"facts": {},
+"hash": "b06e8329943a3243",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "feebc5e0a482",
 "url": "https://cahc.edu.in/2020/10/joint-admission-test-for-masters-iit",
 "title": "Joint Admission Test for Masters IIT – Official Website",
@@ -41016,6 +44029,227 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "87cb0a713032",
+"url": "https://uol.ac.in/admissions",
+"title": "Admissions Portal 2026–27",
+"uni": "I4405272573",
+"uni_name": "University of Ladakh",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"agriculture",
+"business",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Nursing Academic Session 2026-2027 against the Vacant Seat at the Sanjeevni College of Nursing & Paramedical Sciences, Kargil, affilited to University.Notification Regarding No Internal or External Examination of Undergraduate (UG) and Postgratuate (PG) Course on 3rd and 4th December 2026.Mathematic",
+"Academic Session 2026–2027"
+],
+"summary": "Official Admissions Portal for Undergraduate, Postgraduate, and Doctoral programmes at the University of Ladakh.",
+"facts": {
+"funding": "Scholarships & Category Reservation"
+},
+"hash": "2d711099a2573b56",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "e1790fc76b6d",
+"url": "https://uol.ac.in/notice/advertisement-for-guest-faculty-in-the-sast--leh-and-shst-kargil-fro-the-academic-session-2026-2027",
+"title": "University of Ladakh",
+"uni": "I4405272573",
+"uni_name": "University of Ladakh",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"agriculture",
+"social-sciences",
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Nursing Academic Session 2026-2027 against the Vacant Seat at the Sanjeevni College of Nursing & Paramedical Sciences, Kargil, affilited to University.Notification Regarding No Internal or External Examination of Undergraduate (UG) and Postgratuate (PG) Course on 3rd and 4th December 2026.Mathematic"
+],
+"summary": "Official web portal of the University of Ladakh — admissions, academics, research, and campus life.",
+"facts": {},
+"hash": "898d7c5ccaf98c0b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "24e48b8596b1",
+"url": "https://uol.ac.in/notice/application-are-iinvited-for-admission-to-bsc-nursing-academic-session-2026-2027-against-the-vacant-seat-at-the-sanjeevni-college-of-nursing-paramedical-sciences-kargil-affilited-to-university",
+"title": "University of Ladakh",
+"uni": "I4405272573",
+"uni_name": "University of Ladakh",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"agriculture",
+"social-sciences",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Nursing Academic Session 2026-2027 against the Vacant Seat at the Sanjeevni College of Nursing & Paramedical Sciences, Kargil, affilited to University.Notification Regarding No Internal or External Examination of Undergraduate (UG) and Postgratuate (PG) Course on 3rd and 4th December 2026.Mathematic",
+"Nursing Academic Session 2026-2027 against the Vacant Seat at the Sanjeevni College of Nursing & Paramedical Sciences, Kargil, affilited to University.",
+"Nursing Academic Session 2026-2027 against the Vacant Seat at the Sanjeevni College of Nursing ...",
+"Nursing Academic Session 2026-2027 against the Vacant Seat at the Sanjeevni College of Nursing & Paramedical Sciences, Kargil -affilited to University of Ladakh."
+],
+"summary": "Official web portal of the University of Ladakh — admissions, academics, research, and campus life.",
+"facts": {},
+"hash": "f9b702c77332eae7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "e2bd6db37009",
+"url": "https://uol.ac.in/notice/extension-postgraduate-programmes-for-the-academic-session-2026-2027",
+"title": "Extension of the Last Date for Admission to Postgraduate (PG) Programmes for the Academic Session 2026-2027 up to 21st August 2026.",
+"uni": "I4405272573",
+"uni_name": "University of Ladakh",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture",
+"social-sciences",
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Nursing Academic Session 2026-2027 against the Vacant Seat at the Sanjeevni College of Nursing & Paramedical Sciences, Kargil, affilited to University.Notification Regarding No Internal or External Examination of Undergraduate (UG) and Postgratuate (PG) Course on 3rd and 4th December 2026.Mathematic",
+"Extension of the Last Date for Admission to Postgraduate (PG) Programmes for the Academic Session 2026-2027 up to 21st August 2026."
+],
+"summary": "Official web portal of the University of Ladakh — admissions, academics, research, and campus life.",
+"facts": {},
+"hash": "5e68836874d1e316",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "d56c6b94f26b",
+"url": "https://uol.ac.in/notice/notification-online-admission-for-newly-introduced-academic-programme-defence-strategic-studies-for-the-academic-session-2026-2027",
+"title": "Notification: Online Admission for Newly introduced Academic Programme (Defence & Strategic Studies) for the Academic Session 2026-2027.",
+"uni": "I4405272573",
+"uni_name": "University of Ladakh",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"agriculture",
+"social-sciences",
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Nursing Academic Session 2026-2027 against the Vacant Seat at the Sanjeevni College of Nursing & Paramedical Sciences, Kargil, affilited to University.Notification Regarding No Internal or External Examination of Undergraduate (UG) and Postgratuate (PG) Course on 3rd and 4th December 2026.Mathematic",
+"Notification: Online Admission for Newly introduced Academic Programme (Defence & Strategic Studies) for the Academic Session 2026-2027."
+],
+"summary": "Official web portal of the University of Ladakh — admissions, academics, research, and campus life.",
+"facts": {},
+"hash": "484db8ada122e4e9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "ac027c21d25f",
+"url": "https://uol.ac.in/programmes/leh-campus-university-of-ladakh/msc-botany",
+"title": "MSc Botany",
+"uni": "I4405272573",
+"uni_name": "University of Ladakh",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture",
+"social-sciences",
+"physical-sciences",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Nursing Academic Session 2026-2027 against the Vacant Seat at the Sanjeevni College of Nursing & Paramedical Sciences, Kargil, affilited to University.Notification Regarding No Internal or External Examination of Undergraduate (UG) and Postgratuate (PG) Course on 3rd and 4th December 2026.Mathematic"
+],
+"summary": "Explore the MSc Botany programme at Leh Campus, University of Ladakh.",
+"facts": {
+"tuition": "Total Programme Fee₹25,340",
+"duration": "₹25,340 Total Programme Fee(₹14,005 / Sem 1 · 2 Semesters Scheduled)"
+},
+"hash": "d7c33f3a0b37704d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "13debea2d03c",
+"url": "https://uol.ac.in/programmes/leh-campus-university-of-ladakh/msc-rs-gis",
+"title": "MSc RS & GIS",
+"uni": "I4405272573",
+"uni_name": "University of Ladakh",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture",
+"social-sciences",
+"physical-sciences",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Nursing Academic Session 2026-2027 against the Vacant Seat at the Sanjeevni College of Nursing & Paramedical Sciences, Kargil, affilited to University.Notification Regarding No Internal or External Examination of Undergraduate (UG) and Postgratuate (PG) Course on 3rd and 4th December 2026.Mathematic"
+],
+"summary": "Explore the MSc RS & GIS programme at Leh Campus, University of Ladakh.",
+"facts": {
+"tuition": "Total Programme Fee₹25,340",
+"duration": "₹25,340 Total Programme Fee(₹14,005 / Sem 1 · 2 Semesters Scheduled)"
+},
+"hash": "5e3bca98b5a151a9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "718035e5edb8",
@@ -41139,6 +44373,35 @@
 "first_seen": "2026-12-18T05:41:42+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "91d20e4f1720",
+"url": "https://riebbs.ac.in/page.php?purl=admission-detail",
+"title": "Admission Detail",
+"uni": "I4405272889",
+"uni_name": "Regional Institute of Education, Bhubaneswar",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"List of candidates to appear selection test on 07.12.2026 (DCGC 2027)",
+"DCGC Admission Announcement-2027"
+],
+"summary": "Notice for B.Ed (Science and Math) Merit list for 2021-22 ( as per vacancy from 1st Selected and Waiting List)",
+"facts": {
+"duration": "4 Years B.Sc.B.Ed."
+},
+"hash": "3e3a9cce1531d369",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "8d84c90fde10",
@@ -41593,6 +44856,34 @@
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
+"id": "1d3197bee79e",
+"url": "https://www.haldiagovtcollege.ac.in/e-admission-schedule-for-postgraduate-courses",
+"title": "e-Admission schedule for Postgraduate courses",
+"uni": "I4405275834",
+"uni_name": "Haldia Government College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Admission: 2026-2027",
+"Programme for the session 2026-2027"
+],
+"summary": "Notice regarding payment of examination form fill up fees for PG 3rd Semester students",
+"facts": {},
+"hash": "e01357028c8091ca",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "d52af648c39b",
 "url": "https://www.davchd.ac.in/admission",
 "title": "DAVC Chandigarh",
@@ -41775,6 +45066,90 @@
 "first_seen": "2026-12-18T17:41:00+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
+},
+{
+"id": "7f970644afdf",
+"url": "https://fccollege.ac.in/PostGraduate/first.aspx",
+"title": "General Notice",
+"uni": "I4405276493",
+"uni_name": "Fakir Chand College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "College will remain closed on 24.11.2026 on account of “Birthday of Guru Nanak”.",
+"facts": {
+"funding": "All Semester I and Semester V students are hereby requested to complete their scholarship application process well in advance, before the publication of the official notice regarding scholarship submission.",
+"duration": "Schedule of Three year B.Sc Semester 1 Examination 2023 (under CCF, 2022) Physics (MPHS), SEC 1 Practical"
+},
+"hash": "0de33c420b33890e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "88694c3bc193",
+"url": "https://fccollege.ac.in/admission/IndexPG.aspx",
+"title": "Fakir Chand College",
+"uni": "I4405276493",
+"uni_name": "Fakir Chand College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "This is to inform all concerned that, as per permission of the higher authorities of the University of Calcutta, dated 13/08/2026, the College authority is inviting candidates for PG Admission for the courses M.A in Bengali, M.A in Education, M.A in History, under the University of Calcutta.",
+"facts": {},
+"hash": "17b888017ad01ebb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "cb6fef26d6fa",
+"url": "https://fccollege.ac.in/admission/index.aspx",
+"title": "Home",
+"uni": "I4405276493",
+"uni_name": "Fakir Chand College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"All concerned students are advised to complete the registration process within the stipulated deadline.",
+"All concerned students are advised to complete the registration process within the extended deadline."
+],
+"summary": "The students among the following list (see the attached PDF), are detected as the status of “Multiple College” in CU Registration Portal.",
+"facts": {
+"duration": "This is notified for all concerned that the admission to 4-year/3-year B.A./B.Sc./B.Com."
+},
+"hash": "62d4e052df180dfa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "3c33b1f741ac",
@@ -42699,6 +46074,186 @@
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
+"id": "9cd75b2d0ec5",
+"url": "https://www.gayacollege.ac.in/certificate/msc-biotech-clc/admission-login.php",
+"title": "M.Sc-BioTech Application Form For Issuence Of Character and College Leaving Certificate",
+"uni": "I4405278187",
+"uni_name": "Gaya College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Gaya College offers a wide range of educational programs and resources to support your academic journey. Discover our courses and join us today.",
+"facts": {
+"tuition": "Normal: 3 days (Fee: ₹600)"
+},
+"hash": "8168518188f0b4f2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "dcae03cc6432",
+"url": "https://www.gayacollege.ac.in/certificate/msc-it-clc/admission-login.php",
+"title": "M.Sc-IT Application Form For Issuance Of Character and College Leaving Certificate",
+"uni": "I4405278187",
+"uni_name": "Gaya College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Gaya College offers a wide range of educational programs and resources to support your academic journey. Discover our courses and join us today.",
+"facts": {
+"tuition": "Normal: 3 days (Fee: ₹600)"
+},
+"hash": "97b12f0cd8557a32",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "8689251d5ace",
+"url": "https://www.gayacollege.ac.in/professional-courses/msc-biotech-semiii/admission-login.php",
+"title": "M.Sc-BioTech Sem-III Admission 2025-27",
+"uni": "I4405278187",
+"uni_name": "Gaya College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Gaya College offers a wide range of educational programs and resources to support your academic journey. Discover our courses and join us today.",
+"facts": {},
+"hash": "b1ba941e4556ed86",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b9093dc2fc27",
+"url": "https://www.gayacollege.ac.in/professional-courses/msc-biotech-semiv/admission-login.php",
+"title": "M.Sc-BioTech Sem-IV Admission 2024-26",
+"uni": "I4405278187",
+"uni_name": "Gaya College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Gaya College offers a wide range of educational programs and resources to support your academic journey. Discover our courses and join us today.",
+"facts": {},
+"hash": "24d48584c6b34c3f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "816a2673fe80",
+"url": "https://www.gayacollege.ac.in/professional-courses/msc-biotech-xxv-xxvii/admission-login.php",
+"title": "M.Sc-BioTech Sem-I Admission 2026-28",
+"uni": "I4405278187",
+"uni_name": "Gaya College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Gaya College offers a wide range of educational programs and resources to support your academic journey. Discover our courses and join us today.",
+"facts": {},
+"hash": "f0cfe42580dac5a4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "1b6d9ffd6851",
+"url": "https://www.gayacollege.ac.in/professional-courses/msc-it-semiii/admission-login.php",
+"title": "M.Sc-IT Sem-III Admission 2025-27",
+"uni": "I4405278187",
+"uni_name": "Gaya College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Gaya College offers a wide range of educational programs and resources to support your academic journey. Discover our courses and join us today.",
+"facts": {},
+"hash": "1b19cecc701f7c3b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "218f96dec170",
+"url": "https://www.gayacollege.ac.in/professional-courses/msc-it-semiv/admission-login.php",
+"title": "M.Sc-IT Sem-IV Admission 2024-26",
+"uni": "I4405278187",
+"uni_name": "Gaya College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Gaya College offers a wide range of educational programs and resources to support your academic journey. Discover our courses and join us today.",
+"facts": {},
+"hash": "f35557f4500cd298",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "d5af6dc1ac46",
+"url": "https://www.gayacollege.ac.in/professional-courses/msc-it-xxv-xxvii/admission-login.php",
+"title": "M.Sc-IT Sem-I Admission 2026-28",
+"uni": "I4405278187",
+"uni_name": "Gaya College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Gaya College offers a wide range of educational programs and resources to support your academic journey. Discover our courses and join us today.",
+"facts": {},
+"hash": "b5c4ee836b03e310",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "11fe5b9257d2",
 "url": "https://swarnandhra.ac.in/admissionscommittee.php",
 "title": "SCET Narsapur",
@@ -43280,6 +46835,31 @@
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
+"id": "f1664a924dd3",
+"url": "https://ciptulb.in/admission",
+"title": "Admission Criteria",
+"uni": "I4405283056",
+"uni_name": "Calcutta Institute of Pharmaceutical Technology & Allied Health Sciences",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Affiliated to Maulana Abul Kalam Azad University of Technology, West Bengal (Formerly known as West Bengal University of Technology, (MAKAUT)",
+"facts": {},
+"hash": "062083a52f8b4610",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
 "id": "50660fe59dbc",
 "url": "https://pesce.ac.in/",
 "title": "PES College of Engineering Mandya – Top Engineering college in Karnataka",
@@ -43497,6 +47077,31 @@
 "first_seen": "2026-12-18T05:41:42+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "5b495527a237",
+"url": "https://iiitranchi.ac.in/PhD.aspx",
+"title": "Ph.D – IIIT Ranchi",
+"uni": "I4405284359",
+"uni_name": "Indian Institute of Information Technology Ranchi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Indian Institute of Information Technology (an Institution of National Importance under MoE, Govt. of India)",
+"facts": {},
+"hash": "3b0a34bf99540365",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "969563c718d6",
@@ -43764,6 +47369,161 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "0df022654151",
+"url": "https://gisa.ac.in/2023/06/22/admission-notice-2023-2024",
+"title": "Admission Notice 2023-2024",
+"uni": "I4405286476",
+"uni_name": "Government Institute of Science, Chhatrapati Sambhajinagar",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"microbiology",
+"environment",
+"biotechnology"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "6ee6131e2ca2632b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "b0476453f050",
+"url": "https://gisa.ac.in/2025/06/05/admission-2025-26",
+"title": "Admission for the Academic Year 2025-26",
+"uni": "I4405286476",
+"uni_name": "Government Institute of Science, Chhatrapati Sambhajinagar",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"microbiology",
+"environment",
+"biotechnology"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Registrations are open visit the following link and click on the interested subject https://gisa.ac.in/2025/06/05/admission-for-the-academic-year-2025-26/",
+"facts": {},
+"hash": "2796c0ebf98acc92",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "422b41341ce9",
+"url": "https://gisa.ac.in/2025/07/25/advertisement-admission-2025-26",
+"title": "Advertisement: Admission 2025-26",
+"uni": "I4405286476",
+"uni_name": "Government Institute of Science, Chhatrapati Sambhajinagar",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"microbiology",
+"environment",
+"biotechnology"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "The links are displayed on our Institute website https://www.gisa.ac.in in Important Notice Section on the home page.",
+"facts": {},
+"hash": "8b6e6d8f9371cfab",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "8e6459688567",
+"url": "https://gisa.ac.in/2026/06/08/admission-registration-2026-27",
+"title": "Admission Registration 2026-27",
+"uni": "I4405286476",
+"uni_name": "Government Institute of Science, Chhatrapati Sambhajinagar",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"microbiology",
+"environment",
+"biotechnology"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "bc10093140cb5a12",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "ae2855622b34",
+"url": "https://gisa.ac.in/category/admission",
+"title": "Admission – Government Institute of Science",
+"uni": "I4405286476",
+"uni_name": "Government Institute of Science, Chhatrapati Sambhajinagar",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"microbiology",
+"biotechnology",
+"environment"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Academic Year 2026-27 Contact faculty of respective Department for registration/inquiry Department of Biophysics (M.Sc.",
+"facts": {},
+"hash": "3c3b67fecb50c80a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "8e28c540e48e",
+"url": "https://gisa.ac.in/category/admission/minority-girls-admission",
+"title": "Minority girls admission",
+"uni": "I4405286476",
+"uni_name": "Government Institute of Science, Chhatrapati Sambhajinagar",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"microbiology",
+"environment"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "शैक्षणिक वर्ष 2025-26 प्रवेश अर्ज मुदतवाढ Minority Hostel 2025-26 गुणवत्तेनुसार पात्र विध्यार्थिनीची यादी शैक्षणिक वर्ष २०५-२६ मधील सर्वसाधारण गुणवत्ता यादी प्रवार्गानुसार पात्र विध्यार्थ्नीची यादी शैक्षणिक वर्ष २०५-२६ मधील प्रतीक्षाधीन पात्र गुणवत्ता यादी सूचना:",
+"facts": {},
+"hash": "f6980d1965077547",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "48b2669592a2",
@@ -44615,7 +48375,7 @@
 "hash": "308f4c06ef4a1bd2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -47225,6 +50985,31 @@
 "first_seen": "2026-12-17T23:53:25+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "bca444bc15ef",
+"url": "https://www.nid.edu/academics/programmes/master-of-design-mdes",
+"title": "Master Of Design (M.Des.)",
+"uni": "I5816614",
+"uni_name": "National Institute of Design",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "This 2.5 year programme is offered in 19 discipline across all 3 campuses in the following areas of specialization: Faculty of Communication Design, Faculty of Industrial Design, Faculty of Interdisciplinary Design, Faculty of IT Integrated Design and Faculty of Textile, Apparel, Lifestyle and Acces",
+"facts": {},
+"hash": "f7c5d361b8eacaa7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "69b10336a378",
@@ -53726,6 +57511,34 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "c46574e8d9cf",
+"url": "https://iipmb.edu.in/articles/scholarships-for-agribusiness-management-in-india",
+"title": "Scholarships And Financial Aid For Agribusiness Management In India",
+"uni": "I99383213",
+"uni_name": "Indian Institute of Plantation Management",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"agriculture",
+"food-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore scholarships, financial aid, education loans, and government funding options for agribusiness management students in India. Learn eligibility, benefits, and application tips.",
+"facts": {
+"funding": "Scholarships for Agribusiness Management in India"
+},
+"hash": "ef3c972d43b5440b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-18T19:08:32+00:00",
+"last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
 "id": "c6da25fc2c97",
