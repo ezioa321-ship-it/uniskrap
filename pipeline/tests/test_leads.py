@@ -130,3 +130,10 @@ def test_degree_words_are_whole_words_and_acronym_suffixes_dropped():
         assert DEGREE["masters"].search(t), t
     assert clean_title("Full Scholarships Available - AUBG", "", "American University in Bulgaria") == "Full Scholarships Available"
     assert clean_title("Apply Now - Admissions | AUBG", "Executive MBA admissions", "American University in Bulgaria") == "Executive MBA admissions"
+
+
+def test_facts_skip_ages_and_years_that_are_not_fees():
+    from ggo.leads import facts
+    f = facts("Mayores de 25 y 45 años pueden postular por la vía especial.\nPlazos de admisión y matrícula en estudios oficiales de doctorado 2026/2027.\n"
+              "The programme lasts 2 years and tuition is EUR 2,500 per year for all students.")
+    assert f["duration"].startswith("The programme lasts") and "EUR 2,500" in f["tuition"]
