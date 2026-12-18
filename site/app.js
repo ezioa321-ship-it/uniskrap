@@ -80,7 +80,7 @@ function fromRecord({ meta, record: r }) {
     // countdowns only for confirmed dates
     days: next?.status === "confirmed" ? daysTo(next.value) : null, nextDate: next?.value || null,
     funding: fundingKinds(r), verification: meta.verification_status, checked: meta.last_checked, added: day(meta.extracted_at),
-    url: r.application_portal_url || r.official_source_url, source: r.official_source_url,
+    url: r.application_portal_url || r.official_source_url, source: r.official_source_url, summary: r.funding?.summary || "",
   };
   o.text = [o.title, o.org, cname(o.country), r.provider_name, r.department, r.supervisor_name, r.research_group,
     ...(r.research_topics || []), ...(r.skills || []), ...o.subjects.map(s => S.subjectName[s])].join(" ").toLowerCase();
@@ -91,9 +91,9 @@ function fromLead(l) {
     key: "l:" + l.id, src: "lead", type: l.kind, lead: l, title: l.title || l.url, org: l.uni_name, country: l.country,
     degrees: l.degrees || [], subjects: l.subjects || [], status: "", intake: l.intake_2027 ? "2027 mentioned" : "", is2027: l.intake_2027,
     deadline: "Not extracted", days: null, nextDate: null, funding: [], verification: "unverified_discovery",
-    checked: day(l.last_checked), added: day(l.first_seen), url: l.url, source: l.url,
+    checked: day(l.last_checked), added: day(l.first_seen), url: l.url, source: l.url, summary: l.summary || "",
   };
-  o.text = [o.title, o.org, cname(o.country), ...o.subjects.map(s => S.subjectName[s]), ...(l.snippets || [])].join(" ").toLowerCase();
+  o.text = [o.title, o.org, cname(o.country), o.summary, ...Object.values(l.facts || {}), ...o.subjects.map(s => S.subjectName[s]), ...(l.snippets || [])].join(" ").toLowerCase();
   return S.byKey[o.key] = o;
 }
 
@@ -125,6 +125,18 @@ const byUrgency = (a, b) => (a.src === b.src ? 0 : a.src === "record" ? -1 : 1) 
   || (a.status === "closed") - (b.status === "closed") || (b.is2027 - a.is2027) || a.title.localeCompare(b.title);
 const detailHref = o => `#/o/${encodeURIComponent(o.key)}`;
 
+// At a glance: for found pages, sentences quoted from the page (unchecked); for records, the extracted values.
+const GLANCE = [["duration", "Duration"], ["language", "Language"], ["tuition", "Fees"], ["funding", "Funding"]];
+function glance(o) {
+  if (o.src === "lead") {
+    const f = o.lead.facts || {};
+    return [...GLANCE.filter(([k]) => f[k]).map(([k, t]) => [t, `“${f[k]}”`]), ...(o.lead.snippets?.[0] ? [["Dates", `“${o.lead.snippets[0]}”`]] : [])];
+  }
+  const r = o.rec, fees = (r.tuition || []).map(money).filter(Boolean).join("; ");
+  return [r.duration?.value && ["Duration", r.duration.value], fees && ["Fees", fees],
+    ["Funding", o.funding.map(f => FUNDING[f]).join(", ") || "Not stated"], ["Deadline", o.deadline]].filter(Boolean);
+}
+const clip = (s, n) => s.length > n ? s.slice(0, n - 1) + "…" : s;
 function card(o, extra = "") {
   const saved = !!S.saved[o.key], cmp = S.compare.includes(o.key);
   return `<article class="opp t-${h(o.type)}">
@@ -134,9 +146,10 @@ function card(o, extra = "") {
         ${o.degrees.length ? `<span>${h(o.degrees.map(d => DEGREE[d] || label(d)).join(", "))}</span>` : ""}
         ${o.intake ? `<span>Intake: ${h(o.intake)}</span>` : ""}</div>
       <div class="tags">${trust(o)} ${countdown(o)}</div>
-      <div class="facts"><span><b>Deadline</b> ${h(o.deadline)}</span>
-        <span><b>Funding</b> ${h(o.funding.map(f => FUNDING[f]).join(", ") || (o.src === "lead" ? "Not extracted" : "Not stated"))}</span>
-        <span><b>Checked</b> ${h(o.checked || "—")}</span></div>
+      ${o.summary ? `<p class="summary">${h(o.summary)}</p>` : ""}
+      ${(g => g.length ? `<dl class="glance">${g.slice(0, 4).map(([k, v]) => `<div><dt>${h(k)}</dt><dd>${h(clip(v, 150))}</dd></div>`).join("")}</dl>
+        ${o.src === "lead" ? `<p class="small muted">Quoted from the page, not checked. Checked ${h(o.checked || "—")}.</p>` : ""}`
+        : `<p class="small muted">No duration, fee or funding details found on the page yet. Checked ${h(o.checked || "—")}.</p>`)(glance(o))}
       ${extra}
     </div>
     <div class="opp-actions">
@@ -295,7 +308,7 @@ const PRESETS = {
 async function explore(id) {
   const P = PRESETS[id];
   const f = { q: "", mode: "all", src: "", type: "", country: "", degree: "", subject: "", status: "", funding: "", intake: "", contract: "",
-              elig: "", dated: "", sort: "relevance", shown: 30, ...(S.filters[id] || {}) };
+              elig: "", dated: "", sort: "relevance", shown: 30, view: "cards", ...(S.filters[id] || {}) };
   main.innerHTML = `<h1>${h(P.title)}</h1><p class="muted small">${h(P.intro)}</p>${skeleton(4)}`;
   const loadTok = nav, items = (await allItems()).filter(o => !P.type || o.type === P.type);
   if (stale(loadTok)) return;
@@ -321,13 +334,15 @@ async function explore(id) {
       ${suggestList()}
     </form>
     <div class="bar"><span id="count" class="muted" role="status"></span><span id="active" class="small"></span>
-      <span><button type="button" class="ghost" id="clear">Clear filters</button> <button type="button" class="ghost" id="csv">Export CSV</button></span></div>
+      <span><span class="seg" role="group" aria-label="Layout">${[["cards", "Cards"], ["table", "Table"]].map(([v, t]) =>
+        `<button type="button" class="ghost" data-view="${v}" aria-pressed="${f.view === v}">${t}</button>`).join("")}</span>
+      <button type="button" class="ghost" id="clear">Clear filters</button> <button type="button" class="ghost" id="csv">Export CSV</button></span></div>
     <div id="list"></div>`;
   const form = main.querySelector("#f");
   let rows = [];
   const render = () => {
     const fd = new FormData(form);
-    for (const k of Object.keys(f)) if (!["mode", "shown"].includes(k)) f[k] = fd.get(k) ?? "";
+    for (const k of Object.keys(f)) if (!["mode", "shown", "view"].includes(k)) f[k] = fd.get(k) ?? "";
     S.filters[id] = { ...f };
     const q = f.q.trim().toLowerCase(), terms = q.split(/\s+/).filter(Boolean);
     if (f.mode === "matches" && !p) {
@@ -348,8 +363,14 @@ async function explore(id) {
     const act = [...form.querySelectorAll("select, input")].filter(el => el.name !== "sort" && (el.type === "checkbox" ? el.checked : el.value)).length;
     main.querySelector("#active").textContent = act ? `${act} filter${act > 1 ? "s" : ""} active` : "";
     main.querySelector("#count").textContent = `${rows.length.toLocaleString("en")} result${rows.length === 1 ? "" : "s"}`;
+    const page = rows.slice(0, f.shown), g = o => Object.fromEntries(glance(o));
     main.querySelector("#list").innerHTML = rows.length
-      ? rows.slice(0, f.shown).map(o => card(o, f.mode === "matches" ? `<p class="small">Matched on: ${h(whyMatched(o, p))}. This is a filter on your profile, not a prediction of admission.</p>` : "")).join("")
+      ? (f.view === "table"
+        ? `<div class="table-wrap"><table class="opp-table"><thead><tr><th>Opportunity</th><th>Institution</th><th>Country</th><th>Level</th><th>Duration</th><th>Fees</th><th>Funding</th><th>Deadline</th><th>Source</th></tr></thead><tbody>
+          ${page.map(o => `<tr><td><a href="${detailHref(o)}">${h(o.title)}</a><div class="small muted">${h(TYPE[o.type] || "")}</div></td><td>${h(o.org)}</td><td>${h(cname(o.country))}</td>
+            <td>${h(o.degrees.map(d => DEGREE[d] || d).join(", "))}</td>${["Duration", "Fees", "Funding"].map(k => `<td class="small">${h(clip(g(o)[k] || "—", 90))}</td>`).join("")}
+            <td>${h(o.deadline)} ${countdown(o)}</td><td class="small">${(VER[o.verification] || [""])[0] ? h(VER[o.verification][0]) : ""}</td></tr>`).join("")}</tbody></table></div>`
+        : page.map(o => card(o, f.mode === "matches" ? `<p class="small">Matched on: ${h(whyMatched(o, p))}. This is a filter on your profile, not a prediction of admission.</p>` : "")).join(""))
         + (rows.length > f.shown ? `<p><button type="button" id="more">Show ${Math.min(30, rows.length - f.shown)} more</button></p>` : "")
       : `<div class="empty">No results. ${act ? "Try removing a filter, or " : ""}${q ? "try a shorter search term." : ""}${f.mode === "matches" ? " Widen the subjects or countries in your profile." : ""}</div>`;
     main.querySelector("#more")?.addEventListener("click", () => { f.shown += 30; S.filters[id].shown = f.shown; render(); });
@@ -357,6 +378,10 @@ async function explore(id) {
   const my = nav, later = debounce(() => { if (!stale(my)) { f.shown = 30; render(); } });
   form.oninput = later;
   form.onsubmit = e => e.preventDefault();
+  main.querySelectorAll(".seg [data-view]").forEach(b => b.onclick = () => {
+    f.view = b.dataset.view; S.filters[id] = { ...f };
+    main.querySelectorAll(".seg [data-view]").forEach(x => x.setAttribute("aria-pressed", x === b)); render();
+  });
   main.querySelectorAll("[data-mode]").forEach(b => b.onclick = () => {
     f.mode = b.dataset.mode; f.shown = 30;
     main.querySelectorAll("[data-mode]").forEach(x => x.setAttribute("aria-selected", x === b)); render();
@@ -416,9 +441,11 @@ async function detail(key) {
     body = `<div class="notice small">Found automatically on the institution's official website. Deadline, funding and requirements have <b>not</b> been
       extracted or checked yet: read them on the official page.</div>
       <h2>Overview</h2><table class="kv-table"><tbody>
+      ${row("Description (from the page)", o.summary ? `“${h(o.summary)}”` : null)}
       ${row("Subjects (guessed from the page)", o.subjects.map(x => h(S.subjectName[x] || x)).join(", "))}
       ${row("Intake", l.intake_2027 ? "The page mentions 2027" : null)}
-      ${row("Deadline", null)}${row("Funding", null)}</tbody></table>
+      ${GLANCE.map(([k, t]) => row(`${t} (quoted, unchecked)`, l.facts?.[k] ? `“${h(l.facts[k])}”` : null)).join("")}
+      ${row("Deadline", null)}</tbody></table>
       <h2>Sentences found on the page</h2><p class="small muted">Copied word for word, not interpreted.</p>
       ${(l.snippets || []).map(x => `<blockquote>“${h(x)}”</blockquote>`).join("") || `<p class="muted small">No dated sentences were found on the page.</p>`}
       <h2>Source</h2><table class="kv-table"><tbody>${row("Source page", ext(l.url, l.url))}

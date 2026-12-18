@@ -112,3 +112,9 @@ ul.list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--l
 .opp h3, .meta, td, th, code, .notice { overflow-wrap: anywhere; }
 .compare td, .compare th, .apps td { overflow-wrap: normal; }
 .filters > *, .form > * { min-width: 0; } input, select { max-width: 100%; }
+.summary { margin: 4px 0; font-size: .9em; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+dl.glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 4px 14px; margin: 6px 0 2px; font-size: .84em; }
+dl.glance div { min-width: 0; } dl.glance dt { color: var(--muted); font-weight: 600; font-size: .9em; } dl.glance dd { margin: 0; overflow-wrap: anywhere; }
+.seg { display: inline-flex; margin-right: 6px; } .seg button { border-radius: 0; } .seg button:first-child { border-radius: var(--radius) 0 0 var(--radius); }
+.seg button:last-child { border-radius: 0 var(--radius) var(--radius) 0; border-left: 0; } .seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+table.opp-table td { font-size: .9em; } table.opp-table td:first-child { min-width: 220px; }

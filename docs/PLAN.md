@@ -34,7 +34,7 @@ This replaces the earlier PostgreSQL/FastAPI design, which can't be hosted insid
 | File | What | Written by |
 |---|---|---|
 | `site/data/universities.json` | ~32k institutions: id, name, country, city, homepage, domain, h_index, research_rank | `ggo.universities` |
-| `site/data/leads/<CC>.json` | unverified leads per country: url, title, kind, degrees, subjects, `intake_2027`, verbatim snippets, first_seen / last_checked / last_changed, text hash | `ggo.crawl` |
+| `site/data/leads/<CC>.json` | unverified leads per country: url, cleaned title (page's own title without the site name; h1 when the title is generic), kind, degrees, subjects, `intake_2027`, verbatim snippets, verbatim `summary` (meta description or first sentence), verbatim `facts` (first sentence about duration / language / fees / funding), first_seen / last_checked / last_changed, text hash. Each crawl run also re-reads the 1,500 least recently checked leads (`--refresh`). | `ggo.crawl` |
 | `site/data/records.json` | `{meta, record}` entries. `record` follows `extraction_schema.py`, `meta` carries verification | Claude / humans, checked by `ggo.records` |
 | `site/data/subjects.json` | editable subject taxonomy (keywords drive classification and CV matching) | humans |
 | `site/data/stats.json` | live counts for the dashboard | `ggo.records sync` |
