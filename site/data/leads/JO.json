@@ -23,7 +23,7 @@
 "hash": "8f7ebe4efb05a6a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -45,7 +45,7 @@
 "hash": "0692938167eb7276",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -55,7 +55,7 @@
 "uni": "I146367977",
 "uni_name": "Applied Science Private University",
 "country": "JO",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
@@ -72,7 +72,7 @@
 "hash": "56f4a9d6bed8fca9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -98,7 +98,7 @@
 "hash": "1a7253849d71b71c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -127,7 +127,7 @@
 "hash": "5c4754ba6ccd1294",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -156,7 +156,7 @@
 "hash": "78e662fb12fe5782",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -185,7 +185,7 @@
 "hash": "0a88dbc8504fd2a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -214,7 +214,7 @@
 "hash": "811382fa12d97f17",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -243,7 +243,7 @@
 "hash": "ee5a398d75517b9e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -276,7 +276,7 @@
 "hash": "1bb18757fb40365c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -288,8 +288,7 @@
 "country": "JO",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -310,7 +309,7 @@
 "hash": "4039e1a96d7e4c62",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -332,7 +331,7 @@
 "hash": "fd797b94cf8c11a4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -358,13 +357,12 @@
 ],
 "summary": "At the Deanship of Student Affairs (DSA), we believe university life is much more than lectures and classrooms.",
 "facts": {
-"tuition": "Fees are set by the University; ask the DSA for the current rate (extension 1701).",
 "funding": "The Undergraduate and Graduate Rules and Regulations, the Student Catalog, tuition fees, scholarships and the refund policy are published under Admissions."
 },
 "hash": "d65ff36551434c81",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -393,7 +391,7 @@
 "hash": "7b019f9d6f541cb8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -422,7 +420,7 @@
 "hash": "7b019f9d6f541cb8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -440,13 +438,11 @@
 "intake_2027": false,
 "snippets": [],
 "summary": "A copy of the Military Service Booklet or Service Exemption Certificate (for Jordanians)",
-"facts": {
-"tuition": "Regulations for Tuition Refund at the American University of Madaba No (1) of 2020"
-},
+"facts": {},
 "hash": "dae52a7bc74d456c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -497,7 +493,7 @@
 "hash": "4b39991d5d207517",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -519,7 +515,7 @@
 "hash": "fe363867a829f560",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -541,7 +537,7 @@
 "hash": "fe363867a829f560",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -566,7 +562,7 @@
 "hash": "392b9d4e2f0313a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -591,7 +587,7 @@
 "hash": "1c1fb36d81a4f98e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 }
 ]

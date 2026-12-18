@@ -23,7 +23,7 @@
 "hash": "e35bfd2cc7284513",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -50,7 +50,7 @@
 "hash": "3d8516a7906c72a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -76,11 +76,11 @@
 "facts": {
 "funding": "Applications for 2027-2028 Chevening Scholarships are now open!"
 },
-"hash": "1bfac55dcf280b1a",
+"hash": "17b97fd13088a98e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
 "id": "c0cfc7f7ea6c",
@@ -89,10 +89,9 @@
 "uni": "I2917686045",
 "uni_name": "University of Fallujah",
 "country": "IQ",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "medicine",
@@ -109,7 +108,7 @@
 "hash": "bfe8ad39f7d9bd6d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -134,7 +133,7 @@
 "hash": "6878b995d2eb405f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -156,7 +155,7 @@
 "hash": "cc6be7e7acb223b0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -186,7 +185,7 @@
 "hash": "b85aaa7e1e741ff9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -213,7 +212,7 @@
 "hash": "2d6d3afd43cd8825",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -238,13 +237,11 @@
 "The University of Information Technology and Communications announces the opening of applications for evening studies for vocational preparatory school graduates in its colleges for the 2026-2027 academic year."
 ],
 "summary": "The University Announces Applications for Evening Studies for Vocational Preparatory School Graduates for the 2026-2027 Academic Year",
-"facts": {
-"tuition": "Tuition fees: 1,500,000 Iraqi dinars"
-},
+"facts": {},
 "hash": "35d30fa64aaea8f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -271,7 +268,7 @@
 "hash": "553a769d75d53126",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -298,7 +295,7 @@
 "hash": "5eecf2e8f00b5940",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -329,7 +326,7 @@
 "hash": "892557b64ca32439",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -358,7 +355,7 @@
 "hash": "4de70193b9d6fc4c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -384,7 +381,7 @@
 "hash": "6160cd5f5246d5bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -410,8 +407,56 @@
 "hash": "dff2cfb81f76d27b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "dada0c6b03bb",
+"url": "https://auk.edu.krd/admissions/faqs",
+"title": "FAQs",
+"uni": "I4405255262",
+"uni_name": "American University of Kurdistan",
+"country": "IQ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The American University of Kurdistan is accredited by the Ministry of Higher Education of the Kurdistan Regional Government and the Ministry of Higher Education in Iraq.",
+"facts": {},
+"hash": "d47406d09bb422c1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T18:14:08+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:14:08+00:00"
+},
+{
+"id": "a3da22062b44",
+"url": "https://auk.edu.krd/admissions/graduate-requirements",
+"title": "Graduate Requirements",
+"uni": "I4405255262",
+"uni_name": "American University of Kurdistan",
+"country": "IQ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Advance your career with our specialized Master of Science in Artificial Intelligence.",
+"facts": {
+"duration": "AUK requires a minimum TOEFL ITP score of 537+, TOEFL iBT score of 75+, or IELTS 6 (valid for two years)."
+},
+"hash": "d81bde524f4c404c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T18:14:08+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
 "id": "756f0642274c",
@@ -435,11 +480,11 @@
 "facts": {
 "funding": "The Ministry of Higher Education and Scientific Research has announced the availability of 25 scholarships at the University of Cambridge, UK, for Ph.D."
 },
-"hash": "daed24b3ef1b3d22",
+"hash": "7428ae34df6c8a5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
 "id": "480417cfd784",
@@ -460,11 +505,11 @@
 "snippets": [],
 "summary": "Degree College Department specialization Language of study Available seats for program 1 Master College of Electronics Engineering Computer and Information Engineering Computer and Information Engineering English 2 2 Master College […]",
 "facts": {},
-"hash": "8f68048f5ea89659",
+"hash": "52e6cda8f804dfc1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
 "id": "7a9cb544cb6f",
@@ -489,11 +534,11 @@
 "facts": {
 "funding": "of Scholarships and Cultural Relations, said that the total scholarships awarded by the Chinese Fellowship Committee (CSC)) for the academic year 2020/2021 amounted to 13 grants."
 },
-"hash": "58ac2fba8eea9983",
+"hash": "4c312f796e3c3ab9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
 "id": "de88f02ae731",
@@ -518,7 +563,7 @@
 "hash": "33a7e9945d738472",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -542,7 +587,7 @@
 "hash": "ca92847df170d98f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -554,8 +599,7 @@
 "country": "IQ",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [],
 "intake_2027": false,
@@ -569,7 +613,7 @@
 "hash": "e13dcd0936910717",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -595,7 +639,7 @@
 "hash": "f694064889b39127",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -621,7 +665,7 @@
 "hash": "87a8fbb101e9683d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -646,7 +690,7 @@
 "hash": "a97b76bcdc586bb8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 }
 ]

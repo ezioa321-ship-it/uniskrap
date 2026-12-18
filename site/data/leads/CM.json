@@ -25,7 +25,7 @@
 "hash": "3c36565ac15af2ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -54,7 +54,7 @@
 "hash": "7b42707d0326554d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -84,7 +84,7 @@
 "hash": "e799498fadaa0b61",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -114,7 +114,7 @@
 "hash": "57dec627b55e8e3d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -144,7 +144,7 @@
 "hash": "4c2e1e0a5184b2c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -173,7 +173,7 @@
 "hash": "c1f2335365785f3c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -185,6 +185,7 @@
 "country": "CM",
 "kind": "admission",
 "degrees": [
+"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -201,7 +202,7 @@
 "hash": "c0abf10cd5e61ebf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -231,7 +232,7 @@
 "hash": "61d80270a6be96ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -258,7 +259,7 @@
 "hash": "5a9230ee886670fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -286,8 +287,105 @@
 "hash": "25106dd1c0ecc7a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "0427b84268cf",
+"url": "https://www.catuc.org/academics/programmes/doctorate/phd-anthropology",
+"title": "PhD Anthropology – CATUC Bamenda",
+"uni": "I251854046",
+"uni_name": "Catholic University of Cameroon",
+"country": "CM",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A career-focused programme designed to form competent, ethical professionals.",
+"facts": {},
+"hash": "6c8234a5826f5932",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T18:14:08+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:14:08+00:00"
+},
+{
+"id": "5ba9688de631",
+"url": "https://www.catuc.org/academics/programmes/doctorate/phd-philosophy",
+"title": "PhD Philosophy – CATUC Bamenda",
+"uni": "I251854046",
+"uni_name": "Catholic University of Cameroon",
+"country": "CM",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A career-focused programme designed to form competent, ethical professionals.",
+"facts": {},
+"hash": "346b0b2908b5b6ae",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T18:14:08+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:14:08+00:00"
+},
+{
+"id": "799b967f475d",
+"url": "https://www.catuc.org/academics/programmes/postgraduate/msc-accounting",
+"title": "MSc. Accounting – CATUC Bamenda",
+"uni": "I251854046",
+"uni_name": "Catholic University of Cameroon",
+"country": "CM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A career-focused programme designed to form competent, ethical professionals.",
+"facts": {},
+"hash": "858259f6603e3bcd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T18:14:08+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:14:08+00:00"
+},
+{
+"id": "fa364afcfcb1",
+"url": "https://www.catuc.org/admissions/apply",
+"title": "Start your application – CATUC Bamenda",
+"uni": "I251854046",
+"uni_name": "Catholic University of Cameroon",
+"country": "CM",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Begin your CATUC application online or in person at the Office of the Registrar in Big Mankon, Bamenda.",
+"facts": {
+"duration": "Two-year professional diploma programmes across SHMS, SENG, FBMS and STANR."
+},
+"hash": "0d85ac077c1c5a72",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T18:14:08+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
 "id": "8dba1e3d08a3",
@@ -311,7 +409,7 @@
 "hash": "a3a147d8e664bf82",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -333,11 +431,11 @@
 "facts": {
 "funding": "Dans:Bourses, Facultés, Rectorat"
 },
-"hash": "f9694714339254d2",
+"hash": "0e45ee5f04aff829",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
 "id": "b00deb93c6cd",
@@ -366,11 +464,11 @@
 "facts": {
 "language": "PhD in Maths or Statistics with a proficiency level in English: all the courses are taught in English."
 },
-"hash": "aba6b3e800381c39",
+"hash": "fa97485d1eee7347",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
 "id": "b5c90d40d787",
@@ -395,11 +493,11 @@
 ],
 "summary": "La Faculté des Sciences Sociales et de Gestion (FSSG) de l’Université Catholique d’Afrique Centrale (UCAC), Campus d’Ekounou, informe le public de l’ouverture des candidatures pour l’admission au Doctorat (PhD) et au Master 2 Recherche en Sciences de Gestion au titre de l’année académique 2026-2027.",
 "facts": {},
-"hash": "b3f8447a30e00ef3",
+"hash": "e028212d837b5e0f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
 "id": "047dfb98ad19",
@@ -421,11 +519,11 @@
 ],
 "summary": "À Ekounou-Ayéné, les Facultés de Sciences Sociales et de Gestion et de Sciences Juridiques et Politiques ont accueilli leurs nouveaux étudiants autour des valeurs d’excellence, d’intégrité, de discipline et d’employabilité.",
 "facts": {},
-"hash": "e4f9c77610e3de4d",
+"hash": "cd910b9b2583eca5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
 "id": "366c05aa003d",
@@ -448,11 +546,11 @@
 ],
 "summary": "Le campus de Nkolbisson de l’Université Catholique d’Afrique Centrale a officiellement ouvert son année académique 2026-2027, le mercredi 4 novembre 2026, au cours d’une cérémonie solennelle marquée par la présence de nombreuses personnalités ecclésiastiques, gouvernementales, diplomatiques et unive",
 "facts": {},
-"hash": "e69ede5707213636",
+"hash": "b224457ca6cd77d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
 "id": "bdb09da64a37",
@@ -477,7 +575,7 @@
 "hash": "203ddb6dd147f2a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -502,7 +600,7 @@
 "hash": "7b35db1c3f5a079e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -526,7 +624,7 @@
 "hash": "60f06b6b8e4a4d60",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -551,7 +649,7 @@
 "hash": "3e51c2bf54687730",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -573,7 +671,7 @@
 "hash": "b89fbbc77a5de76f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -595,7 +693,7 @@
 "hash": "c87b8bda4357fd80",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -617,7 +715,7 @@
 "hash": "4835bb1d28b147cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 }
 ]

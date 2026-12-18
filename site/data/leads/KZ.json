@@ -18,7 +18,7 @@
 "hash": "fcd37a1124b0a8cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -40,7 +40,7 @@
 "hash": "49b2bb171b3cb014",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62,7 +62,7 @@
 "hash": "ecc4ea6c558e09e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -74,6 +74,7 @@
 "country": "KZ",
 "kind": "admission",
 "degrees": [
+"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -84,7 +85,7 @@
 "hash": "a170d98d17d48c8c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -109,8 +110,36 @@
 "hash": "b21dc88178a8a299",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "0436db1e2273",
+"url": "https://atu.edu.kz/en/welcome/phd",
+"title": "Doctoral studies",
+"uni": "I4210114545",
+"uni_name": "Almaty Technological University",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Doctoral studies - Admission - ATU is one of the leading higher educational institutions in Kazakhstan and Central Asia ☎️ +7-707-221-88-08 ☑️ 65 years ☑️ training specialists for the food, processing, textile and light industries, the service and hospitality industries.",
+"facts": {
+"funding": "International scholarship programs"
+},
+"hash": "a1de812c7c9eabb7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T18:14:08+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
 "id": "0fa631d73d52",
@@ -132,7 +161,7 @@
 "hash": "ca4ea8913a17376e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -158,7 +187,7 @@
 "hash": "2e2c809a1f84dd9e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -184,7 +213,7 @@
 "hash": "b8e5a451ef22c87e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -209,7 +238,7 @@
 "hash": "a794ca13a6cd8301",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -237,7 +266,7 @@
 "hash": "edbc37f28c017571",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -264,7 +293,7 @@
 "hash": "0cec4bdedd0ac8dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -292,14 +321,12 @@
 ],
 "summary": "Astana IT University - ведущий IT университет Казахстана",
 "facts": {
-"tuition": "5Credit Fee Schedule for the 2026–2027 Academic Year",
-"duration": "2 years of study in English language",
 "funding": "Detailed information on the procedure for granting scholarships and discounts to fee-paying students is provided in the document below:"
 },
 "hash": "4c18969c36081b87",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -311,6 +338,7 @@
 "country": "KZ",
 "kind": "admission",
 "degrees": [
+"masters",
 "doctoral"
 ],
 "subjects": [
@@ -326,14 +354,13 @@
 ],
 "summary": "Astana IT University - ведущий IT университет Казахстана",
 "facts": {
-"tuition": "6Credit Fee Schedule for the 2026–2027 Academic Year",
 "language": "Language of instruction",
 "funding": "Detailed information on the procedure for granting scholarships and discounts to fee-paying students is provided in the document below:"
 },
 "hash": "9f738e0e53a31bbb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -358,7 +385,7 @@
 "hash": "fde0b3cf891311f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -382,7 +409,7 @@
 "hash": "ab263e58e9e4a762",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -416,7 +443,7 @@
 "hash": "66807e9fea2f912e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 }
 ]

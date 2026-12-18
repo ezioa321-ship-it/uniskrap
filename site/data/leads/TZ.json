@@ -19,7 +19,7 @@
 "hash": "e5387a0e86794325",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -45,7 +45,7 @@
 "hash": "92bba0bc2dff6fff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -70,7 +70,7 @@
 "hash": "5f32aa1057d84e7e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -95,7 +95,7 @@
 "hash": "7a7487b593270022",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -129,7 +129,7 @@
 "hash": "859891dcb4fcff4d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -150,13 +150,11 @@
 "intake_2027": false,
 "snippets": [],
 "summary": "An Agent of industrialization, a Progressive and customer – Centered Higher Learning Institution",
-"facts": {
-"tuition": "0150408417800 except DITSO and NHIF fee are paid through any branch, NBC bank DIT, A/C No.01113005481. Original Bank pay in slips should be presented before registration."
-},
+"facts": {},
 "hash": "907d4c2fc3ef7db8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -183,7 +181,7 @@
 "hash": "7f01f047a40d79fe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -209,7 +207,7 @@
 "hash": "fc07d5bfdeb81d82",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -239,7 +237,7 @@
 "hash": "3af5641695f5538d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -260,19 +258,17 @@
 "Applications must be submitted by 11:59 PM on the specified deadline date.Apply on OAS"
 ],
 "summary": "Application windows for Masters, Post Graduate Diploma and PhD.",
-"facts": {
-"tuition": "Application Fee: TZS 50,000.00|For: Tanzanian Applicants"
-},
+"facts": {},
 "hash": "4fdabfd89abbb427",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "044d36ea4b76",
 "url": "https://www.udom.ac.tz/en/admissions/apply",
-"title": "Admission Information | UDOM Online Admission System",
+"title": "Admission Information – UDOM Online Admission System",
 "uni": "I28285804",
 "uni_name": "The University of Dodoma",
 "country": "TZ",
@@ -293,11 +289,13 @@
 "Window: Dec 08, 2026 to Jul 08, 2027",
 "Applications must be submitted by 11:59 PM on the specified deadline date."
 ],
-"hash": "4563bbf5c96b5409",
+"summary": "University of Dodoma (UDOM) Online Admission System",
+"facts": {},
+"hash": "18fbdf0c8a8f6211",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
 "id": "bad439e3e40e",
@@ -325,7 +323,7 @@
 "hash": "10cbe9e2f95ec074",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -353,7 +351,7 @@
 "hash": "5d891b31e876f337",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -388,7 +386,7 @@
 "hash": "aa237f12004a3c44",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -414,7 +412,7 @@
 "hash": "7048ae4e93f1e0b0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -440,7 +438,7 @@
 "hash": "72662889d0d5f040",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -466,7 +464,7 @@
 "hash": "edce52a3f2f2a775",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -492,7 +490,7 @@
 "hash": "aa49f3b70ab89c8c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -518,7 +516,7 @@
 "hash": "a985a55411848e43",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -542,7 +540,7 @@
 "hash": "e14549d99a1d7f7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -567,7 +565,7 @@
 "hash": "ac9badd3edf5be96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -591,7 +589,7 @@
 "hash": "14511389892ceb18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -617,7 +615,7 @@
 "hash": "4e42dfa420d58546",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -641,7 +639,7 @@
 "hash": "ca31f255eaf23ed7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -665,7 +663,7 @@
 "hash": "c27c65f94ea707f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -689,8 +687,114 @@
 "hash": "e2b66e0ba58ad6e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "d5fa64a68501",
+"url": "https://sfuchas.ac.tz/admissions",
+"title": "Admissions | SFUCHAS",
+"uni": "I4405261229",
+"uni_name": "St. Francis University College of Health and Allied Sciences",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"life-sciences",
+"public-health"
+],
+"intake_2027": true,
+"snippets": [
+"Fee structure 2026/2027"
+],
+"summary": "How to apply to St. Francis University College of Health and Allied Sciences: online application portals, entry requirements for every programme, fees and th...",
+"facts": {
+"duration": "3 Years (6 semesters); 1 Year upgrading route Requirements, fees & more"
+},
+"hash": "0bb94c7613ff4c46",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T18:14:08+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:14:08+00:00"
+},
+{
+"id": "e20589895200",
+"url": "https://sfuchas.ac.tz/pages/postgraduate-admissions",
+"title": "Postgraduate Admissions",
+"uni": "I4405261229",
+"uni_name": "St. Francis University College of Health and Allied Sciences",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "How postgraduate applications are handled at SFUCHAS and where to apply.",
+"facts": {},
+"hash": "b11587ca2c7a751c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T18:14:08+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:14:08+00:00"
+},
+{
+"id": "e3169ef2606d",
+"url": "https://sfuchas.ac.tz/pages/postgraduate-programs",
+"title": "Postgraduate Programs",
+"uni": "I4405261229",
+"uni_name": "St. Francis University College of Health and Allied Sciences",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Postgraduate programmes planned by SFUCHAS: Master of Medicine and MSc degrees.",
+"facts": {},
+"hash": "0cad74626767e23c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T18:14:08+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:14:08+00:00"
+},
+{
+"id": "ede42ab9094d",
+"url": "https://sfuchas.ac.tz/programs/doctor-of-medicine",
+"title": "Doctor of Medicine (MD)",
+"uni": "I4405261229",
+"uni_name": "St. Francis University College of Health and Allied Sciences",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"physical-sciences",
+"public-health",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A competency-based five-year programme leading to the MD degree of SFUCHAS, combining basic sciences, clinical rotations in the teaching hospitals and commun...",
+"facts": {
+"duration": "5 Years (10 semesters)Duration"
+},
+"hash": "108a5f049ef3fb60",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T18:14:08+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
+"last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
 "id": "e777e3e744f2",
@@ -714,7 +818,7 @@
 "hash": "36b224c75a579abb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -738,7 +842,7 @@
 "hash": "d13e4b074d583685",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -762,7 +866,7 @@
 "hash": "cf15f7550aad9494",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -787,7 +891,7 @@
 "hash": "e8aec23ea881e865",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -811,7 +915,7 @@
 "hash": "557a35e6a7d54003",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -844,7 +948,7 @@
 "hash": "54ff0c3853d0bd1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -867,7 +971,7 @@
 "hash": "8834630122f9eb7e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -896,7 +1000,7 @@
 "hash": "6f502996f543bcd5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -923,7 +1027,7 @@
 "hash": "2757f11dc1beb709",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -953,7 +1057,7 @@
 "hash": "95d0d034e6d917d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -980,7 +1084,7 @@
 "hash": "beec558e971647ce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:07:46+00:00",
+"last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 }
 ]
