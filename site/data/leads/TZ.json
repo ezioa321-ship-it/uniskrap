@@ -1,34 +1,8 @@
 [
 {
-"id": "9562be994a57",
-"url": "http://admission.aru.ac.tz/",
-"title": "Ardhi University Admission System | Home",
-"uni": "I140534913",
-"uni_name": "Ardhi University",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering"
-],
-"intake_2027": true,
-"snippets": [
-"Round Three Admission for the 2026/2027 Academic Year Is Now Open",
-"Applications for Round Three Admission to various undergraduate programmes for the 2026/2027 Academic Year are closed."
-],
-"hash": "25ac0af8f2b9dc5f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
 "id": "ae87ef800743",
 "url": "https://www.saut.ac.tz/admission-info",
-"title": "The Saint Augustine University of Tanzania | SAUT",
+"title": "The Saint Augustine University of Tanzania",
 "uni": "I158990150",
 "uni_name": "St. Augustine University of Tanzania",
 "country": "TZ",
@@ -40,16 +14,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "St. Augustine University of Tanzania (SAUT) offers a variety of undergraduate and postgraduate programs, fostering a supportive learning environment. Join us to achieve your academic aspirations.",
+"facts": {},
 "hash": "e5387a0e86794325",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "fb774efa59ac",
 "url": "https://www.saut.ac.tz/programmme-category/Postgraduate",
-"title": "The Saint Augustine University of Tanzania | SAUT",
+"title": "The Saint Augustine University of Tanzania",
 "uni": "I158990150",
 "uni_name": "St. Augustine University of Tanzania",
 "country": "TZ",
@@ -64,39 +40,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "St. Augustine University of Tanzania (SAUT) offers a variety of undergraduate and postgraduate programs, fostering a supportive learning environment. Join us to achieve your academic aspirations.",
+"facts": {},
 "hash": "92bba0bc2dff6fff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "a15a91e58dc3",
-"url": "https://www.udsm.ac.tz/announcement/invitation-apply-university-dar-es-salaam-merit-scholarships-academic-year-20262027",
-"title": "INVITATION TO APPLY FOR THE UNIVERSITY OF DAR ES SALAAM MERIT SCHOLARSHIPS FOR THE ACADEMIC YEAR 2026/2027 | University of Dar es Salaam",
-"uni": "I182078086",
-"uni_name": "University of Dar es Salaam",
-"country": "TZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"MERIT SCHOLARSHIPS FOR THE ACADEMIC YEAR 2026/2027",
-"The University of Dar es Salaam is pleased to announce 3 merit-based scholarships for postgraduate students (at the Master’s Level) for the 2026/2027 academic year."
-],
-"hash": "c642d97faf427f33",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "cc13bf5ecd87",
 "url": "https://www.udsm.ac.tz/announcement/phd-and-msc-partial-scholarships-announcement",
-"title": "PhD and Msc Partial Scholarships Announcement | University of Dar es Salaam",
+"title": "PhD and Msc Partial Scholarships Announcement",
 "uni": "I182078086",
 "uni_name": "University of Dar es Salaam",
 "country": "TZ",
@@ -110,16 +65,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The University of Dar es Salaam in collaboration with project partners hereby announce PhD and MSc partial scholarships offered under the research project “Building a resilient seaweed farming for climate change adaptation and mitigation in Tanzania”, funded by Tanzania Commission for Science and Te",
+"facts": {},
 "hash": "5f32aa1057d84e7e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "3350c2b1da91",
 "url": "https://www.udsm.ac.tz/announcement/scholarship-opportunity-msc-and-phd-studies-june-2026",
-"title": "SCHOLARSHIP OPPORTUNITY FOR MSC AND PHD STUDIES - JUNE 2026 | University of Dar es Salaam",
+"title": "SCHOLARSHIP OPPORTUNITY FOR MSC AND PHD STUDIES – JUNE 2026",
 "uni": "I182078086",
 "uni_name": "University of Dar es Salaam",
 "country": "TZ",
@@ -131,10 +88,14 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "A COSTECH funded climate friendly agriculture titled Improving Banana Yield and Value Addition to Banana Waste for Climate Friendly Banana farming has set aside fund to sponsor one PhD and one MSc Students.",
+"facts": {
+"funding": "SCHOLARSHIP OPPORTUNITY FOR MSC AND PHD STUDIES"
+},
 "hash": "7a7487b593270022",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -160,10 +121,15 @@
 "Application for NVA I-III Information Technology Academic Year 2026/2027 Round 1 is closed.",
 "Application for Masters Degree Academic Year 2026/2027 Round 1 is closed."
 ],
+"summary": "Application for NVA I-III Information Technology Academic Year 2026/2027 Round 1 is closed.",
+"facts": {
+"tuition": "Pay Application fee of Tsh15,000/= for Tanzanian applicant or Tshs equivalent to USD 10",
+"duration": "THREE and FOUR years programmes leading to:"
+},
 "hash": "859891dcb4fcff4d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -183,10 +149,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "An Agent of industrialization, a Progressive and customer – Centered Higher Learning Institution",
+"facts": {
+"tuition": "0150408417800 except DITSO and NHIF fee are paid through any branch, NBC bank DIT, A/C No.01113005481. Original Bank pay in slips should be presented before registration."
+},
 "hash": "907d4c2fc3ef7db8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -206,10 +176,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "An Agent of industrialization, a Progressive and customer – Centered Higher Learning Institution",
+"facts": {
+"duration": "Master of Engineering in Maintenance Management (18 months)"
+},
 "hash": "7f01f047a40d79fe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -230,10 +204,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "An Agent of industrialization, a Progressive and customer – Centered Higher Learning Institution",
+"facts": {},
 "hash": "fc07d5bfdeb81d82",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -256,16 +232,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "A holder of Certificate of Secondary Education (CSEE) with five passes including “D” pass in Chemistry, Biology, Physics, Basic Mathematics and English Language.",
+"facts": {
+"duration": "(I) DIPLOMA IN PHARMACEUTICAL SCIENCES (DPS)-3 YEARS"
+},
 "hash": "3af5641695f5538d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "6687fa784422",
 "url": "https://www.udom.ac.tz/en/admission/important-dates",
-"title": "Important Dates - UDOM | UDOM",
+"title": "Important Dates",
 "uni": "I28285804",
 "uni_name": "The University of Dodoma",
 "country": "TZ",
@@ -279,11 +259,15 @@
 "snippets": [
 "Applications must be submitted by 11:59 PM on the specified deadline date.Apply on OAS"
 ],
-"hash": "1223aa3abed536ac",
+"summary": "Application windows for Masters, Post Graduate Diploma and PhD.",
+"facts": {
+"tuition": "Application Fee: TZS 50,000.00|For: Tanzanian Applicants"
+},
+"hash": "4fdabfd89abbb427",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "044d36ea4b76",
@@ -318,220 +302,64 @@
 {
 "id": "bad439e3e40e",
 "url": "https://www.udom.ac.tz/en/announcements/call-for-applications-one-phd-scholarship-for-the-new-research-project-market-po",
-"title": "Call for Applications: One PhD scholarship for the new research project ‘Market Power, Climate Change and Vulnerability in Tanzania’s Food Value Chains’ (MAPOCAVU) | UDOM",
+"title": "Call for Applications: One PhD scholarship for the new research project ‘Market Power, Climate Change and Vulnerability in Tanzania’s Food Value Chains’ (MAPOCAVU)",
 "uni": "I28285804",
 "uni_name": "The University of Dodoma",
 "country": "TZ",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
 "environment"
 ],
 "intake_2027": true,
-"snippets": [],
-"hash": "e7fbf76951660d0b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "9c3091932bc8",
-"url": "https://www.udom.ac.tz/en/announcements/invitation-to-apply-for-postgraduate-programmes-for-the-2026-27-academic-year",
-"title": "INVITATION TO APPLY FOR POSTGRADUATE PROGRAMMES FOR THE 2026/27 ACADEMIC YEAR | UDOM",
-"uni": "I28285804",
-"uni_name": "The University of Dodoma",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
+"snippets": [
+"Dec182026GeneralHas a documentTHE UNIVERSITY OF DODOMA ALMANAC ACADEMIC YEAR 2025/2026 - 2027/2028",
+"Dec182026GeneralNORHED-III Call for proposals: African-led academic partnerships to strengthen higher education (2027-2032)The Norwegian Agency for Development Cooperation (Norad) hereby announces the Call for Proposals for the third phase of the Norwegian Programme for Capacity Dev..."
 ],
-"subjects": [],
-"intake_2027": true,
-"snippets": [],
-"hash": "f9f7b3d8dd4bbd77",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"summary": "Call for Applications: One PhD scholarship for the new research project ‘Market Power, Climate Change and Vulnerability in Tanzania’s Food Value Chains’…",
+"facts": {
+"funding": "Call for Applications: One PhD scholarship for the new research project ‘Market Power, Climate Change and Vulnerability in Tanzania’s Food Value Chains’ (MAPOCAVU)"
 },
-{
-"id": "6e86eab843b4",
-"url": "https://www.udom.ac.tz/en/announcements/reminder-to-clear-outstanding-1st-semester-tuition-fees",
-"title": "Reminder to Clear Outstanding 1st Semester Tuition Fees | UDOM",
-"uni": "I28285804",
-"uni_name": "The University of Dodoma",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [],
-"hash": "624605677fe6651c",
+"hash": "10cbe9e2f95ec074",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "8066540c8dec",
 "url": "https://www.udom.ac.tz/en/programmes?level=postgraduate",
-"title": "Academic Programmes | UDOM",
+"title": "Academic Programmes",
 "uni": "I28285804",
 "uni_name": "The University of Dodoma",
 "country": "TZ",
 "kind": "admission",
 "degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "3caa01b8b6b79ae0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "b9e436bbcd51",
-"url": "https://www.udom.ac.tz/en/programmes?level=undergraduate",
-"title": "Academic Programmes | UDOM",
-"uni": "I28285804",
-"uni_name": "The University of Dodoma",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
+"masters",
+"doctoral"
 ],
 "subjects": [
-"physical-sciences",
+"humanities",
 "business",
-"life-sciences",
-"humanities"
+"engineering",
+"computer-science"
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "c4d409f9ed72a4af",
+"summary": "The University of Dodoma offers a wide range of undergraduate, postgraduate and diploma programmes designed to equip students with knowledge, skills and values for national development and global competitiveness.",
+"facts": {},
+"hash": "5d891b31e876f337",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "9ac3123a3394",
-"url": "https://must.ac.tz/admission/admission-info",
-"title": "Mbeya University of Science and Technology",
-"uni": "I3129830433",
-"uni_name": "Mbeya University of Science and Technology",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "3e05fd24af1dcb74",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "db0917ea78fd",
-"url": "https://must.ac.tz/admission/fee-structure",
-"title": "Mbeya University of Science and Technology",
-"uni": "I3129830433",
-"uni_name": "Mbeya University of Science and Technology",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4b4fcf4e1d672fd5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "c6f5fabacdf8",
-"url": "https://must.ac.tz/directorates/academic-research-and-consultancy/undergraduate-studies-directorate",
-"title": "Mbeya University of Science and Technology",
-"uni": "I3129830433",
-"uni_name": "Mbeya University of Science and Technology",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "09b1d8c5cd9c2ca9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "67229543ed4b",
-"url": "https://makumira.ac.tz/admissions.php",
-"title": "Admissions | Tumaini University Makumira",
-"uni": "I38365063",
-"uni_name": "Tumaini University",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Applications for 2026/2027 are open."
-],
-"hash": "a6e1f86b00035858",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "1cbbc3a40efa",
-"url": "https://osim.makumira.ac.tz/apply",
-"title": "TUMAINI UNIVERSITY MAKUMIRA - TUMA | SAS | Students Admission System -",
-"uni": "I38365063",
-"uni_name": "Tumaini University",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"TUMAINI UNIVERSITY MAKUMIRA - TUMA OSIM-SAS - 2026/2027",
-"September Intake - Round 3 Deadline: 30-Dec-2026"
-],
-"hash": "8ae9243b48b1f4d3",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "add8b6df0a27",
 "url": "https://ifm.ac.tz/admission",
-"title": "Admissions | Institute of Finance Management",
+"title": "Secure your seat in the current admission window.",
 "uni": "I4210142187",
 "uni_name": "Institute of Finance Management",
 "country": "TZ",
@@ -551,16 +379,22 @@
 "Applications open",
 "When do applications open and close?"
 ],
+"summary": "Entry requirements, application steps, fees and funding for certificate, diploma, degree, master’s and doctoral study at the Institute of Finance Management.",
+"facts": {
+"funding": "Tuition, payment plans and scholarships.",
+"duration": "A one-year foundation for school leavers entering accountancy, banking, insurance or IT for the first time.",
+"language": "Advanced study for professionals — MBA, MSc and postgraduate diplomas taught in the evenings, at weekends and by block release."
+},
 "hash": "aa237f12004a3c44",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "940df33da70e",
 "url": "https://ifm.ac.tz/programmes/master-of-science-in-applied-data-analytics",
-"title": "Master of Science in Applied Data Analytics | IFM",
+"title": "Master of Science in Applied Data Analytics",
 "uni": "I4210142187",
 "uni_name": "Institute of Finance Management",
 "country": "TZ",
@@ -573,16 +407,20 @@
 ],
 "intake_2027": true,
 "snippets": [],
+"summary": "Master of Science in Applied Data Analytics at IFM’s Faculty of Computing and Mathematics. POSTGRADUATE, 2. Entry requirements, curriculum and fees.",
+"facts": {
+"funding": "Tuition, payment plans and scholarships."
+},
 "hash": "7048ae4e93f1e0b0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "117092334f57",
 "url": "https://ifm.ac.tz/programmes/master-of-science-in-cyber-security",
-"title": "Master of Science in Cyber Security | IFM",
+"title": "Master of Science in Cyber Security",
 "uni": "I4210142187",
 "uni_name": "Institute of Finance Management",
 "country": "TZ",
@@ -595,16 +433,20 @@
 ],
 "intake_2027": true,
 "snippets": [],
+"summary": "Master of Science in Cyber Security at IFM’s Faculty of Computing and Mathematics. POSTGRADUATE, 2. Entry requirements, curriculum and fees.",
+"facts": {
+"funding": "Tuition, payment plans and scholarships."
+},
 "hash": "72662889d0d5f040",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "bd8b1dff120c",
 "url": "https://ifm.ac.tz/programmes/master-of-science-in-finance-and-investment",
-"title": "Master of Science in Finance and Investment | IFM",
+"title": "Master of Science in Finance and Investment",
 "uni": "I4210142187",
 "uni_name": "Institute of Finance Management",
 "country": "TZ",
@@ -617,16 +459,20 @@
 ],
 "intake_2027": true,
 "snippets": [],
+"summary": "Master of Science in Finance and Investment at IFM’s Faculty of Business and Economics. POSTGRADUATE, 2. Entry requirements, curriculum and fees.",
+"facts": {
+"funding": "Tuition, payment plans and scholarships."
+},
 "hash": "edce52a3f2f2a775",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "8af8e145c826",
 "url": "https://ifm.ac.tz/programmes/master-of-science-in-taxation",
-"title": "Master of Science in Taxation | IFM",
+"title": "Master of Science in Taxation",
 "uni": "I4210142187",
 "uni_name": "Institute of Finance Management",
 "country": "TZ",
@@ -639,22 +485,25 @@
 ],
 "intake_2027": true,
 "snippets": [],
+"summary": "Master of Science in Taxation at IFM’s Faculty of Business and Economics. POSTGRADUATE, 2. Entry requirements, curriculum and fees.",
+"facts": {
+"funding": "Tuition, payment plans and scholarships."
+},
 "hash": "aa49f3b70ab89c8c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "a7a803fcf954",
 "url": "https://ifm.ac.tz/programmes/phd-in-management",
-"title": "PhD in Management | Institute of Finance Management",
+"title": "PhD in Management",
 "uni": "I4210142187",
 "uni_name": "Institute of Finance Management",
 "country": "TZ",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -662,54 +511,14 @@
 ],
 "intake_2027": true,
 "snippets": [],
+"summary": "PhD in Management at IFM’s Faculty of Business and Economics. POSTGRADUATE, 3. Entry requirements, curriculum and fees.",
+"facts": {
+"funding": "Tuition, payment plans and scholarships."
+},
 "hash": "a985a55411848e43",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "89a28fb7c464",
-"url": "https://ifm.ac.tz/programmes/postgraduate-diploma-in-accountancy",
-"title": "Postgraduate Diploma in Accountancy | IFM",
-"uni": "I4210142187",
-"uni_name": "Institute of Finance Management",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [],
-"hash": "6e5f3e043b4b5dec",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "fa611f5f492c",
-"url": "https://ifm.ac.tz/programmes/postgraduate-diploma-in-tax-management",
-"title": "Postgraduate Diploma In Tax Management | IFM",
-"uni": "I4210142187",
-"uni_name": "Institute of Finance Management",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [],
-"hash": "e4aec925885acfc1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -721,18 +530,19 @@
 "country": "TZ",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business"
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "08 Master’s Degree in Information and Communication Technology for Development →",
+"facts": {},
 "hash": "e14549d99a1d7f7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -742,9 +552,8 @@
 "uni": "I4210161264",
 "uni_name": "College of Business Education",
 "country": "TZ",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -753,10 +562,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "IMPDET Hubs in Tanzania and Uganda are collaborative research capacity-building activities between the Technologies for Learning and Development research group and College of Business Education (CBE), Dar es Salaam, Tanzania, and Makerere University Business School (MUBS), Uganda.",
+"facts": {},
 "hash": "ac9badd3edf5be96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -768,7 +579,6 @@
 "country": "TZ",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -776,10 +586,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "14511389892ceb18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -791,7 +603,6 @@
 "country": "TZ",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -801,10 +612,12 @@
 "snippets": [
 "CBE Prospectus for Academic Year 2026/2027"
 ],
+"summary": "",
+"facts": {},
 "hash": "4e42dfa420d58546",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -816,7 +629,6 @@
 "country": "TZ",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -824,10 +636,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "ca31f255eaf23ed7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -839,7 +653,6 @@
 "country": "TZ",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -847,10 +660,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "c27c65f94ea707f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -862,7 +677,6 @@
 "country": "TZ",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -870,10 +684,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "e2b66e0ba58ad6e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -893,10 +709,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "36b224c75a579abb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -915,10 +733,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "d13e4b074d583685",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -937,10 +757,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "cf15f7550aad9494",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -960,10 +782,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Tanzania Agricultural Research Institute (TARI) is one of the implementing partners of the World Bank funded Programme called Tanzania Food Systems Resilience Program (TFSRP) The overall objective of TFSRP project is to support food systems resilience by strengthening agricultural service delivery, ",
+"facts": {},
 "hash": "e8aec23ea881e865",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -982,36 +806,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Tanzania Agricultural Research Institute (TARI) is one of the implementing partners of the World Bank funded Programme called Tanzania Food Systems Resilience Program (TFSRP) The overall objective of TFSRP project is to support food systems resilience by strengthening agricultural service delivery, ",
+"facts": {},
 "hash": "557a35e6a7d54003",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "34e78d54f46d",
-"url": "https://www.out.ac.tz/academic/Admission",
-"title": "OUT",
-"uni": "I912052591",
-"uni_name": "Open University of Tanzania",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "7aa2f241db083864",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "bcf3af129b53",
 "url": "https://nm-aist.ac.tz/call-for-application-for-msc-and-phd-scholarships",
-"title": "Call for Application for MSc and PhD Scholarships - The Nelson Mandela African Institution of Science and Technology",
+"title": "Call for Application for MSc and PhD Scholarships",
 "uni": "I97231232",
 "uni_name": "Nelson Mandela African Institution of Science and Technology",
 "country": "TZ",
@@ -1030,16 +836,21 @@
 "Mode of Application and Deadline",
 "The application package MUST be named with an applicant’s FULL NAME and submitted by"
 ],
+"summary": "The Nelson Mandela African Institution of Science and Technology (NM-AIST) in Arusha is one in a network of Pan-African Institutions of Science and Technology located across Sub-Saharan Africa (SSA). These institutions, which are the proud brainchild of the late Nelson Mandela, envision training and",
+"facts": {
+"funding": "Call for Application for MSc and PhD Scholarships",
+"duration": "Successful PhD candidates will receive a partial scholarship for two years that cater for books and"
+},
 "hash": "54ff0c3853d0bd1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "d12b53f86ec8",
 "url": "https://nm-aist.ac.tz/call-for-application-for-msc-and-phd-scholarships/mandelaaaa",
-"title": "mandelaaaa - The Nelson Mandela African Institution of Science and Technology",
+"title": "mandelaaaa",
 "uni": "I97231232",
 "uni_name": "Nelson Mandela African Institution of Science and Technology",
 "country": "TZ",
@@ -1051,16 +862,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "8834630122f9eb7e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "17ff1683a0bc",
 "url": "https://nm-aist.ac.tz/master-of-science-in-data-science-and-artificial-intelligence-msc-dsai",
-"title": "MASTER OF SCIENCE IN DATA SCIENCE AND ARTIFICIAL INTELLIGENCE (MSc. DSAI) - The Nelson Mandela African Institution of Science and Technology",
+"title": "MASTER OF SCIENCE IN DATA SCIENCE AND ARTIFICIAL INTELLIGENCE (MSc. DSAI)",
 "uni": "I97231232",
 "uni_name": "Nelson Mandela African Institution of Science and Technology",
 "country": "TZ",
@@ -1076,23 +889,26 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Nelson Mandela African Institution of Science and Technology (NM-AIST) in Arusha is one in a network of Pan-African Institutions of Science and Technology located across Sub-Saharan Africa (SSA). These institutions, which are the proud brainchild of the late Nelson Mandela, envision training and",
+"facts": {
+"language": "Successful completion of a bachelor’s or postgraduate degree from a recognized institution where English is the language of instruction."
+},
 "hash": "6f502996f543bcd5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "00e633db8f2c",
 "url": "https://nm-aist.ac.tz/master-of-science-in-hydrology-and-water-resources-engineering-msc-hwre",
-"title": "Master of Science in Hydrology and Water Resources Engineering (MSc HWRE) - The Nelson Mandela African Institution of Science and Technology",
+"title": "Master of Science in Hydrology and Water Resources Engineering (MSc HWRE)",
 "uni": "I97231232",
 "uni_name": "Nelson Mandela African Institution of Science and Technology",
 "country": "TZ",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "engineering",
@@ -1102,16 +918,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Nelson Mandela African Institution of Science and Technology (NM-AIST) in Arusha is one in a network of Pan-African Institutions of Science and Technology located across Sub-Saharan Africa (SSA). These institutions, which are the proud brainchild of the late Nelson Mandela, envision training and",
+"facts": {},
 "hash": "2757f11dc1beb709",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "176d4665b60c",
 "url": "https://nm-aist.ac.tz/the-nelson-mandela-african-institution-of-science-and-technology-nm-aist/admission/admission-requirements",
-"title": "Admission Requirements - The Nelson Mandela African Institution of Science and Technology",
+"title": "Admission Requirements",
 "uni": "I97231232",
 "uni_name": "Nelson Mandela African Institution of Science and Technology",
 "country": "TZ",
@@ -1127,56 +945,21 @@
 "The admission applications period for Coursework and Dissertation (CW) and Coursework and Project (CP) programmes is from February to October in each academic year.",
 "However, applications period for Master’s and PhD by Research and Thesis (RT) degree programmes are submitted throughout within the academic year."
 ],
+"summary": "The Nelson Mandela African Institution of Science and Technology (NM-AIST) in Arusha is one in a network of Pan-African Institutions of Science and Technology located across Sub-Saharan Africa (SSA). These institutions, which are the proud brainchild of the late Nelson Mandela, envision training and",
+"facts": {
+"funding": "DAAD Scholarship",
+"duration": "This is a professional Master’s programme and a student will spend the first three semester’s doing coursework and one final semester in a pre-selected industry or NM-AIST laboratory to solve a pre-agreed problem of the industry or community."
+},
 "hash": "95d0d034e6d917d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "0c6766bb1c42",
-"url": "https://nm-aist.ac.tz/the-nelson-mandela-african-institution-of-science-and-technology-nm-aist/admission/admission-requirements/cap",
-"title": "cap - The Nelson Mandela African Institution of Science and Technology",
-"uni": "I97231232",
-"uni_name": "Nelson Mandela African Institution of Science and Technology",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "0d7ee8fbaa01fec9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "95c2b193d057",
-"url": "https://nm-aist.ac.tz/the-nelson-mandela-african-institution-of-science-and-technology-nm-aist/admission/admission-requirements/doctor",
-"title": "doctor - The Nelson Mandela African Institution of Science and Technology",
-"uni": "I97231232",
-"uni_name": "Nelson Mandela African Institution of Science and Technology",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "0d7ee8fbaa01fec9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "b5f13ccdd06f",
 "url": "https://nm-aist.ac.tz/the-nelson-mandela-african-institution-of-science-and-technology-nm-aist/admission/solicit-scholarship-financial-aid",
-"title": "Solicit Scholarship/Financial Aid - The Nelson Mandela African Institution of Science and Technology",
+"title": "Solicit Scholarship/Financial Aid",
 "uni": "I97231232",
 "uni_name": "Nelson Mandela African Institution of Science and Technology",
 "country": "TZ",
@@ -1190,10 +973,14 @@
 "snippets": [
 "Deadline 23rd November, 2023."
 ],
+"summary": "The Nelson Mandela African Institution of Science and Technology (NM-AIST) in Arusha is one in a network of Pan-African Institutions of Science and Technology located across Sub-Saharan Africa (SSA). These institutions, which are the proud brainchild of the late Nelson Mandela, envision training and",
+"facts": {
+"funding": "Explore scholarship opportunities"
+},
 "hash": "beec558e971647ce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 }
 ]

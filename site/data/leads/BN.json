@@ -1,30 +1,8 @@
 [
 {
-"id": "d1498d68b2f8",
-"url": "https://ubd.edu.bn/admission/graduate/applying-to-ubd-graduate",
-"title": "Applying to UBD - Universiti Brunei Darussalam",
-"uni": "I189462010",
-"uni_name": "Universiti Brunei Darussalam",
-"country": "BN",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"You must submit your application by the closing date for applications."
-],
-"hash": "17f2369a71bb137a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
 "id": "422485f5d83e",
 "url": "https://ubd.edu.bn/admission/graduate/graduate-degree-programs",
-"title": "Graduate Degree Programs - Universiti Brunei Darussalam",
+"title": "Graduate Degree Programs",
 "uni": "I189462010",
 "uni_name": "Universiti Brunei Darussalam",
 "country": "BN",
@@ -37,16 +15,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Applicants of this route are expected to conduct independent research with minimal supervision from expert academics in the university. The duration of study for a full-time Master’s Degree by research graduate is a minimum of 12 months whilst for the Doctor of Philosophy programme, the minimum dura",
+"facts": {
+"duration": "The duration of study for a full-time Master’s Degree by research graduate is a minimum of 12 months whilst for the Doctor of Philosophy programme, the minimum duration of study is 36 months."
+},
 "hash": "80c9bf01f001ab80",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "f90f2dfed0d4",
 "url": "https://ubd.edu.bn/admission/graduate/graduate-fees-funding",
-"title": "Graduate Fees & Funding - Universiti Brunei Darussalam",
+"title": "Graduate Fees & Funding",
 "uni": "I189462010",
 "uni_name": "Universiti Brunei Darussalam",
 "country": "BN",
@@ -65,94 +47,16 @@
 "snippets": [
 "Return of Library materials after deadline"
 ],
-"hash": "93e6494e82762b75",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"summary": "Explore graduate tuition fees and funding opportunities at Universiti Brunei Darussalam (UBD), including programme fees, scholarships, financial assistance and funding options for prospective local and international postgraduate students.",
+"facts": {
+"funding": "Fee paying local students (who are not eligible to apply for the Ministry of Education scholarship scheme or In-service training scheme).",
+"duration": "Payable by all students on admission (for period of candidature more than one semester)"
 },
-{
-"id": "a3db476871f9",
-"url": "https://ubd.edu.bn/admission/graduate/graduate-fees-funding/ubd-bursary-award",
-"title": "UBD Bursary Award - Universiti Brunei Darussalam",
-"uni": "I189462010",
-"uni_name": "Universiti Brunei Darussalam",
-"country": "BN",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "3f580501840de627",
+"hash": "03c13bb9133726e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "3cc179279e2e",
-"url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd",
-"title": "Why UBD - Universiti Brunei Darussalam",
-"uni": "I189462010",
-"uni_name": "Universiti Brunei Darussalam",
-"country": "BN",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "efbdf071d3cb2895",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "bf477531674a",
-"url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/after-ubd/graduate-destination",
-"title": "Graduate Destination - Universiti Brunei Darussalam",
-"uni": "I189462010",
-"uni_name": "Universiti Brunei Darussalam",
-"country": "BN",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4a0d3fee26a3fdbc",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "730c082898e5",
-"url": "https://ubd.edu.bn/admission/undergraduate/undergraduate-why-ubd/undergraduate-living-in-brunei",
-"title": "Living in Brunei - Universiti Brunei Darussalam",
-"uni": "I189462010",
-"uni_name": "Universiti Brunei Darussalam",
-"country": "BN",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "926c6853ca208454",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "de8b172970a9",
@@ -166,59 +70,17 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "837a52e1e7ccaa6e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "b28571f3852b",
-"url": "https://www.utb.edu.bn/admissions/future-students",
-"title": "Future Students | Universiti Teknologi Brunei",
-"uni": "I200859690",
-"uni_name": "Universiti Teknologi Brunei",
-"country": "BN",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities",
-"engineering",
-"business",
-"physical-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "bea6bbfdee9dbf6a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "20c59508a84d",
-"url": "https://www.utb.edu.bn/research/the-graduate-studies-research-gsr-office",
-"title": "The Graduate Studies & Research (GSR) Office | Universiti Teknologi Brunei",
-"uni": "I200859690",
-"uni_name": "Universiti Teknologi Brunei",
-"country": "BN",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [
-"The closing date for application of the MFA Scholarship is 15 February 2024."
+"Open for BDGS Academic Session 2027/2028",
+"15th December 2026 until 15th February 2027"
 ],
-"hash": "78ce813c764fff2e",
+"summary": "",
+"facts": {},
+"hash": "25de4f21ff3069a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 }
 ]

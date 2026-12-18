@@ -2,7 +2,7 @@
 {
 "id": "0403c834ccdc",
 "url": "https://www.mzuni.ac.mw/admissions/graduate-studies",
-"title": "Graduate Studies - Mzuzu University",
+"title": "Graduate Studies",
 "uni": "I18020613",
 "uni_name": "Mzuzu University",
 "country": "MW",
@@ -18,35 +18,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Home Take the next step and advance your expertise At Mzuzu University, postgraduate life is about exploring your potential. You will engage with experienced faculty members passionate about impacting communities and driving innovative research. Whether you are collaborating on departmental projects",
+"facts": {
+"tuition": "Payment of Admission Application fee All applicants should pay a non-refundable application fee of K10, 000.00 for Malawian applicants",
+"funding": "There a number of available scholarships."
+},
 "hash": "6a34834035cb00fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "a32c966f92d8",
-"url": "https://www.mzuni.ac.mw/notice/mzuzu-university-announces-2026-2027-postgraduate-admissions-second-intake",
-"title": "Mzuzu University Announces 2026/2027 Postgraduate Admissions – Second Intake - Mzuzu University",
-"uni": "I18020613",
-"uni_name": "Mzuzu University",
-"country": "MW",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Mzuzu University Announces 2026/2027 Postgraduate Admissions – Second Intake",
-"HomeNoticeLatestMzuzu University Announces 2026/2027 Postgraduate Admissions – Second Intake",
-"Mzuzu University invites applications from suitably qualified candidates for admission into its postgraduate programmes for the second intake of the 2026/2027 Academic Year.",
-"Application Deadline: Friday, 13 November 2026."
-],
-"hash": "70a935658f298f79",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -116,99 +96,9 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
-"id": "8f6beb75be55",
-"url": "https://www.mubas.ac.mw/admissions",
-"title": "Admissions | Malawi University of Business and Applied Sciences",
-"uni": "I4388482734",
-"uni_name": "Malawi University of Business and Applied Sciences",
-"country": "MW",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "3ebaaf4488384c33",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "cae00d062542",
-"url": "https://www.mubas.ac.mw/admissions/how-to-apply",
-"title": "How to Apply | Malawi University of Business and Applied Sciences",
-"uni": "I4388482734",
-"uni_name": "Malawi University of Business and Applied Sciences",
-"country": "MW",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [
-"Visit the NCHE official website when the application period begins."
-],
-"hash": "6441610e46755eb6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "b7931e4687ed",
-"url": "https://www.mubas.ac.mw/admissions/international-students-guide",
-"title": "International Students | Malawi University of Business and Applied Sciences",
-"uni": "I4388482734",
-"uni_name": "Malawi University of Business and Applied Sciences",
-"country": "MW",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "10c712dfffbc330a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "e418f91719cf",
-"url": "https://www.mubas.ac.mw/admissions/tuition-fees-financial-aid",
-"title": "Tuition, Fees & Financial Aid | Malawi University of Business and Applied Sciences",
-"uni": "I4388482734",
-"uni_name": "Malawi University of Business and Applied Sciences",
-"country": "MW",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "b582c96d6508f7e5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
 "id": "8c426745cd6c",
 "url": "https://www.mubas.ac.mw/announcements/call-for-applications-postgraduate-programmes-march-2027-intake",
-"title": "Call for Applications - Postgraduate Programmes March 2027 Intake | Malawi University of Business and Applied Sciences",
+"title": "Call for Applications – Postgraduate Programmes March 2027 Intake",
 "uni": "I4388482734",
 "uni_name": "Malawi University of Business and Applied Sciences",
 "country": "MW",
@@ -228,43 +118,18 @@
 "Call for Applications - Postgraduate Programmes March 2027 Intake",
 "THE CLOSING DATE FOR RECEIVING APPLICATIONS FOR THE MARCH 2027 INTAKE IS SUNDAY, 8th NOVEMBER 2026."
 ],
-"hash": "12495c7b51eab709",
+"summary": "The Malawi University of Business and Applied Sciences (MUBAS) is pleased to invite eligible candidates to apply for admission into its Postgraduate Programmes as presented below.",
+"facts": {},
+"hash": "8337ad6329a98a47",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "e5a2472783ef",
-"url": "https://www.mubas.ac.mw/announcements/city-guilds-electrical-technician-programmes-january-june-2027-call-for-applications",
-"title": "City & Guilds Electrical Technician Programmes (January-June 2027) - Call for Applications | Malawi University of Business and Applied Sciences",
-"uni": "I4388482734",
-"uni_name": "Malawi University of Business and Applied Sciences",
-"country": "MW",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"City & Guilds Electrical Technician Programmes (January-June 2027) - Call for Applications",
-"The Department of Electrical Engineering is informing the general public that it will be offering the following City & Guilds technician programmes for the January-June 2027 intake:",
-"Registration is in progress and classes will run from 8th February to 11th June 2027."
-],
-"hash": "fdb7b6b201128883",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "ed993b53a447",
 "url": "https://www.mubas.ac.mw/announcements/daad-scholarship-announcement-2027-cohort",
-"title": "DAAD Scholarship Announcement (2027 Cohort) | Malawi University of Business and Applied Sciences",
+"title": "DAAD Scholarship Announcement (2027 Cohort)",
 "uni": "I4388482734",
 "uni_name": "Malawi University of Business and Applied Sciences",
 "country": "MW",
@@ -282,22 +147,26 @@
 "The Malawi University of Business and Applied Sciences (MUBAS), through the School of Science and Technology, invites applications for the Master of Science in Environmental Health Programme, commencing in September 2027. The programme offers limited DAAD scholarships for both national and internati",
 "DAAD’s Deadline: 12th November 2026. PLEASE NOTE THAT REGARDLESS OF THIS PROCESS, APPLICANTS MUST AT THE SAME TIME APPLY FOR ADMISSION AT MUBAS."
 ],
-"hash": "ecb1bf11fed00b85",
+"summary": "The Malawi University of Business and Applied Sciences (MUBAS), through the School of Science and Technology, invites applications for the Master of Science in Environmental Health Programme, commencing in September 2027. The programme offers limited DAAD scholarships for both national and internati",
+"facts": {
+"funding": "DAAD Scholarship Announcement (2027 Cohort)",
+"duration": "The recommended programme duration is four semesters (two years) full-time."
+},
+"hash": "577f17cf5d5adeed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "a63459e52e46",
 "url": "https://www.kuhes.ac.mw/doctor-of-philosophy-phd",
-"title": "KUHeS - Doctor of Philosophy (PhD)",
+"title": "KUHeS – Doctor of Philosophy (PhD)",
 "uni": "I4403928428",
 "uni_name": "Kamuzu University of Health Sciences",
 "country": "MW",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -306,32 +175,16 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Doctor of Philosophy (PhD) is a 3-4 year research-focused degree programme requiring students to develop research questions, conduct research and communicate the findings by writing thesis and publications.",
+"facts": {
+"duration": "Doctor of Philosophy (PhD) is a 3-4 year research-focused degree programme requiring students to develop research questions, conduct research and communicate the findings by writing thesis and publications.",
+"tuition": "A non-refundable application fee of MK10000.00 for Malawians and $30.00 for non-Malawians.",
+"funding": "Scholarships/Funding"
+},
 "hash": "1cba9b2fb018ce9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "39191abca12c",
-"url": "https://www.kuhes.ac.mw/postgraduate-scholarships",
-"title": "KUHeS - Postgraduate Scholarships",
-"uni": "I4403928428",
-"uni_name": "Kamuzu University of Health Sciences",
-"country": "MW",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "a544c4b7c50cd59e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 }
 ]

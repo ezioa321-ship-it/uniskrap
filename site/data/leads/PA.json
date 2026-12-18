@@ -2,7 +2,7 @@
 {
 "id": "b1a69bd1574d",
 "url": "https://panama.fsu.edu/admissions",
-"title": "Admissions | Republic of Panama Campus",
+"title": "Republic of Panama Campus",
 "uni": "I115600460",
 "uni_name": "Florida State University-Panama",
 "country": "PA",
@@ -13,16 +13,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Admission Requirements & Procedures for our Undergraduate Program",
+"facts": {
+"duration": "Official transcripts of the last four years of high school."
+},
 "hash": "476e81d263524262",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "bafafd35c0b9",
 "url": "https://panama.fsu.edu/admissions/apply-our-masters-program",
-"title": "Apply to our Master's Program | Republic of Panama Campus",
+"title": "Apply to our Master's Program – Republic of Panama Campus",
 "uni": "I115600460",
 "uni_name": "Florida State University-Panama",
 "country": "PA",
@@ -35,41 +39,21 @@
 "snippets": [
 "Applicant deadline for the 2026 - 2027 academic year: July 17th, 2026"
 ],
+"summary": "Applicant deadline for the 2026 - 2027 academic year: July 17th, 2026 Applicants must submit the following documents:",
+"facts": {
+"tuition": "A non-refundable USD $30.00 application fee with $70.00 processing fee.",
+"duration": "Applicants whose native language is English or who have studied in an English-speaking country for at least one year are exempt from this requirement."
+},
 "hash": "bebaad4a6e7dd3d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "7e0db5ea96a5",
-"url": "https://panama.fsu.edu/admissions/campus-calendar",
-"title": "Campus Calendar | Republic of Panama Campus",
-"uni": "I115600460",
-"uni_name": "Florida State University-Panama",
-"country": "PA",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Spring Break 2027 (no classes)",
-"April 16th, 2027",
-"April 23rd, 2027",
-"August 16th, 2027"
-],
-"hash": "84642c005a8df65c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "ef7de3164829",
 "url": "https://panama.fsu.edu/admissions/cost-22-scholarship",
-"title": "Cost & 2+2 Scholarship | Republic of Panama Campus",
+"title": "Cost & 2+2 Scholarship – Republic of Panama Campus",
 "uni": "I115600460",
 "uni_name": "Florida State University-Panama",
 "country": "PA",
@@ -82,22 +66,27 @@
 "snippets": [
 "For up to date cost please visit: https://tuition.fsu.edu/cost-attendance/cost-estimates-fall-2026-spring-2027"
 ],
+"summary": "The following cost estimates are for a typical 2-semester year with a course load of 15 credit hours per semester at the Republic of Panama Campus.",
+"facts": {
+"funding": "Cost & 2+2 Scholarship",
+"duration": "The following cost estimates are for a typical 2-semester year with a course load of 15 credit hours per semester at the Republic of Panama Campus.",
+"tuition": "Cost of Attendance $300 per credit hour (Tuition $115.08 and local fees $184.92"
+},
 "hash": "c2882b8321b21132",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "828e2b96e1ba",
 "url": "https://umecit.edu.pa/maestrias-postgrados/ciencias-economicas-y-administrativas/doctorado-en-administracion-de-negocios-con-enfasis-en-alta-direccion-v2",
-"title": "Doctorado en administración de negocios | UMECIT",
+"title": "Doctorado en administración de negocios",
 "uni": "I4210103752",
 "uni_name": "Universidad Metropolitana de Educación, Ciencia y Tecnología",
 "country": "PA",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -105,22 +94,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "El Doctorado en Administración de Negocios con énfasis en alta dirección es un programa basado en la filosofía de gestión institucional de la Universidad Metropolitana de Educación, Ciencia y Tecnología (UMECIT), enmarcado a un modelo pedagógico cuyos planes de estudios son cónsonos con las realidad",
+"facts": {},
 "hash": "f864cf433d9a51b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "9a82703ef1bc",
 "url": "https://umecit.edu.pa/maestrias-postgrados/ciencias-economicas-y-administrativas/doctorado-en-desarrollo-organizacional-v2",
-"title": "Doctorado en Desarrollo Organizacional en Panamá | UMECIT",
+"title": "Doctorado en Desarrollo Organizacional en Panamá",
 "uni": "I4210103752",
 "uni_name": "Universidad Metropolitana de Educación, Ciencia y Tecnología",
 "country": "PA",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -128,22 +118,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Doctorado en Desarrollo Organizacional busca cimentar las bases de investigación, innovación, creatividad y liderazgo de las organizaciones.",
+"facts": {},
 "hash": "140edb3ae30ea92c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "310e2673d819",
 "url": "https://umecit.edu.pa/maestrias-postgrados/humanidades-y-ciencias-de-la-educacion/doctorado-en-ciencias-de-la-educacion-con-enfasis-en-administracion-educativa",
-"title": "Doctorado en Ciencias de la Educación | Administración Educativa",
+"title": "Doctorado en Ciencias de la Educación – Administración Educativa",
 "uni": "I4210103752",
 "uni_name": "Universidad Metropolitana de Educación, Ciencia y Tecnología",
 "country": "PA",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -151,10 +142,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Doctorado en Ciencias de la Educación con Énfasis en Administración Educativa",
+"facts": {},
 "hash": "5015241c6a091eeb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -166,7 +159,6 @@
 "country": "PA",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -174,10 +166,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Doctorado en Ciencias de la Educación con énfasis en: Evaluación y Acreditación de Instituciones de Educación Superior.",
+"facts": {},
 "hash": "089929af5000ecd6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -189,7 +183,6 @@
 "country": "PA",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -197,10 +190,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Doctorado en Ciencias de la Educación con énfasis en: Investigación, Evaluación y Formulación de Proyectos Educativos.",
+"facts": {},
 "hash": "a90fd25493f9ad97",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 }
 ]

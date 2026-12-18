@@ -1,28 +1,8 @@
 [
 {
-"id": "a61399b92745",
-"url": "https://www.ammanu.edu.jo/admission",
-"title": "Admission - Al-Ahliyya Amman University",
-"uni": "I104941359",
-"uni_name": "Al-Ahliyya Amman University",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "dd1c2fc8794b4b92",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
 "id": "cc8775691c26",
 "url": "https://www.ammanu.edu.jo/admission/graduate-programs",
-"title": "Graduate Programs - Al-Ahliyya Amman University",
+"title": "Graduate Programs",
 "uni": "I104941359",
 "uni_name": "Al-Ahliyya Amman University",
 "country": "JO",
@@ -38,30 +18,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Al-Ahliyya Amman University (AAU) is the first private university in Jordan established in 1990. AAU offers 33 undergraduate programs and 22 Graduate Programs in diverse fields...",
+"facts": {},
 "hash": "8f7ebe4efb05a6a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "1e3bf75afc9a",
-"url": "https://www.ammanu.edu.jo/announcements/the-french-embassy-announces-scholarships",
-"title": "The French Embassy announces scholarships - Al-Ahliyya Amman University",
-"uni": "I104941359",
-"uni_name": "Al-Ahliyya Amman University",
-"country": "JO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "65eaae987ba987d6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -78,16 +40,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "يشترط في المتقدم أن يكون حاصلاً على درجة البكالوريوس بتقدير لا يقل عن (جيد) أو ما يعادله.",
+"facts": {},
 "hash": "0692938167eb7276",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "79f81b8e601a",
 "url": "https://www.asu.edu.jo/en/graduate-studies",
-"title": "Graduate Studies – ASU",
+"title": "Graduate Studies",
 "uni": "I146367977",
 "uni_name": "Applied Science Private University",
 "country": "JO",
@@ -101,78 +65,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "9a4123fc1656f13a",
+"summary": "",
+"facts": {
+"funding": "Scholarship System"
+},
+"hash": "56f4a9d6bed8fca9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "71a25bc65998",
 "url": "https://www.asu.edu.jo/en/masters-theses-titles-for-current-and-graduates-students",
-"title": "Master’s theses titles for current and graduates students – ASU",
-"uni": "I146367977",
-"uni_name": "Applied Science Private University",
-"country": "JO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "1a7253849d71b71c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "106525d3c10b",
-"url": "https://www.asu.edu.jo/en/scholarship",
-"title": "Scholarship System – ASU",
-"uni": "I146367977",
-"uni_name": "Applied Science Private University",
-"country": "JO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "44a5a2fcac9324cd",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "191ab160252b",
-"url": "https://www.asu.edu.jo/en/scholarship-council",
-"title": "Scholarship Council – ASU",
-"uni": "I146367977",
-"uni_name": "Applied Science Private University",
-"country": "JO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "96d89d4fb04da0b5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "036aa99124ab",
-"url": "https://www.asu.edu.jo/en/students-admission-2",
-"title": "Principles and conditions of Students Admission – ASU",
+"title": "Master’s theses titles for current and graduates students",
 "uni": "I146367977",
 "uni_name": "Applied Science Private University",
 "country": "JO",
@@ -181,15 +87,18 @@
 "masters"
 ],
 "subjects": [
-"medicine",
-"engineering"
+"business"
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "81eacbf177d15a8d",
+"summary": "",
+"facts": {
+"funding": "Scholarship System"
+},
+"hash": "1a7253849d71b71c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -211,10 +120,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "2025/2026 Council Chairman Prof. Dr. Mohammad Bani Younes Representative, Faculty of Information Technology Dr. Mohammad Tayeh Representative, Faculty of S...",
+"facts": {
+"funding": "Scholarships Committee"
+},
 "hash": "5c4754ba6ccd1294",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -236,10 +149,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "2025/2026 Committee Chair Prof. Dr. Abdullah Muhammad Al-Jarrah University President Vice President Prof. Dr. Khaled Sufyan Al-Sartawi Member Prof. Dr. Muh...",
+"facts": {
+"funding": "Scholarships Committee"
+},
 "hash": "78e662fb12fe5782",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -261,10 +178,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Miss. Amaal Al-Shehabat, The Director Welcome to the Department of Admissions and Registration page. This and the following pages will provide you with all...",
+"facts": {
+"funding": "Scholarships Committee"
+},
 "hash": "0a88dbc8504fd2a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -286,10 +207,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "This section includes information on application procedures, admission requirements and tuition fees. The following pages are intended to guide you through...",
+"facts": {
+"funding": "Scholarships Committee"
+},
 "hash": "811382fa12d97f17",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -311,16 +236,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Professor Dr. Mohammed Bani Younes Dean Dean's Message 🔬 Graduate Studies Regarding graduate studies, the main purpose of the Deanship of Scientific Resear...",
+"facts": {
+"funding": "Scholarships Committee"
+},
 "hash": "ee5a398d75517b9e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "f96460a4a561",
 "url": "https://psut.edu.jo/en/announcement-graduate-school",
-"title": "Announcement - Graduate School - Princess Sumaya University for Technology",
+"title": "Announcement – Graduate School",
 "uni": "I158749337",
 "uni_name": "Princess Sumaya University for Technology",
 "country": "JO",
@@ -340,59 +269,20 @@
 "Applications open: December 7, 2026",
 "Deadline for application submission: January 16, 2027"
 ],
+"summary": "The King Abdullah I School of Graduate Studies & Scientific Research is pleased to announce the opening of applications for admission to graduate programs for the Second Semester of the 2026/2027 academic year, starting December 7th, 2026.",
+"facts": {
+"funding": "Applicants may apply for Graduate Scholarships in accordance with the conditions at the link."
+},
 "hash": "1bb18757fb40365c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "da739cd9bbe6",
-"url": "https://www.psut.edu.jo/en/adminstration/deanship-of-admission-and-registration",
-"title": "Deanship of Admissions and Registration - Princess Sumaya University for Technology",
-"uni": "I158749337",
-"uni_name": "Princess Sumaya University for Technology",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Course Registration for 2nd Semester Begins 2026/2027",
-"Beginning of Receiving Applications to Join PSUT for the 2nd Semester 2026/2027"
-],
-"hash": "07ef9096a9e0a37b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "32359b4674ca",
-"url": "https://www.psut.edu.jo/en/application-form-and-your-admissions-platform",
-"title": "Application Form & Your Admissions Platform - Princess Sumaya University for Technology",
-"uni": "I158749337",
-"uni_name": "Princess Sumaya University for Technology",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "090ceed7f4a83e72",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "24ac5c11bec0",
 "url": "https://www.psut.edu.jo/en/school/School_of_Graduate_Studies_Scientific_Research",
-"title": "School of Graduate Studies - Princess Sumaya University for Technology",
+"title": "School of Graduate Studies",
 "uni": "I158749337",
 "uni_name": "Princess Sumaya University for Technology",
 "country": "JO",
@@ -413,16 +303,20 @@
 "Deadline for Request for Thesis/Dissertation Readiness Approval",
 "Start of teaching for the First Semester 2026-2027"
 ],
+"summary": "The Master’s in Technology Policy and Management prepares leaders to shape innovation and policy in a technology-driven world, blending technical expertise with strategic management to drive sustainable progress across sectors.",
+"facts": {
+"funding": "Graduate Scholarships"
+},
 "hash": "4039e1a96d7e4c62",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "53df674e3f75",
 "url": "https://aum.edu.jo/admissions/admission-requirements/admission-requirements-graduate",
-"title": "American University of Madaba (AUM) - Graduate",
+"title": "Graduate",
 "uni": "I161387315",
 "uni_name": "American University of Madaba",
 "country": "JO",
@@ -433,16 +327,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Jordanian applicants must hold a Bachelor's degree with a minimum average rating of \"Good\" or its equivalent from an accredited university.",
+"facts": {},
 "hash": "fd797b94cf8c11a4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "57186c4d284d",
 "url": "https://aum.edu.jo/admissions/student-handbook-2026-2027",
-"title": "American University of Madaba (AUM) - Student Handbook 2026 / 2027",
+"title": "Student Handbook 2026 / 2027",
 "uni": "I161387315",
 "uni_name": "American University of Madaba",
 "country": "JO",
@@ -460,38 +356,21 @@
 "Student Handbook 2026 / 2027",
 "Handbook 2026 / 2027"
 ],
+"summary": "At the Deanship of Student Affairs (DSA), we believe university life is much more than lectures and classrooms.",
+"facts": {
+"tuition": "Fees are set by the University; ask the DSA for the current rate (extension 1701).",
+"funding": "The Undergraduate and Graduate Rules and Regulations, the Student Catalog, tuition fees, scholarships and the refund policy are published under Admissions."
+},
 "hash": "d65ff36551434c81",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "76b5058a30f5",
-"url": "https://aum.edu.jo/admissions/tuition-fees/payment-online",
-"title": "American University of Madaba (AUM) - Payment online",
-"uni": "I161387315",
-"uni_name": "American University of Madaba",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "9f5145d8ea65fab1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "b57f145043ec",
 "url": "https://aum.edu.jo/admissions/tuition-fees/scholarships",
-"title": "American University of Madaba (AUM) - Scholarships",
+"title": "Scholarships",
 "uni": "I161387315",
 "uni_name": "American University of Madaba",
 "country": "JO",
@@ -507,16 +386,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "25% tuition discount for three or more candidates from the same company or institution.",
+"facts": {
+"funding": "Scholarships for Jordanian Students"
+},
 "hash": "7b019f9d6f541cb8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "49ac7e87790f",
 "url": "https://aum.edu.jo/admissions/tuition-fees/scholarships?subject_id=210",
-"title": "American University of Madaba (AUM) - Scholarships",
+"title": "Scholarships",
 "uni": "I161387315",
 "uni_name": "American University of Madaba",
 "country": "JO",
@@ -532,16 +415,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "25% tuition discount for three or more candidates from the same company or institution.",
+"facts": {
+"funding": "Scholarships for Jordanian Students"
+},
 "hash": "7b019f9d6f541cb8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "bd27ae101071",
 "url": "https://aum.edu.jo/scientific-research/graduate-programs/admission-requirement-and-application-form",
-"title": "American University of Madaba (AUM) - Admission requirement and application form",
+"title": "Admission requirement and application form",
 "uni": "I161387315",
 "uni_name": "American University of Madaba",
 "country": "JO",
@@ -552,31 +439,15 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "A copy of the Military Service Booklet or Service Exemption Certificate (for Jordanians)",
+"facts": {
+"tuition": "Regulations for Tuition Refund at the American University of Madaba No (1) of 2020"
+},
 "hash": "dae52a7bc74d456c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "f0d6415b5216",
-"url": "https://www.gju.edu.jo/content/admission-and-registration-department-425",
-"title": "German Jordanian University | German Jordanian University",
-"uni": "I230091363",
-"uni_name": "German Jordanian University",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "707727bc2a88f75c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "f23bcb553b46",
@@ -596,16 +467,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Enrolling in any of the Engineering majors requires a minimum high school grade of 80%.",
+"facts": {
+"tuition": "* A required non-refundable admission application fee of 25 JOD can be paid via eFAWATEERcom.",
+"funding": "THWS Hosted Programmes scholarships"
+},
 "hash": "dbe173ffc59235b0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "fee057d7ab83",
 "url": "https://admissions.bau.edu.jo/Master_Welcome",
-"title": "بوابة القبولات - جامعة البلقاء التطبيقية",
+"title": "بوابة القبولات – جامعة البلقاء التطبيقية",
 "uni": "I33926330",
 "uni_name": "Al-Balqa Applied University",
 "country": "JO",
@@ -616,179 +492,13 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "لتقديم الطلب استخدم متصفح كروم من خلال جهاز حاسوب، وأدخل البيانات المطلوبة مرفقاً معها الوثائق بصيغة (PDF).",
+"facts": {},
 "hash": "4b39991d5d207517",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "94fef9423bf9",
-"url": "https://www.anu.edu.jo/admission-and-registration-department/forms-admission-and-registration-department?lang=en",
-"title": "Forms - Admission and Registration Department - جامعة عجلون الوطنية",
-"uni": "I4210117471",
-"uni_name": "Ajloun National University",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "bc7ff9b0263b2df6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "e2d4c3ae17ba",
-"url": "https://htu.edu.jo/admission/how-to-apply",
-"title": "How to Apply | HTU",
-"uni": "I4405260986",
-"uni_name": "Al Hussein Technical University",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "49a127e63d0edf57",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "033b47cd1556",
-"url": "https://www.aut.edu.jo/en/admissions",
-"title": "Admissions — Aqaba University of Technology",
-"uni": "I4405272027",
-"uni_name": "Aqaba University of Technology",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"medicine",
-"engineering",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [
-"When is the application deadline?",
-"Applications open in August for the fall semester and January for the spring semester."
-],
-"hash": "34716593b40d79d9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "77b8e5a16ff4",
-"url": "https://www.meu.edu.jo/admission/masters-programmes/admission-and-registration-procedures-for-graduate-studies",
-"title": "Admission and Registration Procedures for Graduate Studies - Middle East University",
-"uni": "I91633459",
-"uni_name": "Middle East University",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "f22b27dde0bef452",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "db4d5668cd61",
-"url": "https://www.meu.edu.jo/admission/masters-programmes/admission-requirements-diploma",
-"title": "Admission Requirements Diploma - Middle East University",
-"uni": "I91633459",
-"uni_name": "Middle East University",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "ac5cb7ed8eb82639",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "17ec7f31fd5a",
-"url": "https://www.meu.edu.jo/admission/masters-programmes/admission-requirements-graduate-programme",
-"title": "Admission Requirements (graduate Programme) - Middle East University",
-"uni": "I91633459",
-"uni_name": "Middle East University",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "5b73df99e70b2285",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "0e7fe64fb8d0",
-"url": "https://www.meu.edu.jo/admission/masters-programmes/documents-required-for-graduate-studies",
-"title": "Documents Required for Graduate Studies - Middle East University",
-"uni": "I91633459",
-"uni_name": "Middle East University",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "76b7994c69b45cee",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "2904ac8adae2",
-"url": "https://www.meu.edu.jo/admission/masters-programmes/fees-and-insurance-for-graduate-studies",
-"title": "Fees and Insurance for Graduate Studies - Middle East University",
-"uni": "I91633459",
-"uni_name": "Middle East University",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "bef2602166c02476",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "5e007d1c57e2",
@@ -804,10 +514,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "اسم الكلية التخصص عدد الساعات الخطة الدراسية كلية الاعمال ماجستير إدارة الأعمال 33 تحميل الخطة ماجستير المحاسبة 33 تحميل الخطة ماجستير الأعمال الذكية 33 تحميل الخطة كلية تكنولوجيا المعلومات هندسة البرمجيات 33 تحميل الخطة كلية الحقوق ماجستير القانون 33 تحميل الخطة كلية الاداب ماجستير اللغة الانجليزية",
+"facts": {},
 "hash": "fe363867a829f560",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -824,10 +536,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "اسم الكلية التخصص عدد الساعات الخطة الدراسية كلية الاعمال ماجستير إدارة الأعمال 33 تحميل الخطة ماجستير المحاسبة 33 تحميل الخطة ماجستير الأعمال الذكية 33 تحميل الخطة كلية تكنولوجيا المعلومات هندسة البرمجيات 33 تحميل الخطة كلية الحقوق ماجستير القانون 33 تحميل الخطة كلية الاداب ماجستير اللغة الانجليزية",
+"facts": {},
 "hash": "fe363867a829f560",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -847,10 +561,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Isra University received approval to open Accreditation Council of Graduate Studies program for a master&#39;s degree in law, and received the first batch of students beginning of the academic year (2005/2006). The University success in receiving the accreditation natural is a result of outstanding.",
+"facts": {},
 "hash": "392b9d4e2f0313a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -870,10 +586,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "جامعة الإسراء (عمان - الأردن) رائدة في التعليم والإبداع والبحث العلمي، ملتزمة بتطوير المجتمع والتميز الأكاديمي.",
+"facts": {},
 "hash": "1c1fb36d81a4f98e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 }
 ]

@@ -2,7 +2,7 @@
 {
 "id": "7cde38eb778b",
 "url": "https://www.sutd.edu.sg/admissions/graduate/scholarship/external-fellowships-scholarships",
-"title": "External fellowships / scholarships - Singapore University of Technology and Design (SUTD)",
+"title": "External fellowships / scholarships",
 "uni": "I152815399",
 "uni_name": "Singapore University of Technology and Design",
 "country": "SG",
@@ -10,44 +10,49 @@
 "degrees": [
 "doctoral"
 ],
-"subjects": [
-"humanities"
-],
+"subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {
+"funding": "Scholarships and awards"
+},
 "hash": "8574c8c1747c0c35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "1c5892b85200",
 "url": "https://www.sutd.edu.sg/admissions/graduate/scholarship/sutd-graduate-fellowships-scholarships",
-"title": "SUTD graduate fellowships / scholarships - Singapore University of Technology and Design (SUTD)",
+"title": "SUTD graduate fellowships / scholarships",
 "uni": "I152815399",
 "uni_name": "Singapore University of Technology and Design",
 "country": "SG",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
-"subjects": [
-"humanities"
-],
+"subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Awardees will receive a scholarship which covers the applicable tuition fees (for up to 4 years) and monthly stipend as follows (with effect from 1 January 2026):",
+"facts": {
+"funding": "Scholarships and awards",
+"duration": "Awardees will receive a scholarship which covers the applicable tuition fees (for up to 4 years) and monthly stipend as follows (with effect from 1 January 2026):",
+"tuition": "Awardees will receive a scholarship which covers the applicable tuition fees (for up to 4 years) and monthly stipend as follows (with effect from 1 January 2026):"
+},
 "hash": "82bd61b3df226168",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "27cfa22b2a90",
 "url": "https://www.sutd.edu.sg/admissions/graduate/scholarship/sutd-managed-scholarships",
-"title": "SUTD-managed scholarships - Singapore University of Technology and Design (SUTD)",
+"title": "SUTD-managed scholarships",
 "uni": "I152815399",
 "uni_name": "Singapore University of Technology and Design",
 "country": "SG",
@@ -56,21 +61,24 @@
 "masters",
 "doctoral"
 ],
-"subjects": [
-"humanities"
-],
+"subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Azimuth Labs – SUTD Scholarship LKYCIC was established to promote meritocratic access to education and provide opportunities to outstanding students pursuing their Master of Science in Urban Science, Policy and Planning.",
+"facts": {
+"funding": "Scholarships and awards",
+"duration": "4 years of full tuition fee"
+},
 "hash": "139511897b04fadb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "1c9c77b4f395",
 "url": "https://www.sutd.edu.sg/admissions/graduate/scholarship/sutd-managed-scholarships/china-scholarship-council-csc-sutd-joint-scholarship-programme",
-"title": "China Scholarship Council (CSC) - SUTD Joint Scholarship Programme - Singapore University of Technology and Design (SUTD)",
+"title": "China Scholarship Council (CSC) – SUTD Joint Scholarship Programme",
 "uni": "I152815399",
 "uni_name": "Singapore University of Technology and Design",
 "country": "SG",
@@ -79,82 +87,20 @@
 "masters",
 "doctoral"
 ],
-"subjects": [
-"humanities"
-],
+"subjects": [],
 "intake_2027": true,
 "snippets": [
 "Application for the scholarship must be submitted by 1 March 2027."
 ],
+"summary": "The CSC-SUTD Joint Scholarship Programme is open to outstanding Chinese citizens and Chinese Permanent Residents who are full-time students from Chinese universities and research institutions to:",
+"facts": {
+"funding": "Scholarships and awards"
+},
 "hash": "6a21353d89808f3d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "7f9941dcc4a8",
-"url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/a-c-toh-scholarship",
-"title": "A C Toh – SUTD Scholarship - Singapore University of Technology and Design (SUTD)",
-"uni": "I152815399",
-"uni_name": "Singapore University of Technology and Design",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "5ea5571f35ff0622",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "cba3c34767ef",
-"url": "https://www.sutd.edu.sg/admissions/undergraduate/scholarship/sutd-administered/wilmar-scholarship",
-"title": "Wilmar – SUTD Scholarship - Singapore University of Technology and Design (SUTD)",
-"uni": "I152815399",
-"uni_name": "Singapore University of Technology and Design",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "ba91d5308e3cbec3",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "e2751f9e76d9",
-"url": "https://www.nus.edu.sg/admissions",
-"title": "NUS - Admissions",
-"uni": "I165932596",
-"uni_name": "National University of Singapore",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "6e910d436e20bc9b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "8b6ebced2a62",
@@ -173,108 +119,21 @@
 "snippets": [
 "The Office will send an email notification to students' NUS email accounts to view their Student Bill online at least two weeks before the scheduled deadline for fee payment."
 ],
+"summary": "The University's fees are reviewed and adjusted periodically to reflect the approximate cost of providing education to students.",
+"facts": {
+"tuition": "For instance, the tuition fees for AY2024/2025 were released in June 2024.",
+"funding": "Financial Assistance (Scholarships/Financial Aid Schemes)"
+},
 "hash": "24846fc47866b802",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
-},
-{
-"id": "f55b6deacbae",
-"url": "https://www.nus.edu.sg/registrar/administrative-policies-procedures/undergraduate/undergraduate-fees",
-"title": "Fees",
-"uni": "I165932596",
-"uni_name": "National University of Singapore",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [
-"The Undergraduate Tuition Fee Policy is instituted to encourage undergraduates to graduate on time within the normal candidature period and have a head start in achieving career success.",
-"The Office will send an email notification to students, at students' NUS email accounts, to view their Student Bill online at least 2 weeks before the scheduled deadline for fee payment.",
-"Should fees remain outstanding after the relevant fee payment deadline, the University reserves the right to suspend academic rights and privileges, including to withhold degree conferment certifications."
-],
-"hash": "b60960b02633f929",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
-},
-{
-"id": "aab9d98a5bf0",
-"url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/igg-scholarship",
-"title": "IGG Scholarship | Singapore Institute of TechnologyDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownMinus 1Minus 2Minus 1Minus 2Minus",
-"uni": "I168639165",
-"uni_name": "Singapore Institute of Technology",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Applicants will need to complete and submit the online application form after uploading all required supporting documents through the application portal by the given deadline."
-],
-"hash": "003109eaf1a978d7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "045af44a429b",
-"url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/kkh-scholarship",
-"title": "KKH Scholarship | Singapore Institute of TechnologyDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownMinus 1Minus 2Minus 1Minus 2Minus",
-"uni": "I168639165",
-"uni_name": "Singapore Institute of Technology",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Applicants will need to complete and submit the online application form after uploading all required supporting documents through the application portal by the given deadline."
-],
-"hash": "250061ce4b1ac1b6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "1125577b6ead",
-"url": "https://www.singaporetech.edu.sg/admissions/scholarships/bond-free-scholarship/oue-scholarship",
-"title": "OUE Scholarship | Singapore Institute of TechnologyDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownDropdownMinus 1Minus 2Minus 1Minus 2Minus",
-"uni": "I168639165",
-"uni_name": "Singapore Institute of Technology",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Applicants will need to complete and submit the online application form after uploading all required supporting documents through the application portal by the given deadline."
-],
-"hash": "86a04a7e1a70f953",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "b8318df59286",
 "url": "https://www.ntu.edu.sg/admissions/graduate",
-"title": "Graduate | NTU Singapore",
+"title": "NTU Singapore",
 "uni": "I172675005",
 "uni_name": "Nanyang Technological University",
 "country": "SG",
@@ -289,36 +148,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Discover NTU's lifelong learning opportunities, including Continuing Education & Training, Postgraduate Programmes by Coursework, and Postgraduate Programmes by Research.",
+"facts": {
+"funding": "Understand the financial aspects of pursuing graduate studies at NTU, including tuition fees, scholarships, grants, and other financial aids available."
+},
 "hash": "0f093795882cd0c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
-},
-{
-"id": "046444d10a03",
-"url": "https://www.ntu.edu.sg/admissions/graduate/brochures",
-"title": "Graduate Brochures | NTU Singapore",
-"uni": "I172675005",
-"uni_name": "Nanyang Technological University",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "62f1ba0bf65bca12",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "a96b33ba0cd2",
 "url": "https://www.ntu.edu.sg/admissions/graduate/coursework/ntu-masters-insight",
-"title": "NTU Masters Insight | NTU Singapore",
+"title": "NTU Masters Insight – NTU Singapore",
 "uni": "I172675005",
 "uni_name": "Nanyang Technological University",
 "country": "SG",
@@ -334,16 +177,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore over 100 NTU Master's by Coursework programmes through a series of live online information sessions.",
+"facts": {},
 "hash": "7843064946ec1d08",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "ca62fe0c9a2c",
 "url": "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide",
-"title": "Coursework Programmes Admission Guide | NTU Singapore",
+"title": "Coursework Programmes Admission Guide – NTU Singapore",
 "uni": "I172675005",
 "uni_name": "Nanyang Technological University",
 "country": "SG",
@@ -364,16 +209,21 @@
 "Application Period",
 "The table below provides an overview of the application periods for Postgraduate Coursework programs for Semester 1 and Trimester 1 (August intake) as well as Trimester 2 (November intake) and Semester 2 (January intake) of the Academic Year 2027-28. Trimester Programmes"
 ],
+"summary": "Coursework Programmes Admission Guide provides details on Graduate Coursework programmes application procedures and general admission requirements.",
+"facts": {
+"duration": "Test dates must be within 2 years or less from the date of application.",
+"tuition": "Please ensure that application fee is made to the correct Coursework Application Number (eg C22xxxxx) and programme code."
+},
 "hash": "74715f4954230839",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "0a7a98b8b6e8",
 "url": "https://www.ntu.edu.sg/admissions/graduate/financialmatters/scholarships",
-"title": "Postgraduate Scholarships | NTU Singapore",
+"title": "Postgraduate Scholarships – NTU Singapore",
 "uni": "I172675005",
 "uni_name": "Nanyang Technological University",
 "country": "SG",
@@ -385,37 +235,42 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Gain access to our list of NTU scholarships, including graduate research scholarships, all designed to maximise your potential.",
+"facts": {
+"funding": "Nanyang President's Graduate Scholarship"
+},
 "hash": "7fd32c3d9b03ffdc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "d7d27ca2e09a",
 "url": "https://www.ntu.edu.sg/admissions/graduate/joint-graduate-programmes",
-"title": "Joint-Graduate Programmes | NTU Singapore",
+"title": "Joint-Graduate Programmes – NTU Singapore",
 "uni": "I172675005",
 "uni_name": "Nanyang Technological University",
 "country": "SG",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Joint PhD programme will be conducted on a full-time basis of full scholarships from NTU. You will be registered at both NTU and the partner university.",
+"facts": {},
 "hash": "2cb0f8044cd6977e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "b692ffc4e536",
 "url": "https://www.ntu.edu.sg/admissions/graduate/radmissionguide",
-"title": "Research Programmes Admission Guide | NTU Singapore",
+"title": "Research Programmes Admission Guide – NTU Singapore",
 "uni": "I172675005",
 "uni_name": "Nanyang Technological University",
 "country": "SG",
@@ -434,689 +289,21 @@
 "Admission IntakeSchoolApplication Deadline",
 "Applications will be deemed invalid and will not be processed if payment is not made by the stipulated deadline and applicants will have re-submit a new application as a fresh applicant."
 ],
+"summary": "NTU Research Programmes Admission Guide provides information on how to apply for their research graduate programme, the eligibility requirements and required test score.",
+"facts": {
+"duration": "-Validity: Test scores must be within 2 years from the date of application.",
+"tuition": "An application fee of S$50 (Nett) will be charged for each Research application."
+},
 "hash": "f08e0a51c6daedfa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
-},
-{
-"id": "27085ea5bde3",
-"url": "https://www.rp.edu.sg/admissions/appeals",
-"title": "Appeals | Republic Polytechnic",
-"uni": "I188716491",
-"uni_name": "Republic Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "ebc6aa463ddada70",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "46ab1b44b26c",
-"url": "https://www.rp.edu.sg/admissions/enrolment",
-"title": "Enrolment | Republic Polytechnic",
-"uni": "I188716491",
-"uni_name": "Republic Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "19dde038729ac015",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "2874541f6b07",
-"url": "https://www.rp.edu.sg/admissions/guides",
-"title": "Guides | Republic Polytechnic",
-"uni": "I188716491",
-"uni_name": "Republic Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Taking your Singapore-Cambridge Secondary Education Certificate (SEC) examinations in 2027? Explore how Full Subject-Based Banding (Full SBB) shapes your options for the 2028 polytechnic intake and discover the different pathways to pursuing your diploma at RP."
-],
-"hash": "372bf62196b8f87c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "c773427ea200",
-"url": "https://www.rp.edu.sg/admissions/guides/ip",
-"title": "IP Students | Republic Polytechnic",
-"uni": "I188716491",
-"uni_name": "Republic Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"The DAE application window starts from 13 to 18 January 2027.",
-"You’ll be notified of your DAE results via the email you used in your application by 31 March 2027."
-],
-"hash": "12414ca07fe27cd7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "d73963328a50",
-"url": "https://www.rp.edu.sg/admissions/guides/ite",
-"title": "ITE Students | Republic Polytechnic",
-"uni": "I188716491",
-"uni_name": "Republic Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"If you're applying with a Higher Nitec or Nitec qualification, here's the key application period to take note of:",
-"EAE or JPAE), we strongly advise that you complete your online enrolment by the deadline stated in your enrolment letter."
-],
-"hash": "b7c767b68f994386",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "bafbb959fa42",
-"url": "https://www.rp.edu.sg/admissions/intake",
-"title": "ELR2B2 & Intake Numbers | Republic Polytechnic",
-"uni": "I188716491",
-"uni_name": "Republic Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "e700e86b4cb4e2a5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "d52aa8f8d13e",
-"url": "https://www.rp.edu.sg/education/pfp/apply",
-"title": "PFP Application | Republic Polytechnic",
-"uni": "I188716491",
-"uni_name": "Republic Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences",
-"humanities"
-],
-"intake_2027": true,
-"snippets": [
-"As dates may change, do check this page again for confirmed updates for Academic Year 2027.",
-"January 2027: Attend Secondary 5 Classes",
-"January 2027: Release of ‘O’ Level Results",
-"Please apply before the deadline."
-],
-"hash": "762f437af173568e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "1ae12647be13",
-"url": "https://www.tp.edu.sg/about-tp/media-centre/spotlight/how-to-apply-for-poly--an-admission-guide-for-new-students.html",
-"title": "How To Apply For Poly? An Admission Guide For New Students | Temasek Polytechnic",
-"uni": "I195296446",
-"uni_name": "Temasek Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities",
-"business"
-],
-"intake_2027": false,
-"snippets": [
-"Admission outcomes are usually released after each application period."
-],
-"hash": "2428bb3d82617ebe",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "a35dabb37a2d",
-"url": "https://www.tp.edu.sg/admissions-and-finance/fees-financial-matters/co-curricular-activities-scholarship.html",
-"title": "Co-Curricular Activities Scholarship | Temasek Polytechnic",
-"uni": "I195296446",
-"uni_name": "Temasek Polytechnic",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "51f12a087fa5487a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "78bb95bf89d2",
-"url": "https://www.tp.edu.sg/admissions-and-finance/fees-financial-matters/funding-for-adult-learners.html",
-"title": "Fees & Financial Matters | Temasek Polytechnic",
-"uni": "I195296446",
-"uni_name": "Temasek Polytechnic",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"humanities",
-"engineering"
-],
-"intake_2027": true,
-"snippets": [
-"The billing periods for AY 2027/2028 are :",
-"Semester 1 : from 19 April 2027 - 17 October 2027.",
-"Semester 2 : from 18 October 2027 - 16 April 2028.",
-"AY2026/2027 Intake"
-],
-"hash": "174940f1956b0799",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "7a5d84554e62",
-"url": "https://www.tp.edu.sg/admissions-and-finance/fees-financial-matters/industry-sponsored-scholarships.html",
-"title": "Industry-sponsored Scholarships | Temasek Polytechnic",
-"uni": "I195296446",
-"uni_name": "Temasek Polytechnic",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering",
-"computer-science",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "cfbc7aa1c376b115",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "be1b286cd118",
-"url": "https://www.tp.edu.sg/admissions-and-finance/fees-financial-matters/scholarship-awards.html",
-"title": "Fees & Financial Matters | Temasek Polytechnic",
-"uni": "I195296446",
-"uni_name": "Temasek Polytechnic",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"humanities",
-"engineering"
-],
-"intake_2027": true,
-"snippets": [
-"The billing periods for AY 2027/2028 are :",
-"Semester 1 : from 19 April 2027 - 17 October 2027.",
-"Semester 2 : from 18 October 2027 - 16 April 2028.",
-"AY2026/2027 Intake"
-],
-"hash": "174940f1956b0799",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "163b9819eb45",
-"url": "https://www.tp.edu.sg/admissions-and-finance/fees-financial-matters/temasek-polytechnic-engineering-scholarship.html",
-"title": "Temasek Polytechnic Scholarship (Engineering) | Temasek Polytechnic",
-"uni": "I195296446",
-"uni_name": "Temasek Polytechnic",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"The AY2026/2027 scholarship application is closed."
-],
-"hash": "72bc5b7abaf0119c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "fc2973f5d70c",
-"url": "https://www.tp.edu.sg/admissions-and-finance/fees-financial-matters/temasek-polytechnic-scholarship.html",
-"title": "Temasek Polytechnic Scholarship | Temasek Polytechnic",
-"uni": "I195296446",
-"uni_name": "Temasek Polytechnic",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"The AY2026/2027 scholarship application is closed."
-],
-"hash": "51f752c72beb14f9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "d616ab1967fd",
-"url": "https://www.tp.edu.sg/admissions-and-finance/fees-financial-matters/tuition-grant-eligibility.html",
-"title": "FAQ | Temasek Polytechnic",
-"uni": "I195296446",
-"uni_name": "Temasek Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "4326b80d5a48fb36",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "dcbc955db517",
-"url": "https://www.sp.edu.sg/admissions/financial-aid/financial-aid-for-overseas-programmes",
-"title": "Financial Aid for Overseas Programmes",
-"uni": "I202502355",
-"uni_name": "Singapore Polytechnic",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "accbdd27d182ffd4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "16c033688456",
-"url": "https://www.sp.edu.sg/admissions/scholarships-talent-programmes/scholarships-for-university-studies",
-"title": "Scholarships for University Studies",
-"uni": "I202502355",
-"uni_name": "Singapore Polytechnic",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "f71b59eca2e4ae2c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "2b189eb153a9",
-"url": "https://www.sp.edu.sg/admissions/scholarships-talent-programmes/sp-scholarships-engineering-scholarship",
-"title": "SP Scholarship & SP Engineering Scholarship",
-"uni": "I202502355",
-"uni_name": "Singapore Polytechnic",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering"
-],
-"intake_2027": false,
-"snippets": [
-"Application Period: 11 November - 30 November 2026"
-],
-"hash": "25208836bec9747f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "15764d5f11b1",
-"url": "https://www.nyp.edu.sg/student/study/admissions/a-level/dae/apply",
-"title": "NYP | Applying via DAE (A-Level)",
-"uni": "I21419654",
-"uni_name": "Nanyang Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering",
-"physical-sciences",
-"life-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "08d3b04a9642c235",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "59096fab28c4",
-"url": "https://www.nyp.edu.sg/student/study/admissions/cbsen/dae-apply",
-"title": "NYP | Applying via DAE",
-"uni": "I21419654",
-"uni_name": "Nanyang Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "42f34bb0316fd06a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "c0c5123cc934",
-"url": "https://www.nyp.edu.sg/student/study/admissions/full-time-ite/dae/apply",
-"title": "NYP | Applying via DAE (ITE)",
-"uni": "I21419654",
-"uni_name": "Nanyang Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "67bab0d717c33273",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "d6c1fc1f33f8",
-"url": "https://www.nyp.edu.sg/student/study/admissions/full-time-ite/eae/apply",
-"title": "NYP | Applying via EAE (ITE)",
-"uni": "I21419654",
-"uni_name": "Nanyang Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "e8066ca8bc7f2b96",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "78a64ed58e7e",
-"url": "https://www.nyp.edu.sg/student/study/admissions/o-level/dae/apply",
-"title": "NYP | Applying via DAE (O-Level)",
-"uni": "I21419654",
-"uni_name": "Nanyang Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "1c5cf7c6eadd2fbe",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "73e4b5644d90",
-"url": "https://www.nyp.edu.sg/student/study/admissions/o-level/jae/apply",
-"title": "NYP | Applying via JAE (O-Level)",
-"uni": "I21419654",
-"uni_name": "Nanyang Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Application period: 14 Jan to 19 Jan 2026",
-"Appeal application period: 3 to 6 Feb 2026"
-],
-"hash": "28f4d895e1185024",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "30b818d591b6",
-"url": "https://www.nyp.edu.sg/student/study/admissions/working-adults/dae/apply",
-"title": "NYP | Applying via DAE (Working Adults)",
-"uni": "I21419654",
-"uni_name": "Nanyang Polytechnic",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "be64d48e69fd8401",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "f15436c63ff2",
-"url": "https://www.hci.edu.sg/college/admission-path",
-"title": "Admission Paths | Hwa Chong Institution",
-"uni": "I4210097286",
-"uni_name": "Hwa Chong Institution",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "a8a2cd2a13d31d19",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "89559f1e5f50",
-"url": "https://www.hci.edu.sg/high-school/admission-route",
-"title": "Admission Routes | Hwa Chong Institution",
-"uni": "I4210097286",
-"uni_name": "Hwa Chong Institution",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"Primary 6 students who are keen to join Hwa Chong Institution in 2027 are welcome to apply through the annual Direct School Admission (DSA) Exercise.",
-"Entrance Examination: Admission Year 2027",
-"Our entrance examination is only open to candidates who are interested to be admitted into Secondary Three in Academic Year 2027. There are no vacancies for the other levels in High School.",
-"Closing date for application"
-],
-"hash": "ac0e2f588ed9f89b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "fbe69c376413",
-"url": "https://www.hci.edu.sg/news-and-events/lta-scholarship-2024",
-"title": "LTA Scholarship 2024 | Hwa Chong Institution",
-"uni": "I4210097286",
-"uni_name": "Hwa Chong Institution",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "fbf20906508ddcfb",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "fc699ccecac1",
-"url": "https://www.ncis.com.sg/for-patients-and-visitors/find-a-doctor/doctor-details/Ian_Tan",
-"title": "Adj Associate Prof Ian Tan - National University Cancer Institute, Singapore",
-"uni": "I4210103786",
-"uni_name": "National University Cancer Institute, Singapore",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "0f868e70ec4551c8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "6b936a1627cc",
 "url": "https://www.ncis.com.sg/for-patients-and-visitors/find-a-doctor/doctor-details/Jann_Sy",
-"title": "Dr Jann Sy - National University Cancer Institute, Singapore",
+"title": "Dr Jann Sy",
 "uni": "I4210103786",
 "uni_name": "National University Cancer Institute, Singapore",
 "country": "SG",
@@ -1129,10 +316,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Dr Jann Sy is an Associate Consultant from the Division of Paediatric Haematology and Oncology, Department of Paediatrics, Khoo Teck Puat - National University Children's Medical Institute.",
+"facts": {},
 "hash": "62a5eab0d9983c0f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1144,7 +333,6 @@
 "country": "SG",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1156,10 +344,15 @@
 "Applicants should email a scanned copy of the official TOEFL/IELTS scoresheets to admissions@duke-nus.edu.sg during the online application period.",
 "If you are still unsure on whether you are required to submit a TOEFL/IELTS test score, please contact the Admissions Office at admissions@duke-nus.edu.sg to seek clarification before the application period closes."
 ],
+"summary": "Study medicine in Singapore. Learn how to apply for Duke-NUS' MD-PhD track which combines biomedical research with the practice of clinical medicine.",
+"facts": {
+"duration": "The TOEFL score or IELTS result is only valid for 2 years after the test and should be valid by the end of the application deadline for the programme.",
+"funding": "scholarships, contract work, etc.) prior to matriculation into Duke-NUS"
+},
 "hash": "48c8b1fa0ef87e0d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1171,7 +364,6 @@
 "country": "SG",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1184,22 +376,25 @@
 "We select and accept candidates throughout the application period.",
 "Applications open"
 ],
+"summary": "Apply to the MD-PhD programme at Duke-NUS for a chance to experience medical school in Singapore. We accept candidates throughout the application period.",
+"facts": {
+"duration": "Duke-NUS accepts test scores taken within the last four years."
+},
 "hash": "60869d1882c71338",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "322d8835795e",
 "url": "https://www.duke-nus.edu.sg/admissions/phd/admissions-requirements",
-"title": "Duke-NUS Medical School PhD Admission Requirements",
+"title": "Duke-NUS Medical School PhD Admissions Requirements",
 "uni": "I4210126319",
 "uni_name": "Duke-NUS Medical School",
 "country": "SG",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1214,10 +409,15 @@
 "Applicants should email a scanned copy of the official TOEFL/IELTS scoresheets to admissions@duke-nus.edu.sg during the online application period.",
 "If you are still unsure on whether you are required to submit a TOEFL/IELTS test score, please contact the Admissions Office at admissions@duke-nus.edu.sg to seek clarification before the application period closes."
 ],
+"summary": "Pre-requisites for Duke-NUS PhD programmes including academic background, scholarly work, references, and GRE General Test results.",
+"facts": {
+"duration": "not be more than 4 years old at the time of admission.",
+"funding": "We require all applicants to Duke-NUS who have previously accepted scholarship offers with service commitment expectations, to directly confirm with their respective sponsoring organization(s) whether or not they are eligible to join Duke-NUS."
+},
 "hash": "501da3a07121290f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1229,7 +429,6 @@
 "country": "SG",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1242,10 +441,14 @@
 "If you choose to enter self-reported test scores, official test scores will become a required component of your application and the official GRE test results must be received by Duke-NUS before the application deadline i.e.",
 "Applications open annually on 1st June for the following matriculation cycle."
 ],
+"summary": "Applications for a PhD in biomedicine and quantitative biology at Duke-NUS opens in June of the preceding year of intake.",
+"facts": {
+"duration": "Submitted scores should not be more than 4 years old at the time of admission."
+},
 "hash": "b2e29e359a95e3ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1257,7 +460,6 @@
 "country": "SG",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1265,175 +467,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Depending on the individual’s financial circumstances and academic performance, students may apply for any one or a combination of financing options available.",
+"facts": {
+"funding": "Study to be a doctor at Duke-NUS with scholarship and financial aid schemes",
+"duration": "Several scholarships are valid for the full MD duration of 4 years and may be used for tuition fees, miscellaneous fees, living expenses as well as other fees associated with studying at Duke-NUS."
+},
 "hash": "d39c9b172b065ab9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "81dbab75d56c",
-"url": "https://www.nuhs.edu.sg/patient-care/find-a-doctor/doctor-details/Li_Yue",
-"title": "Dr Li Yue - National University Health System",
-"uni": "I4210150261",
-"uni_name": "National University Health System",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "011af54a828792db",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "1f16986e60ba",
-"url": "https://www.nuhs.edu.sg/patient-care/find-a-doctor/doctor-details/Lin_Li",
-"title": "Dr Lin Li - National University Health System",
-"uni": "I4210150261",
-"uni_name": "National University Health System",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "5da0c49ce6d52003",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "a4c2a4eb282f",
-"url": "https://www.nuhs.edu.sg/patient-care/find-a-doctor/doctor-details/Ma_Li",
-"title": "Dr Ma Li - National University Health System",
-"uni": "I4210150261",
-"uni_name": "National University Health System",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "732610c455bbdbe8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "e950b34a6c99",
-"url": "https://www.nuhs.edu.sg/patient-care/find-a-doctor/doctor-details/Mo_Yin",
-"title": "Adj. A/Prof Mo Yin - National University Health System",
-"uni": "I4210150261",
-"uni_name": "National University Health System",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "ecd8997c5a8ac9af",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "0c8ad830a3bf",
-"url": "https://www.nuhs.edu.sg/patient-care/find-a-doctor/doctor-details/Rohit",
-"title": "Dr Rohit - National University Health System",
-"uni": "I4210150261",
-"uni_name": "National University Health System",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "0ecdc3e6611c1c81",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "d6500ae90555",
-"url": "https://www.nuhs.edu.sg/patient-care/find-a-doctor/doctor-details/Roy_Ng",
-"title": "A/Prof Roy Ng - National University Health System",
-"uni": "I4210150261",
-"uni_name": "National University Health System",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "7a40f2f93f24ce57",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "001c8369fef4",
-"url": "https://www.sim.edu.sg/degrees-diplomas/admissions/bursaries-and-financial-aids",
-"title": "Enhanced Financial Aid (Bursary) | SIM GE Bursary Application - SIM Global Education",
-"uni": "I4387153663",
-"uni_name": "Singapore Institute of Management",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Application Closing Date: 31 July 2026",
-"Learning Journal Presentation: 1 March 2027",
-"Second Tranche Disbursement: By end April 2027",
-"deliver a presentation by 1 March 2027 showcasing the key deliverables and impact of their community project or social enterprise."
-],
-"hash": "8c3404c9075f69f9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "c09a86d5e339",
 "url": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships",
-"title": "Scholarships | Diplomas & Degrees Scholarship - SIM",
+"title": "Diplomas & Degrees Scholarship",
 "uni": "I4387153663",
 "uni_name": "Singapore Institute of Management",
 "country": "SG",
@@ -1453,231 +501,22 @@
 "Application Period",
 "Next application in Dec 2026 for Summer 2027 intake."
 ],
+"summary": "SIM offers scholarships to outstanding students pursuing diploma or degree courses in recognition of achievement in academics, sports, or the arts. Learn more about SIM Global Education's scholarship programmes.",
+"facts": {
+"funding": "SIM Global Education Diploma Scholarship",
+"duration": "Successful applicants are to serve a bond period of 4 years with IRAS (may be adjusted for Mid-Term Undergraduate Scholarship)",
+"tuition": "First-year associate membership subscription fee (based on the calendar year effective till 31 Dec)"
+},
 "hash": "e60c654e61c32815",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "ab11e1f250a2",
-"url": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships/sim-global-education-diploma-scholarships",
-"title": "Diploma Scholarships | International Students | SIM",
-"uni": "I4387153663",
-"uni_name": "Singapore Institute of Management",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Application Period",
-"Diploma scholarships application for the April 2027 intake commences from 1 October to 31 December 2026.",
-"Do organize all the supporting documents in order and submit only ONE scholarship application per applicant before the closing deadline of the application period.."
-],
-"hash": "4da6cd2d99cf00c4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "fef196607df7",
-"url": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships/sim-global-education-scholarship",
-"title": "SIM Award and Sports & Artistic Award | SIM GE Scholarship - SIM Global Education",
-"uni": "I4387153663",
-"uni_name": "Singapore Institute of Management",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Application Period",
-"Applications open twice a year, in March and September.",
-"The next scholarship application period commences from 1 to 19 March 2027.",
-"Applicants will need to complete and submit the online application form and upload all required supporting documents by the given deadline."
-],
-"hash": "1d268e414887967b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "c9448d84fb1e",
-"url": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships/sim-starrr-award-for-new-undergraduate-students",
-"title": "Scholarships | Diplomas & Degrees Scholarship - SIM",
-"uni": "I4387153663",
-"uni_name": "Singapore Institute of Management",
-"country": "SG",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Application Period",
-"Applications open twice a year, in March and September.",
-"The next scholarship application period commences from 1 to 19 March 2027.",
-"Applicants will need to complete and submit the online application form and upload all required supporting documents by the given deadline."
-],
-"hash": "45ad2c5776f25852",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "bd7e159614e3",
-"url": "https://www.nushigh.edu.sg/admissions/open-house",
-"title": "Open House 2026 | NUS High School",
-"uni": "I4389425422",
-"uni_name": "NUS High School of Mathematics and Science",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "233e0bacab8053e4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "310b8e86fd18",
-"url": "https://www.nushigh.edu.sg/admissions/year-1-and-3-admissions",
-"title": "Year 1 and 3 Admissions | NUS High School",
-"uni": "I4389425422",
-"uni_name": "NUS High School of Mathematics and Science",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "7acf0f5ba15f9c08",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "3154dd1609ca",
-"url": "https://www.nushigh.edu.sg/admissions/year-1-and-3-admissions/admissions-faq",
-"title": "Admissions FAQs | NUS High School",
-"uni": "I4389425422",
-"uni_name": "NUS High School of Mathematics and Science",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"For Year 1 admission in 2027, 100% of the places are offered via the DSA-Sec Exercise.",
-"Registration for DSA-Sec Exercise is at the MOE centralised DSA-Sec online portal during application period.",
-"For Year 3 admission in 2027, the registration is from 12 to 26 August 2026 at Year 3 Admission Online Application Portal (opens in new tab).",
-"In addition, applicants must be born between 2012 - 2014 and should not be older than 15 years of age as of 1 January 2027."
-],
-"hash": "df810bfa9bab711c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "b62d514280dc",
-"url": "https://www.nushigh.edu.sg/admissions/year-1-and-3-admissions/admissions-for-singapore-citizen-pr-and-international-students",
-"title": "Admissions for Returning Singapore Citizens, Permanent Residents and International Students | NUS High School",
-"uni": "I4389425422",
-"uni_name": "NUS High School of Mathematics and Science",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"The deadline for both Year 1 and Year 3 is 29 September 2026.",
-"There is no alternative arrangement for IS who missed the Year 1 MOE DSA-Sec registration deadline.",
-"There is no alternative arrangement for IS who missed the Year 3 Admission registration deadline."
-],
-"hash": "c37c1b4813f88e22",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "9de2c6271616",
-"url": "https://www.nushigh.edu.sg/admissions/year-1-and-3-admissions/year-1-admissions",
-"title": "Year 1 Admissions | NUS High School",
-"uni": "I4389425422",
-"uni_name": "NUS High School of Mathematics and Science",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Students who are successfully admitted to the school via DSA are required to honour their commitment to the school for the duration of the 6-year Integrated Programme and participate in the activities related to the talent they are selected for from year 1-4. Interested applicants must register at t"
-],
-"hash": "bfb7aa79957d8841",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "ff8a9045d70a",
-"url": "https://www.nushigh.edu.sg/admissions/year-1-and-3-admissions/year-3-admissions",
-"title": "Year 3 Admissions | NUS High School",
-"uni": "I4389425422",
-"uni_name": "NUS High School of Mathematics and Science",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"In addition, applicants must be born between 2010 - 2012 and should not be older than 17 years of age as of 1 January 2027."
-],
-"hash": "6bbfc22c6535d1e1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "578316727e8d",
 "url": "https://www.spjain.sg/programs/postgraduate/apply-now",
-"title": "Apply Now - SP Jain MGB and GMBA programs",
+"title": "SP Jain MGB and GMBA programs",
 "uni": "I4403386623",
 "uni_name": "S P Jain School of Global Management",
 "country": "SG",
@@ -1690,10 +529,14 @@
 ],
 "intake_2027": true,
 "snippets": [],
+"summary": "SP Jain is a leading B-school offering MGB & GMBA programs.",
+"facts": {
+"duration": "16 months (full-time)"
+},
 "hash": "df9430badd77a779",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -1717,10 +560,15 @@
 "APPLICATION DEADLINE",
 "Application Deadline: May 21, 2021"
 ],
+"summary": "Apply for the 2027 Master of AI in Business at SP Jain Global in Dubai or Sydney. Check eligibility, entrance tests and application steps.",
+"facts": {
+"duration": "Only test scores obtained in the last 2 years are valid.",
+"tuition": "All shortlisted applicants are required to pay a non-refundable evaluation fee of USD 60. Step 3: Results"
+},
 "hash": "dacf633f6c0ad6d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -1746,16 +594,21 @@
 "March 2027 Intake",
 "January 15, 2027"
 ],
+"summary": "Find 2027 fee details for the Master of AI in Business at SP Jain Global, including tuition, insurance, visa fees and payment deadlines in Dubai or Sydney.",
+"facts": {
+"duration": "Total Fees for 2 Years",
+"tuition": "Total Fees for 2 Years"
+},
 "hash": "457d83daa7a4da47",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "bfa662677ba8",
 "url": "https://www.spjain.sg/programs/postgraduate/master-of-artificial-intelligence-in-business/scholarships",
-"title": "Scholarships | Master of Artificial Intelligence in Business | SP Jain",
+"title": "Master of Artificial Intelligence in Business – SP Jain",
 "uni": "I4403386623",
 "uni_name": "S P Jain School of Global Management",
 "country": "SG",
@@ -1769,16 +622,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "To encourage meritorious students to excel further in their academic and career paths, we offer Merit and Diversity scholarships. Learn more.",
+"facts": {
+"funding": "Master of AI in Business: Scholarships",
+"duration": "The Best International MBAs: 1-Year Programs"
+},
 "hash": "9119cbc0b20a2027",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "040ab87cecc1",
 "url": "https://www.spjain.sg/programs/postgraduate/master-of-management/admission-process",
-"title": "Master of Management Admissions 2026 | SP Jain Global Sydney",
+"title": "Master of Management Admissions 2026 – SP Jain Global Sydney",
 "uni": "I4403386623",
 "uni_name": "S P Jain School of Global Management",
 "country": "SG",
@@ -1794,16 +652,20 @@
 "ADMISSIONS OPEN FOR January 2027",
 "VIEW ACADEMIC CALENDAR FOR JANUARY 2027"
 ],
+"summary": "View SP Jain Global’s MoM admissions process. Check eligibility, English proficiency, application steps, and interview requirements for the September 2026 intake.",
+"facts": {
+"duration": "Only test scores obtained within the last two years are valid."
+},
 "hash": "56bc0bbc5f2442aa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "ffb50084a993",
 "url": "https://www.spjain.sg/programs/postgraduate/master-of-management/scholarships",
-"title": "Scholarships | Master of management | SP Jain",
+"title": "Master of management – SP Jain",
 "uni": "I4403386623",
 "uni_name": "S P Jain School of Global Management",
 "country": "SG",
@@ -1816,44 +678,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "To encourage meritorious students to excel further in their academic and career paths, we offer Merit and Diversity scholarships. Learn more.",
+"facts": {
+"funding": "SP Jain scholarships are awarded on merit, based on the criteria applicable to each scholarship category.",
+"duration": "The Best International MBAs: 1-Year Programs"
+},
 "hash": "36661c6cce138b8b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "1ed7719b6be3",
-"url": "https://www.spjain.sg/programs/undergraduate/bba/fees-sep-2027",
-"title": "BBA Tuition Fees for September 2027 at SP Jain Global",
-"uni": "I4403386623",
-"uni_name": "S P Jain School of Global Management",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"September 2027 intake",
-"Apply and enrol by January 31, 2027, for a rebate of USD 1000. The waiver is for the Academic Year 2027-28 only.",
-"Semester 1: July 31, 2027",
-"Semester 2: December 01, 2027"
-],
-"hash": "c7e4a57cf502efa6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "2a27cfb52c3f",
 "url": "https://www.relc.org.sg/relc-course/master-of-teaching-english-to-speaker-of-other-languages-mtesol",
-"title": "Master of Teaching English to Speakers of Other Languages (MTESOL) - Regional Language Centre",
+"title": "Master of Teaching English to Speakers of Other Languages (MTESOL)",
 "uni": "I4405274707",
 "uni_name": "SEAMEO Regional Language Centre",
 "country": "SG",
@@ -1871,49 +710,27 @@
 "22 Feb to 8 Oct 2027",
 "11 Oct to 12 Nov 2027"
 ],
+"summary": "Overview A one-year full-time programme jointly offered by the Victoria University of Wellington, New Zealand and SEAMEO RELC. Click the Course Information tab on the right for the full course details. You can also download the application forms under the ‘Application Details’ section. Aims Victoria",
+"facts": {
+"duration": "A one-year full-time programme jointly offered by the Victoria University of Wellington, New Zealand and SEAMEO RELC.",
+"tuition": "Registration Fee: S$183.60"
+},
 "hash": "7d22e5eccdf6e185",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "c117391fc1d0",
-"url": "https://www.relc.org.sg/relc-course/postgraduate-diploma-in-applied-linguistics",
-"title": "Postgraduate Diploma in TESOL - Regional Language Centre",
-"uni": "I4405274707",
-"uni_name": "SEAMEO Regional Language Centre",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities"
-],
-"intake_2027": true,
-"snippets": [
-"The period of study is from 5 July to 3 December 2027 (22 weeks).",
-"Closing Date : 21 April 2027",
-"Year 2027 Course Fees"
-],
-"hash": "5fa66dcce6a71619",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "46470064fe1a",
 "url": "https://www.essec.edu/en/program/master-in-finance",
-"title": "ESSEC Master in Finance (MIF) - Ranked #4 Worldwide by FT || ESSEC",
+"title": "ESSEC Master in Finance (MIF) – Ranked #4 Worldwide by FT",
 "uni": "I4405277924",
 "uni_name": "ESSEC Business School",
 "country": "SG",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -1927,20 +744,27 @@
 "This exemption applies to the entire duration of studies for students entering in 2026/2027 and subsequent cohorts.",
 "Open Day ESSEC 2027"
 ],
+"summary": "Apply to ESSEC’s Master in Finance (MIF), ranked #4 worldwide by Financial Times. A world-class program designed for top global finance careers. null - Overview || ESSEC Business School",
+"facts": {
+"duration": "The duration of the Master in Finance is 2 years (Master 1+Master 2) or 1 year (Master 2 only), depending on your latest degree.",
+"funding": "A scholarship is awarded as part of the program, with students still remaining eligible for other scholarships offered by the Master of Engineering program.",
+"language": "The English test is not required if the applicant has spent at least 3 years in a higher education program completely taught in English.",
+"tuition": "Tuition Fee - Year 1"
+},
 "hash": "c8796d8039ca232e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "398021898727",
 "url": "https://www.essec.edu/en/program/master-in-luxury-management",
-"title": "ESSEC Master in Luxury Management: 30+ Years of Excellence || ESSEC",
+"title": "ESSEC Master in Luxury Management: 30+ Years of Excellence",
 "uni": "I4405277924",
 "uni_name": "ESSEC Business School",
 "country": "SG",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
@@ -1955,20 +779,27 @@
 "Applicable for Intake 2027",
 "Open Day ESSEC 2027"
 ],
+"summary": "Launch your global luxury career with ESSEC in Paris: specialized industry tracks, chairs & a double degree with Bocconi University in Milan! null - Overview || ESSEC Business School",
+"facts": {
+"duration": "Academic Pathways: Progress through a two-year M1–M2 journey, also available as a direct one-year M2 track depending on your background, with distinct access for Chair programs, dual degree, and apprenticeship.",
+"language": "The English test is not required if the applicant has spent at least 3 years in a higher education program completely taught in English.",
+"tuition": "Tuition Fee - Year 1",
+"funding": "ESSEC Scholarship"
+},
 "hash": "88c83d84b9c694d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "f15e3c82d0f7",
 "url": "https://www.essec.edu/en/program/msc-hospitality-management",
-"title": "MSc in Hospitality Management (IMHI) || ESSEC",
+"title": "MSc in Hospitality Management (IMHI)",
 "uni": "I4405277924",
 "uni_name": "ESSEC Business School",
 "country": "SG",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
@@ -1982,22 +813,27 @@
 "Please note: The fees listed do not include the ESSEC Alumni Lifetime Membership, which will be collected directly by ESSEC Alumni association and is due by August 31, 2027.",
 "Open Day ESSEC 2027"
 ],
+"summary": "The ESSEC MSc in Hospitality Management boasts a remarkable 40 years of excellence, leadership and strategic partnerships with hospitality industry pioneers worldwide. - Overview || ESSEC Business School",
+"facts": {
+"duration": "1 year or 2 years",
+"language": "The English test is not required if the applicant has spent at least 3 years in a higher education program completely taught in English.",
+"funding": "ESSEC Scholarship"
+},
 "hash": "939dae7f3c328751",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "0fea73d6aa69",
 "url": "https://www.essec.edu/en/program/program-phd",
-"title": "PhD Program || ESSEC",
+"title": "PhD Program",
 "uni": "I4405277924",
 "uni_name": "ESSEC Business School",
 "country": "SG",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2013,16 +849,22 @@
 "programs in the world (including the one at ESSEC) and give them a head start in their Ph.D.",
 "Students apply to the track no later than 12 months prior to fulfilling their graduation requirements and no earlier than 24 months prior to that same deadline."
 ],
+"summary": "ESSEC's PhD Program: Join an international academic community. Prepare for cutting-edge research & vibrant career opportunities. Explore our six concentrations now! - Overview || ESSEC Business School",
+"facts": {
+"duration": "Minimum of 4 years – Full time",
+"funding": "Because top-notch research requires a true commitment free of financial worries, ESSEC Business School offers full-tuition scholarships and a tax-free stipend covering living expenses so that, from day one, you can focus entirely on your research.",
+"tuition": "Tuition fees to the PhD Program amount to 10,000 euros per year for the first two years."
+},
 "hash": "fc5238f2f6ee2250",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "3e7ec5c4a6da",
 "url": "https://www.essec.edu/fr/programme/master-in-management-admission-concours",
-"title": "ESSEC Master in Management (MIM) - Admission Concours Prépa || ESSEC",
+"title": "ESSEC Master in Management (MIM) – Admission Concours Prépa",
 "uni": "I4405277924",
 "uni_name": "ESSEC Business School",
 "country": "SG",
@@ -2041,45 +883,25 @@
 "Les résultats d'admission 2027 sont prévus pour le 7 juillet 2027.",
 "Valable pour la rentrée 2027"
 ],
+"summary": "Intégrez le Master in Management ESSEC via le concours BCE : parcours sur-mesure entre la France, Singapour, 200 partenaires & carrières mondiales! null - Présentation || ESSEC Business School",
+"facts": {
+"funding": "Pour les candidats boursiers, la notification d'attribution définitive de bourse"
+},
 "hash": "4913bdb8517e3b72",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "cb7de735a67a",
-"url": "https://www.smu.edu.sg/campus-life/financial-matters/tuition-fees",
-"title": "Tuition Fees | Singapore Management University (SMU)",
-"uni": "I79891267",
-"uni_name": "Singapore Management University",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"computer-science"
-],
-"intake_2027": true,
-"snippets": [],
-"hash": "a20ca6d81503320f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "54dc99049528",
 "url": "https://www.smu.edu.sg/education/postgraduates/call-for-proposals",
-"title": "Call for Proposals in 2026 | Singapore Management University (SMU)",
+"title": "Call for Proposals in 2026",
 "uni": "I79891267",
 "uni_name": "Singapore Management University",
 "country": "SG",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2091,34 +913,14 @@
 "Applicants should provide updates on their application status and supporting documentation by the acceptance deadline.",
 "^ GRF awardees will inform MOE through SMU once they receive other scholarship/s from the Singapore Government post-award, and the awards will be closed with effect from the scholarship start date."
 ],
+"summary": "SOCIAL SCIENCE RESEARCH COUNCIL (SSRC) GRADUATE RESEARCH FELLOWSHIP SCHEME (GRF)The SSRC GRF is a national scheme that aims to facilitate the engagement of outstanding early-career Singaporean social science and humanities researchers who have been accepted for doctoral or postdoctoral training at l",
+"facts": {
+"funding": "Applicants are not recipients of other scholarships from the Singapore Government^."
+},
 "hash": "b1433e7697fd8dd9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "6485fe8b0b5d",
-"url": "https://www.smu.edu.sg/global/summer-programme/apply-now",
-"title": "Global Summer Programme - Apply Now | Singapore Management University (SMU)",
-"uni": "I79891267",
-"uni_name": "Singapore Management University",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [
-"SMU does not have the authority and will not intervene or appeal on behalf of any student should any deadline from external organisations such as ICA, is missed."
-],
-"hash": "db22063ffa8d7183",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]

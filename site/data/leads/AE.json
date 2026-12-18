@@ -1,68 +1,8 @@
 [
 {
-"id": "9d713f6e289e",
-"url": "https://www.adu.ac.ae/academics/postgraduate-programs",
-"title": "Program Finder | Find Your Degree at Abu Dhabi University",
-"uni": "I117222138",
-"uni_name": "Abu Dhabi University",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "8fd1518962cb6f91",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "ac326046d089",
-"url": "https://www.adu.ac.ae/academics/undergraduate-programs",
-"title": "Program Finder | Find Your Degree at Abu Dhabi University",
-"uni": "I117222138",
-"uni_name": "Abu Dhabi University",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "8fd1518962cb6f91",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "9eeff0190a98",
-"url": "https://www.adu.ac.ae/admissions",
-"title": "Admissions | Apply to Abu Dhabi University",
-"uni": "I117222138",
-"uni_name": "Abu Dhabi University",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4f39fdca9b3f11ae",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
 "id": "078cf144f5e1",
 "url": "https://www.adu.ac.ae/admissions/scholarships-and-financial-aid",
-"title": "Scholarships & Financial Aid | Abu Dhabi University",
+"title": "Scholarships & Financial Aid",
 "uni": "I117222138",
 "uni_name": "Abu Dhabi University",
 "country": "AE",
@@ -73,112 +13,26 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore scholarships and financial aid at Abu Dhabi University, including merit, need-based and sibling discounts to help fund your education.",
+"facts": {
+"funding": "Scholarships & Financial Aid",
+"duration": "Students should normally join ADU within two years of graduating from secondary school."
+},
 "hash": "f1a6afb975eb56ee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "1e0ad42eb8af",
-"url": "https://www.adu.ac.ae/admissions/transfer-students",
-"title": "Transfer Students | Abu Dhabi University",
-"uni": "I117222138",
-"uni_name": "Abu Dhabi University",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "1e131a561fe2dd9d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "ceabc9b05efb",
-"url": "https://www.adu.ac.ae/admissions/tuition-and-fees",
-"title": "Tuition & Fees | Abu Dhabi University",
-"uni": "I117222138",
-"uni_name": "Abu Dhabi University",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "d7d889efa2f6cd17",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "a3ba015e0af2",
-"url": "https://hct.ac.ae/ar/admissions/international-admissions",
-"title": "بوابة قبول الطلبة الدوليين - كليات التقنية العليا",
-"uni": "I119744171",
-"uni_name": "Higher Colleges of Technology",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"العام الأكاديمي 2026–2027"
-],
-"hash": "57403010ed1c22ff",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "e72837503a7c",
-"url": "https://hct.ac.ae/en/admissions/international-admissions",
-"title": "International Admissions - Higher Colleges of Technology",
-"uni": "I119744171",
-"uni_name": "Higher Colleges of Technology",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences",
-"life-sciences",
-"engineering"
-],
-"intake_2027": true,
-"snippets": [
-"Academic Year 2026-2027"
-],
-"hash": "caa3b5476f9fcbc0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "da2c6194e561",
 "url": "https://nyuad.nyu.edu/en/academics/graduate-and-phd/phd-programs/global-phd-student-fellowship-in-biology/research/spotlight-global-phd-fellow-wael-abdrabou.html",
-"title": "“For a researcher, it’s a dream come true.”  - \n\t\t\tNYU Abu Dhabi",
+"title": "“For a researcher, it’s a dream come true.” – NYU Abu Dhabi",
 "uni": "I120250893",
 "uni_name": "New York University Abu Dhabi",
 "country": "AE",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -186,16 +40,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Biology student Wael Abdrabou can quickly process data from his fieldwork in Burkina Faso because of NYU Abu Dhabi’s excellent lab facilities.",
+"facts": {},
 "hash": "a47d6e5188d0611a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "8fba350a414c",
 "url": "https://nyuad.nyu.edu/en/academics/graduate-and-phd/phd-programs/global-phd-student-fellowship-in-chemistry/research/spotlight-global-phd-fellow-jad-mahmoud-halabi.html",
-"title": "A Chance to Create My Own Path - \n\t\t\tNYU Abu Dhabi",
+"title": "A Chance to Create My Own Path – NYU Abu Dhabi",
 "uni": "I120250893",
 "uni_name": "New York University Abu Dhabi",
 "country": "AE",
@@ -210,22 +66,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Jad Mahmoud Halabi shares his NYUAD academic journey: Graduated with a mechanical engineering degree, he explained why he returned a second time round to become a Global PhD Fellow in Chemistry.",
+"facts": {},
 "hash": "68b638a3cf2f4a4c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "646ce45e3b8f",
 "url": "https://nyuad.nyu.edu/en/academics/graduate-and-phd/phd-programs/global-phd-student-fellowship-in-chemistry/research/spotlight-global-phd-fellow-jasmine-carrothers.html",
-"title": "It’s All About the Chemistry - \n\t\t\tNYU Abu Dhabi",
+"title": "It’s All About the Chemistry – NYU Abu Dhabi",
 "uni": "I120250893",
 "uni_name": "New York University Abu Dhabi",
 "country": "AE",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -233,22 +90,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Jasmine Carrothers, Global PhD Fellow in Chemistry explains how she decided on coming to NYU Abu Dhabi for her PhD studies.",
+"facts": {},
 "hash": "71ba1b63ef639e8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "bf24f68926f2",
 "url": "https://nyuad.nyu.edu/en/academics/graduate-and-phd/phd-programs/global-phd-student-fellowship-in-chemistry/research/spotlight-global-phd-fellow-marieh-handawi.html",
-"title": "“The projects he chooses in his lab are always so unique”  - \n\t\t\tNYU Abu Dhabi",
+"title": "“The projects he chooses in his lab are always so unique” – NYU Abu Dhabi",
 "uni": "I120250893",
 "uni_name": "New York University Abu Dhabi",
 "country": "AE",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -256,22 +114,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Marieh Handawi studies some of the world’s most fascinating crystals. They can bend and even repair themselves.",
+"facts": {},
 "hash": "21e30f617cc8611a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "4fb5aa5a6240",
 "url": "https://nyuad.nyu.edu/en/academics/graduate-and-phd/phd-programs/global-phd-student-fellowship-in-mathematics/research/spotlight-global-phd-fellow-wael-abdrabou.html",
-"title": "“For a researcher, it’s a dream come true.”  - \n\t\t\tNYU Abu Dhabi",
+"title": "“For a researcher, it’s a dream come true.” – NYU Abu Dhabi",
 "uni": "I120250893",
 "uni_name": "New York University Abu Dhabi",
 "country": "AE",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -280,22 +139,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Biology student Wael Abdrabou can quickly process data from his fieldwork in Burkina Faso because of NYU Abu Dhabi’s excellent lab facilities.",
+"facts": {},
 "hash": "a47d6e5188d0611a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "23926ffb1f72",
 "url": "https://nyuad.nyu.edu/en/academics/graduate-and-phd/phd-programs/global-phd-student-fellowship-in-sociology/research/spotlight-global-phd-fellow-wael-abdrabou.html",
-"title": "“For a researcher, it’s a dream come true.”  - \n\t\t\tNYU Abu Dhabi",
+"title": "“For a researcher, it’s a dream come true.” – NYU Abu Dhabi",
 "uni": "I120250893",
 "uni_name": "New York University Abu Dhabi",
 "country": "AE",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -304,22 +164,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Biology student Wael Abdrabou can quickly process data from his fieldwork in Burkina Faso because of NYU Abu Dhabi’s excellent lab facilities.",
+"facts": {},
 "hash": "a47d6e5188d0611a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "2342e27ea540",
 "url": "https://nyuad.nyu.edu/en/academics/graduate-and-phd/phd-programs/global-phd-student-fellowship-in-urban-systems/research/spotlight-global-phd-fellow-ayoola-brimmo.html",
-"title": "Managing Work-Life Balance - \n\t\t\tNYU Abu Dhabi",
+"title": "Managing Work-Life Balance – NYU Abu Dhabi",
 "uni": "I120250893",
 "uni_name": "New York University Abu Dhabi",
 "country": "AE",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -328,41 +189,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Graduate student student from Nigeria proves you can be busy working on your PhD and pursue other meaningful life goals.",
+"facts": {},
 "hash": "e2765a479ccc0bea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "5103f60276ef",
-"url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid/apply-for-financial-aid.html",
-"title": "Apply for Financial Aid - \n\t\t\tNYU Abu Dhabi",
-"uni": "I120250893",
-"uni_name": "New York University Abu Dhabi",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Students who are applying for undergraduate admission and who would like to be considered for need-based institutional aid at NYU Abu Dhabi must submit the CSS Profile for both their custodial and noncustodial parents (if applicable) by the appropriate deadline as listed below.",
-"Application TypeCSS Profile Deadline",
-"The deadline for the noncustodial parent is by 11:59pm Eastern Standard Time (EST) on the date listed:",
-"The information must be submitted no later than the deadline mentioned in our email."
-],
-"hash": "703d3ebe197da4ab",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "62feaae3d2cd",
 "url": "https://www.aud.edu/admissions/graduate-1/graduate-admissions",
-"title": "Graduate Admissions | American University in Dubai (AUD)",
+"title": "Graduate Admissions",
 "uni": "I122640774",
 "uni_name": "American University in Dubai",
 "country": "AE",
@@ -378,36 +216,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Graduate Application Kit, Graduate Admissions Requirements and Program Leaflets.",
+"facts": {
+"tuition": "Non-refundable application fee of AED 420. A reservation deposit (non-refundable) of AED 2,000, which is fully applied toward tuition, is required upon acceptance for admission."
+},
 "hash": "6e58553b4eb8af88",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "7a0d6ded317a",
-"url": "https://www.aud.edu/admissions/graduate-1/graduate-forms",
-"title": "Graduate Forms | American University in Dubai (AUD)",
-"uni": "I122640774",
-"uni_name": "American University in Dubai",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "278b32318d554093",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "7b642a06e68a",
 "url": "https://www.aud.edu/admissions/graduate-programs",
-"title": "Graduate Programs | American University in Dubai (AUD)",
+"title": "Graduate Programs",
 "uni": "I122640774",
 "uni_name": "American University in Dubai",
 "country": "AE",
@@ -420,10 +242,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Our Graduate programs provide the unique opportunity to further your professional and personal goals, while meeting your career challenges and helping you make your mark in the business, education, media and engineering industries.",
+"facts": {},
 "hash": "01cc2eeb8b4322d6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -446,58 +270,22 @@
 "Deadline to apply",
 "Application for ICT Funds Scholarship should be submitted by July 25th for the fall semester and December 15th for the spring semester."
 ],
+"summary": "Apply to any one of our Undergraduate Scholarship and Graduate Scholarship offerings.",
+"facts": {
+"funding": "To apply to any one of our scholarship offerings, refer to our dedicated Scholarship Portal.",
+"duration": "The scholarship entitles the recipient to a waiver of tuition for one academic year (two semesters [fall and spring]/32 credit hours) until graduation.",
+"tuition": "The scholarship entitles the recipient to a waiver of tuition for one academic year (two semesters [fall and spring]/32 credit hours) until graduation."
+},
 "hash": "c2b178c9008f0afa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "a2b3ac6ee3c1",
-"url": "https://www.agu.ae/sub-pages/admissions/jobopportunities.html",
-"title": "Internship & Careers in Dubai - Al Ghurair University",
-"uni": "I124866261",
-"uni_name": "Al Ghurair University",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "a85ce19a1b6c80b4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "29b54dcbc94c",
-"url": "https://ud.ac.ae/alumni-friends-of-university-of-dubai-scholarship-fund-financial-aid",
-"title": "Alumni & Friends Scholarship Fund | University of DubaiTestimonials",
-"uni": "I132806614",
-"uni_name": "University of Dubai",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4692b172a1d16631",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "17944ed976f3",
 "url": "https://ud.ac.ae/apply/graduate-program",
-"title": "Graduate Program Admissions | University of Dubai",
+"title": "Graduate Program Admissions",
 "uni": "I132806614",
 "uni_name": "University of Dubai",
 "country": "AE",
@@ -508,16 +296,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Apply to master's and PhD graduate programs at University of Dubai. Start your application, review admission steps, and advance your career in Dubai, UAE today.",
+"facts": {},
 "hash": "421818a6858ca493",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "1c8c9b280d5f",
 "url": "https://ud.ac.ae/apply/graduate-program-step-2",
-"title": "Graduate Program Application – Step 2 | UD",
+"title": "Graduate Program Application – Step 2",
 "uni": "I132806614",
 "uni_name": "University of Dubai",
 "country": "AE",
@@ -528,16 +318,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Complete Step 2 of University of Dubai's graduate program application. Submit your academic and personal details to pursue a master's degree at UD in Dubai.",
+"facts": {},
 "hash": "421818a6858ca493",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "894bc4e4bb4b",
 "url": "https://ud.ac.ae/apply/phd-program",
-"title": "PhD Program Application | University of Dubai",
+"title": "PhD Program Application",
 "uni": "I132806614",
 "uni_name": "University of Dubai",
 "country": "AE",
@@ -548,16 +340,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Apply to a PhD program at University of Dubai. Advance your research career with doctoral studies in business, engineering and IT at a leading Dubai university.",
+"facts": {},
 "hash": "421818a6858ca493",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "8d3477b88860",
 "url": "https://gmu.ac.ae/admissions-apply",
-"title": "Registration | Admission | Apply Now | Gulf Medical University",
+"title": "Registration",
 "uni": "I163074564",
 "uni_name": "Gulf Medical University",
 "country": "AE",
@@ -565,24 +359,26 @@
 "degrees": [
 "doctoral"
 ],
-"subjects": [
-"medicine"
-],
+"subjects": [],
 "intake_2027": true,
 "snippets": [
 "Fall Admissions (2027-28)",
 "Enquire for AY 2027–28"
 ],
+"summary": "GMU offers accredited medical and health sciences programs with hands-on clinical training and research opportunities.",
+"facts": {
+"funding": "NAFIS Full Scholarship"
+},
 "hash": "e9702ee6f123135f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "e884560827b9",
 "url": "https://gmu.ac.ae/college-of-health-sciences/master-of-science-in-medical-ultrasound-msc-mus",
-"title": "Master of Science in Medical Ultrasound - Gulf Medical University",
+"title": "Master of Science in Medical Ultrasound",
 "uni": "I163074564",
 "uni_name": "Gulf Medical University",
 "country": "AE",
@@ -596,22 +392,25 @@
 ],
 "intake_2027": true,
 "snippets": [],
+"summary": "Ultrasound stands as a cornerstone in modern medical diagnostics, offering a non-invasive and radiation-free method to visualize the body's internal structures.",
+"facts": {
+"duration": "MUS program is delivered over 2 years (42 credit hours) with program learning outcomes aligned to Level 7 of the National Qualifications Framework (QF Emirates)."
+},
 "hash": "c8aec627c2764abb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "d28baa915913",
 "url": "https://gmu.ac.ae/cop_news/from-pharmd-to-phd-scholarship-a-students-journey",
-"title": "PharmD to PhD Scholarship: A Student’s Journey - Gulf Medical University",
+"title": "PharmD to PhD Scholarship: A Student’s Journey",
 "uni": "I163074564",
 "uni_name": "Gulf Medical University",
 "country": "AE",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -621,56 +420,20 @@
 "snippets": [
 "Strategic Plan 2023-2027"
 ],
-"hash": "9f17c4cfe5f7e228",
+"summary": "The field of pharmacy is constantly evolving and changing, with many new career paths opening up for pharmacists beyond conventional roles.",
+"facts": {
+"funding": "From PharmD to PhD Scholarship: A Student’s Journey"
+},
+"hash": "dc8f5fd905990f3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "77574cc11db1",
-"url": "https://www.ku.ac.ae/admissions/graduate-admissions/graduate-admissions-procedure",
-"title": "Khalifa University – Graduate Admissions Procedure",
-"uni": "I176601375",
-"uni_name": "Khalifa University of Science and Technology",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "794a6d054c9a9044",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "c43ee8571704",
-"url": "https://www.ku.ac.ae/admissions/graduate-admissions/graduate-admissions-required-documents",
-"title": "Graduate Admissions - Required Documents - Khalifa University",
-"uni": "I176601375",
-"uni_name": "Khalifa University of Science and Technology",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "9ffa8ccc7d1411eb",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "d41f36f73eac",
 "url": "https://www.ku.ac.ae/admissions/graduate-admissions/graduate-admissions-requirements",
-"title": "Postgraduate Admissions - Khalifa University",
+"title": "Postgraduate Admissions",
 "uni": "I176601375",
 "uni_name": "Khalifa University of Science and Technology",
 "country": "AE",
@@ -685,16 +448,21 @@
 "Postgraduate Admissions for Fall 2027 are now open for PhD programs only.",
 "Applications will be accepted until 1 February 2027. Prospective Master's applicants are invited to register their interest using the provided link to receive a notification once Master's applications open."
 ],
+"summary": "Applications will be accepted until 1 February 2027. Prospective Master's applicants are invited to register their interest using the provided link to receive a notification once Master's applications open.",
+"facts": {
+"tuition": "*Application Fee: 200 AED, inclusive of VAT, paid upon submitting the application.",
+"funding": "Step 3 : Review the Scholarships for Postgraduate Students"
+},
 "hash": "61df6a4192ba6c53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "a8fe9a7634c2",
 "url": "https://www.ku.ac.ae/admissions/graduate-admissions/graduate-program-modes-of-study",
-"title": "Graduate Program - Modes of Study - Khalifa University",
+"title": "Graduate Program – Modes of Study",
 "uni": "I176601375",
 "uni_name": "Khalifa University of Science and Technology",
 "country": "AE",
@@ -705,10 +473,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Students can be admitted on a full-time or a part-time basis, depending on the program of study. Full-time: Students are required to register for 3-4 courses each semester (9-12 credit hours or equivalent). Part-time: Students are required to register for 2 courses each semester (6 credit hours or e",
+"facts": {},
 "hash": "f1fa09cc227b234b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -761,7 +531,7 @@
 {
 "id": "b7cce2665e93",
 "url": "https://www.aus.edu/admissions/doctoral-degrees/deadlines-for-doctoral-admissions",
-"title": "Deadlines and Important Dates | American University of Sharjah",
+"title": "Deadlines and Important Dates",
 "uni": "I199440890",
 "uni_name": "American University of Sharjah",
 "country": "AE",
@@ -778,37 +548,46 @@
 "File Completion for Spring 2027",
 "Deadline for Spring 2027 applicants without Graduate Assistantship"
 ],
+"summary": "Make sure you give yourself enough time to complete your application. Dates are tentative and are subject to change.",
+"facts": {
+"funding": "Grants and Scholarships"
+},
 "hash": "aa874cab3416ab9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "537fd9eb9c32",
 "url": "https://www.aus.edu/admissions/doctoral-degrees/doctoral-degrees-tuition-and-fees-2019-2020",
-"title": "Doctoral Degrees Tuition and Fees 2019-2020 | American University of Sharjah",
+"title": "Doctoral Degrees Tuition and Fees 2019-2020",
 "uni": "I199440890",
 "uni_name": "American University of Sharjah",
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Our doctoral programs are one of the best investments you can make in your future. Doctoral Tuition Fees 2019–2020* Program Tuition/Hour (AED) Total Courses Minimum Credit Hours Total Tuition Cost (AED) Doctor of Philosophy in Engineering–Engineering Systems Management** AED 4,750 8 48 228,000 *Tuit",
+"facts": {
+"funding": "Grants and Scholarships",
+"tuition": "Doctoral Degrees Tuition and Fees 2019-2020",
+"duration": "** A minimum 24 credits will be on dissertation"
+},
 "hash": "6b94985a9c590cc9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "49b0c095ebdd",
 "url": "https://www.aus.edu/admissions/doctoral-degrees/tuition-and-fees",
-"title": "Tuition and Fees | American University of Sharjah",
+"title": "Tuition and Fees",
 "uni": "I199440890",
 "uni_name": "American University of Sharjah",
 "country": "AE",
@@ -827,16 +606,22 @@
 "snippets": [
 "Doctoral Tuition Fees 2026–2027*"
 ],
+"summary": "Our doctoral programs are one of the best investments you can make in your future.",
+"facts": {
+"funding": "Grants and Scholarships",
+"tuition": "Doctoral Tuition Fees 2026–2027*",
+"duration": "**Minimum of 24 credits of coursework and a minimum of 30 credits will be on the dissertation"
+},
 "hash": "d033aa0d8350545c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "687821e7350f",
 "url": "https://www.aus.edu/admissions/masters-degrees/admission-requirements",
-"title": "Admission Requirements | American University of Sharjah",
+"title": "Admission Requirements",
 "uni": "I199440890",
 "uni_name": "American University of Sharjah",
 "country": "AE",
@@ -848,16 +633,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "As a leading university in the Gulf, American University of Sharjah provides world-class, American-style liberal arts education for students from around the world",
+"facts": {
+"funding": "Grants and Scholarships"
+},
 "hash": "988b3e948eafbd7a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "7e90e9d6380e",
 "url": "https://www.aus.edu/admissions/masters-degrees/deadlines-and-important-dates-for-masters-admissions",
-"title": "Deadlines and Important Dates | American University of Sharjah",
+"title": "Deadlines and Important Dates",
 "uni": "I199440890",
 "uni_name": "American University of Sharjah",
 "country": "AE",
@@ -874,16 +663,20 @@
 "File Completion for Spring 2027",
 "Deadline for Spring 2027 applicants without Graduate Assistantship"
 ],
+"summary": "Make sure you give yourself enough time to complete your application. Dates are tentative and are subject to change.",
+"facts": {
+"funding": "Grants and Scholarships"
+},
 "hash": "45cf7c800e4b7399",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "b809186ed2fe",
 "url": "https://www.aus.edu/admissions/masters-degrees/graduate-prospectus",
-"title": "Prospectus | American University of Sharjah",
+"title": "Prospectus",
 "uni": "I199440890",
 "uni_name": "American University of Sharjah",
 "country": "AE",
@@ -895,16 +688,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Whether you intend to pursue a career in business, academia or industry, our range of graduate programs will be tailored around your needs. Our graduate prospectus provides you with information about life on our multicultural campus, the courses and programs we offer and details about the applicatio",
+"facts": {
+"funding": "Grants and Scholarships"
+},
 "hash": "89e468e8a2678d7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "5b8bf32c64eb",
 "url": "https://www.aus.edu/admissions/masters-degrees/graduate-tuition-and-fees",
-"title": "Tuition and Fees | American University of Sharjah",
+"title": "Tuition and Fees",
 "uni": "I199440890",
 "uni_name": "American University of Sharjah",
 "country": "AE",
@@ -923,16 +720,21 @@
 "Graduate Tuition Fees 2026-2027*",
 "Residential Halls Fees Academic Year 2026–2027*"
 ],
+"summary": "Our graduate programs are one of the best investments you can make in your future!",
+"facts": {
+"funding": "Grants and Scholarships",
+"tuition": "Graduate Tuition Fees 2026-2027*"
+},
 "hash": "06d7b006eea3aa2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "a4feafce32ab",
 "url": "https://www.aus.edu/admissions/masters-degrees/masters-programs/graduate-tuition-and-fees-2019-2020",
-"title": "Graduate Tuition and Fees 2019-2020 | American University of Sharjah",
+"title": "Graduate Tuition and Fees 2019-2020",
 "uni": "I199440890",
 "uni_name": "American University of Sharjah",
 "country": "AE",
@@ -946,36 +748,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Our graduate programs are one of the best investments you can make in your future!",
+"facts": {
+"funding": "Grants and Scholarships",
+"tuition": "Graduate Tuition and Fees 2019-2020"
+},
 "hash": "19e9738239758aa5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "eaa031a1e8b1",
-"url": "https://www.uaeu.ac.ae/ar/admission/undergraduate-scholarships.shtml",
-"title": "المنح الدراسية لبرامج البكالوريوس",
-"uni": "I201726411",
-"uni_name": "United Arab Emirates University",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "f35f8f2f9f141e0f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "77fdcf632591",
 "url": "https://cu.ac.ae/admissions/graduate/requirements",
-"title": "Graduate Admission Requirements – City University Ajman",
+"title": "Graduate Admission Requirements",
 "uni": "I2799651553",
 "uni_name": "City University Ajman",
 "country": "AE",
@@ -992,56 +779,20 @@
 "snippets": [
 "CUA may withdraw an application, revoke an admission offer, or cancel enrollment where documents are falsified, altered or misleading; required documents are not submitted by the deadline; or personal, academic or financial information is misrepresented."
 ],
-"hash": "59237f5086107adf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"summary": "All applicants seeking admission to a graduate program must submit the required documents and meet the criteria outlined below. The admissibility of…",
+"facts": {
+"duration": "May take a maximum of six credit hours from the MBA program in the first semester of study (two terms), not including intensive English courses."
 },
-{
-"id": "5887bca93106",
-"url": "https://cu.ac.ae/admissions/graduate/transfer-credit",
-"title": "Graduate Transfer Credit – City University Ajman",
-"uni": "I2799651553",
-"uni_name": "City University Ajman",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "d36dbf16ec23740e",
+"hash": "1530fe7cefa91151",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "5fc715f8764b",
-"url": "https://cu.ac.ae/admissions/scholarships",
-"title": "Scholarship Office – City University Ajman",
-"uni": "I2799651553",
-"uni_name": "City University Ajman",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "3e1f9ef512d75b69",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "35a1fed494fb",
 "url": "https://cu.ac.ae/graduate-tuition-fees",
-"title": "Graduate Tuition Fees – City University Ajman",
+"title": "Graduate Tuition Fees",
 "uni": "I2799651553",
 "uni_name": "City University Ajman",
 "country": "AE",
@@ -1058,11 +809,16 @@
 "snippets": [
 "However, if the refund request is submitted before the beginning of classes, the student may receive a refund for Activity Fees and Books only."
 ],
-"hash": "f1da484a132a1444",
+"summary": "Standard payment: All Students must pay 100% of their fees in advance at the time of admission or semester registration.",
+"facts": {
+"duration": "Thesis Extension (0 CH) – every 6 months for maximum 3 years total extensions.",
+"tuition": "(Lump-sum amount for limited period) 15,000 including admission, registration, and tuition fees for 24 CH."
+},
+"hash": "631d6f8b6851d4cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "0a32b60c10ea",
@@ -1073,7 +829,6 @@
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1088,31 +843,54 @@
 "Applicants nominated for admission are required to reserve their seat by paying AED 12,000 within the specified deadline.",
 "Pay any remaining tuition fees within the specified deadline and in accordance with the University's financial regulations and payment instructions."
 ],
+"summary": "Explore the available Doctoral programs across our colleges and select a college to view the programs and specializations offered.",
+"facts": {
+"funding": "04Explore Scholarships and Benefits",
+"language": "Applicants to Doctoral programs taught in English must obtain one of the following minimum scores:",
+"duration": "English language proficiency test results are valid for two years from the date of the examination.",
+"tuition": "Application Fee – AED 500 (non-refundable)."
+},
 "hash": "58566841a17a5578",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "4b52da3b63eb",
 "url": "https://www.sharjah.ac.ae/Admissions/Postgraduate-Admission-FAQs",
-"title": "Postgraduate Admission FAQs",
+"title": "Frequently Asked Questions About Postgraduate Admissions",
 "uni": "I29891158",
 "uni_name": "University of Sharjah",
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters"
+"masters",
+"doctoral"
 ],
-"subjects": [],
+"subjects": [
+"law",
+"social-sciences"
+],
 "intake_2027": false,
-"snippets": [],
-"hash": "bbbe17e02c5dad23",
+"snippets": [
+"If any documents are missing, you must submit them within the deadline given to you.",
+"When does the application period open?",
+"The program may not be open for admission in the current semester, the application period may be closed, or the available places may have been filled.",
+"You must reserve your place by paying the required fee within the stated deadline, complete any documents or conditions listed in your admission letter, register for courses during the registration period and pay the remaining tuition fees."
+],
+"summary": "The University of Sharjah offers Postgraduate Diploma, Master’s and Doctoral programs.",
+"facts": {
+"funding": "06Fees, Scholarships and Discounts",
+"language": "Yes, for programs taught in English.",
+"duration": "English test results are valid for two years from the test date.",
+"tuition": "The application fee is AED 500 per application for all postgraduate degree levels."
+},
+"hash": "6545f7634c0e0885",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "507084dd84ca",
@@ -1128,106 +906,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "تعرّف على برامج الدكتوراه المقدمة في مختلف الكليات، واختر الكلية لاستعراض البرامج والتخصصات المتاحة.",
+"facts": {},
 "hash": "fba28e7926fed760",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "89b2d2a07936",
-"url": "https://www.mbru.ac.ae/faqs/i-am-a-high-school-graduate-can-i-apply",
-"title": "I am a high school graduate. Can I apply? - MBRU",
-"uni": "I4210108087",
-"uni_name": "Mohammed Bin Rashid University of Medicine and Health Sciences",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "ae41dc8771141fff",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "25fdd034bb41",
-"url": "https://www.mbru.ac.ae/faqs/i-am-a-high-school-graduate-can-i-apply-2",
-"title": "I am a high school graduate. Can I apply? - MBRU",
-"uni": "I4210108087",
-"uni_name": "Mohammed Bin Rashid University of Medicine and Health Sciences",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "ae41dc8771141fff",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "687dc57c5190",
-"url": "https://www.mbru.ac.ae/faqs/i-am-a-postgraduate-student-who-received-an-mbru-scholarship-what-is-the-duration-of-my-scholarship",
-"title": "I am a postgraduate student who received an MBRU scholarship, what is the duration of my scholarship? - MBRU",
-"uni": "I4210108087",
-"uni_name": "Mohammed Bin Rashid University of Medicine and Health Sciences",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "f0e9a03a1e8fbd25",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "2074da1a65a6",
-"url": "https://www.mbru.ac.ae/faqs/i-am-an-mbbs-student-what-is-the-deadline-to-apply-for-future-doctors-scholarship",
-"title": "I am an MD student, what is the deadline to apply for Future Doctors Scholarship? - MBRU",
-"uni": "I4210108087",
-"uni_name": "Mohammed Bin Rashid University of Medicine and Health Sciences",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [
-"I am an MD student, what is the deadline to apply for Future Doctors Scholarship?"
-],
-"hash": "c9802bee4fa06f0f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "6a87b1c4ad1f",
 "url": "https://www.mbru.ac.ae/faqs/what-does-the-admissions-committee-evaluate-in-master-of-science-in-biomedical-sciences-when-making-the-admission-decisions",
-"title": "What does the Admissions Committee evaluate in Master of Science in Biomedical Sciences when making the admission decisions? - MBRU",
+"title": "What does the Admissions Committee evaluate in Master of Science in Biomedical Sciences when making the admission decisions?",
 "uni": "I4210108087",
 "uni_name": "Mohammed Bin Rashid University of Medicine and Health Sciences",
 "country": "AE",
@@ -1241,22 +931,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Undergraduate studies performance, letters of recommendation, previous academic and / or professional experience are the main criteria for evaluation",
+"facts": {},
 "hash": "e50de6cf8f5aa04b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "d928488168f0",
 "url": "https://www.mbru.ac.ae/faqs/what-does-the-phd-bms-admissions-committee-evaluate-when-making-the-admission-decisions",
-"title": "What does the PhD-BMS Admissions Committee evaluate when making the admission decisions? - MBRU",
+"title": "What does the PhD-BMS Admissions Committee evaluate when making the admission decisions?",
 "uni": "I4210108087",
 "uni_name": "Mohammed Bin Rashid University of Medicine and Health Sciences",
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1264,38 +955,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Undergraduate studies performance, letters of recommendation, previous academic and/or professional experience are the main criteria for evaluation. Matching the research topic interest with an appropriate faculty member is also important.",
+"facts": {},
 "hash": "fbf66b581fdfec52",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "4d9738e27239",
-"url": "https://www.mbru.ac.ae/faqs/what-is-the-deadline-to-apply-for-the-future-doctors-scholarship",
-"title": "I am an MD student, how long does it take for the Future Doctors Scholarship to be announced? - MBRU",
-"uni": "I4210108087",
-"uni_name": "Mohammed Bin Rashid University of Medicine and Health Sciences",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "47d31e9c50459229",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "51aa9b16fe4a",
 "url": "https://www.mbru.ac.ae/graduate-medical-education/fellowship-admissions",
-"title": "Fellowship Admissions - MBRU",
+"title": "Fellowship Admissions",
 "uni": "I4210108087",
 "uni_name": "Mohammed Bin Rashid University of Medicine and Health Sciences",
 "country": "AE",
@@ -1316,16 +987,20 @@
 "Applications Open",
 "Application Submission Deadline"
 ],
+"summary": "Shortlisted candidates are notified by email and through the application portal and must book an interview slot within 48 hours.",
+"facts": {
+"duration": "Typically, candidates should be within 5 years of completing the residency program."
+},
 "hash": "f53ab8e2f5d44488",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "f4ab399a9cdf",
 "url": "https://amityuniversity.ae/degree/doctorate/engineering/doctor-of-philosophy",
-"title": "CAA accredited International University in Dubai | Amity University Dubai UAE",
+"title": "CAA accredited International University in Dubai",
 "uni": "I4210126505",
 "uni_name": "Amity University",
 "country": "AE",
@@ -1342,16 +1017,20 @@
 "snippets": [
 "ADMISSIONS OPEN - JAN 2027"
 ],
+"summary": "Join Amity University Dubai, a CAA-accredited international university offering globally recognised degrees. Study in Dubai and unlock opportunities for a brighter future.",
+"facts": {
+"funding": "50%Scholarships Available"
+},
 "hash": "1922df5d4f298af5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "a4e1ac1d58ff",
 "url": "https://amityuniversity.ae/degree/masters-degrees/architecture-and-design/masters-in-interior-design",
-"title": "Master's Degree Courses, Dubai, UAE | Amity University Dubai",
+"title": "Master's Degree Courses, Dubai, UAE",
 "uni": "I4210126505",
 "uni_name": "Amity University",
 "country": "AE",
@@ -1365,16 +1044,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore the master's degrees on offer at Amity University Dubai, one of the top universities in the UAE. Interested in doing a master's degree in Dubai? Book a consultation now.",
+"facts": {
+"duration": "Master's programmes typically range from 16 months to two years in duration and are structured to",
+"funding": "Does Amity University Dubai offer scholarships for master's degree applicants?"
+},
 "hash": "c9c5095ea56e5772",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "ed0454668e9c",
 "url": "https://amityuniversity.ae/degree/masters-degrees/business/executive-master-of-business-administration",
-"title": "EMBA in Dubai | Executive MBA Programmes | Amity University Dubai",
+"title": "EMBA in Dubai – Executive MBA Programmes",
 "uni": "I4210126505",
 "uni_name": "Amity University",
 "country": "AE",
@@ -1385,18 +1069,23 @@
 "subjects": [
 "business"
 ],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [],
-"hash": "9b4cd76550ced05f",
+"summary": "Elevate your career with Amity University Dubai's Executive MBA programme, tailored for working professionals. Strengthen leadership skills and achieve your goals. Apply now!",
+"facts": {
+"duration": "2 Years (Part-time)",
+"funding": "Are scholarship opportunities available at Amity University Dubai?"
+},
+"hash": "59240989bfeb1b21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "df7d2901eda2",
 "url": "https://amityuniversity.ae/degree/masters-degrees/business/master-of-business-administration",
-"title": "MBA in Dubai | MBA Courses (Programmes) in UAE | Amity University Dubai",
+"title": "MBA in Dubai – MBA Courses (Programmes) in UAE",
 "uni": "I4210126505",
 "uni_name": "Amity University",
 "country": "AE",
@@ -1407,13 +1096,18 @@
 "subjects": [
 "business"
 ],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [],
-"hash": "fb4b085c269c44da",
+"summary": "Advance your career with Amity University Dubai's MBA programme. Experience world-class business education in Dubai with excellent placement opportunities. Apply today.",
+"facts": {
+"duration": "This one-year course consists of 30 credit hours, with classes held in the evenings.",
+"funding": "Are there any scholarships available for MBA students?"
+},
+"hash": "65d0158696204a43",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "1871cea267b4",
@@ -1429,18 +1123,23 @@
 "subjects": [
 "social-sciences"
 ],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [],
-"hash": "fe1eb1a6f6d32ff5",
+"summary": "Amity University Dubai's Master’s (MA) in Applied Psychology degree gives you the flexibility to pursue a career in marketing, teaching, counselling or social work. Enrol now.",
+"facts": {
+"duration": "This two-year master's degree offers a unique opportunity to gain advanced analytical and reporting skills that can be applied in different industries such as business, healthcare, education, non-profit organisations, government, social services, and law.",
+"funding": "Are there scholarship opportunities available for the Master of Science in Psychology?"
+},
+"hash": "e02483dd391915ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "d6839424a40f",
 "url": "https://amityuniversity.ae/degree/masters-degrees/science/master-of-science-forensic-sciences",
-"title": "Master of Forensic Sciences in UAE | Forensic Science Degrees in Dubai",
+"title": "Master of Forensic Sciences in UAE – Forensic Science Degrees in Dubai",
 "uni": "I4210126505",
 "uni_name": "Amity University",
 "country": "AE",
@@ -1453,118 +1152,22 @@
 "law",
 "business"
 ],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [],
-"hash": "5e280c8b83fef67d",
+"summary": "Explore advanced forensic science courses in Dubai, earn a top-tier forensic science degree, and prepare for a rewarding career in the UAE. Enroll Now!",
+"facts": {
+"funding": "Are there any scholarships or financial aid options available for international students at Amity University Dubai?"
+},
+"hash": "00f6010220cec2dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "04afa67797de",
-"url": "https://sorbonne.ae/ar/education/apply-now/fees-scholarships/scholarships",
-"title": "المنح الدراسية | منح دراسية مرموقة في الإمارات | جامعة السوربون أبوظبي",
-"uni": "I4210141120",
-"uni_name": "Sorbonne University Abu Dhabi",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"For continuing students, the application deadline is communicated each semester via the official University email.",
-"• Students are encouraged to submit a complete application by each published scholarship deadline."
-],
-"hash": "087ab1c94532b5bf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "cd7f085d06d2",
-"url": "https://sorbonne.ae/education/apply-now/fees-scholarships/scholarships",
-"title": "Scholarships | Prestigious scholarships UAE | Sorbonne Abu Dhabi",
-"uni": "I4210141120",
-"uni_name": "Sorbonne University Abu Dhabi",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"humanities",
-"law",
-"environment"
-],
-"intake_2027": false,
-"snippets": [
-"For continuing students, the application deadline is communicated each semester via the official University email.",
-"Students are encouraged to submit a complete application by each published scholarship deadline."
-],
-"hash": "00c1f081f17e218e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "eae6dbc416cc",
-"url": "https://sorbonne.ae/education/apply-now/postgraduate",
-"title": "Inscription en Master | Masters d’excellence | Sorbonne Abu Dhabi",
-"uni": "I4210141120",
-"uni_name": "Sorbonne University Abu Dhabi",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Pour la rentrée de septembre 2027/2028, les étudiants souhaitant s’inscrire à un programme de master doivent soumettre leur candidature au plus tard le 30 juin 2027. Veuillez noter que les décisions d’admission sont prises en fonction du respect des conditions d’admission du programme et des places ",
-"Les admissions pour les programmes suivants ne sont pas ouvertes pour la rentrée de septembre 2027:"
-],
-"hash": "7c2a7b1df559263d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "a17a4b4504fd",
-"url": "https://sorbonne.ae/education/apply-now/undergraduate",
-"title": "Inscription en Licence | Diplômes de licence prestigieux | Sorbonne Abu Dhabi",
-"uni": "I4210141120",
-"uni_name": "Sorbonne University Abu Dhabi",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Pour la rentrée de septembre 2027/2028, les étudiants souhaitant s’inscrire à un programme de premier cycle doivent soumettre leur candidature au plus tard le 30 juin 2027. Veuillez noter que les décisions d’admission sont prises en fonction du respect des conditions d’admission du programme et des "
-],
-"hash": "8e0cc8ef2a32aac7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "45e20fcc9766",
 "url": "https://sorbonne.ae/fr/education/apply-now/fees-scholarships/scholarships",
-"title": "Bourses | Bourses prestigieuses aux Émirats arabes unis | Sorbonne Abu Dhabi",
+"title": "Bourses – Bourses prestigieuses aux Émirats arabes unis",
 "uni": "I4210141120",
 "uni_name": "Sorbonne University Abu Dhabi",
 "country": "AE",
@@ -1577,62 +1180,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Obtenez une bourse prestigieuse à Abu Dhabi. Accédez à l’excellence de l’enseignement français grâce à nos aides financières basées sur le mérite. Assurez le financement de votre parcours.",
+"facts": {
+"funding": "Frais de Scolarité et Bourses"
+},
 "hash": "0b5a0f2be5b2d4fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "84534ee8801e",
-"url": "https://www.sorbonne.ae/ar/education/apply-now/fees-scholarships/scholarships",
-"title": "المنح الدراسية | منح دراسية مرموقة في الإمارات | جامعة السوربون أبوظبي",
-"uni": "I4210141120",
-"uni_name": "Sorbonne University Abu Dhabi",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"For continuing students, the application deadline is communicated each semester via the official University email.",
-"• Students are encouraged to submit a complete application by each published scholarship deadline."
-],
-"hash": "087ab1c94532b5bf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "3de9f2599dee",
-"url": "https://www.sorbonne.ae/education/apply-now/fees-scholarships/scholarships",
-"title": "المنح الدراسية | منح دراسية مرموقة في الإمارات | جامعة السوربون أبوظبي",
-"uni": "I4210141120",
-"uni_name": "Sorbonne University Abu Dhabi",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"For continuing students, the application deadline is communicated each semester via the official University email.",
-"• Students are encouraged to submit a complete application by each published scholarship deadline."
-],
-"hash": "087ab1c94532b5bf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "96f7dd349cae",
 "url": "https://www.sorbonne.ae/fr/education/apply-now/fees-scholarships/scholarships",
-"title": "Bourses | Bourses prestigieuses aux Émirats arabes unis | Sorbonne Abu Dhabi",
+"title": "Bourses – Bourses prestigieuses aux Émirats arabes unis",
 "uni": "I4210141120",
 "uni_name": "Sorbonne University Abu Dhabi",
 "country": "AE",
@@ -1645,36 +1206,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Obtenez une bourse prestigieuse à Abu Dhabi. Accédez à l’excellence de l’enseignement français grâce à nos aides financières basées sur le mérite. Assurez le financement de votre parcours.",
+"facts": {
+"funding": "Frais de Scolarité et Bourses"
+},
 "hash": "0b5a0f2be5b2d4fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "832a8a7353cd",
-"url": "https://www.mdx.ac.ae/admissions/required-documents-for-admissions",
-"title": "Required Documents for Admissions | Middlesex University Dubai",
-"uni": "I4210144355",
-"uni_name": "Middlesex University Dubai",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "03091bb5f96984d1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "9d33d9111e79",
 "url": "https://www.spjain.ae/programs/postgraduate/master-of-applied-finance-and-wealth-management/scholarships",
-"title": "Master of Applied Finance and Wealth Management Scholarship | SP Jain  Global",
+"title": "Master of Applied Finance and Wealth Management Scholarship – SP Jain Global",
 "uni": "I4403386595",
 "uni_name": "S P Jain School of Global Management",
 "country": "AE",
@@ -1688,10 +1233,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Apply for the MFWM Scholarship at SP Jain School of Global Management. Designed to support meritorious students.",
+"facts": {
+"funding": "Scholarships: AN OVERVIEW",
+"duration": "The Best International MBAs: 1-Year Programs"
+},
 "hash": "b0fd8fe87947f6f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1715,10 +1265,15 @@
 "ACADEMIC YEAR 2027–29 ACADEMIC YEAR 2026–28 ACADEMIC YEAR 2025-27 ACADEMIC YEAR 2024-26 ACADEMIC YEAR 2024-25 ACADEMIC YEAR 2023-24 ACADEMIC YEAR 2022-23",
 "Dubai campus (March 2027)"
 ],
+"summary": "Apply for the 2027 Master of AI in Business at SP Jain Global in Dubai or Sydney. Check eligibility, entrance tests and application steps.",
+"facts": {
+"duration": "Only test scores obtained in the last 2 years are valid.",
+"tuition": "All shortlisted applicants are required to pay a non-refundable evaluation fee of USD 60. Step 3: Results"
+},
 "hash": "461ad7340c6f4bb1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1744,16 +1299,21 @@
 "March 2027 Intake",
 "January 15, 2027"
 ],
+"summary": "Find 2027 fee details for the Master of AI in Business at SP Jain Global, including tuition, insurance, visa fees and payment deadlines in Dubai or Sydney.",
+"facts": {
+"duration": "Total Fees for 2 Years",
+"tuition": "Total Fees for 2 Years"
+},
 "hash": "09124dd86c123d2c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "5bacb71a7ef8",
 "url": "https://www.spjain.ae/programs/postgraduate/master-of-artificial-intelligence-in-business/scholarships",
-"title": "Scholarships | Master of Artificial Intelligence in Business | SP Jain",
+"title": "Master of Artificial Intelligence in Business – SP Jain",
 "uni": "I4403386595",
 "uni_name": "S P Jain School of Global Management",
 "country": "AE",
@@ -1767,16 +1327,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "To encourage meritorious students to excel further in their academic and career paths, we offer Merit and Diversity scholarships. Learn more.",
+"facts": {
+"funding": "Master of AI in Business: Scholarships",
+"duration": "The Best International MBAs: 1-Year Programs"
+},
 "hash": "cadccbd17e733363",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "1982e5e8b298",
 "url": "https://www.spjain.ae/programs/postgraduate/master-of-management/admission-process",
-"title": "Master of Management Admissions 2026 | SP Jain Global Sydney",
+"title": "Master of Management Admissions 2026 – SP Jain Global Sydney",
 "uni": "I4403386595",
 "uni_name": "S P Jain School of Global Management",
 "country": "AE",
@@ -1792,16 +1357,20 @@
 "ADMISSIONS OPEN FOR January 2027",
 "VIEW ACADEMIC CALENDAR FOR JANUARY 2027"
 ],
+"summary": "View SP Jain Global’s MoM admissions process. Check eligibility, English proficiency, application steps, and interview requirements for the September 2026 intake.",
+"facts": {
+"duration": "Only test scores obtained within the last two years are valid."
+},
 "hash": "b096df848167aa4f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "8db43fb1f43b",
 "url": "https://www.spjain.ae/programs/postgraduate/master-of-management/scholarships",
-"title": "Scholarships | Master of management | SP Jain",
+"title": "Master of management – SP Jain",
 "uni": "I4403386595",
 "uni_name": "S P Jain School of Global Management",
 "country": "AE",
@@ -1814,38 +1383,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "To encourage meritorious students to excel further in their academic and career paths, we offer Merit and Diversity scholarships. Learn more.",
+"facts": {
+"funding": "SP Jain scholarships are awarded on merit, based on the criteria applicable to each scholarship category.",
+"duration": "The Best International MBAs: 1-Year Programs"
+},
 "hash": "8974dcc78fe46dba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "267b3784a3f9",
-"url": "https://www.spjain.ae/programs/undergraduate/bba/fees-sep-2027",
-"title": "BBA Tuition Fees for September 2027 at SP Jain Global",
-"uni": "I4403386595",
-"uni_name": "S P Jain School of Global Management",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"September 2027 intake",
-"Apply and enrol by January 31, 2027, for a rebate of USD 1000. The waiver is for the Academic Year 2027-28 only.",
-"Semester 1: July 31, 2027",
-"Semester 2: December 01, 2027"
-],
-"hash": "1ba5c4d3d2001427",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1857,61 +1403,19 @@
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": true,
 "snippets": [],
+"summary": "Learn about Manipal University Dubai admission requirements, deadlines, and how to apply for bachelor's, master's, foundation & doctoral programs. Plan Now!",
+"facts": {
+"funding": "Apply for Scholarship"
+},
 "hash": "a7eaa94ee89de437",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "d81aa6264df7",
-"url": "https://www.manipaldubai.com/apply-for-scholarship",
-"title": "Apply for Scholarships in Dubai | Manipal University Dubai",
-"uni": "I4405253056",
-"uni_name": "Manipal Academy of Higher Education, Dubai",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"In the Admission Year 2026-2027, Manipal Academy of Higher Education - MAHE, Dubai Campus is offering the following scholarships recognizing the merit of deserving candidates:",
-"Explore our range of scholarships, review the eligibility criteria, and apply with the required documents before the deadline."
-],
-"hash": "8c14417257c3968b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "6f416d8378ed",
-"url": "https://www.manipaldubai.com/blogs/tips-for-fresh-graduates",
-"title": "Tips for Fresh Graduates",
-"uni": "I4405253056",
-"uni_name": "Manipal Academy of Higher Education, Dubai",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "5ef43affd67a15c5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1923,7 +1427,6 @@
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1931,42 +1434,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Understand what a PhD degree is, its eligibility, duration, admission process, and career opportunities in academia, research, and industry.",
+"facts": {
+"funding": "Apply for Scholarship"
+},
 "hash": "3eda08b7569363c0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "92f07ad38054",
-"url": "https://www.manipaldubai.com/how-to-apply",
-"title": "How to Apply for Manipal University Dubai Admissions",
-"uni": "I4405253056",
-"uni_name": "Manipal Academy of Higher Education, Dubai",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "be13bfe92497e2cd",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "3b33cba09c17",
 "url": "https://www.manipaldubai.com/programs/phd-in-biotechnology",
-"title": "PhD in Biotechnology | Manipal University Dubai",
+"title": "PhD in Biotechnology – Manipal University Dubai",
 "uni": "I4405253056",
 "uni_name": "Manipal Academy of Higher Education, Dubai",
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1977,22 +1463,27 @@
 "snippets": [
 "Application Deadline:"
 ],
+"summary": "Pursue a Biotechnology PhD at Manipal University Dubai with scholarships. Access top biotech programs and boost your research potential. Apply Today !",
+"facts": {
+"funding": "Apply for Scholarship",
+"duration": "Master’s Degree (1-Year/2-Semester): After a 4-year/8-semester bachelor's degree, from a UGC-recognized institution with at least 60% marks.",
+"tuition": "Registration Fees + Application Fees (Inclusive of 5% VAT)"
+},
 "hash": "f6a4a859d567224a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "e5fe4fd0d52f",
 "url": "https://www.manipaldubai.com/programs/phd-in-engineering",
-"title": "PhD in Engineering in Dubai | Manipal University Dubai",
+"title": "PhD in Engineering in Dubai – Manipal University Dubai",
 "uni": "I4405253056",
 "uni_name": "Manipal Academy of Higher Education, Dubai",
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2003,22 +1494,27 @@
 "snippets": [
 "Application Deadline:"
 ],
+"summary": "Study PhD in Engineering Management at Manipal University Dubai. Explore doctoral programs in engineering management pathways through advanced engineering programs.",
+"facts": {
+"funding": "Apply for Scholarship",
+"duration": "Master’s Degree (1-Year/2-Semester): After a 4-year/8-semester bachelor's degree, from a UGC-recognized institution with at least 60% marks.",
+"tuition": "Registration Fees + Application Fees (Inclusive of 5% VAT)"
+},
 "hash": "d2407eb88992b294",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "115d74820324",
 "url": "https://www.manipaldubai.com/programs/phd-in-management",
-"title": "PhD in Management in Dubai | Manipal University Dubai",
+"title": "PhD in Management in Dubai – Manipal University Dubai",
 "uni": "I4405253056",
 "uni_name": "Manipal Academy of Higher Education, Dubai",
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2029,16 +1525,22 @@
 "snippets": [
 "Application Deadline:"
 ],
+"summary": "Study a PhD in Management in Dubai at Manipal University Dubai. Pursue a doctorate in management studies focused on advanced business management research.",
+"facts": {
+"funding": "Apply for Scholarship",
+"duration": "Master’s Degree (1-Year/2-Semester): After a 4-year/8-semester bachelor's degree, from a UGC-recognized institution with at least 60% marks.",
+"tuition": "Registration Fees + Application Fees (Inclusive of 5% VAT)"
+},
 "hash": "4f95943e3eb1b9d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "5a68db307ee0",
 "url": "https://adsm.ac.ae/admission-procedures",
-"title": "Admission Procedures - Abu Dhabi School of Management",
+"title": "Admission Procedures",
 "uni": "I4405254859",
 "uni_name": "Abu Dhabi School of Management",
 "country": "AE",
@@ -2051,16 +1553,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Admission Procedures Undergraduate Program Applicants to the Bachelor of Science in Management (BScM) must submit a completed and signed application form with the required documents below and pay the application fees as described on the ADSM website. In addition, applicants may be asked to complete ",
+"facts": {
+"tuition": "You will need to pay an application fee of AED 500 prior to submitting your application form."
+},
 "hash": "bf1450cc84a3f7a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "765932cf0da4",
 "url": "https://adsm.ac.ae/admission-requirements",
-"title": "Admission Requirements - Abu Dhabi School of Management",
+"title": "Admission Requirements",
 "uni": "I4405254859",
 "uni_name": "Abu Dhabi School of Management",
 "country": "AE",
@@ -2075,16 +1581,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Admission Requirements Abu Dhabi School of Management (ADSM) dd welcomes applications from students from a diverse range of backgrounds and experience. Applicants will need to meet both Academic and English Language requirements for acceptance into graduate or undergraduate programs. Undergraduate P",
+"facts": {},
 "hash": "9bdf422800de6fd9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "42903e7b332e",
 "url": "https://adsm.ac.ae/adsm-alumni-association-announces-new-leadership-team-2026-2027",
-"title": "ADSM Alumni Association Announces New Leadership Team 2026 - 2027 - Abu Dhabi School of Management",
+"title": "ADSM Alumni Association Announces New Leadership Team 2026 – 2027",
 "uni": "I4405254859",
 "uni_name": "Abu Dhabi School of Management",
 "country": "AE",
@@ -2099,16 +1607,20 @@
 "snippets": [
 "Abu Dhabi School of Management has announced the appointment of the new leadership team of the ADSM Alumni Association for 2026 – 2027, marking a new phase of engagement and community-building for the Association."
 ],
+"summary": "Abu Dhabi School of Management has announced the appointment of the new leadership team of the ADSM Alumni Association for 2026 – 2027, marking a new phase of engagement and community-building for the Association. The ADSM Alumni Association brings together graduates from across programmes and cohor",
+"facts": {
+"funding": "She is joined by Meera Al Harrasi, MSQBE, Fall 2023, as Vice-Chair for Communications; Ayesha Al Qubaisi, MSLOD, Fall 2023, as Vice-Chair for Scholarships; and Ahmad Al Kaabi, MBA, Spring 2017, as Vice-Chair for Industry Speakers."
+},
 "hash": "6b2848faa9bf6bfa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "3fe57ebbe246",
 "url": "https://adsm.ac.ae/adsm-introduces-2026-2027-alumni-association-leadership-team",
-"title": "ADSM Introduces 2026–2027 Alumni Association Leadership Team - Abu Dhabi School of Management",
+"title": "ADSM Introduces 2026–2027 Alumni Association Leadership Team",
 "uni": "I4405254859",
 "uni_name": "Abu Dhabi School of Management",
 "country": "AE",
@@ -2125,16 +1637,20 @@
 "A key highlight of the event was the introduction of the 2026–2027 Alumni Association Leadership Team, led by Ms.",
 "The introduction of the 2026–2027 Alumni Association Leadership Team marks a new chapter in ADSM’s efforts to strengthen alumni engagement and create opportunities for continued learning, professional development, and collaboration."
 ],
+"summary": "Abu Dhabi School of Management (ADSM) welcomed its community on November 2, 2026, for a special gathering introducing the 2026–2027 ADSM Alumni Association Leadership Team. The event brought the ADSM community together to reconnect, recognize past contributions, and exchange ideas on how the Alumni ",
+"facts": {
+"funding": "Ayesha Alqubaisi, Vice Chair for Scholarships; and Ms."
+},
 "hash": "aeb43be9d8a88b81",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "2b2d91c83dcf",
 "url": "https://adsm.ac.ae/applynow",
-"title": "Abu Dhabi School of Management - Abu Dhabi School of Management",
+"title": "Abu Dhabi School of Management",
 "uni": "I4405254859",
 "uni_name": "Abu Dhabi School of Management",
 "country": "AE",
@@ -2147,16 +1663,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Abu Dhabi School of Management Admissions are open REGISTER NOW WHY ADSM State-of-the-Art Campus in Downtown Abu Dhabi Diverse Scholarship Opportunities Programs Integrating Cutting-edge AI and Digital Technologies Holistic 360° Education Robust Industry Connections Global Exposure through Partnersh",
+"facts": {
+"funding": "Diverse Scholarship Opportunities"
+},
 "hash": "1b6f28b676a5e29b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "b4f3c87c1d39",
 "url": "https://adsm.ac.ae/applyonline1",
-"title": "ApplyOnline - Abu Dhabi School of Management",
+"title": "ApplyOnline",
 "uni": "I4405254859",
 "uni_name": "Abu Dhabi School of Management",
 "country": "AE",
@@ -2169,16 +1689,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "616198b8b26567a4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "a819587e3f33",
 "url": "https://adsm.ac.ae/graduate-academic-calendar",
-"title": "Graduate Academic Calendar - Abu Dhabi School of Management",
+"title": "Graduate Academic Calendar",
 "uni": "I4405254859",
 "uni_name": "Abu Dhabi School of Management",
 "country": "AE",
@@ -2196,16 +1718,20 @@
 "Application Deadline for MBA & DBA Students",
 "Admission Deadline (MS)"
 ],
+"summary": "Graduate Academic Calendar Graduate Academic Calendar 2026 – 2027 Note: ADSM has shifted to the semester-based academic calendars, in line with best practices and so that all of its programs, graduate and undergraduate follow the same calendar. Fall 2026 Semester Events Dates Application Deadline fo",
+"facts": {
+"duration": "Fall 2026 Semester"
+},
 "hash": "c3816b0e764ac098",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "eae43575c98d",
 "url": "https://adsm.ac.ae/tuition-and-financial-aid",
-"title": "Tuition and Financial Aid - Abu Dhabi School of Management",
+"title": "Tuition and Financial Aid",
 "uni": "I4405254859",
 "uni_name": "Abu Dhabi School of Management",
 "country": "AE",
@@ -2222,16 +1748,22 @@
 "Payment of 50% of any academic semester total tuition paid two weeks before semester start date.",
 "Payment of Semester tuition to be made in monthly instalments, provided first instalment is made before the semester start date and all due tuition for a given semester is made within this semester."
 ],
+"summary": "Tuition and Financial Aid Program Tuition Students at ADSM are required to pay fees for their programs either directly or through their sponsor. PROGRAM TUITION FEES Bachelor of Science in Management (BScM) 180,000 Doctor of Business Administration Tuition Fees 245,000 Master of Business Administrat",
+"facts": {
+"duration": "All payments must be made within 15 Months",
+"tuition": "*The above fees are subject to VAT 5%",
+"funding": "Outstanding Scholarships"
+},
 "hash": "33fbac595bd97d22",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "cdaafd99fdba",
 "url": "https://ra.ac.ae/en/admissions/fees-and-scholarships",
-"title": "Fees & Scholarships - Rabdan Academy",
+"title": "Fees & Scholarships",
 "uni": "I4405259498",
 "uni_name": "Rabdan Academy",
 "country": "AE",
@@ -2246,16 +1778,22 @@
 "snippets": [
 "Semester start date is as published in Rabdan academic calendar"
 ],
+"summary": "Rabdan Academy offers a range of scholarship opportunities for students seeking to begin a journey of academic and professional excellence at a globally recognized institution specializing in Safety, Security, Defence, Emergency Preparedness, and Crisis Management.",
+"facts": {
+"funding": "Scholarship Opportunities",
+"duration": "Tuition Fees – Diploma: (Total 60 credits)",
+"tuition": "Tuition Fees – Diploma: (Total 60 credits)"
+},
 "hash": "d167f44f76804eec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "12e4f45610ff",
 "url": "https://ra.ac.ae/en/admissions/graduate-admission",
-"title": "Graduate Admission - Rabdan Academy",
+"title": "Graduate Admission",
 "uni": "I4405259498",
 "uni_name": "Rabdan Academy",
 "country": "AE",
@@ -2270,128 +1808,26 @@
 "Spring 2027 Online Applications Start DateSpring 2027 Online Applications Deadline",
 "Semester start date is as published in Rabdan academic calendar"
 ],
+"summary": "Students seeking admission to any graduate degree program must satisfy the Academy general admission requirements, meet minimum English language requirements and satisfy all other program-specific requirements that are stipulated for entry into the program.",
+"facts": {
+"duration": "Recent applicant who has completed his/her Bachelor’s degree qualification in an English-medium institution not exceeding 3 years from graduation date, or",
+"tuition": "Tuition Fees – Master: (Total 36 credits)"
+},
 "hash": "b4f6c855ac6e391f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "ee64c7a40c0d",
-"url": "https://ra.ac.ae/en/admissions/how-to-apply",
-"title": "How to Apply - Rabdan Academy",
-"uni": "I4405259498",
-"uni_name": "Rabdan Academy",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "2f2332e654abf29a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "9a46a6ce3cc2",
-"url": "https://ukf.ac.ae/en/admission",
-"title": "UKF Admissions",
-"uni": "I4405259941",
-"uni_name": "University of Khorfakkan",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"SemesterSpring Semester 2026–2027"
-],
-"hash": "419340c0ba759881",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "4a5435605dbf",
-"url": "https://ukf.ac.ae/en/admission/admissionRequirements",
-"title": "UKF — Admission Requirements",
-"uni": "I4405259941",
-"uni_name": "University of Khorfakkan",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"law"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "4f2ee2df7e01c3ce",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "ba94d8ee1017",
-"url": "https://ukf.ac.ae/en/admission/admissionTests",
-"title": "UKF — Admission Tests",
-"uni": "I4405259941",
-"uni_name": "University of Khorfakkan",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "08b7d48fd32e9f38",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "fe29c4941fe2",
-"url": "https://ukf.ac.ae/en/admission/scholarships",
-"title": "UKF — Scholarships",
-"uni": "I4405259941",
-"uni_name": "University of Khorfakkan",
-"country": "AE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "b0017112dc1d6a1a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "3c44311e9c9c",
 "url": "https://www.uowdubai.ac.ae/degrees/doctorate/business/doctor-philosophy",
-"title": "Doctor of Philosophy, Dubai | PhD in Philosophy | UOWD",
+"title": "Doctor of Philosophy, Dubai – PhD in Philosophy",
 "uni": "I55990551",
 "uni_name": "University of Wollongong in Dubai",
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2406,23 +1842,26 @@
 "Deadline for applications: 20 August 2026 - 9:00AM, applications received after the deadline will not be considered.",
 "Attend our Abu Dhabi Open Day on Saturday, 30 January 2027."
 ],
+"summary": "UOWD's Doctor of Philosophy (PhD) degree in UAE lets you pursue a career within and outside academia. Discover more about this advanced postgraduate research degree.",
+"facts": {
+"duration": "Full-time (4 Years)"
+},
 "hash": "0d8b680c667a104c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "15880eb56ece",
 "url": "https://www.uowdubai.ac.ae/degrees/masters/business/master-business",
-"title": "Master of Business Degree in Dubai | UOWD",
+"title": "Master of Business Degree in Dubai",
 "uni": "I55990551",
 "uni_name": "University of Wollongong in Dubai",
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business"
@@ -2434,23 +1873,27 @@
 "Spring [Apr] 2027",
 "Autumn [Sep] 2027"
 ],
+"summary": "Master of Business at UOWD develops leadership, strategic thinking and management skills for career opportunities in marketing, finance, HR & other fields.",
+"facts": {
+"language": "At UOWD, all classes are taught in English and in order to enrol in a master's degree you will need to submit one of the following certificate of English language proficiency:",
+"duration": "You will be permitted to commence your studies at UOWD, but will be given a maximum of one semester to obtain the equivalency certificate(s)."
+},
 "hash": "5f35d98d992349b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "7e6634af1caf",
 "url": "https://www.uowdubai.ac.ae/degrees/masters/business/master-business-analytics",
-"title": "Master of Business Analytics Degree in Dubai, UAE | Business Analyst Master’s - UOWD",
+"title": "Master of Business Analytics Degree in Dubai, UAE – Business Analyst Master’s",
 "uni": "I55990551",
 "uni_name": "University of Wollongong in Dubai",
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -2464,23 +1907,27 @@
 "Spring [Apr] 2027",
 "Autumn [Sep] 2027"
 ],
+"summary": "Our Master of Business Analytics degree equips you with expert-level knowledge and skills in Data Analytics, Artificial Intelligence (AI), Machine Learning (ML), Python, and SQL. In addition, you will learn how to apply data science and analytics technologies in micro and macro settings. Get SAS and",
+"facts": {
+"language": "At UOWD, all classes are taught in English and in order to enrol in a master's degree you will need to submit one of the following certificate of English language proficiency:",
+"duration": "You will be permitted to commence your studies at UOWD, but will be given a maximum of one semester to obtain the equivalency certificate(s)."
+},
 "hash": "9d78987884845dc2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "2f19d6acb518",
 "url": "https://www.uowdubai.ac.ae/degrees/masters/business/master-marketing",
-"title": "Master of Marketing Degree, Dubai | UOWD",
+"title": "Master of Marketing Degree, Dubai",
 "uni": "I55990551",
 "uni_name": "University of Wollongong in Dubai",
 "country": "AE",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -2493,16 +1940,21 @@
 "Spring [Apr] 2027",
 "Autumn [Sep] 2027"
 ],
+"summary": "UOWD's Master of Marketing degree in Dubai introduces you to advanced digital marketing concepts like SEO, SEM, content creation, data mining, research, and insights. You'll learn about digital and targeted advertising, social media management, data organisation, and automation from industry experts",
+"facts": {
+"language": "At UOWD, all classes are taught in English and in order to enrol in a master's degree you will need to submit one of the following certificate of English language proficiency:",
+"duration": "You will be permitted to commence your studies at UOWD, but will be given a maximum of one semester to obtain the equivalency certificate(s)."
+},
 "hash": "e91b258934f1a590",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "ebd61dc1169d",
 "url": "https://www.uowdubai.ac.ae/degrees/masters/media/master-media-design",
-"title": "Master of Media Design in Dubai | UOWD",
+"title": "Master of Media Design in Dubai",
 "uni": "I55990551",
 "uni_name": "University of Wollongong in Dubai",
 "country": "AE",
@@ -2521,16 +1973,21 @@
 "Spring [Apr] 2027",
 "Autumn [Sep] 2027"
 ],
+"summary": "Learn Master of Media Design at UOWD and enhance your skills in design, digital media, and innovation. We offer one of the leading media design master’s degrees in the UAE. Enroll Now!",
+"facts": {
+"language": "At UOWD, all classes are taught in English and in order to enrol in a master's degree you will need to submit one of the following certificate of English language proficiency:",
+"duration": "You will be permitted to commence your studies at UOWD, but will be given a maximum of one semester to obtain the equivalency certificate(s)."
+},
 "hash": "2773a9e0f0121c9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "b685430dcb8d",
 "url": "https://www.uowdubai.ac.ae/join-uowd/admission-requirements/masters-degrees",
-"title": "Master's Degree Admission Requirements | UOWD",
+"title": "Master's Degree Admission Requirements",
 "uni": "I55990551",
 "uni_name": "University of Wollongong in Dubai",
 "country": "AE",
@@ -2546,16 +2003,18 @@
 "Abu Dhabi Open Day: Saturday, 30 January 2027 from 3pm to 7pm - Register now",
 "Attend our Abu Dhabi Open Day on Saturday, 30 January 2027."
 ],
+"summary": "Find out information about admission requirements for Master degrees at UOWD, course-related requirements, fees and more.",
+"facts": {},
 "hash": "d5063fd653c3a879",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "93ebb8945d24",
 "url": "https://www.uowdubai.ac.ae/join-uowd/scholarships/master-scholarships-for-continuing-students",
-"title": "Master Scholarships for Continuing Students | UOWD",
+"title": "Master Scholarships for Continuing Students",
 "uni": "I55990551",
 "uni_name": "University of Wollongong in Dubai",
 "country": "AE",
@@ -2571,16 +2030,21 @@
 "Applications must be received by the closing date (as listed below) and submitted via the Scholarship Form.",
 "Attend our Abu Dhabi Open Day on Saturday, 30 January 2027."
 ],
+"summary": "Find out information about UOWD’s postgraduate scholarships for continuing students including what the scholarship covers, eligibility criteria, application procedure, and more.",
+"facts": {
+"funding": "Scholarships for Continuing Master's Students",
+"duration": "Applicants must have achieved a minimum cumulative Weighted Average Mark (WAM) of 75 in their studies to date and have completed a minimum of 24 credit points (postgraduate students) to apply"
+},
 "hash": "4fb1d1165e048f22",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "343da362c45b",
 "url": "https://www.uowdubai.ac.ae/join-uowd/scholarships/master-scholarships-for-new-students",
-"title": "Master Scholarships for New Students | UOWD",
+"title": "Master Scholarships for New Students",
 "uni": "I55990551",
 "uni_name": "University of Wollongong in Dubai",
 "country": "AE",
@@ -2596,10 +2060,14 @@
 "Applications must be received by the closing date (as listed below) and submitted via the Scholarship Form.",
 "Attend our Abu Dhabi Open Day on Saturday, 30 January 2027."
 ],
+"summary": "Find out information about UOWD's postgraduate scholarships for new students including what the scholarship covers, eligibility and selection criteria, application procedure, and more.",
+"facts": {
+"funding": "Scholarships for New Master's Students"
+},
 "hash": "01f9b6a40dcd479c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 }
 ]

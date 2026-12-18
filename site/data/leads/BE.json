@@ -1,29 +1,5 @@
 [
 {
-"id": "d2656f245686",
-"url": "https://www.hogent.be/toelatingsonderzoek",
-"title": "Toelatingsonderzoek voor HOGENT-opleidingen - Hogeschool Gent",
-"uni": "I12607205",
-"uni_name": "HOGENT University of Applied Sciences and Arts",
-"country": "BE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Academiejaar 2026-2027",
-"Donderdag 14 januari 2027 om 13 uur stipt",
-"Donderdag 21 januari 2027 om 13 uur stipt"
-],
-"hash": "2ea3e8ea5748c55a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
 "id": "7a2d97dce918",
 "url": "https://www.ulb.be/en/phd/funding-your-phd-thesis",
 "title": "Funding a PhD Thesis - ULB",
@@ -49,7 +25,7 @@
 {
 "id": "bf545cc28406",
 "url": "https://www.vub.be/en/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-biology/master-biology-admission-enrolment",
-"title": "Master Biology: Admission & enrolment | VUB",
+"title": "Master Biology: Admission & enrolment",
 "uni": "I13469542",
 "uni_name": "Vrije Universiteit Brussel",
 "country": "BE",
@@ -62,16 +38,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "eecd4c9918f67bf8",
+"summary": "Find out how to apply for the Master in Biology and learn about the admission requirements.",
+"facts": {
+"funding": "Are there any additional scholarships?"
+},
+"hash": "62ef61bb9063ec11",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "dcc2a66cd538",
 "url": "https://www.vub.be/en/all-study-programmes-vub/bachelors-and-masters-programmes-vub/master-chemistry/master-chemistry-admission-enrolment",
-"title": "Master Chemistry: Admission & enrolment | VUB",
+"title": "Master Chemistry: Admission & enrolment",
 "uni": "I13469542",
 "uni_name": "Vrije Universiteit Brussel",
 "country": "BE",
@@ -84,56 +64,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "8ad70d8f9ed143a6",
+"summary": "Find out how to apply for the Master in Chemistry and learn about the admission requirements.",
+"facts": {},
+"hash": "c1a81b96806e5938",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "c8820088a00c",
-"url": "https://www.ap.be/artikel/de-nieuwe-afwijkende-toelatingsproef-graduaten-strenger",
-"title": "Is de nieuwe afwijkende ToelatingsProef Graduaten strenger? | AP Hogeschool",
-"uni": "I141714071",
-"uni_name": "Artesis Plantijn University of Applied Sciences and Arts Antwerp",
-"country": "BE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "a366bcc73fb06e89",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "620a90a14563",
-"url": "https://www.ap.be/artikel/de-nieuwe-toelatingsproef-graduaten-selecteert-strenger-doen-geslaagde-studenten-het-dan",
-"title": "De nieuwe toelatingsproef graduaten selecteert strenger. Doen geslaagde studenten het dan goed in het hoger onderwijs? | AP Hogeschool",
-"uni": "I141714071",
-"uni_name": "Artesis Plantijn University of Applied Sciences and Arts Antwerp",
-"country": "BE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "17f7d60b0aeb1fd9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "918de2da8dca",
 "url": "https://www.ap.be/en/admission-requirements/master-programme",
-"title": "Admission requirements for a master programme | AP Hogeschool",
+"title": "Admission requirements for a master programme – AP Hogeschool",
 "uni": "I141714071",
 "uni_name": "Artesis Plantijn University of Applied Sciences and Arts Antwerp",
 "country": "BE",
@@ -146,36 +88,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "64791a68f6c57849",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"summary": "What admission and language requirements do you have to meet to enrol in a academic masters programme at AP?",
+"facts": {
+"duration": "you have successfully completed at least one year of Dutch-language secondary education, or"
 },
-{
-"id": "5bcc5290d4a9",
-"url": "https://www.ap.be/en/research/admission-test-graduate-courses",
-"title": "Admission Test for Graduate Courses | AP Hogeschool",
-"uni": "I141714071",
-"uni_name": "Artesis Plantijn University of Applied Sciences and Arts Antwerp",
-"country": "BE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "55b53e11d9a427b8",
+"hash": "96428ccbc98bec2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "d0fc92a50bbd",
 "url": "https://www.ap.be/toelatingsvoorwaarden/banabas-en-postgraduaten",
-"title": "Toelatingsvoorwaarden voor banaba's en postgraduaten | AP Hogeschool",
+"title": "Toelatingsvoorwaarden voor banaba's en postgraduaten – AP Hogeschool",
 "uni": "I141714071",
 "uni_name": "Artesis Plantijn University of Applied Sciences and Arts Antwerp",
 "country": "BE",
@@ -186,41 +112,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": ".faq-flex .sidebar { display: none; } .faq-flex .content{ width: 100%; } .faq-content { padding-top:0; }",
+"facts": {},
 "hash": "facb01a5ec6e9c39",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "b9119cccef53",
-"url": "https://www.ap.be/toelatingsvoorwaarden/graduaten",
-"title": "Toelatingsvoorwaarden voor graduaten | AP Hogeschool",
-"uni": "I141714071",
-"uni_name": "Artesis Plantijn University of Applied Sciences and Arts Antwerp",
-"country": "BE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"een diploma van het secundair onderwijs uitgereikt door een centrum voor volwassenenonderwijs tot en met het schooljaar 2026-2027, of",
-"een diploma van het secundair onderwijs, onderwijskwalificatie niveau 3, uitgereikt door een centrum voor volwassenenonderwijs vanaf het schooljaar 2027-2028, of",
-"een diploma van het secundair onderwijs, onderwijskwalificatie niveau 4, uitgereikt door een centrum voor volwassenenonderwijs vanaf het schooljaar 2027-2028, of",
-"De deadline voor het indienen van een aanvraag:"
-],
-"hash": "9b41d51b82946200",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "28c2c196b676",
 "url": "https://www.ap.be/toelatingsvoorwaarden/masters",
-"title": "Toelatingsvoorwaarden voor masters | AP Hogeschool",
+"title": "Toelatingsvoorwaarden voor masters – AP Hogeschool",
 "uni": "I141714071",
 "uni_name": "Artesis Plantijn University of Applied Sciences and Arts Antwerp",
 "country": "BE",
@@ -231,43 +134,45 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Aan welke toelatings- en taalvoorwaarden moet je voldoen om in te schrijven voor een masteropleiding aan AP?",
+"facts": {},
 "hash": "c3dcbf611f569fa4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "71a3cdcd6679",
 "url": "https://www.uantwerpen.be/en/research/phd/admission-and-enrolment/funding/fellowships",
-"title": "Fellowships and Grants | University of Antwerp",
+"title": "Fellowships and Grants",
 "uni": "I149213910",
 "uni_name": "University of Antwerp",
 "country": "BE",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "The University of Antwerp undertakes scientific research which is creative and innovative, and strives for international excellence.",
+"facts": {},
 "hash": "3786f8bdda9ad714",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "b3ada4f2c7bc",
 "url": "https://www.uantwerpen.be/en/research/phd/admission-and-enrolment/funding/fellowships/doctoral-fellowships",
-"title": "Doctoral Fellowships | University of Antwerp",
+"title": "Doctoral Fellowships",
 "uni": "I149213910",
 "uni_name": "University of Antwerp",
 "country": "BE",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -276,41 +181,21 @@
 "Deadline for application: Before 31 October 2025 for research starting in the US between 1 July and 31 December 2025.",
 "Application period: Between 15 September and 1 December 2025 for applicants who intend to start their research or lecturing in the academic year of 2026-2027."
 ],
+"summary": "Doctoral fellowships are awarded on an individual basis to young scientists, often newly graduates, because of personal achievement (excellent study results) and/or after submission of a research project.",
+"facts": {
+"duration": "The research fellowships allow young doctoral or postdoctoral researchers to spend one year to conduct research at a chosen university in the United States.",
+"funding": "​Fulbright awards scholarships to Belgian (and Luxembourgish) citizens to conduct research and/or lecture in any academic field at an accredited US institution for a period between three months and one academic year (9 months)."
+},
 "hash": "073c71b9072e4b20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "d316205984ed",
-"url": "https://www.howest.be/nl/nieuws/sid-in-2027",
-"title": "SID-in beurs 2027: data & locaties per provincie | Howest",
-"uni": "I150145467",
-"uni_name": "University of Applied Sciences West Flanders",
-"country": "BE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Howest staat op alle vijf de SID-in beurzen van 2027. Kom zeker langs op onze stand!",
-"Data en locaties van de SID-in beurzen 2027",
-"SID-in Leuven 2027 (Vlaams-Brabant en Brussel)",
-"Donderdag 14 januari en vrijdag 15 januari 2027: klassikaal bezoek van 9 tot 12 uur en van 13 tot 16 uur."
-],
-"hash": "83d90bf0258855a8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "e490545cf5f0",
 "url": "https://www.rma.ac.be/en/PhD-Candidate",
-"title": "PhD Candidate | rma.ac.be",
+"title": "PhD Candidate – rma.ac.be",
 "uni": "I150517870",
 "uni_name": "Royal Military Academy",
 "country": "BE",
@@ -321,20 +206,22 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "The doctoral training program at the Royal Military Academy is designed for candidates pursuing a PhD in Applied Sciences or Social and Military Sciences, typically in partnership with other accredited universities or institutions.",
+"facts": {},
 "hash": "420701731fa8edbd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "61d53fe30eb2",
 "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-for-doctorate-and-doctoral-training-programme.htm/tuitiondoctorate20262027",
-"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2026-2027 — Info for Ghent University students — Ghent University",
+"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2026-2027",
 "uni": "I32597200",
 "uni_name": "Ghent University",
 "country": "BE",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "doctoral"
 ],
@@ -343,20 +230,25 @@
 "snippets": [
 "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2026-2027"
 ],
+"summary": "The EEA includes all EU countries plus Iceland, Norway and Liechtenstein (EEA-country)",
+"facts": {
+"tuition": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2026-2027",
+"funding": "VLIR-UOS scholarship holders - UGent document needed upon enrolment"
+},
 "hash": "00470ea1535af539",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "0da844c7fcef",
 "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-for-doctorate-and-doctoral-training-programme.htm/tuitiondoctorate20272028",
-"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2027-2028 — Info for Ghent University students — Ghent University",
+"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2027-2028",
 "uni": "I32597200",
 "uni_name": "Ghent University",
 "country": "BE",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "doctoral"
 ],
@@ -365,20 +257,25 @@
 "snippets": [
 "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2027-2028"
 ],
+"summary": "The EEA includes all EU countries plus Iceland, Norway and Liechtenstein (EEA-country)",
+"facts": {
+"tuition": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2027-2028",
+"funding": "VLIR-UOS scholarship holders - UGent document needed upon enrolment"
+},
 "hash": "a37b158bb0eba3cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "92ec8ba4bd5b",
 "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-master-programme-not-advanced-and-masters-programme-in-teaching.htm/tuitionmasterteacher20272028.htm",
-"title": "Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028 — Info for Ghent University students — Ghent University",
+"title": "Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028",
 "uni": "I32597200",
 "uni_name": "Ghent University",
 "country": "BE",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
@@ -392,50 +289,28 @@
 "Non-EEA students who were already enrolled in academic year 2026-2027 can continue to pay the tuition fee as it was calculated in AY 2026-2027 (subject to indexation adjustments) until the completion of their studies.",
 "For all new enrolments in the AY 2027-2028"
 ],
+"summary": "Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028",
+"facts": {
+"tuition": "Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028",
+"duration": "For 60 credits: € 12557.70",
+"funding": "Non-EEA students enrolled in the Faculty of Political and Social Sciences in the 2026-2027 academic year who received a tuition waiver will continue to benefit from this waiver until they complete the programme for which the waiver was granted."
+},
 "hash": "e9a7a20df4dc7aa8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
-},
-{
-"id": "f59c99bae525",
-"url": "https://www.ugent.be/student/en/administration/tuition/tuitionmanama/tuitionadvancedmaster20272028",
-"title": "Tuition fee Advanced Master Programme 2027-2028 — Info for Ghent University students — Ghent University",
-"uni": "I32597200",
-"uni_name": "Ghent University",
-"country": "BE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine",
-"business",
-"law"
-],
-"intake_2027": true,
-"snippets": [
-"Tuition fee Advanced Master Programme 2027-2028",
-"Students who started their studies in the AY 2026-2027 (or earlier) can pay one more year the tuition fee for the AY 2026-2027 with index adjustment."
-],
-"hash": "41dc33ae06e70af2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "a15a39e3d76b",
 "url": "https://www.antwerpmanagementschool.be/en/program/full-time-masters-programs/master-global-supply-chain-management",
-"title": "Master in Global Management: Supply Chain Management in Belgium |…Icon info",
+"title": "Master in Global Management: Supply Chain Management in Belgium",
 "uni": "I4210092681",
 "uni_name": "Antwerp Management School",
 "country": "BE",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -447,16 +322,21 @@
 "The total cost of this master's program for the 2027–2028 academic year is €20,600 (exempt from VAT).",
 "Apply by May 31, 2027 if you are a non-EU/EEA citizen who needs a visa, or by August 31, 2027 if you are an EU/EEA citizen."
 ],
+"summary": "Study Global Supply Chain Management in Antwerp. Build skills in logistics, procurement and sustainable supply chains. Join Antwerp Management School",
+"facts": {
+"duration": "90% of AMS graduates find a job within three months of graduation.",
+"funding": "Antwerp Management School offers a limited number of partial scholarships for talented students and/or students facing financial constraints."
+},
 "hash": "337ff9619f1a4f6d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "8cad7c5322ca",
 "url": "https://www.antwerpmanagementschool.be/en/program/full-time-masters-programs/master-maritime-transport-management",
-"title": "Maritime Transport ManagementIcon info",
+"title": "Maritime Transport Management",
 "uni": "I4210092681",
 "uni_name": "Antwerp Management School",
 "country": "BE",
@@ -474,16 +354,22 @@
 "The Master in Maritime Transport Management runs from September 6, 2027 to August 31, 2028.",
 "The tuition fee of this master's program for the 2027–2028 academic year is €20,600 (exempt from VAT)."
 ],
+"summary": "Study Maritime Transport Management in Antwerp, a global port hub. Explore shipping, port management and logistics through real industry cases.",
+"facts": {
+"duration": "90% of AMS graduates find a job within three months of graduation.",
+"tuition": "The tuition fee of this master's program for the 2027–2028 academic year is €20,600 (exempt from VAT).",
+"funding": "Antwerp Management School offers a limited number of partial scholarships for talented students and/or students facing financial constraints."
+},
 "hash": "9b8a4e106accb226",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "3eaa9e88d778",
 "url": "https://www.antwerpmanagementschool.be/en/program/full-time-masters-programs/master-sustainable-innovation-entrepreneurship",
-"title": "Master in Management: Sustainable Innovation & EntrepreneurshipIcon info",
+"title": "Master in Management: Sustainable Innovation & Entrepreneurship",
 "uni": "I4210092681",
 "uni_name": "Antwerp Management School",
 "country": "BE",
@@ -501,16 +387,21 @@
 "The program runs from September 6, 2027 to August 31, 2028. Graduation takes place at the end of June.",
 "The total cost of this master's program for the 2027–2028 academic year is €20,600 (exempt from VAT)."
 ],
+"summary": "Study Sustainable Innovation & Entrepreneurship in Antwerp. Learn to launch a venture or drive innovation within a company. Explore the program.",
+"facts": {
+"duration": "Designed for recent graduates and young professionals with different academic backgrounds, this one-year program connects innovation and entrepreneurship, technology and sustainability.",
+"funding": "Antwerp Management School offers a limited number of partial scholarships for talented students and/or students facing financial constraints."
+},
 "hash": "c7b29181547bc2c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "72486b8263b1",
 "url": "https://www.antwerpmanagementschool.be/en/program/master-management",
-"title": "ManagementIcon info",
+"title": "Management",
 "uni": "I4210092681",
 "uni_name": "Antwerp Management School",
 "country": "BE",
@@ -526,16 +417,21 @@
 "The Master in Management runs from September 6, 2027 to August 31, 2028. Graduation takes place at the end of June.",
 "The total cost of this master's program for the 2027–2028 academic year is €20,600 (exempt from VAT)."
 ],
+"summary": "Study a Master in Management at Antwerp Management School. Build business, leadership and digital skills through real company projects.",
+"facts": {
+"duration": "90% of AMS graduates find a job within three months of graduation.",
+"funding": "Antwerp Management School offers a limited number of partial scholarships for talented students and/or students facing financial constraints."
+},
 "hash": "3a5fa6c45ad9b644",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "89027c0af7bb",
 "url": "https://www.antwerpmanagementschool.be/en/scholarships",
-"title": "ScholarshipsIcon info",
+"title": "Full-Time Master's Scholarship",
 "uni": "I4210092681",
 "uni_name": "Antwerp Management School",
 "country": "BE",
@@ -553,62 +449,21 @@
 "Non-EU/EEA scholarship recipients must submit their student visa application no later than May 1, 2027",
 "Note: Your admission interview must be completed before the respective deadline to be considered for the partial scholarship."
 ],
+"summary": "Antwerp Management School provides financial assistance in the form of partial scholarships to Full-Time Master's program applicants who excel…",
+"facts": {
+"funding": "https://www.antwerpmanagementschool.be/en/scholarships",
+"tuition": "The scholarship is awarded in the form of a tuition fee reduction, covering 25 to 50% of the tuition expenses depending on your profile."
+},
 "hash": "b2c5ecc5ef43ba5d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "3f3fc88c02df",
-"url": "https://www.pxl.be/toekomstige-studenten/inschrijvingen/inschrijven-voor-academiejaar-2026-2027",
-"title": "Inschrijven voor academiejaar 2026-2027 | Hogeschool PXL",
-"uni": "I4210130715",
-"uni_name": "Hogeschool PXL",
-"country": "BE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Inschrijven voor academiejaar 2026-2027",
-"Wil je je nog inschrijven voor academiejaar 2026-2027? Goed nieuws: dat kan nog steeds!"
-],
-"hash": "2f282752011d8874",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "54372a770b52",
-"url": "https://www.ucll.be/nl/studiegelden-postgraduaten-2026-2027",
-"title": "Studiegelden postgraduaten 2026-2027 | UCLL",
-"uni": "I4210139890",
-"uni_name": "University Colleges Leuven-Limburg",
-"country": "BE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"humanitarian"
-],
-"intake_2027": true,
-"snippets": [],
-"hash": "c26ad6cb9da9629f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "aa5453598f69",
 "url": "https://www.kdg.be/en/apply/tuition-fees-and-study-costs/tuition-fees-2026-2027",
-"title": "Archive: Tuition fees 2026-2027 | KdG University of Applied Sciences and Arts",
+"title": "Archive: Tuition fees 2026-2027 – KdG University of Applied Sciences and Arts",
 "uni": "I4210144530",
 "uni_name": "Karel de Grote Hogeschool",
 "country": "BE",
@@ -623,22 +478,26 @@
 "Or go to the tuition fees of 2027-2028",
 "The tuition fee for the 2026-2027 academic year is:"
 ],
+"summary": "You pay the standard fee if you have Belgian nationality or a Flemish diploma of secondary education or an EEA nationality or exceptions due to rights of residency.",
+"facts": {
+"tuition": "Tuition fees 2026-2027",
+"funding": "Non-scholarship student: €305,40 + €14,60 per study credit"
+},
 "hash": "9091c00dab6c7db3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "96cd2f8d1a1e",
 "url": "https://www.vlerick.com/en/programmes/doctoral-programmes/executive-phd",
-"title": "Vlerick Executive PhD Programme | Vlerick Business School",
+"title": "Vlerick Executive PhD Programme",
 "uni": "I4210160754",
 "uni_name": "Vlerick Business School",
 "country": "BE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -649,20 +508,25 @@
 "Upcoming editionStarts 1 September 2027",
 "Starts 1 September 2027"
 ],
+"summary": "An Executive PhD Programme, in partnership with Ghent University and KU Leuven, leading to the PhD degree and diploma of Doctor in Business Administration. If you’re ready to&nbsp;become a thought leader in your field, and deepen&nbsp;your business understanding&nbsp;with&nbsp;a theoretical perspect",
+"facts": {
+"duration": "The Executive PhD Programme in Business Administration involves a five-year journey to crafting a doctoral thesis alongside your ongoing professional commitments.",
+"tuition": "The tuition fee for the Executive PhD is €60,000:"
+},
 "hash": "e4b7b7f2db51f8c0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "0ff2df4bebba",
 "url": "https://www.vlerick.com/en/programmes/masters-programmes/masters-in-general-management",
-"title": "Vlerick Masters in General Management. | Vlerick Business School",
+"title": "Vlerick Masters in General Management.",
 "uni": "I4210160754",
 "uni_name": "Vlerick Business School",
 "country": "BE",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
@@ -676,22 +540,27 @@
 "Start date: 1 September 2027",
 "Application deadline non-EU citizens: 30 April 2027"
 ],
+"summary": "Unlock Your Business Potential Ready to build on your degree and step confidently into the business world? Do you see yourself in a senior leadership role in the future, but are still exploring which business function best fits your ambitions? The Masters in General Management at Vlerick is ideal fo",
+"facts": {
+"duration": "FormatFull-time, 1 year or double degree",
+"tuition": "The tuition fee for this Masters programme is €21.500.",
+"funding": "If you want to be considered for one of our full scholarships, make sure to submit your scholarship application together with your programme application before February."
+},
 "hash": "7cca0307c00831a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "ba5c6557937d",
 "url": "https://www.vlerick.com/nl/opleidingen/doctoraatsopleidingen/executive-phd",
-"title": "Vlerick Executive PhD-programma | Vlerick Business School",
+"title": "Vlerick Executive PhD-programma",
 "uni": "I4210160754",
 "uni_name": "Vlerick Business School",
 "country": "BE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -701,60 +570,20 @@
 "snippets": [
 "Komende editieStart 1 september 2027"
 ],
+"summary": "Een Executive PhD-programma, in samenwerking met Universiteit Gent en KU Leuven, dat leidt tot de graad en het diploma van Doctor in het Management. Ben je klaar om een expert te worden in je vakgebied en je bedrijfsinzichten te verdiepen met een academisch perspectief? Dan biedt het Executive PhD-p",
+"facts": {
+"tuition": "Eerste jaar: €6.000 niet-terugbetaalbare commitment fee + €18.000 na de eerste cursusweek."
+},
 "hash": "21b83f736345806f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "28d6f4708660",
-"url": "https://www.orsi-online.com/orsi-azorg-clinical-fellowship",
-"title": "Orsi-AZORG Clinical Fellowship | Orsi Academy",
-"uni": "I4210166253",
-"uni_name": "ORSI Academy",
-"country": "BE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "fe30163b44d2cfd7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "f73a5a85c7d7",
-"url": "https://www.orsi-online.com/scholarship-grants",
-"title": "Scholarship & grants | Orsi Academy",
-"uni": "I4210166253",
-"uni_name": "ORSI Academy",
-"country": "BE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [
-"Interested candidates can apply by submitting their application via email."
-],
-"hash": "b6d3616532d03f72",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "9ed8a444f437",
 "url": "https://www.brussels-school.be/education/advanced-master-european-governance/admission",
-"title": "Admission | BSoG",
+"title": "BSoG",
 "uni": "I4405282759",
 "uni_name": "Brussels School of Governance",
 "country": "BE",
@@ -772,16 +601,21 @@
 "Expected start date",
 "- Select -Spring 2027Summer 2027 (summer programmes only)Fall 2027Spring 2028Summer 2028 (summer programmes only)Fall 2028"
 ],
+"summary": "The admission requirements, deadlines and application process of the Advanced Master on European Governance",
+"facts": {
+"language": "The Advanced Master on European Governance is a flexible and interdisciplinary evening programme taught in English and based in Brussels.",
+"duration": "A Master’s degree, or equivalent Bachelor's degree of at least 240 ECTS, in Social, Economic or Political Sciences, Business, Law and/or Contemporary History."
+},
 "hash": "fb6e37877167e38a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "8e36026363b0",
 "url": "https://www.brussels-school.be/education/advanced-master-european-governance/tuition-and-scholarships",
-"title": "Tuition | BSoG",
+"title": "Tuition – BSoG",
 "uni": "I4405282759",
 "uni_name": "Brussels School of Governance",
 "country": "BE",
@@ -797,16 +631,23 @@
 "Expected start date",
 "- Select -Spring 2027Summer 2027 (summer programmes only)Fall 2027Spring 2028Summer 2028 (summer programmes only)Fall 2028"
 ],
+"summary": "The tuition fee and scholarship options relating to the Advanced Master on European Governance",
+"facts": {
+"language": "The Advanced Master on European Governance is a flexible and interdisciplinary evening programme taught in English and based in Brussels.",
+"duration": "For the academic year 2027-28, students taking the programme in one year pay 7,200 EUR (60 Study Points).",
+"funding": "This discount cannot be cumulated with any other BSoG discount / waiver / scholarship.",
+"tuition": "The EuroMaster Programme offers two partial tuition fee waivers of 50% each."
+},
 "hash": "948ddf32bd669ba0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "055311da9df4",
 "url": "https://www.brussels-school.be/education/ba-international-affairs/tuition-and-scholarships",
-"title": "Tuition | BSoG",
+"title": "Tuition – BSoG",
 "uni": "I4405282759",
 "uni_name": "Brussels School of Governance",
 "country": "BE",
@@ -821,16 +662,22 @@
 "Expected start date",
 "- Select -Spring 2027Summer 2027 (summer programmes only)Fall 2027Spring 2028Summer 2028 (summer programmes only)Fall 2028"
 ],
+"summary": "The tuition fee and scholarship options relating to the BA in International Affairs",
+"facts": {
+"tuition": "The tuition for all students (EEA and non-EEA) is 7.500 EUR per semester, so 15.000 EUR for a full academic year*.",
+"funding": "This discount cannot be cumulated with any other BSoG discount / waiver / scholarship.",
+"duration": "These scholarships will be renewed if the student maintains superior academic performance during each semester of their 3-year Bachelor programme."
+},
 "hash": "6c898688ec15c744",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "6b9039dd2490",
 "url": "https://www.brussels-school.be/education/euromaster-online-track/admission",
-"title": "Admission | BSoG",
+"title": "BSoG",
 "uni": "I4405282759",
 "uni_name": "Brussels School of Governance",
 "country": "BE",
@@ -848,16 +695,21 @@
 "This deadline is applicable to both EEA and non-EEA applicants.",
 "Please note that the Programme starts on 13 September 2027 and that we therefore advise against submitting your application beyond the Programme’s starting date."
 ],
+"summary": "The admission requirements, deadlines and application process of the Advanced Master on European Governance's online track",
+"facts": {
+"language": "The online track of the Advanced Master on European Governance is a flexible, interdisciplinary programme taught in English over two academic years.",
+"duration": "A Master’s degree, or equivalent Bachelor's degree of at least 240 ECTS, in Social, Economic or Political Sciences, Business, Law and/or Contemporary History."
+},
 "hash": "1ba63897ad1fdc84",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "e70d2c18c704",
 "url": "https://www.brussels-school.be/education/euromaster-online-track/tuition",
-"title": "Tuition | BSoG",
+"title": "Tuition – BSoG",
 "uni": "I4405282759",
 "uni_name": "Brussels School of Governance",
 "country": "BE",
@@ -872,16 +724,23 @@
 "Expected start date",
 "- Select -Spring 2027Summer 2027 (summer programmes only)Fall 2027Spring 2028Summer 2028 (summer programmes only)Fall 2028"
 ],
+"summary": "The tuition fee and scholarship options relating to the Advanced Master on European Governance's online track",
+"facts": {
+"language": "The online track of the Advanced Master on European Governance is a flexible, interdisciplinary programme taught in English over two academic years.",
+"duration": "7,200 EUR in total for two years if the student opts for the Winter School as part of the curriculum",
+"funding": "This discount cannot be cumulated with any other BSoG discount / waiver / scholarship.",
+"tuition": "These graduates will benefit from a number of course exemptions and can complete the online EuroMaster at a reduced total tuition fee of 3,600 EUR."
+},
 "hash": "33868775562cec82",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "56791a335546",
 "url": "https://www.brussels-school.be/education/postgraduate-certificate-eu-policy-making/tuition",
-"title": "Tuition | BSoG",
+"title": "Tuition – BSoG",
 "uni": "I4405282759",
 "uni_name": "Brussels School of Governance",
 "country": "BE",
@@ -897,16 +756,22 @@
 "The scholarship is available for students joining the programme from the 2026/2027 academic year onwards.",
 "Expected start date"
 ],
+"summary": "The tuition fee and scholarship options relating to the Postgraduate Certificate in EU policy making",
+"facts": {
+"duration": "Combining four asynchronous courses with a Summer or Winter School, this 30 ECTS degree helps professionals and students deepen their expertise in EU affairs in just one or two years.",
+"tuition": "The cost for the programme is as follows: 750 EUR registration fee + 95 EUR per credit (30 credits in total).",
+"funding": "Jean Monnet Ukraine-EU scholarship: partial tuition fee reduction"
+},
 "hash": "28336fd881ca9ca5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "76989310f7d5",
 "url": "https://www.brussels-school.be/education/undergraduate-summer-programme/admission",
-"title": "Admission | BSoG",
+"title": "BSoG",
 "uni": "I4405282759",
 "uni_name": "Brussels School of Governance",
 "country": "BE",
@@ -923,16 +788,21 @@
 "Expected start date",
 "- Select -Spring 2027Summer 2027 (summer programmes only)Fall 2027Spring 2028Summer 2028 (summer programmes only)Fall 2028"
 ],
+"summary": "The admission requirements, deadlines and application process of the Undergraduate Summer Programme",
+"facts": {
+"language": "All our programmes are taught in English; hence, a good verbal and written command of the English language is essential.",
+"duration": "Results of an English proficiency examination are required for students who have studied for less than three years in a secondary school, or less than two years in a university with English as the language of instruction."
+},
 "hash": "b7a0c04bdcc911ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "c7b2e9a02564",
 "url": "https://www.brussels-school.be/education/undergraduate-summer-programme/tuition",
-"title": "Tuition | BSoG",
+"title": "Tuition – BSoG",
 "uni": "I4405282759",
 "uni_name": "Brussels School of Governance",
 "country": "BE",
@@ -948,22 +818,25 @@
 "Expected start date",
 "- Select -Spring 2027Summer 2027 (summer programmes only)Fall 2027Spring 2028Summer 2028 (summer programmes only)Fall 2028"
 ],
+"summary": "The tuition fee relating to the Undergraduate Summer Programme",
+"facts": {
+"tuition": "For continuing students as well as for external students, the tuition fee per course (6 ECTS) is 1875 EUR."
+},
 "hash": "9c04d1c6c6891f21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "b25e7025dc37",
 "url": "https://www.uhasselt.be/en/doctoral-schools/career-development-events-coaching-training/mentoring-trajectory-2027",
-"title": "Mentoring trajectory - UHasselt",
+"title": "Mentoring trajectory – UHasselt",
 "uni": "I878454856",
 "uni_name": "Hasselt University",
 "country": "BE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -974,10 +847,12 @@
 "In order to be eligible, you need to be in the second half of your PhD trajectory and you need to be appointed for at least one more year (i.e., at least until the end of 2026, preferably until February 2027).",
 "You will need to participate in a obligatory workshop on January 21, 2027 that will prepare you for the mentoring trajectory."
 ],
+"summary": "“Mentoring is an interpersonal activity to support and encourage people to manage their own learning, in order that they maximise their potential, develop their skills, improve their performance and become the person they want to be.” (Oxford School of Coaching & Mentoring)",
+"facts": {},
 "hash": "7d78bef039d06238",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1001,10 +876,12 @@
 "27/05/2027 (13:00 - 16:00)",
 "21/06/2027 (13:00 - 16:00)"
 ],
+"summary": "This form is intended to register for the admission test in the application procedure for the Master of Statistics and Data Science.",
+"facts": {},
 "hash": "8fb20d8964d15e1e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1028,126 +905,12 @@
 "27/05/2027 (13:00 - 16:00)",
 "21/06/2027 (13:00 - 16:00)"
 ],
+"summary": "This form is intended to register a second time for the admission test (retake) in the application procedure for the Master of Statistics and Data Science.",
+"facts": {},
 "hash": "b15b12bc86f0feaa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "9e7c297b4b41",
-"url": "https://www.eacea.ec.europa.eu/grants/2021-2027/citizens-equality-rights-and-values-cerv_en",
-"title": "Citizens, Equality, Rights and Values (CERV) - European Education and Culture Executive Agency",
-"uni": "P-erasmus-mundus",
-"uni_name": "Erasmus Mundus (European Commission)",
-"country": "BE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [],
-"hash": "d236846784d92880",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "556ef26be5a1",
-"url": "https://www.eacea.ec.europa.eu/grants/2021-2027/creative-europe_en",
-"title": "Creative Europe - European Education and Culture Executive Agency",
-"uni": "P-erasmus-mundus",
-"uni_name": "Erasmus Mundus (European Commission)",
-"country": "BE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"CulturEU Funding Guide - Interactive guide to the EU funding opportunities for the Cultural and Creative Sectors for 2021-2027",
-"Audiovisual and News Media Funding Guide - Interactive guide to the EU funding opportunities for the Audiovisual and News Media sectors for 2021-2027",
-"Launch of the 2027 Creative Europe work programme and calls",
-"The first 2027 Creative Europe (CE) calls have been published on the Funding and Tenders Portal, following the release of the annual work programme."
-],
-"hash": "72e0e49a5bc7de63",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "618a7711baae",
-"url": "https://www.eacea.ec.europa.eu/grants/2021-2027/erasmus_en",
-"title": "Erasmus+ - European Education and Culture Executive Agency",
-"uni": "P-erasmus-mundus",
-"uni_name": "Erasmus Mundus (European Commission)",
-"country": "BE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Launch of the 2027 Erasmus+ call for proposals and Programme Guide",
-"The Commission has launched the Erasmus+ 2027 call for proposals, opening new opportunities for learners, educators, youth workers and organisations across Europe and beyond.",
-"If you applied, you will be notified of the results in January 2027. Check the European Youth Portal to see if you are eligible for the next round!"
-],
-"hash": "68ec5fd0bac7a7a0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "96073e546053",
-"url": "https://www.eacea.ec.europa.eu/grants/2021-2027/european-solidarity-corps_en",
-"title": "European Solidarity Corps - European Education and Culture Executive Agency",
-"uni": "P-erasmus-mundus",
-"uni_name": "Erasmus Mundus (European Commission)",
-"country": "BE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Launch of the 2027 European Solidarity Corps call for proposals and Programme Guide",
-"The Commission has launched the 2027 European Solidarity Corps call for proposals."
-],
-"hash": "6c700fbe6bde5631",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "bc5ca91c98d7",
-"url": "https://www.eacea.ec.europa.eu/grants/2021-2027/intra-africa-academic-mobility-scheme_en",
-"title": "Intra-Africa Academic Mobility Scheme - European Education and Culture Executive Agency",
-"uni": "P-erasmus-mundus",
-"uni_name": "Erasmus Mundus (European Commission)",
-"country": "BE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"environment"
-],
-"intake_2027": true,
-"snippets": [
-"New publication: Intra-Africa academic mobility scheme 2022-2027 - Selection results 2023-2025"
-],
-"hash": "a4b3ad96ff8b7e0d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
 }
 ]

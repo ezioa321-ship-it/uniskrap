@@ -1,38 +1,13 @@
 [
 {
-"id": "807c75c9676e",
-"url": "https://www.vsfs.cz/pro-studenty/stipendia-pro-studenty",
-"title": "Stipendia pro studenty | Vysoká škola finanční a správní",
-"uni": "I105410415",
-"uni_name": "University of Finance and Administration",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Přihlášky budou otevřeny od 1. ledna 2027."
-],
-"hash": "943d9c844e7d6c5e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
 "id": "d8286a0f7654",
 "url": "https://www.ceitec.eu/phd-school?urltitle=ceitec-phd-school",
-"title": "CEITEC PhD School | CEITEC - výzkumné centrum",
+"title": "CEITEC PhD School – výzkumné centrum",
 "uni": "I1310815967",
 "uni_name": "Central European Institute of Technology",
 "country": "CZ",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -40,20 +15,24 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "0+ PhD students With access to state-of-the-art research infrastructure and education in the interdisciplinary scientific community. - 0% International students CEITEC PhD School is an innovative, interdisciplinary, fast-growing, and internationally-oriented programme. - 0+ …",
+"facts": {
+"funding": "Scholarship programme for CEITEC doctoral students, which aims to support interdisciplinary research focused on cooperation between life and materials sciences."
+},
 "hash": "7e235aba1a176bfd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "08f15099c65b",
 "url": "https://www.vsb.cz/cs/student/phd-akademie",
-"title": "PhD Akademie - VŠB-TUO",
+"title": "PhD Akademie – VŠB-TUO",
 "uni": "I142208455",
 "uni_name": "VSB - Technical University of Ostrava",
 "country": "CZ",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "doctoral"
 ],
@@ -65,41 +44,48 @@
 "28. 1. 2027, 10:00 - 11:30",
 "1. 9. 2027 - 31. 12. 2027"
 ],
-"hash": "b24182d2475eab12",
+"summary": "Vítejte na stránkách PhD Akademie VŠB-TUO, která byla vytvořena jako podpůrné pracoviště pro studenty doktorského studia naší univerzity a která si klade za cíl být „pomocnou rukou“ pro naše doktorandy z hlediska jejich růstu v oblasti např.",
+"facts": {
+"funding": "Francouzský institut v Praze a MŠMT vyhlásily nový ročník stipendijního programu Barrande Fellowship Programme 2027 pro doktorandy ze všech vědních oborů."
+},
+"hash": "2f9e028ab5134231",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "430f614fdf0d",
 "url": "https://www.vsb.cz/cs/student/stipendium",
-"title": "Stipendium - VŠB-TUO",
+"title": "Stipendium – VŠB-TUO",
 "uni": "I142208455",
 "uni_name": "VSB - Technical University of Ostrava",
 "country": "CZ",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Co je to stipendium a jak jej můžete získat?",
+"facts": {
+"funding": "Stipendium je finanční podpora, kterou můžete získat během studia na VŠB-TUO."
+},
 "hash": "5b993eb0cd447284",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "0d0382bf0f57",
 "url": "https://www.vsb.cz/phdakademie/cs",
-"title": "PhD Akademie - VŠB-TUO",
+"title": "PhD Akademie – VŠB-TUO",
 "uni": "I142208455",
 "uni_name": "VSB - Technical University of Ostrava",
 "country": "CZ",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "doctoral"
 ],
@@ -111,11 +97,15 @@
 "28. 1. 2027, 10:00 - 11:30",
 "1. 9. 2027 - 31. 12. 2027"
 ],
-"hash": "b24182d2475eab12",
+"summary": "Vítejte na stránkách PhD Akademie VŠB-TUO, která byla vytvořena jako podpůrné pracoviště pro studenty doktorského studia naší univerzity a která si klade za cíl být „pomocnou rukou“ pro naše doktorandy z hlediska jejich růstu v oblasti např.",
+"facts": {
+"funding": "Francouzský institut v Praze a MŠMT vyhlásily nový ročník stipendijního programu Barrande Fellowship Programme 2027 pro doktorandy ze všech vědních oborů."
+},
+"hash": "2f9e028ab5134231",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "c7b7e9f7ff8d",
@@ -137,16 +127,20 @@
 "*The application deadline in spring is March 5th, 2022*.",
 "application deadline annually on 5 March and 5 September"
 ],
+"summary": "Nabídka stáže v Německu / Fellowship for Master students, PhD-students and graduates",
+"facts": {
+"duration": "above-average Master degree obtained within the last five years"
+},
 "hash": "7ca4bcef2816aacd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "06eec2bebbc2",
 "url": "https://www.tul.cz/en/admissions/study-programmes/detailed-information-for-english-programmes/postgraduate-programmes/master-bioengineering",
-"title": "Master Bioengineering – Technical University of Liberec",
+"title": "Master Bioengineering",
 "uni": "I147009085",
 "uni_name": "Technical University of Liberec",
 "country": "CZ",
@@ -162,16 +156,22 @@
 "snippets": [
 "APPLICATION DEADLINE"
 ],
+"summary": "Recognised relevant bachelor degree (or master degree) – engineering, natural schiences (e.g., physics, chemistry, biology) alternativelly medicine.",
+"facts": {
+"language": "LANGUAGE OF INSTRUCTION",
+"tuition": "Fluent English skills level B2 (no official certificate required), Application fee CZK 2000 (USD 100).",
+"funding": "Scholarship based on merit available from 2nd year."
+},
 "hash": "e4ab4e6ed2e926d6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "0cc22e9fe173",
 "url": "https://www.tul.cz/en/admissions/study-programmes/detailed-information-for-english-programmes/postgraduate-programmes/master-business-administration",
-"title": "Master Business Administration – Technical University of Liberec",
+"title": "Master Business Administration",
 "uni": "I147009085",
 "uni_name": "Technical University of Liberec",
 "country": "CZ",
@@ -187,16 +187,22 @@
 "APPLICATION DEADLINE",
 "Specialization Management of Business Processes: March 31, 2027"
 ],
+"summary": "(not necessary for applicants from Slovakia, Poland, Hungary, Germany, and Slovenia) in a similar field of studies: obtaining of a minimum of 60 ECTS credits in a bachelor’s degree in economic or business specializations is necessary.",
+"facts": {
+"language": "LANGUAGE OF INSTRUCTION",
+"duration": "(not necessary for applicants from Slovakia, Poland, Hungary, Germany, and Slovenia) in a similar field of studies: obtaining of a minimum of 60 ECTS credits in a bachelor’s degree in economic or business specializations is necessary.",
+"funding": "Erasmus+ scholarship for mobilities available."
+},
 "hash": "b6debe43eac1c332",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "3485ea11f5b8",
 "url": "https://www.tul.cz/en/admissions/study-programmes/detailed-information-for-english-programmes/postgraduate-programmes/master-international-management",
-"title": "Master International Management – Technical University of Liberec",
+"title": "Master International Management",
 "uni": "I147009085",
 "uni_name": "Technical University of Liberec",
 "country": "CZ",
@@ -212,16 +218,22 @@
 "APPLICATION DEADLINE",
 "April 30, 2027; for CZECH and EU students there might be a second admission round during July-August"
 ],
+"summary": "(not necessary for applicants from Slovakia, Poland, Hungary, Germany, and Slovenia) in a similar field of studies:",
+"facts": {
+"language": "LANGUAGE OF INSTRUCTION",
+"duration": "obtaining of a minimum of 60 ECTS credits in a bachelor’s degree in economic or business specializations is necessary.",
+"funding": "Erasmus+ scholarship for mobilities available."
+},
 "hash": "508e4263479f7b53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "ed523471cfcf",
 "url": "https://www.tul.cz/en/admissions/study-programmes/detailed-information-for-english-programmes/postgraduate-programmes/master-mechatronics",
-"title": "Master Mechatronics – Technical University of Liberec",
+"title": "Master Mechatronics",
 "uni": "I147009085",
 "uni_name": "Technical University of Liberec",
 "country": "CZ",
@@ -240,16 +252,22 @@
 "However, even with fewer applicants, interviews will be conducted at least every two months during the period between the opening of applications and the final deadline",
 "(November 2026 – March 2027)."
 ],
+"summary": "The most relevant fields are Mechatronics, Electrical or Electronics Engineering, Control and Instrumentation Engineering, Robotics, Technical Physics, and Mechanical Engineering.",
+"facts": {
+"language": "LANGUAGE OF INSTRUCTION",
+"duration": "However this assessment/ recognition (administrative procedure that takes about one month) must be completed before any official confirmation of acceptance for studies can be issued.",
+"funding": "Erasmus+ scholarship for mobilities available."
+},
 "hash": "3c48cd574ab7aa14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "e72ace037983",
 "url": "https://www.tul.cz/en/admissions/study-programmes/detailed-information-for-english-programmes/postgraduate-programmes/master-textile-engineering",
-"title": "Master Textile Engineering – Technical University of Liberec",
+"title": "Master Textile Engineering",
 "uni": "I147009085",
 "uni_name": "Technical University of Liberec",
 "country": "CZ",
@@ -266,10 +284,14 @@
 "The application deadline and application fee are in the table below.",
 "January 31st, 2027 – for the academic year 2027/28"
 ],
+"summary": "Admission to study is governed by Articles 48 to 50 of the Act and Article 4 of the TUL Statute.",
+"facts": {
+"language": "Language of Instruction"
+},
 "hash": "69725b76a0f22b45",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -292,10 +314,12 @@
 "Tuesday, 12 January, 2027 | For Study Applicants | ONLINE",
 "Back to January 2027"
 ],
+"summary": "CERGE-EI offers PhD and Masters Economics degrees to outstanding graduate students interested in studying in Prague, Czech Republic.",
+"facts": {},
 "hash": "3ac871f6cf762a53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -320,10 +344,12 @@
 "Mar 17, 2027 | 16.00-17.00 CET",
 "Back to January 2027"
 ],
+"summary": "CERGE-EI offers PhD and Masters Economics degrees to outstanding graduate students interested in studying in Prague, Czech Republic.",
+"facts": {},
 "hash": "4da23c949417a457",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -348,10 +374,12 @@
 "Feb 11, 2027 | 16.00-17.00 CET",
 "Back to January 2027"
 ],
+"summary": "CERGE-EI offers PhD and Masters Economics degrees to outstanding graduate students interested in studying in Prague, Czech Republic.",
+"facts": {},
 "hash": "ce89a587132f82e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -374,10 +402,12 @@
 "The Admissions Committee reviews all complete applications submitted and paid by the application deadline (March 31).",
 "Applicants are informed of the outcome within four weeks of the application deadline."
 ],
+"summary": "CERGE-EI offers PhD and Masters Economics degrees to outstanding graduate students interested in studying in Prague, Czech Republic.",
+"facts": {},
 "hash": "e82ac906aefaddc0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -397,10 +427,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "CERGE-EI offers PhD and Masters Economics degrees to outstanding graduate students interested in studying in Prague, Czech Republic.",
+"facts": {
+"duration": "See the list of recent placements of our PhD in Economics graduates over the past 5 years here."
+},
 "hash": "0e31391f4a08f833",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -424,10 +458,15 @@
 "To be considered for admission, applicants must submit all required application materials in the specified format and pay the application fee by the deadline.",
 "An application fee of CZK 900 applies and must be paid by the application deadline."
 ],
+"summary": "CERGE-EI offers PhD and Masters Economics degrees to outstanding graduate students interested in studying in Prague, Czech Republic.",
+"facts": {
+"tuition": "An application fee of CZK 900 applies and must be paid by the application deadline.",
+"duration": "Important: IELTS, TOEFL and Duolingo certificates must be no more than two years old at the time of application submission."
+},
 "hash": "5f74d311967ab2fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -447,22 +486,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "CERGE-EI offers PhD and Masters Economics degrees to outstanding graduate students interested in studying in Prague, Czech Republic.",
+"facts": {
+"funding": "stipends and reimbursements"
+},
 "hash": "9fd7e30756b1e548",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "ec0fa84dec87",
 "url": "https://www.mup.cz/kalendar/completing-the-doctorate-beginning-an-academic-career-an-advice-session-for-phd-students",
-"title": "27/03/2017 - Completing the doctorate, beginning an academic career – an advice session for PhD students - Metropolitní univerzita Praha",
+"title": "27/03/2017 – Completing the doctorate, beginning an academic career",
 "uni": "I180498684",
 "uni_name": "Metropolitan University Prague",
 "country": "CZ",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -471,95 +513,23 @@
 "International Office invites MUP students to participate in the ERASMUS DAY which will be held on Friday, 8 January 2027 from 10 a.",
 "reprezentační ples Metropolitní univerzity Praha se bude konat v pátek 2. dubna 2027 od 19:30 hod."
 ],
+"summary": "27/03/2017 - Completing the doctorate, beginning an academic career – an advice session for PhD students",
+"facts": {},
 "hash": "7b8be166c5f70730",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "82f33fa45e6f",
-"url": "https://www.mup.cz/kalendar/sichuan-university-the-belt-and-road-initiative-scholarship",
-"title": "03/04/2017 - Sichuan University \"The Belt and Road Initiative\" Scholarship - Metropolitní univerzita Praha",
-"uni": "I180498684",
-"uni_name": "Metropolitan University Prague",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"International Office invites MUP students to participate in the ERASMUS DAY which will be held on Friday, 8 January 2027 from 10 a.",
-"reprezentační ples Metropolitní univerzity Praha se bude konat v pátek 2. dubna 2027 od 19:30 hod."
-],
-"hash": "0d3c725bcef5039b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "6ac578ad30df",
-"url": "https://www.mup.cz/o-studiu/harmonogram-akademickeho-roku/harmonogram-akademickeho-roku-2026-2027",
-"title": "Harmonogram akademického roku 2026/2027 - Metropolitní univerzita Praha",
-"uni": "I180498684",
-"uni_name": "Metropolitan University Prague",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Harmonogram akademického roku 2026/2027",
-"Harmonogram akademického roku 2027/2028",
-"prezenční forma: 12. 10. 2026 – 15. 1. 2027",
-"kombinovaná forma: 17. 10. 2026 – 16. 1. 2027"
-],
-"hash": "87310cc8b31838b5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "f4f9d0719a2b",
-"url": "https://www.mup.cz/o-studiu/harmonogram-akademickeho-roku/harmonogram-akademickeho-roku-2027-2028",
-"title": "Harmonogram akademického roku 2027/2028 - Metropolitní univerzita Praha",
-"uni": "I180498684",
-"uni_name": "Metropolitan University Prague",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Harmonogram akademického roku 2027/2028",
-"Harmonogram akademického roku 2026/2027",
-"prezenční forma: 11. 10. 2027 – 14. 1. 2028",
-"kombinovaná forma: 16. 10. 2027 – 15. 1. 2028"
-],
-"hash": "621400234b99f158",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "6e7d992b30fc",
 "url": "https://www.mup.cz/o-studiu/stipendia",
-"title": "Stipendia - Metropolitní univerzita Praha",
+"title": "Stipendia – Metropolitní univerzita Praha",
 "uni": "I180498684",
 "uni_name": "Metropolitan University Prague",
 "country": "CZ",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -570,56 +540,15 @@
 "reprezentační ples Metropolitní univerzity Praha se bude konat v pátek 2. dubna 2027 od 19:30 hod.",
 "v nádherných prostorách Obecního domu na náměstí Republiky v Praze 1. 01/05 2027"
 ],
+"summary": "Dle Stipendijního řádu MUP se doktorandské stipendium přiznává studentům studujícím v prezenční formě doktorských studijních programů.",
+"facts": {
+"funding": "Doktorandské stipendium"
+},
 "hash": "dc52b988ca45af9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "9881d6257d13",
-"url": "https://www.mup.cz/veda/interni-grantovy-system/interni-grantovy-system-mup-rok-2027",
-"title": "Interní grantový systém MUP – rok 2027 - Metropolitní univerzita Praha",
-"uni": "I180498684",
-"uni_name": "Metropolitan University Prague",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Interní grantový systém MUP – rok 2027",
-"Interní grantový systém 2027",
-"Základní rysy interní grantové soutěže na MUP v roce 2027:",
-"Deadline pro podání žádostí je 30.11.2026"
-],
-"hash": "cb4445bf950b96b3",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "3f3e9bf48b5d",
-"url": "https://www.osu.cz/stipendia",
-"title": "Stipendia / Ostravská univerzita",
-"uni": "I187293425",
-"uni_name": "University of Ostrava",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "d16066c18aba2c37",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "86f675c447c2",
@@ -630,7 +559,6 @@
 "country": "CZ",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -641,16 +569,20 @@
 "20. ledna 2027 - 9. června 2027",
 "LERU Doctoral Summer School 2027 in Lund"
 ],
-"hash": "7af68ca28fdbe5b8",
+"summary": "Zde naleznete tipy a rady, jak s AI nejlépe pracovat a na co si naopak dát pozor.",
+"facts": {
+"funding": "Nabídka stipendia na podporu krátkých výzkumných pobytů (1-3 měsíců) nebo studia pod dvojím vedením (cotutelle)."
+},
+"hash": "6ae420f3f5132726",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "22a58cb9d6df",
 "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/how-to-apply/follow-up-masters-in-czech-deadlines",
-"title": "Follow-up Master's in Czech deadlines | Masaryk University | MUNI",
+"title": "Follow-up Master's in Czech deadlines",
 "uni": "I21449261",
 "uni_name": "Masaryk University",
 "country": "CZ",
@@ -661,16 +593,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "for follow-up Master’s degree studies in Czech",
+"facts": {},
 "hash": "1313f202fc1a46f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "4027b4e5c390",
 "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/tuition-fees-and-financial-aid",
-"title": "Tuition fees and financial aid | Masaryk University | MUNI",
+"title": "Tuition fees and financial aid",
 "uni": "I21449261",
 "uni_name": "Masaryk University",
 "country": "CZ",
@@ -689,16 +623,22 @@
 "3,000 EUR (studies starting in Sep 2026)",
 "3,500 EUR (studies starting in Feb 2027)"
 ],
+"summary": "A university degree is one of the most valuable investments you can make on your way to a promising career and future. Masaryk University provides excellent education in the form of Bachelor’s and Master’s programmes taught both in English and in Czech.",
+"facts": {
+"language": "Tuition fees for degree programmes taught in English",
+"funding": "see Scholarship offer for Applied Health Economics)",
+"duration": "If you are interested in studying in Czech or would like to improve your command of the language, you might consider registering in a preliminary language course one year prior to your enrolment at Masaryk University."
+},
 "hash": "2aa812081b655df7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "62894265a878",
 "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/tuition-fees-and-financial-aid/federal-student-aid-for-students-from-usa",
-"title": "Federal Student Aid for Students from USA | Masaryk University | MUNI",
+"title": "Federal Student Aid for Students from USA",
 "uni": "I21449261",
 "uni_name": "Masaryk University",
 "country": "CZ",
@@ -717,16 +657,20 @@
 "Let the FSA Manager know that you intend to use Federal Student Aid at MU, preferably by the applicable priority processing deadline.",
 "Requests received after the priority processing deadline may still be processed if you remain eligible, but processing and disbursement may be significantly delayed."
 ],
+"summary": "Study at prestigious university in Europe. Medicine, Pharmacy, Social Sciences, Informatics, Business, Education, Arts, Science, Law and Sports.",
+"facts": {
+"language": "Any study programme in “distance” form, with Czech or foreign language of instruction (International Commercial Law Studies; Information Services Design)."
+},
 "hash": "e97aec7a1117efe6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "273521f33df2",
 "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/tuition-fees-and-financial-aid/scholarships-programmes-for-students-from-ukraine",
-"title": "Scholarships programmes for students from Ukraine  | Masaryk University | MUNI",
+"title": "Scholarships programmes for students from Ukraine",
 "uni": "I21449261",
 "uni_name": "Masaryk University",
 "country": "CZ",
@@ -737,43 +681,49 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Study at prestigious university in Europe. Medicine, Pharmacy, Social Sciences, Informatics, Business, Education, Arts, Science, Law and Sports.",
+"facts": {
+"funding": "Scholarships programmes for students from Ukraine (The calendar year 2024)"
+},
 "hash": "7b3780bde30efbbb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "70edda72a5d9",
 "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/verification-of-the-condition-for-admission-follow-up-masters",
-"title": "Verification of the condition for admission (follow-up Master's) | Masaryk University | MUNI",
+"title": "Verification of the condition for admission (follow-up Master's)",
 "uni": "I21449261",
 "uni_name": "Masaryk University",
 "country": "CZ",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Study at prestigious university in Europe. Medicine, Pharmacy, Social Sciences, Informatics, Business, Education, Arts, Science, Law and Sports.",
+"facts": {
+"language": "Faculty of Arts – programmes taught in Czech"
+},
 "hash": "bf1a1eea55314f4f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "f13bdd356e87",
 "url": "https://www.muni.cz/en/admissions/phd-studies/how-to-apply",
-"title": "How to apply | Masaryk University | MUNI",
+"title": "How to apply",
 "uni": "I21449261",
 "uni_name": "Masaryk University",
 "country": "CZ",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -782,22 +732,25 @@
 "Check the application deadline – found below on this page or any programme’s page – and submit your e-application (and remember to pay the application fee).",
 "The application must be submitted by midnight (CET) of the last day of the application submission period."
 ],
+"summary": "This page will guide you through the admission process step by step, so you are not caught by surprise. Even though there may be differences among the respective programmes regarding the admission procedure, you can find the common ground below.",
+"facts": {
+"tuition": "Each individual entrance application is associated with a fee ranging from CZK 600 to 800, depending on the faculty you are applying to."
+},
 "hash": "2b0ddc355640e943",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "f5757df49668",
 "url": "https://www.muni.cz/en/admissions/phd-studies/why-a-phd-at-masaryk/doctoral-student-activities",
-"title": "Doctoral student activities | Masaryk University | MUNI",
+"title": "Doctoral student activities",
 "uni": "I21449261",
 "uni_name": "Masaryk University",
 "country": "CZ",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -805,22 +758,95 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Study at prestigious university in Europe. Medicine, Pharmacy, Social Sciences, Informatics, Business, Education, Arts, Science, Law and Sports.",
+"facts": {},
 "hash": "aec4e8053661307e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "f494855eaba2",
+"url": "https://avu.cz/en/admissions-procedure-for-the-20262027-academic-year-for-doctoral-programmes",
+"title": "Admissions procedure for the 2026/2027 academic year for doctoral programmes",
+"uni": "I2801046101",
+"uni_name": "Academy of Fine Arts Prague",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Admissions procedure for the 2026/2027 academic year for doctoral programmes"
+],
+"summary": "Akademie výtvarných umění v Praze (AVU) je veřejná vysoká umělecká škola zaměřená na vzdělávání ve volném umění, restaurování a architektuře.",
+"facts": {},
+"hash": "a901db1535d14b92",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T17:41:00+00:00"
+},
+{
+"id": "76ca0aea93e9",
+"url": "https://avu.cz/en/results-of-the-admissions-process-for-doctoral-programmes-for-the-20262027-academic-year",
+"title": "Results of the admissions process for doctoral programmes for the 2026/2027 academic year",
+"uni": "I2801046101",
+"uni_name": "Academy of Fine Arts Prague",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Results of the admissions process for doctoral programmes for the 2026/2027 academic year"
+],
+"summary": "Akademie výtvarných umění v Praze (AVU) je veřejná vysoká umělecká škola zaměřená na vzdělávání ve volném umění, restaurování a architektuře.",
+"facts": {},
+"hash": "71b230b6bd5f94a2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T17:41:00+00:00"
+},
+{
+"id": "29f32befd765",
+"url": "https://avu.cz/en/results-of-the-first-round-of-the-admissions-process-for-doctoral-programmes-for-the-20262027-academic-year",
+"title": "Results of the first round of the admissions process for doctoral programmes for the 2026/2027 academic year",
+"uni": "I2801046101",
+"uni_name": "Academy of Fine Arts Prague",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Results of the first round of the admissions process for doctoral programmes for the 2026/2027 academic year"
+],
+"summary": "Akademie výtvarných umění v Praze (AVU) je veřejná vysoká umělecká škola zaměřená na vzdělávání ve volném umění, restaurování a architektuře.",
+"facts": {},
+"hash": "dea9a35ca3fcad3f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
 "id": "df204ed6ceb4",
 "url": "https://www.ujep.cz/cs/63773/barrande-fellowship-2027-stipendia-pro-doktorandy-na-pobyty-ve-francii",
-"title": "Barrande Fellowship 2027 – stipendia pro doktorandy na pobyty ve Francii - UJEP | Univerzita J. E. Purkyně",
+"title": "Barrande Fellowship 2027 – stipendia pro doktorandy na pobyty ve Francii",
 "uni": "I3122934890",
 "uni_name": "Jan Evangelista Purkyně University in Ústí nad Labem",
 "country": "CZ",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -831,22 +857,25 @@
 "Barrande Fellowship 2027 – Scholarships for PhD Research Stays in France",
 "The French Institute in Prague and the Czech Ministry of Education, Youth and Sports (MŠMT) have launched the Barrande Fellowship Programme 2027, supporting doctoral mobility between the Czech Republic and France."
 ],
+"summary": "Milé doktorandky, milí doktorandi, Francouzský institut v Praze a MŠMT vyhlásily program Barrande Fellowship 2027 na podporu mobilit doktorandů mezi Českou republikou a Francií. Stipendia jsou určena na doktoráty pod dvojím vedením (cotutelle) i na krátkodobé výzkumné pobyty ve Francii. Program je o",
+"facts": {
+"funding": "Stipendia jsou určena na doktoráty pod dvojím vedením (cotutelle) i na krátkodobé výzkumné pobyty ve Francii."
+},
 "hash": "f0f83e5c21247e9a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "952d8f8c8467",
 "url": "https://www.ujep.cz/cs/63785/fulbrightovo-postgradualni-stipendium-pro-studenty-pro-akademicky-rok-2027-2028",
-"title": "Fulbrightovo postgraduální stipendium pro studenty pro akademický rok 2027/2028 - UJEP | Univerzita J. E. Purkyně",
+"title": "Fulbrightovo postgraduální stipendium pro studenty pro akademický rok 2027/2028 – Univerzita J. E. Purkyně",
 "uni": "I3122934890",
 "uni_name": "Jan Evangelista Purkyně University in Ústí nad Labem",
 "country": "CZ",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -857,71 +886,38 @@
 "Fulbright Scholarship for Doctoral Students – Academic Year 2027/2028",
 "The Fulbright Commission has opened applications for its graduate scholarship for research stays in the USA in the 2027/2028 academic year."
 ],
+"summary": "Vážené doktorandky, vážení doktorandi, Fulbrightova komise vyhlásila postgraduální stipendium na výzkumné pobyty v USA pro akademický rok 2027/2028. Stipendium hradí všechny náklady spojené s pobytem, tedy životní náklady, letenku i pojištění. Klíčové termíny: 12. listopadu 2026 – online informační ",
+"facts": {
+"funding": "Fulbrightova komise vyhlásila postgraduální stipendium na výzkumné pobyty v USA pro akademický rok 2027/2028. Stipendium hradí všechny náklady spojené s pobytem, tedy životní náklady, letenku i pojištění."
+},
 "hash": "eb3ef8577e0144a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "97d098cf06c0",
-"url": "https://www.slu.cz/slu/cz/stipendia",
-"title": "Making sure you're not a bot!",
-"uni": "I32366509",
-"uni_name": "Silesian University in Opava",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "e1de0e46258d63b2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "1ce1e4233da5",
-"url": "https://www.slu.cz/slu/cz/stipendia2",
-"title": "Making sure you're not a bot!",
-"uni": "I32366509",
-"uni_name": "Silesian University in Opava",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "e1de0e46258d63b2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "925a10753f31",
 "url": "https://www.vse.cz/predpisy/podminky-pro-podani-zadosti-o-ubytovaci-stipendium-pro-akademicky-rok-2021-2022",
-"title": "Podmínky pro podání žádosti  o ubytovací stipendium pro akademický rok 2021/2022 – Vysoká škola ekonomická v Praze",
+"title": "Podmínky pro podání žádosti o ubytovací stipendium pro akademický rok 2021/2022 – Vysoká škola ekonomická v Praze",
 "uni": "I35913352",
 "uni_name": "Prague University of Economics and Business",
 "country": "CZ",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Na základě Stipendijního řádu Vysoké školy ekonomické v Praze pro akademický rok 2021/2022 stanovuji formu, náležitosti a termíny pro podávání žádosti o ubytovací stipendium: I. Forma žádosti Žádost o ubytovací stipendium (dále jen „žádost“) podává student elektronicky prostřednictvím integrovaného ",
+"facts": {
+"funding": "Podmínky pro podání žádosti o ubytovací stipendium pro akademický rok 2021/2022 (PR 4/2021)"
+},
 "hash": "d6650ba8202c49d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -933,16 +929,19 @@
 "country": "CZ",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Ministerstvo školství, mládeže a tělovýchovy registrovalo podle § 36 odst. 2 zákona č. 111/1998 Sb., o vysokých školách a o změně a doplnění dalších zákonů (zákon o vysokých školách), pod čj. MSMT-29564/2022-3 dne 25. října 2022 Stipendijní řád Vysoké školy ekonomické v Praze. …………………………………… Mgr. Ka",
+"facts": {
+"funding": "Stipendijní řád Vysoké školy ekonomické v Praze"
+},
 "hash": "db48559c076561db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -954,42 +953,25 @@
 "country": "CZ",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Ministerstvo školství, mládeže a tělovýchovy registrovalo podle § 36 odst. 2 zákona č. 111/1998 Sb., o vysokých školách a o změně a doplnění dalších zákonů (zákon o vysokých školách), pod čj. MSMT-29564/2022-3 dne 25. října 2022 a pod čj. MSMT-18581/2025-I dne 15. srpna 2025 Stipendijní řád Vysoké š",
+"facts": {
+"funding": "Stipendijní řád Vysoké školy ekonomické v Praze"
+},
 "hash": "d2ebf94d3c478eed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "b9f3f736295d",
-"url": "https://www.vspj.cz/cs/student/ostatni-informace/sluzby-pro-studenty/stipendia",
-"title": "WEB VŠPJ",
-"uni": "I4210159020",
-"uni_name": "College of Polytechnics Jihlava",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "e2b59028fb16c98b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "1911d336ddeb",
 "url": "https://www.vstecb.cz/en/admission-process",
-"title": "Admission process | VŠTE České Budějovice",
+"title": "Admission process – VŠTE České Budějovice",
 "uni": "I4210159643",
 "uni_name": "Institute of Technology and Business",
 "country": "CZ",
@@ -1002,176 +984,27 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Admission process 2019/2020 for Bachelor’s degree courses and Master’s degree courses. Study Programmes are taught in English.",
+"facts": {
+"duration": "The bachelor’s degree programmes are focused on the implementation of full-time and part-time professional study programmes over 3 or 4 years.",
+"language": "Study Programmes are taught in English.Application fee – 35 EUR",
+"tuition": "Study Programmes are taught in English.Application fee – 35 EUR"
+},
 "hash": "efa4cae5a05b596b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "7e7fe171a329",
-"url": "https://www.vstecb.cz/en/how-to-apply-2",
-"title": "How to apply | VŠTE ČB",
-"uni": "I4210159643",
-"uni_name": "Institute of Technology and Business",
-"country": "CZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "535dc63209fb2557",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "e2b60f0fbd67",
-"url": "https://www.vstecb.cz/stipendijni-pobyty-velux-v-dansku-1375-htm",
-"title": "Stipendijní pobyty Velux v Dánsku | VŠTE ČB",
-"uni": "I4210159643",
-"uni_name": "Institute of Technology and Business",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "0f0e12bd1927d042",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "8a65768f9de9",
-"url": "https://mendelu.cz/en/admissions",
-"title": "Admissions - Mendelova univerzita v Brně",
-"uni": "I56081889",
-"uni_name": "Mendel University in Brno",
-"country": "CZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "4b36e6650d582e7a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "84cc4af6fe71",
-"url": "https://mendelu.cz/en/admissions/contacts",
-"title": "Contacts for international students - Mendelova univerzita v Brně",
-"uni": "I56081889",
-"uni_name": "Mendel University in Brno",
-"country": "CZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"social-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "6b62377b4e702fa9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "2c3ed6a248cc",
-"url": "https://mendelu.cz/en/admissions/internships",
-"title": "Internships - Mendelova univerzita v Brně",
-"uni": "I56081889",
-"uni_name": "Mendel University in Brno",
-"country": "CZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "40c1af86980329da",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "103e1b30f5eb",
-"url": "https://mendelu.cz/en/admissions/life-in-brno",
-"title": "Life in Brno - Mendelova univerzita v Brně",
-"uni": "I56081889",
-"uni_name": "Mendel University in Brno",
-"country": "CZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "b0adac755172f9f9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "1d2204a5c46f",
-"url": "https://mendelu.cz/en/admissions/study-at-mendelu",
-"title": "Explore MENDELU - Mendelova univerzita v Brně",
-"uni": "I56081889",
-"uni_name": "Mendel University in Brno",
-"country": "CZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"social-sciences",
-"environment",
-"agriculture"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "b2035e6fb6397a5d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "e19c36d1b6d0",
 "url": "https://mendelu.cz/en/this-year-five-doctoral-students-were-awarded-a-scholarship-in-the-mendelu-ph-d-talent-competition",
-"title": "This year, five doctoral students were awarded a scholarship in the MENDELU Ph.D. Talent competition. - Mendelova univerzita v Brně",
+"title": "This year, five doctoral students were awarded a scholarship in the MENDELU Ph.D. Talent competition. – Mendelova univerzita v Brně",
 "uni": "I56081889",
 "uni_name": "Mendel University in Brno",
 "country": "CZ",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1181,11 +1014,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "bfe6bbdeb199242f",
+"summary": "In the fourth edition of the two-round competition for supplementary talent scholarships, MENDELU Ph.D. Talent, a total of five doctoral students succeeded. Ten Ph.D. candidates advanced to the second round, with half of them making it to the final.",
+"facts": {
+"funding": "This year, five doctoral students were awarded a scholarship in the MENDELU Ph.D."
+},
+"hash": "45ac4d486b3ba0e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "e86d8d6596e9",
@@ -1194,49 +1031,27 @@
 "uni": "I70703428",
 "uni_name": "Palacký University Olomouc",
 "country": "CZ",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Hlavní webové stránky Univerzity Palackého v Olomouci",
+"facts": {
+"funding": "Mezi prvními dotazy se přirozeně objevila otázka financí a „přežívání“ s doktorským stipendiem."
+},
 "hash": "81c80e13c503e3ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "db2467aeebf5",
-"url": "https://www.upol.cz/studenti/studium/stipendia",
-"title": "Stipendia: Univerzita Palackého v Olomouci",
-"uni": "I70703428",
-"uni_name": "Palacký University Olomouc",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Sociální stipendia v akademickém roce 2026/2027 jsou vyplácena za měsíce září až prosinec v prosinci a za leden až červen vždy měsíčně zpětně.",
-"Informace k sociálnímu stipendiu v akademickém roce 2026/2027",
-"Studenti, kteří chtějí žádat o sociální stipendium v akademickém roce 2026/2027, si podají elektronickou žádost na Portále UP portal.upol.cz, a to v termínu od 10. října 2026 do 20. listopadu 2026. Studenti se musí do portálu napřed přihlásit, pak spustí z hlavní nabídky STAG, zvolí záložku Moje stu",
-"Informace k ubytovacímu stipendiu v akademickém roce 2026/2027"
-],
-"hash": "c5b8cad943dc5e76",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "357964a50761",
 "url": "https://www.uhk.cz/cs/pedagogicka-fakulta/pdf/aktualne/barrande-fellowship-programme-2027-stipendijni-program-pro-doktorandy-z-ceska-a-francie",
-"title": "Barrande Fellowship Programme 2027: stipendijní program pro doktorandy z Česka a Francie - Univerzita Hradec Králové",
+"title": "Barrande Fellowship Programme 2027: stipendijní program pro doktorandy z Česka a Francie – Univerzita Hradec Králové",
 "uni": "I75092371",
 "uni_name": "University of Hradec Králové",
 "country": "CZ",
@@ -1251,31 +1066,15 @@
 "Francouzský institut v Praze a Ministerstvo školství, mládeže a tělovýchovy ČR (MŠMT) oznamují zahájení dalšího ročníku stipendijního programu Barrande Fellowship Programme 2027, který podporuje mobilitu doktorandů mezi Českou republikou a Francií.",
 "Uzávěrka přihlášek je v pátek 29. ledna 2027 o půlnoci."
 ],
+"summary": "Barrande Fellowship Programme 2027: stipendijní program pro doktorandy z Česka a Francie",
+"facts": {
+"funding": "Barrande Fellowship Programme 2027: stipendijní program pro doktorandy z Česka a Francie"
+},
 "hash": "23073da528102822",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "11a658bd3509",
-"url": "https://www.vscht.cz/studium/studuji/stipendia",
-"title": "Vysoká škola chemicko-technologická",
-"uni": "I9073902",
-"uni_name": "University of Chemistry and Technology, Prague",
-"country": "CZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "643ed6f5d71eb394",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "e112a07be459",
@@ -1291,10 +1090,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Máte již zvolený obor, který byste chtěli na naší univerzitě studovat? Nyní stačí pouze odeslat přihlášku a nepropásnout termín přijímacích zkoušek.",
+"facts": {},
 "hash": "a25ea57f75a87a46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1311,10 +1112,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Zjistěte více podrobností o přihláškách a přijímacím řízení k doktorskému studiu. Veškeré informace vám podají i studijní oddělení.",
+"facts": {},
 "hash": "a25ea57f75a87a46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1331,10 +1134,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Prohlubte si svoji specializaci a věnujte se pod vedením odborného školitele výzkumu a projektům, které vás zajímají nejvíce a nastartují vaši kariéru.",
+"facts": {},
 "hash": "fc9242149f7254ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1351,10 +1156,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Zjistěte si termíny přijímacích zkoušek a podmínky k podání přihlášek.",
+"facts": {},
 "hash": "a25ea57f75a87a46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1371,10 +1178,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Now it is time to submit the application and not to miss the entrance examinations!",
+"facts": {},
 "hash": "3ba7450aacb20c9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1391,10 +1200,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Now it is time to submit the application and not to miss the entrance examinations!",
+"facts": {},
 "hash": "3ba7450aacb20c9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1411,10 +1222,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Deepen your specialization and work under expert leadership on the most exciting projects that will launch your professional career.",
+"facts": {},
 "hash": "8c77e7564eb0ee8d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1431,10 +1244,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Now it is time to submit the application and not to miss the entrance examinations!",
+"facts": {},
 "hash": "3ba7450aacb20c9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 }
 ]

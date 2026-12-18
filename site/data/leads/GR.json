@@ -1,45 +1,5 @@
 [
 {
-"id": "06a5c375ac1f",
-"url": "https://anatolia.edu.gr/el/dwrees-sto-anatolia/endowed-scholarships",
-"title": "Υποτροφίες Κληροδοτήματος - Anatolia College",
-"uni": "I179450942",
-"uni_name": "Anatolia College",
-"country": "GR",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "e8d6d92a709688f7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "f89374c9f29b",
-"url": "https://www.eap.gr/education/scholarship-regulation",
-"title": "Κανονισμός Υποτροφιών » Ε.Α.Π.Εργαλεία προσβασιμότηταςΑύξηση κειμένουΜείωση κειμένουΚλίμακα ΓκριΥψηλή ΑντίθεσηΑρνητική ΑντίθεσηΑνοιχτόχρωμο φόντοΥπογραμμίσεις συνδέσμωνΑναγνώσιμη γραμματοσειράΕπαναφορά",
-"uni": "I231025917",
-"uni_name": "Hellenic Open University",
-"country": "GR",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "156238b71365f8ae",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
 "id": "7baed7c1fd77",
 "url": "https://sse.army.gr/en/admission-to-the-academy",
 "title": "Admission to the Academy – Hellenic Army Academy",
@@ -62,7 +22,7 @@
 {
 "id": "37b98b1c7a28",
 "url": "https://www.mitropolitiko.edu.gr/en/international-students/apply-now",
-"title": "International Student Application Form | Metropolitan College",
+"title": "International Student Application Form",
 "uni": "I4210147285",
 "uni_name": "Metropolitan College",
 "country": "GR",
@@ -75,22 +35,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Join Metropolitan College! Apply online for our International Programmes by uploading your ID, transcripts, photo & language qualifications!",
+"facts": {},
 "hash": "45a9e4dad1f0cbf5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "49a1a1380569",
 "url": "https://www.aueb.gr/en/content/doctoral-programs",
-"title": "Doctoral Studies | Athens University of Economics and Business",
+"title": "Doctoral Studies",
 "uni": "I73142707",
 "uni_name": "Athens University of Economics and Business",
 "country": "GR",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -102,23 +63,26 @@
 "AUEB Hosts the UN GSDR 2027 European Regional Consultation and the Official Pre-Launch of Athens Climate Week",
 "UN Global Sustainable Development Report 2027 – European Regional Consultation & Athens Climate Week Pre-Launch"
 ],
-"hash": "a4813a319be0444f",
+"summary": "Οικονομικό Πανεπιστήμιο Αθηνών | Athens University of Economics and Business",
+"facts": {
+"duration": "100 Years of AUEB"
+},
+"hash": "46f07ef9ee0a002c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "50620b93e095",
 "url": "https://www.aueb.gr/en/content/master-programs",
-"title": "Master's Programs | Athens University of Economics and Business",
+"title": "Master's Programs",
 "uni": "I73142707",
 "uni_name": "Athens University of Economics and Business",
 "country": "GR",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -131,10 +95,15 @@
 "AUEB Hosts the UN GSDR 2027 European Regional Consultation and the Official Pre-Launch of Athens Climate Week",
 "UN Global Sustainable Development Report 2027 – European Regional Consultation & Athens Climate Week Pre-Launch"
 ],
-"hash": "758284d4167b26de",
+"summary": "Οικονομικό Πανεπιστήμιο Αθηνών | Athens University of Economics and Business",
+"facts": {
+"language": "Many of AUEB's Master's programs are taught entirely in English, attracting students from both Greece and abroad.",
+"duration": "The program is designed for full-time students (2 semesters plus a thesis/intership)."
+},
+"hash": "2eba968a8cb84fa1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 }
 ]

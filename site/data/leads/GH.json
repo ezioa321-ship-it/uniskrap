@@ -1,34 +1,13 @@
 [
 {
-"id": "8c0e08fe7c4f",
-"url": "https://admissions.ucc.edu.gh/how-to-apply",
-"title": "How to Apply — Admissions | University of Cape Coast",
-"uni": "I133771110",
-"uni_name": "University of Cape Coast",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "c7f1df469b15efba",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
 "id": "4fc2b3cf5de7",
 "url": "https://admissions.ucc.edu.gh/programmes/doctorate",
-"title": "Doctorate Programmes | University of Cape Coast",
+"title": "Doctorate Programmes",
 "uni": "I133771110",
 "uni_name": "University of Cape Coast",
 "country": "GH",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -38,39 +17,46 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Doctoral programmes at the University of Cape Coast: PhD study by department, with entry requirements, supervision and duration.",
+"facts": {
+"duration": "4 years, 2 years)"
+},
 "hash": "82fe58983c2de43f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "b5567020da5a",
 "url": "https://admissions.ucc.edu.gh/programmes/masters",
-"title": "Masters Programmes | University of Cape Coast",
+"title": "Masters Programmes",
 "uni": "I133771110",
 "uni_name": "University of Cape Coast",
 "country": "GH",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business"
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Master's programmes at the University of Cape Coast — taught and research routes, entry requirements, duration and study mode.",
+"facts": {
+"duration": "4 years, 2 years)"
+},
 "hash": "d2f170f3ce79926f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "2a0b722b6f1b",
 "url": "https://admissions.ucc.edu.gh/programmes/postgraduate",
-"title": "Postgraduate Programmes | University of Cape Coast",
+"title": "Postgraduate Programmes",
 "uni": "I133771110",
 "uni_name": "University of Cape Coast",
 "country": "GH",
@@ -84,158 +70,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Postgraduate study at the University of Cape Coast: master's, MPhil and doctoral programmes, with entry requirements and how to apply.",
+"facts": {
+"duration": "4 years, 2 years)"
+},
 "hash": "fa6bffebf183f2dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "8b8d6096e487",
-"url": "https://ug.edu.gh/academics/calendar/graduate",
-"title": "Graduate Academic Calendar | University of Ghana",
-"uni": "I138690464",
-"uni_name": "University of Ghana",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Deadline for Uploading Courses and Linking of First Semester Courses to Lecturers",
-"Thesis /dissertation/long essay submission deadline for second semester 2024/2025",
-"Friday, January 1, 2027",
-"Deadline for submission of dissertation/long essay for 15months programme for 2024/2025"
-],
-"hash": "052ac2d4c9b8cd61",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "a6cd17405c75",
-"url": "https://ug.edu.gh/academics/calendar/graduate/sandwich",
-"title": "Sandwich Academic Calendar | University of Ghana",
-"uni": "I138690464",
-"uni_name": "University of Ghana",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Monday, March 1, 2027",
-"Thursday, March 4, 2027",
-"- Friday, March 5, 2027",
-"Monday, March 8, 2027"
-],
-"hash": "489d5898db7842c0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "789f16fa15bd",
-"url": "https://ug.edu.gh/academics/calendar/graduate/second-semester",
-"title": "Graduate Academic Calendar Second Semester | University of Ghana",
-"uni": "I138690464",
-"uni_name": "University of Ghana",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Friday, April 2, 2027",
-"Deadline for Uploading Courses and Linking of Second Semester Courses to Lecturers (All Second Semester Courses, All Levels)",
-"Saturday, April 24, 2027",
-"Saturday, May 1, 2027"
-],
-"hash": "f72600ccd178f4b2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "8cdf0dadc0fe",
-"url": "https://ug.edu.gh/academics/calendar/undergraduate/first-semester-l100",
-"title": "Academic Calender First Semester Level 100 | University of Ghana",
-"uni": "I138690464",
-"uni_name": "University of Ghana",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"Academic Calendar For 2026/2027 Academic Year",
-"Deadline for Uploading Courses and Linking of First Semester Courses to Lecturers",
-"New Year’s Day - January 1, 2027",
-"Constitution Day - January 7, 2027"
-],
-"hash": "d4a10ad330b395d4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "16131b95df27",
-"url": "https://ug.edu.gh/academics/graduate-study",
-"title": "The School of Graduate Studies | University of Ghana",
-"uni": "I138690464",
-"uni_name": "University of Ghana",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "e16abf49a5b35317",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "1f9343690014",
-"url": "https://ug.edu.gh/admissions/overview",
-"title": "Admissions | University of Ghana",
-"uni": "I138690464",
-"uni_name": "University of Ghana",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "2927842c9602339a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "73a6b9d5b0da",
 "url": "https://uew.edu.gh/admissions/apply-uew/regular-postgraduate-admissions",
-"title": "Regular Postgraduate Admissions | University of Education, Winneba",
+"title": "Regular Postgraduate Admissions",
 "uni": "I145876445",
 "uni_name": "University of Education, Winneba",
 "country": "GH",
@@ -254,16 +102,20 @@
 "snippets": [
 "CLOSING DATE FOR SUBMISSION OF APPLICATION"
 ],
+"summary": "Applications are invited from qualified applicants for admission into the following Regular, Weekend and Distance Postgraduate programmes at University of Education, Winneba for the 2023/2024 Academic Year",
+"facts": {
+"duration": "1-YEAR TOP-UP TO M.PHIL PROGRAMMES"
+},
 "hash": "7e4a70bec22c4931",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "c935be8d7bab",
 "url": "https://uew.edu.gh/admissions/apply-uew/sandwich-postgraduate-admissions",
-"title": "Sandwich Postgraduate Admissions | University of Education, Winneba",
+"title": "Sandwich Postgraduate Admissions",
 "uni": "I145876445",
 "uni_name": "University of Education, Winneba",
 "country": "GH",
@@ -278,39 +130,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Applications are invited from qualified applicants for admission into the following Postgraduate Sandwich programmes at University of Education, Winneba for the 2020/2021 Academic year",
+"facts": {
+"duration": "Ed) from a recognized University in the subject specific area and should have taught for at least two years."
+},
 "hash": "d5592e02277fd00a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "77d0e5fa6786",
-"url": "https://uew.edu.gh/admissions/apply/admission-calender",
-"title": "Admission Calender | University of Education, Winneba",
-"uni": "I145876445",
-"uni_name": "University of Education, Winneba",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"The following table outlines the proposed schedule for the 2026/2027 academic year admissions process, covering regular, distance, and sandwich applications.",
-"Closing Date for Applications (Regular and Distance)"
-],
-"hash": "1ece56df4e85fcdf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "7cfe3ab367f8",
 "url": "https://uew.edu.gh/admissions/apply/how-apply",
-"title": "How to Apply | University of Education, Winneba",
+"title": "How to Apply",
 "uni": "I145876445",
 "uni_name": "University of Education, Winneba",
 "country": "GH",
@@ -321,40 +154,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Complete application form on University’s application portal at https://suite.uew.edu.gh/application/auth using your Voucher details",
+"facts": {},
 "hash": "5bf49b3a18f7bfde",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "c909ff99f64d",
-"url": "https://uew.edu.gh/vc/announcements/call-applications-vice-chancellors-scholarship-fund-20262027-academic-year",
-"title": "Call for Applications | Vice-Chancellor’s Scholarship Fund – 2026/2027 Academic Year | University of Education, Winneba",
-"uni": "I145876445",
-"uni_name": "University of Education, Winneba",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Call for Applications | Vice-Chancellor’s Scholarship Fund – 2026/2027 Academic Year",
-"Collection of Academic Gowns for the 2026/2027 Matriculation Ceremony",
-"The University of Education, Winneba (UEW), invites applications from eligible undergraduate students for the Vice-Chancellor’s Scholarship Fund (VCSF) for the 2026/2027 academic year."
-],
-"hash": "249755ccae07b12b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "9c6c32501027",
 "url": "https://atu.edu.gh/accra-technical-university-holds-historic-25th-congregation-as-first-masters-students-graduate",
-"title": "Accra Technical University Holds Historic 25th Congregation as First Master’s Students Graduate – ACCRA TECHNICAL UNIVERSITY",
+"title": "Integrity, Creativity, & Excellence",
 "uni": "I24835296",
 "uni_name": "Accra Technical University",
 "country": "GH",
@@ -370,22 +181,25 @@
 "snippets": [
 "2026/2027 SPECIAL ADMISSION OPEN"
 ],
+"summary": "Accra Technical University Holds Historic 25th Congregation as First Master’s Students Graduate",
+"facts": {
+"funding": "Scholarship and Grants"
+},
 "hash": "975d9d502243d55f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "e3131eadc60f",
 "url": "https://atu.edu.gh/ackah-owusu-phd",
-"title": "ACKAH OWUSU (PhD) – ACCRA TECHNICAL UNIVERSITY",
+"title": "ACKAH OWUSU (PhD)",
 "uni": "I24835296",
 "uni_name": "Accra Technical University",
 "country": "GH",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -395,100 +209,25 @@
 "snippets": [
 "2026/2027 SPECIAL ADMISSION OPEN"
 ],
+"summary": "A Technical University of global excellence in competency based and practice-oriented training, applied research and technology transfer.",
+"facts": {
+"funding": "Scholarship and Grants"
+},
 "hash": "a1157425f7f8109c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "087a66b65d07",
-"url": "https://atu.edu.gh/admission-list",
-"title": "Admission List – ACCRA TECHNICAL UNIVERSITY",
-"uni": "I24835296",
-"uni_name": "Accra Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"2026/2027 SPECIAL ADMISSION OPEN"
-],
-"hash": "742e21a8508665c5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "7809a4c9a915",
-"url": "https://atu.edu.gh/admission-overview",
-"title": "Admission Overview – ACCRA TECHNICAL UNIVERSITY",
-"uni": "I24835296",
-"uni_name": "Accra Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"2026/2027 SPECIAL ADMISSION OPEN",
-"Special admission of selected programmes for the 2026/2027 Academic Year at Accra Technical University is ongoing for prospective applicants.",
-"Download 2026/2027 Special Admission Programmes and Entry Requirements"
-],
-"hash": "4115dfc59b80908a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "ee9e4c144506",
-"url": "https://atu.edu.gh/atu-matriculates-8428-students-for-2026-2027-academic-year",
-"title": "ATU Matriculates 8,428 Students for 2026/2027 Academic Year – ACCRA TECHNICAL UNIVERSITY",
-"uni": "I24835296",
-"uni_name": "Accra Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"2026/2027 SPECIAL ADMISSION OPEN",
-"ATU Matriculates 8,428 Students for 2026/2027 Academic Year",
-"The new students will pursue master’s, Bachelor of Technology, Higher National Diploma (HND), diploma and non-HND programmes for the 2026/2027 academic year."
-],
-"hash": "9b6323e9473b9d2e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "4245904eaf73",
 "url": "https://atu.edu.gh/emelia-sarpong-phd",
-"title": "EMELIA SARPONG (PhD) – ACCRA TECHNICAL UNIVERSITY",
+"title": "EMELIA SARPONG (PhD)",
 "uni": "I24835296",
 "uni_name": "Accra Technical University",
 "country": "GH",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -498,86 +237,20 @@
 "snippets": [
 "2026/2027 SPECIAL ADMISSION OPEN"
 ],
+"summary": "A Technical University of global excellence in competency based and practice-oriented training, applied research and technology transfer.",
+"facts": {
+"funding": "Scholarship and Grants"
+},
 "hash": "0ff6ee86c4e615d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "f59ea3764f04",
-"url": "https://atu.edu.gh/extension-of-the-sale-of-2026-2027-admissions-vouchers-for-the-2026-2027-academic-yea",
-"title": "EXTENSION OF THE SALE OF 2026/2027 ADMISSIONS VOUCHERS FOR THE 2026/2027 ACADEMIC YEA – ACCRA TECHNICAL UNIVERSITY",
-"uni": "I24835296",
-"uni_name": "Accra Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"2026/2027 SPECIAL ADMISSION OPEN",
-"EXTENSION OF THE SALE OF 2026/2027 ADMISSIONS VOUCHERS FOR THE 2026/2027 ACADEMIC YEA",
-"EXTENSION ADMISSION AD 2026 2027 ACADEMIC YEAR (1)Download"
-],
-"hash": "1fe535a49d051697",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "4eb2da6b8653",
-"url": "https://atu.edu.gh/staff-vacancy",
-"title": "Staff Vacancy – ACCRA TECHNICAL UNIVERSITY",
-"uni": "I24835296",
-"uni_name": "Accra Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"2026/2027 SPECIAL ADMISSION OPEN"
-],
-"hash": "785228e25fea4673",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "5beb3b5c3e57",
-"url": "https://uhas.edu.gh/uhas/admission/postgraduate-entry-requirements-guidelines",
-"title": "Postgraduate Entry Requirements & Guidelines | UHAS NEW",
-"uni": "I254651091",
-"uni_name": "University of Health and Allied Sciences",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "90db9fea64a2bc82",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "baafd4fcf322",
 "url": "https://uhas.edu.gh/uhas/admission/programme/postgraduate",
-"title": "Postgraduate Programmes | UHAS NEW",
+"title": "Postgraduate Programmes – UHAS NEW",
 "uni": "I254651091",
 "uni_name": "University of Health and Allied Sciences",
 "country": "GH",
@@ -593,38 +266,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "5fb5a79632b6c4f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "b15cb1a45a03",
-"url": "https://www.uhas.edu.gh/uhas/admission",
-"title": "Admission | UHAS NEW",
-"uni": "I254651091",
-"uni_name": "University of Health and Allied Sciences",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"The University of Health and Allied Sciences is committed to excellence and therefore admits the best students through a very transparent and competitive admission process each year.APPLICATION FOR REGULAR ADMISSION FOR 2026/2027 ACADEMIC YEAR IS OPEN."
-],
-"hash": "a8297096cc356fb5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "3c2150da3097",
 "url": "https://pentvars.edu.gh/admission-forms",
-"title": "Application Forms – Pentecost University",
+"title": "Application Forms",
 "uni": "I2800079435",
 "uni_name": "Pentecost University College",
 "country": "GH",
@@ -637,16 +290,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "[vc_row][vc_column][vc_column_text] These PDFs allow you to download application forms for the various programmes Pentecost University runs. Helpful Suggestions Once opened, the forms can be printed…",
+"facts": {},
 "hash": "04600108874e7fd4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "2d0889ffccff",
 "url": "https://pentvars.edu.gh/graduate-school/admission-requirements",
-"title": "Admission Requirements – Pentecost University",
+"title": "Admission Requirements",
 "uni": "I2800079435",
 "uni_name": "Pentecost University College",
 "country": "GH",
@@ -660,84 +315,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "[vc_row][vc_column][vc_cta h2=\"ENTRY REQUIREMENTS: POSTGRADUATE STUDIES & RESEARCH PROGRAMMES\" shape=\"square\" color=\"blue\"] PROGRAMMES A candidate seeking admission to the various degree programmes must: Have obtained a good…",
+"facts": {
+"duration": "Be, at least, 35 years of age."
+},
 "hash": "ed6c7e907594411c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "5f8d02b1e059",
-"url": "https://pentvars.edu.gh/scholarship",
-"title": "Scholarship – Pentecost University",
-"uni": "I2800079435",
-"uni_name": "Pentecost University College",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "f630ce233f70436b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "e47b4ab38e02",
-"url": "https://kstu.edu.gh/academics/calendar/20262027-academic-calendar",
-"title": "2026/2027 Academic Calendar | Kumasi Technical University",
-"uni": "I2801516365",
-"uni_name": "Kumasi Technical University",
-"country": "GH",
-"kind": "research_position",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"2026/2027 Academic Calendar",
-"First Semester — 2026/2027",
-"Closing date for sale of admission forms",
-"19 December 2026–4 January 2027"
-],
-"hash": "9ff786faf4d1db72",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "7dbee9e3ca80",
-"url": "https://www.kstu.edu.gh/index.php/admissions/how-to-apply",
-"title": "How to apply | Kumasi Technical University",
-"uni": "I2801516365",
-"uni_name": "Kumasi Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Application Deadline",
-"What is the application deadline?"
-],
-"hash": "6073b8c7de7be56b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "048da28d1da5",
 "url": "https://www.kstu.edu.gh/index.php/admissions/requirements",
-"title": "Admission Requirements | Kumasi Technical University",
+"title": "Admission Requirements",
 "uni": "I2801516365",
 "uni_name": "Kumasi Technical University",
 "country": "GH",
@@ -751,39 +342,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Kumasi Technical University was established in 1954 as Kumasi Technical Institute (K.",
+"facts": {
+"duration": "Be at least 25 years old at the time of application."
+},
 "hash": "787e1f1de3149393",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "98d357d72ba4",
-"url": "https://www.kstu.edu.gh/media/articles/kstu-welcomes-9175-new-students-20262027-academic-year",
-"title": "KsTU Welcomes 9,175 New Students for 2026/2027 Academic Year | Kumasi Technical University",
-"uni": "I2801516365",
-"uni_name": "Kumasi Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"KsTU Welcomes 9,175 New Students for 2026/2027 Academic Year",
-"Kumasi Technical University (KsTU) has enrolled 9,175 students for the 2026/2027 academic year, following a rise in applications from prospective students seeking admission to the institution."
-],
-"hash": "e96c2998686990de",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "f7a8503d1a0f",
 "url": "https://www.csuc.edu.gh/admission",
-"title": "Admissions - csuc.edu.gh",
+"title": "csuc.edu.gh",
 "uni": "I2802427971",
 "uni_name": "Christian Service University College",
 "country": "GH",
@@ -796,126 +368,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "We sincerely appreciate your interest in our institution. We understand that choosing the right university that meets your study needs, hopes and expectations can be a considerable challenge, albeit an exciting one. However, with CSUC you need not worry. CSUC places you in an academically stimulatin",
+"facts": {
+"funding": "Scholarship Opportunities (Full/Half Tuition)"
+},
 "hash": "33a6782751b3e0f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "7043d4defb85",
-"url": "https://www.csuc.edu.gh/admissions/scholarship",
-"title": "Scholarship - csuc.edu.gh",
-"uni": "I2802427971",
-"uni_name": "Christian Service University College",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "c1db5e6c38ffacf1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "461ab3a78c69",
-"url": "https://www.csuc.edu.gh/apply-now",
-"title": "Apply Now - csuc.edu.gh",
-"uni": "I2802427971",
-"uni_name": "Christian Service University College",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "042f3be8ff74fedb",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "9c1665c4ad0b",
-"url": "https://www.csuc.edu.gh/award-tuition-scholarship",
-"title": "Christian Service University College (CSUC) Awards Tuition Scholarship To A LUV FM Ashanti Region Debate Winner - csuc.edu.gh",
-"uni": "I2802427971",
-"uni_name": "Christian Service University College",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "ed6f0182642b0320",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "4054dd2a7f20",
-"url": "https://www.csuc.edu.gh/csu-holds-52nd-matriculation-for-2026-2027-september-cohort",
-"title": "CSU Holds 52nd Matriculation for 2026/2027 September Cohort - csuc.edu.gh",
-"uni": "I2802427971",
-"uni_name": "Christian Service University College",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"Christian Service University (CSU), Kumasi, has held its 52nd Matriculation Ceremony to formally admit students of the 2026/2027 academic year September cohort, with 1,044 registered students.",
-"Other applicants deferred to the January 2027 intake, while some faced work-related challenges."
-],
-"hash": "79b1da3d60daf2e2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "0923e90ed0cd",
-"url": "https://htu.edu.gh/2026-2027-academic-calendar-1st-semester",
-"title": "2026/2027 Academic Calendar - Ho Technical UniversityHo Technical University | First Semester Academic Calendar 2026/2027 (Revised)",
-"uni": "I2803198",
-"uni_name": "Ho Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Academic Calendar 2026/2027",
-"Fees Schedule 2026/2027",
-"2026/2027 Academic Calendar",
-"2026/2027 ACADEMIC YEAR (FRESH / CONTINUING STUDENTS) — REVISED"
-],
-"hash": "c1fddfbecd1849eb",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "8c042615c218",
 "url": "https://htu.edu.gh/2026-2027-fees-schedule",
-"title": "2026/2027 Fees Schedule - Ho Technical University",
+"title": "2026/2027 Fees Schedule",
 "uni": "I2803198",
 "uni_name": "Ho Technical University",
 "country": "GH",
@@ -935,16 +401,21 @@
 "Fees Schedule 2026/2027",
 "2026/2027 Fees Schedule"
 ],
+"summary": "Ho Technical University Complete Fee Schedule for 2026/2027 Academic Year All Programmes | Regular & Weekend | Comprehensive Fee Portal Tools Graduate School Bachelor’s HND Diploma Non-Tertiary Foreign Students Accommodation Other Fees Payment Info Interactive Tools 📊 Complete Fee Calculator Select ",
+"facts": {
+"tuition": "Fees Schedule 2026/2027",
+"funding": "Scholarship Opportunities"
+},
 "hash": "4ca6dea551a0fe80",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "0516d70234b3",
 "url": "https://htu.edu.gh/57-htu-students-awarded-fawe-ghana-mastercard-foundation-scholarships",
-"title": "57 HTU STUDENTS AWARDED FAWE GHANA-MASTERCARD FOUNDATION SCHOLARSHIPS - Ho Technical University",
+"title": "57 HTU STUDENTS AWARDED FAWE GHANA-MASTERCARD FOUNDATION SCHOLARSHIPS",
 "uni": "I2803198",
 "uni_name": "Ho Technical University",
 "country": "GH",
@@ -958,16 +429,21 @@
 "Academic Calendar 2026/2027",
 "Fees Schedule 2026/2027"
 ],
+"summary": "Fifty-seven (57) students of Ho Technical University (HTU) are among the first beneficiaries of the FAWE Ghana-Mastercard Foundation Scholarship, joining a cohort of 200 selected nationwide for the 2024/2025 academic year to pursue three-year STEM-related programmes at partner technical universities",
+"facts": {
+"tuition": "Fees Schedule 2026/2027",
+"funding": "Scholarship Opportunities"
+},
 "hash": "705a03df31497845",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "46c87bcf376a",
 "url": "https://htu.edu.gh/admission-2026-2027-2",
-"title": "Admission - 2026 / 2027 - Ho Technical UniversityHTU Admissions 2026/2027 - Refined",
+"title": "2026 / 2027",
 "uni": "I2803198",
 "uni_name": "Ho Technical University",
 "country": "GH",
@@ -985,43 +461,25 @@
 "snippets": [
 "Academic Calendar 2026/2027",
 "Fees Schedule 2026/2027",
-"Admission – 2026 / 2027"
+"Admission – 2026 / 2027",
+"HTU Admissions 2026/2027 - Refined"
 ],
-"hash": "b94b7ff115e167bc",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"summary": "HTU Admissions 2026/2027 – Refined 2026/2027 Admissions Open Join Ho Technical University and shape your future with our diverse range of programmes. Available Programmes Postgraduate Programmes MSc Operation and Supply Chain Analytics MSc Statistics & Data Science MTech Fashion Design & Textiles MS",
+"facts": {
+"tuition": "Fees Schedule 2026/2027",
+"funding": "Scholarship Opportunities",
+"duration": "Advance Certificate in Fashion (2 years)"
 },
-{
-"id": "ae4574f774a4",
-"url": "https://htu.edu.gh/category/admission/admission-portal",
-"title": "Admission Portal Archives - Ho Technical University",
-"uni": "I2803198",
-"uni_name": "Ho Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Academic Calendar 2026/2027",
-"Fees Schedule 2026/2027"
-],
-"hash": "6eeda14be552736c",
+"hash": "2f3124c916904780",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "4de5a70fc93a",
 "url": "https://htu.edu.gh/fawe-mastercard-foundation-scholarship-at-htu",
-"title": "FAWE-MASTERCARD FOUNDATION SCHOLARSHIP AT HTU - Ho Technical University",
+"title": "FAWE-MASTERCARD FOUNDATION SCHOLARSHIP AT HTU",
 "uni": "I2803198",
 "uni_name": "Ho Technical University",
 "country": "GH",
@@ -1036,42 +494,22 @@
 "Fees Schedule 2026/2027",
 "Deadline for Application: December 30, 2024."
 ],
+"summary": "The Forum for African Women Educationist (FAWE) in partnership with the Mastercard Foundation is implementing a scholarship program for young people interested in pursuing STEM-related courses in Higher National Diploma (HND) at Ho Technical University for the academic year 2024/2025. Eligibility cr",
+"facts": {
+"tuition": "Fees Schedule 2026/2027",
+"funding": "Scholarship Opportunities",
+"duration": "The applicant must be aged 15-25 years at the time of application"
+},
 "hash": "75eb9a920c930967",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "eb3e883600ab",
-"url": "https://htu.edu.gh/htu-receives-rotary-delegation-ahead-of-2027-district-conference",
-"title": "HTU Receives Rotary Delegation Ahead of 2027 District Conference - Ho Technical University",
-"uni": "I2803198",
-"uni_name": "Ho Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Academic Calendar 2026/2027",
-"Fees Schedule 2026/2027",
-"Kwami Council Chamber on Thursday, August 6, 2026. The visit formed part of preparations toward the 2027 Rotary District Conference."
-],
-"hash": "b97e90e6f774df1f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "d612649b685c",
 "url": "https://htu.edu.gh/masters-admissions",
-"title": "Masters Admissions - Ho Technical University",
+"title": "Masters Admissions",
 "uni": "I2803198",
 "uni_name": "Ho Technical University",
 "country": "GH",
@@ -1085,36 +523,16 @@
 "Academic Calendar 2026/2027",
 "Fees Schedule 2026/2027"
 ],
+"summary": "",
+"facts": {
+"tuition": "Fees Schedule 2026/2027",
+"funding": "Scholarship Opportunities"
+},
 "hash": "a3ebdae94500d21c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "63c356e457d1",
-"url": "https://ogr.knust.edu.gh/funding",
-"title": "Funding Opportunities | Office of Grants & Research, KNUST",
-"uni": "I28046988",
-"uni_name": "Kwame Nkrumah University of Science and Technology",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Deadline: Tue 31 Dec 2030 23:59:00",
-"Deadline: Mon 31 Jul 2028 15:00:00",
-"Deadline: Tue 23 Nov 2027 16:00:00",
-"Marie Skłodowska-Curie Actions (MSCA) Doctoral Networks 2027"
-],
-"hash": "80991da27f49631c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "cb589381ed49",
@@ -1139,7 +557,7 @@
 {
 "id": "6714b9fb6f35",
 "url": "https://www.knust.edu.gh/admissions/prospective/applying",
-"title": "How to apply | Kwame Nkrumah University of Science and Technology",
+"title": "How to apply",
 "uni": "I28046988",
 "uni_name": "Kwame Nkrumah University of Science and Technology",
 "country": "GH",
@@ -1154,16 +572,18 @@
 "Applications for admission to Postgraduate degree programmes of the University through Regular and Distance Learning Mode (Institute of Distance Learning) (MSc/MEd/MArch/MFA/MA/MComm/MBA/MPA/MPH/LLM/MPhil/ PhD/EdD) for the 2026/2027 Academic Year are closed.",
 "The Institute of Distance Learning (IDL), KNUST wishes to inform prospective applicants and the general public that Application Forms for Admission to Undergraduate (Top-Up) and Diploma Programmes of the University through the Distance Learning Mode for the 2026/2027 Academic Year are on sale."
 ],
+"summary": "It is announced for the information of prospective applicants and the general public that application e-vouchers to Undergraduate Degree/Top-Up programmes of study at the University for the 2026/2027 Academic Year are closed.",
+"facts": {},
 "hash": "54433bf2477802e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "f14ea81ba6d7",
 "url": "https://www.knust.edu.gh/announcements/general/admission-applicants-research-or-higher-degree-programmes-20262027-academic-year",
-"title": "Admission of Applicants to Research or Higher Degree Programmes for the 2026/2027 Academic Year | Kwame Nkrumah University of Science and Technology",
+"title": "Admission of Applicants to Research or Higher Degree Programmes for the 2026/2027 Academic Year",
 "uni": "I28046988",
 "uni_name": "Kwame Nkrumah University of Science and Technology",
 "country": "GH",
@@ -1182,43 +602,20 @@
 "The deadline for the sale of forms and completion of the online application is September 30, 2026.",
 "Application forms submitted after the deadline shall not be processed."
 ],
-"hash": "534f6ebd07d2894a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"summary": "Admission of Applicants to Research or Higher Degree Programmes for the 2026/2027 Academic Year",
+"facts": {
+"funding": "Call for Applications for Scholarships - PhD Opportunities in Climate Change, Health and Policy"
 },
-{
-"id": "f3c2ba125a1c",
-"url": "https://www.knust.edu.gh/announcements/general/call-applications-kingdom-books-and-stationery-bursary-20262027-academic-year",
-"title": "Call for Applications for Kingdom Books and Stationery Bursary for the 2026/2027 Academic Year | Kwame Nkrumah University of Science and Technology",
-"uni": "I28046988",
-"uni_name": "Kwame Nkrumah University of Science and Technology",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"Call for Applications for Kingdom Books and Stationery Bursary for the 2026/2027 Academic Year",
-"No Application will be accepted after the deadline.",
-"Closing Date for Submission: Applicants are to submit their applications on or before Friday, 11th December 2026.",
-"Admission of Candidates into Bachelor of Science (BSc.) Programmes Sandwich Top-Up/Regular Top-Up in: Nursing, Midwifery, Emergency Nursing, Critical Care Nursing and Public Health Nursing for the 2027/2028 Academic Year"
-],
-"hash": "2a4f2ee3a951dd78",
+"hash": "06b6d6a4f2138a90",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "bc1a4f494df6",
 "url": "https://uenr.edu.gh/achievers/from-uenr-src-president-to-oxford-richard-wiafe-wins-full-scholarship-for-public-policy-masters",
-"title": "From UENR SRC President to Oxford: Richard Wiafe Wins Full Scholarship for Public Policy Master’s | University of Energy and Natural Resources - Sunyani",
+"title": "From UENR SRC President to Oxford: Richard Wiafe Wins Full Scholarship for Public Policy Master’s – Sunyani",
 "uni": "I291863076",
 "uni_name": "University of Energy and Natural Resources",
 "country": "GH",
@@ -1233,64 +630,20 @@
 "snippets": [
 "His studies are scheduled to run from September 28, 2026, to September 30, 2027."
 ],
+"summary": "Former Student Representative Council (SRC) President of the University of Energy and Natural Resources (UENR), Richard Wiafe, popularly known as Morata, has secured a full scholarship to pursue a Master of Public Policy (MPP) at the University of Oxford in the United Kingdom. Wiafe is a recipient o",
+"facts": {
+"funding": "From UENR SRC President to Oxford: Richard Wiafe Wins Full Scholarship for Public Policy Master’s"
+},
 "hash": "714f15d80a47e6c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "471b54feba09",
-"url": "https://admissions.vvu.edu.gh/",
-"title": "Valley View University - Admissions Portal",
-"uni": "I3133169337",
-"uni_name": "Valley View University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Application window: 15 May 2026 - 01 Jan 2027.",
-"Log in, fill out your details, upload documents, and submit before 01 Jan 2027.",
-"15 May 2026 - 01 Jan 2027"
-],
-"hash": "c8887fbd4b66edc0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "686669a7883e",
-"url": "https://admissions.vvu.edu.gh/admissions/website",
-"title": "Valley View University - Admissions Portal",
-"uni": "I3133169337",
-"uni_name": "Valley View University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Application window: 15 May 2026 - 01 Jan 2027.",
-"Log in, fill out your details, upload documents, and submit before 01 Jan 2027.",
-"15 May 2026 - 01 Jan 2027"
-],
-"hash": "c8887fbd4b66edc0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "ab5929c4ba14",
 "url": "https://vvu.edu.gh/admissions.php",
-"title": "Admissions - Valley View University",
+"title": "Are You Ready To Apply?",
 "uni": "I3133169337",
 "uni_name": "Valley View University",
 "country": "GH",
@@ -1305,40 +658,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Join Ghana's first chartered private university and embark on a journey of holistic education and excellence.",
+"facts": {
+"funding": "Scholarship Forms"
+},
 "hash": "7836b9548af98d0f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "29878a1971ea",
-"url": "https://vvu.edu.gh/apply.php",
-"title": "Valley View University - Admissions Portal",
-"uni": "I3133169337",
-"uni_name": "Valley View University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Application window: 15 May 2026 - 01 Jan 2027.",
-"Log in, fill out your details, upload documents, and submit before 01 Jan 2027.",
-"15 May 2026 - 01 Jan 2027"
-],
-"hash": "c8887fbd4b66edc0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "b881182efba9",
 "url": "https://vvu.edu.gh/graduate.php",
-"title": "School of Graduate Studies - Valley View University",
+"title": "School of Graduate Studies",
 "uni": "I3133169337",
 "uni_name": "Valley View University",
 "country": "GH",
@@ -1354,87 +687,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The School of Graduate Studies at Valley View University offers rigorous postgraduate programs designed to develop leaders, innovators, and scholars who transform communities across Africa and beyond.",
+"facts": {
+"funding": "Scholarship Forms",
+"duration": "Duration2-4 Years"
+},
 "hash": "6762a4d4bc4b33c6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "4483d96f0870",
-"url": "https://vvu.edu.gh/provisional_admission_list.php",
-"title": "Provisional Admission List - Valley View University",
-"uni": "I3133169337",
-"uni_name": "Valley View University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [
-"Secure your spot by paying the required commitment fee before the deadline."
-],
-"hash": "b3255952966fec1d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "13cf5e5fb6ad",
-"url": "https://vvu.edu.gh/scholarships-forms.php",
-"title": "Scholarship Forms - Valley View University",
-"uni": "I3133169337",
-"uni_name": "Valley View University",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "2376bc851a7f3275",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "18ac7f97db86",
-"url": "https://vvu.edu.gh/scholarships.php",
-"title": "Scholarships & Financial Aid - Valley View University",
-"uni": "I3133169337",
-"uni_name": "Valley View University",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "b8b9e9c6fb6a158e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "e66c6083899e",
 "url": "https://www.central.edu.gh/admissions",
-"title": "Admissions — Deadlines, Fees & How to Apply | Central University",
+"title": "Deadlines, Fees & How to Apply",
 "uni": "I36353753",
 "uni_name": "Central University",
 "country": "GH",
@@ -1455,16 +722,21 @@
 "Deadline calendar — 2026/2027.",
 "February 2027 cohort"
 ],
-"hash": "27f404a76a958ba3",
+"summary": "How to apply to Central University for 2026/2027: application steps, deadlines, fees, scholarships and entry requirements — undergraduate to doctoral.",
+"facts": {
+"funding": "Dates, fees, scholarships and a clear application path — on one page.",
+"duration": "At least 25 years old by 31 December of the year before the examination."
+},
+"hash": "c82c90d5a84b5503",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "4c48086d21d0",
 "url": "https://www.central.edu.gh/apply",
-"title": "Apply Now | Central University",
+"title": "From eligibility to offer — on one path.",
 "uni": "I36353753",
 "uni_name": "Central University",
 "country": "GH",
@@ -1485,36 +757,20 @@
 "2027 February cohort Open form ↗",
 "Intake2026/2027 September cohort"
 ],
-"hash": "8d7b646a677a0662",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"summary": "Apply to Central University: find your programme, check your eligibility, then apply and pay online on the admissions portal.",
+"facts": {
+"duration": "Two-year diploma that qualifies graduates for Level 200 entry into the LLB degree at Central Law School."
 },
-{
-"id": "697f9c326528",
-"url": "https://www.central.edu.gh/check-admission",
-"title": "Check Admission Status | Central University",
-"uni": "I36353753",
-"uni_name": "Central University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "91bbd8c93b60d595",
+"hash": "7a97b944420fe763",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "12ab1ae1b9a3",
 "url": "https://www.central.edu.gh/prog/cbs-msc-finance",
-"title": "MSc Finance | Central University",
+"title": "MSc Finance",
 "uni": "I36353753",
 "uni_name": "Central University",
 "country": "GH",
@@ -1527,16 +783,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "e337f070028a8d2c",
+"summary": "A 12-month master’s combining finance, economics and mathematics — designed with industry, and a foundation for CFA and doctoral study.",
+"facts": {
+"funding": "✓ Scholarships & payment plans available"
+},
+"hash": "2acb57c14d5e52d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "d65bc54b878a",
 "url": "https://www.central.edu.gh/prog/snm-msc-nursing",
-"title": "MSc Nursing | Central University",
+"title": "MSc Nursing",
 "uni": "I36353753",
 "uni_name": "Central University",
 "country": "GH",
@@ -1549,22 +809,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "e337f070028a8d2c",
+"summary": "A one-year postgraduate programme elevating registered nurses into advanced clinical practice, leadership, research and education.",
+"facts": {
+"funding": "✓ Scholarships & payment plans available"
+},
+"hash": "2acb57c14d5e52d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "4a795eb1a548",
 "url": "https://www.central.edu.gh/programme-phd-finance",
-"title": "Doctor of Philosophy (PhD) in Finance — Central Business School | Central University",
+"title": "Doctor of Philosophy (PhD) in Finance – Central Business School",
 "uni": "I36353753",
 "uni_name": "Central University",
 "country": "GH",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1576,61 +839,16 @@
 "snippets": [
 "Tuition · 2026/2027"
 ],
-"hash": "675ab0d3a0ceab7a",
+"summary": "PhD in Finance at Central University: four-year doctoral research at Christ Temple Campus. Entry requirements, structure, publication standards and how to apply.",
+"facts": {
+"duration": "Full-time in four years at Christ Temple Campus,",
+"tuition": "Tuition · 2026/2027"
+},
+"hash": "3a3caad1a5f584f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "23d46ce29460",
-"url": "https://www.presbyuniversity.edu.gh/site/admission-requirements",
-"title": "Admission Requirements | Presbyterian University, Ghana",
-"uni": "I41545563",
-"uni_name": "Presbyterian University, Ghana",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences",
-"business",
-"medicine",
-"agriculture"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "afaf0eb7fdf6d54c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "b9e38d694c40",
-"url": "https://www.presbyuniversity.edu.gh/site/admissions/how-to-apply",
-"title": "How to Apply | Presbyterian University, Ghana",
-"uni": "I41545563",
-"uni_name": "Presbyterian University, Ghana",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Ghanaian and Non Ghanaian Applicants can apply by following the steps below:",
-"2026/2027) Online Application Portal",
-"Click here for GRADUATE APPLICATION FORM (JANUARY 2027) Online Application Portal",
-"2026-2027 Undergraduate Admissions"
-],
-"hash": "acfcbd859e02d277",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "25c22a0facbd",
@@ -1656,22 +874,26 @@
 "2026-2027 Graduate Admissions",
 "Applications are open for admission of prospective students into various Graduate programmes for the 2026/2027 Academic year"
 ],
+"summary": "The Higher Education industry in Ghana has improved over the years with the springing up of a number of private tertiary institutions. With over 150 tertiary institutions (public and private) accessibility has become more open than ever before yet with extreme competition as many of these colleges/u",
+"facts": {
+"funding": "The University offers partial scholarship of up to 10% on tuition fees to all Presbyterian students offering undergraduate and diploma programmes in the institution.",
+"tuition": "The average tuition fee for a diploma programme is GH₵2,400 for an academic year; an undergraduate programme costs GH₵3,000 for an academic year; while graduate programme costs an average of GH₵7,000 for the entire programme."
+},
 "hash": "97e02d17c919c024",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "f5596341c770",
 "url": "https://www.presbyuniversity.edu.gh/site/doctor-of-philosophy-phd-in-environment-and-development",
-"title": "Doctor of Philosophy (PhD) in Environment and Development | Presbyterian University, Ghana",
+"title": "Doctor of Philosophy (PhD) in Environment and Development",
 "uni": "I41545563",
 "uni_name": "Presbyterian University, Ghana",
 "country": "GH",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1686,66 +908,18 @@
 "2026-2027 Graduate Admissions",
 "Applications are open for admission of prospective students into various Graduate programmes for the 2026/2027 Academic year"
 ],
+"summary": "The Presbyterian University, Ghana has obtained accreditation run Doctor of Philosophy (PhD) in Environment and Development programme. The programme offers the following: Aim of the Programme: The aim of the programme is to train students to help to solve environmental and developmental challenges. ",
+"facts": {},
 "hash": "611c37ebfa65fc57",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "a0fa7eec9368",
-"url": "https://www.presbyuniversity.edu.gh/site/download-admission-form",
-"title": "Download Admission Form | Presbyterian University, Ghana",
-"uni": "I41545563",
-"uni_name": "Presbyterian University, Ghana",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"2026-2027 Undergraduate Admissions",
-"Applications are open for admission of prospective students into various Undergraduate programmes for the 2026/2027 Academic year",
-"2026-2027 Graduate Admissions",
-"Applications are open for admission of prospective students into various Graduate programmes for the 2026/2027 Academic year"
-],
-"hash": "d12658e7009662c8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "f4543201feb7",
-"url": "https://www.presbyuniversity.edu.gh/site/graduate-handbook",
-"title": "Protected: Graduate Handbook | Presbyterian University, Ghana",
-"uni": "I41545563",
-"uni_name": "Presbyterian University, Ghana",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"2026-2027 Undergraduate Admissions",
-"Applications are open for admission of prospective students into various Undergraduate programmes for the 2026/2027 Academic year",
-"2026-2027 Graduate Admissions",
-"Applications are open for admission of prospective students into various Graduate programmes for the 2026/2027 Academic year"
-],
-"hash": "a227f32e44a5fab6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "4d14abfe7f72",
 "url": "https://www.presbyuniversity.edu.gh/site/msc-cybersecurity",
-"title": "MSc. Cybersecurity | Presbyterian University, Ghana",
+"title": "MSc. Cybersecurity",
 "uni": "I41545563",
 "uni_name": "Presbyterian University, Ghana",
 "country": "GH",
@@ -1765,16 +939,20 @@
 "2026-2027 Graduate Admissions",
 "Applications are open for admission of prospective students into various Graduate programmes for the 2026/2027 Academic year"
 ],
+"summary": "The Presbyterian University, Ghana, has obtained accreditation to run Master of Science (MSc) Cybersecurity programme. The programme offers the following: Aim of the Programme: This programme aims to equip students with the necessary knowledge and skills to become competent cybersecurity professiona",
+"facts": {
+"duration": "Cybersecurity degree shall be one-year involving two (2) semesters."
+},
 "hash": "a06fa6c097961ee7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "f38b36ca4a4a",
 "url": "https://www.presbyuniversity.edu.gh/site/msc-ict-management",
-"title": "MSc. ICT Management | Presbyterian University, Ghana",
+"title": "MSc. ICT Management",
 "uni": "I41545563",
 "uni_name": "Presbyterian University, Ghana",
 "country": "GH",
@@ -1792,36 +970,20 @@
 "2026-2027 Graduate Admissions",
 "Applications are open for admission of prospective students into various Graduate programmes for the 2026/2027 Academic year"
 ],
+"summary": "The Presbyterian University, Ghana has obtained accreditation to run Master of Science (MSc) Information and Communication Technology Management programme. The programme offers the following: Aim of the Programme: This programme aims to produce management-level ICT manpower with technical and manage",
+"facts": {
+"duration": "ICT Management degree shall be one year involving two (2) semesters."
+},
 "hash": "4aa772879f3c5385",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "9ff1b650c4ec",
-"url": "https://ashesi.edu.gh/apply-for-an-international-engagement-scholarship",
-"title": "Apply for an International Engagement Scholarship - Ashesi University",
-"uni": "I4210117796",
-"uni_name": "Ashesi University",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "70b96a00902d5845",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "d30e9adf646f",
 "url": "https://ashesi.edu.gh/ashesi-alumni-2027-rhodes-scholarship-finalists",
-"title": "Three Ashesi Alumni Named Finalists for the 2027 Rhodes Scholarship - Ashesi University",
+"title": "Three Ashesi Alumni Named Finalists for the 2027 Rhodes Scholarship",
 "uni": "I4210117796",
 "uni_name": "Ashesi University",
 "country": "GH",
@@ -1837,81 +999,20 @@
 "Three Ashesi Alumni Named Finalists for the 2027 Rhodes Scholarship",
 "Daisy Kudzai Tsenesa ’26, Francine Nana Afiba Arthur ’25, and Nicole Uzile Sibanda ’26 have been named finalists for the 2027 Rhodes Scholarship."
 ],
-"hash": "b213ecbfc5d957ac",
+"summary": "Three Ashesi alumni have been named finalists for the 2027 Rhodes Scholarship, in recognition of their academic excellence, leadership, and community impact.",
+"facts": {
+"funding": "Three Ashesi Alumni Named Finalists for the 2027 Rhodes Scholarship"
+},
+"hash": "88882dde3328cce4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "2451abc862f5",
-"url": "http://www.regent.edu.gh/page.php?slug=admissions",
-"title": "Admissions | Regent University",
-"uni": "I4210130454",
-"uni_name": "Regent University College of Science and Technology",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "9b864bc4568605f0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "a4a2a4e8ca43",
-"url": "https://ttu.edu.gh/how-to-apply",
-"title": "How to Apply - Takoradi Technical University",
-"uni": "I4210131222",
-"uni_name": "Takoradi Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "cfa110937481f1bb",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "8f6ae76c825f",
-"url": "https://ttu.edu.gh/scholarships",
-"title": "Scholarships - Takoradi Technical University",
-"uni": "I4210131222",
-"uni_name": "Takoradi Technical University",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Prepare early, follow the official instructions and submit before the advertised deadline.",
-"There is no single application period for all scholarships."
-],
-"hash": "fdb5121d7f0aed75",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "c5c1d0a6dc6a",
 "url": "https://ktu.edu.gh/admissions",
-"title": "Koforidua Technical University — Admissions",
+"title": "KTU Admissions",
 "uni": "I4210151633",
 "uni_name": "Koforidua Technical University",
 "country": "GH",
@@ -1924,16 +1025,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Apply to Koforidua Technical University — undergraduate, postgraduate and international admissions.",
+"facts": {},
 "hash": "85e0d6735adb9072",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "531eb02ba006",
 "url": "https://ktu.edu.gh/graduate-school",
-"title": "School of Graduate Studies — KTU",
+"title": "School of Graduate Studies",
 "uni": "I4210151633",
 "uni_name": "Koforidua Technical University",
 "country": "GH",
@@ -1948,16 +1051,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Postgraduate study and research at Koforidua Technical University.",
+"facts": {},
 "hash": "58d275d25eb20370",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "d7121aabcde2",
 "url": "https://ktu.edu.gh/programmes/msc-accounting-and-finance",
-"title": "MSc. Accounting and Finance — KTU",
+"title": "MSc. Accounting and Finance",
 "uni": "I4210151633",
 "uni_name": "Koforidua Technical University",
 "country": "GH",
@@ -1970,16 +1075,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "MSc. Accounting and Finance is a master's programme (duration: 1 year) offered in the Department of Accountancy, Faculty of Business and Management Studies. The...",
+"facts": {
+"duration": "Accounting and Finance is a master's programme (duration: 1 year) offered in the Department of Accountancy, Faculty of Business and Management Studies."
+},
 "hash": "7a34a48646090058",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "3282fabb6965",
 "url": "https://ktu.edu.gh/programmes/msc-computer-science",
-"title": "MSc. Computer Science — KTU",
+"title": "MSc. Computer Science",
 "uni": "I4210151633",
 "uni_name": "Koforidua Technical University",
 "country": "GH",
@@ -1994,16 +1103,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The programme aims to provide hands-on training and research skills to prepare graduates for middle and senior-level roles in industry and academia. The program...",
+"facts": {},
 "hash": "9f41797af76da415",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "ebd593ce8f55",
 "url": "https://ktu.edu.gh/programmes/msc-data-science",
-"title": "MSc. Data Science — KTU",
+"title": "MSc. Data Science",
 "uni": "I4210151633",
 "uni_name": "Koforidua Technical University",
 "country": "GH",
@@ -2018,16 +1129,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "MSc. Data Science is a master's programme (duration: 1 year) offered in the Department of Applied Mathematics, Faculty of Applied Science and Technology. The pr...",
+"facts": {
+"duration": "Data Science is a master's programme (duration: 1 year) offered in the Department of Applied Mathematics, Faculty of Applied Science and Technology."
+},
 "hash": "0649b3cd773147d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "5d3d6b769255",
 "url": "https://ktu.edu.gh/programmes/msc-health-informatics",
-"title": "MSc. Health Informatics — KTU",
+"title": "MSc. Health Informatics",
 "uni": "I4210151633",
 "uni_name": "Koforidua Technical University",
 "country": "GH",
@@ -2043,16 +1158,20 @@
 "snippets": [
 "For the application fee, the closing date and how to buy a voucher, see the Admissions page."
 ],
+"summary": "MSc. Health Informatics is a master's programme (duration: Research: 2 years; Non-Research: 1 year) offered in the Department of Applied Mathematics, Faculty of...",
+"facts": {
+"duration": "Research: 2 years; Non-Research: 1 year"
+},
 "hash": "cee4552c23c3dd32",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "284f5a1aab2a",
 "url": "https://ktu.edu.gh/programmes/msc-procurement-and-supply-chain-management",
-"title": "MSc. Procurement and Supply Chain Management — KTU",
+"title": "MSc. Procurement and Supply Chain Management",
 "uni": "I4210151633",
 "uni_name": "Koforidua Technical University",
 "country": "GH",
@@ -2065,10 +1184,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Programme is designed to train students to acquire advanced knowledge in Procurement and Supply Chain Management and equip students with an in-depth underst...",
+"facts": {},
 "hash": "39b7f610ea5f7fbe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -2095,16 +1216,20 @@
 "ADMISSION OF CANDIDATES TO DEGREE/HND PROGRAMMES FOR THE 2026/2027 ACADEMIC YEAR",
 "Applications are invited from prospective students for admission into Degree/HND programmes of the Sunyani Technical University, Sunyani, for the 2026/2027 Academic year."
 ],
+"summary": "Centre of excellence! Training high level manpower for development. Career focused education with hands-on experience. Excellence, Competence, Competitiveness,",
+"facts": {
+"duration": "MASTER'S DEGREE PROGRAMMES (2-YEAR MTECH )"
+},
 "hash": "afc23475d9975615",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "54c9fbeeaa37",
 "url": "https://stu.edu.gh/admissions/fees-financial-aid",
-"title": "Fees & Financial Aid - Sunyani Technical University",
+"title": "Fees & Financial Aid",
 "uni": "I4210164771",
 "uni_name": "Sunyani Technical University",
 "country": "GH",
@@ -2117,16 +1242,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Centre of excellence! Training high level manpower for development. Career focused education with hands-on experience. Excellence, Competence, Competitiveness,",
+"facts": {
+"duration": "Degree Programmes (4-Years)"
+},
 "hash": "57d7339bae18e358",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "9a829849c58e",
 "url": "https://stu.edu.gh/admissions/quick-links-for-freshmen",
-"title": "Quick Links For Freshmen - Sunyani Technical University",
+"title": "Quick Links For Freshmen",
 "uni": "I4210164771",
 "uni_name": "Sunyani Technical University",
 "country": "GH",
@@ -2139,92 +1268,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Centre of excellence! Training high level manpower for development. Career focused education with hands-on experience. Excellence, Competence, Competitiveness,",
+"facts": {
+"duration": "Degree Programmes (4-Years)"
+},
 "hash": "57d7339bae18e358",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "4e57e6c1e6f6",
-"url": "https://www.uesd.edu.gh/admissions",
-"title": "Admissions and Students’ Records Unit – University of Environment and Sustainable Development",
-"uni": "I4387153767",
-"uni_name": "University of Environment and Sustainable Development",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "a0a720631f153df4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "5d66e8517e4f",
-"url": "https://www.uesd.edu.gh/how-to-apply",
-"title": "How to Apply – University of Environment and Sustainable Development",
-"uni": "I4387153767",
-"uni_name": "University of Environment and Sustainable Development",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"physical-sciences",
-"environment"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "a6ba9c7e4cc190fe",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "3076ff1d1e24",
-"url": "https://www.uesd.edu.gh/scholarships",
-"title": "Scholarships – University of Environment and Sustainable Development",
-"uni": "I4387153767",
-"uni_name": "University of Environment and Sustainable Development",
-"country": "GH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"physical-sciences",
-"environment"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "c157f216b25c53f0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "22901c63cb19",
 "url": "https://www.uesd.edu.gh/talk-on-opportunities-for-uesd-students-in-post-graduate-admissions",
-"title": "Talk on Opportunities for UESD Students in Post Graduate Admissions – University of Environment and Sustainable Development",
+"title": "Talk on Opportunities for UESD Students in Post Graduate Admissions",
 "uni": "I4387153767",
 "uni_name": "University of Environment and Sustainable Development",
 "country": "GH",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2232,40 +1294,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Students of the University of Environment and Sustainable Development (UESD) have had an interaction with an Associate Professor from the Integrative and African American Studies of Grand Valley State University (USA,) Dr.",
+"facts": {},
 "hash": "5307c4c63c0c1c2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "609c1ef1c051",
-"url": "https://www.uesd.edu.gh/uesd-concludes-2026-2027-orientation-with-focus-on-academic-excellence-university-regulations",
-"title": "UESD Concludes 2026/2027 Orientation with Focus on Academic Excellence, University Regulations – University of Environment and Sustainable Development",
-"uni": "I4387153767",
-"uni_name": "University of Environment and Sustainable Development",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"The University of Environment and Sustainable Development (UESD), Somanya, Eastern Region, has concluded its orientation programme for freshmen and women for the 2026/2027 academic year, equipping newly admitted students with essential information on the University’s academic policies, administrativ"
-],
-"hash": "7e0b38c4aada7832",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "c63651713e0b",
 "url": "https://www.uesd.edu.gh/uesd-holds-third-congregation-graduates-first-postgraduate-cohort",
-"title": "UESD Holds Third Congregation, Graduates First Postgraduate Cohort – University of Environment and Sustainable Development",
+"title": "UESD Holds Third Congregation, Graduates First Postgraduate Cohort",
 "uni": "I4387153767",
 "uni_name": "University of Environment and Sustainable Development",
 "country": "GH",
@@ -2281,88 +1321,20 @@
 "snippets": [
 "On environmental entrepreneurship, she highlighted the planned January 2027 ban on Styrofoam by the Environmental Protection Agency, urging graduates to explore affordable, environmentally friendly alternatives using locally available materials."
 ],
+"summary": "The University of Environment and Sustainable Development (UESD), Somanya, has held its Third Congregation, graduating 316 students, comprising 301 undergraduates and its first cohort of 15 postgraduate students.",
+"facts": {
+"funding": "He also announced the completion of a 5.7-kilometre water pipeline project, ongoing GETFund-supported infrastructure projects, scholarship support for students and preparations towards the University’s 2026–2030 Strategic Plan."
+},
 "hash": "3c6773086f5be2be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "59a0baddf9b6",
-"url": "https://www.uesd.edu.gh/yemaya-women-in-science-2027",
-"title": "YEMAYA WOMEN IN SCIENCE 2027 – University of Environment and Sustainable Development",
-"uni": "I4387153767",
-"uni_name": "University of Environment and Sustainable Development",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [],
-"hash": "22e221d863d655b1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "f7f1bab74d4a",
-"url": "https://utas.edu.gh/call-for-applications-banga-africa-project-iv-utas-dri-2027",
-"title": "Call For Applications: Banga-Africa Project IV In Collaboration With UTAS-DRI Two-Day Intensive Hands-On Grant And Proposal Writing Workshop (January 11-12, 2027) - UTAS",
-"uni": "I4387153927",
-"uni_name": "University of Technology and Applied Sciences",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"2026/2027 ADMISSIONS",
-"CALL FOR APPLICATIONS: BANGA-AFRICA PROJECT IV IN COLLABORATION WITH UTAS-DRI TWO-DAY INTENSIVE HANDS-ON GRANT AND PROPOSAL WRITING WORKSHOP (JANUARY 11-12, 2027)",
-"As part of ongoing efforts to strengthen research capacity and external grant acquisition at UTAS, the Building a New Generation of Academics in Africa (BANGA-Africa) Project IV in collaboration with the Directorate of Research and Innovations (DRI), UTAS is organizing an intensive, two-day hands-on",
-"Commitment to Submit: Be ready and willing to complete revisions and submit the finalized application ahead of the funder’s deadline."
-],
-"hash": "fedea2e4480b9723",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "db36e6bca548",
-"url": "https://utas.edu.gh/circular-all-freshers-2026-2027",
-"title": "Circular To All Freshers - 2026/2027 - UTAS",
-"uni": "I4387153927",
-"uni_name": "University of Technology and Applied Sciences",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"2026/2027 ADMISSIONS",
-"This will allow them to access the student registration portal and proceed with course registration by 12th October 2026. Students should please note that the current fee schedule is provisional, pending approval of the 2026/2027 Academic Year’s Fees.",
-"They will be informed of any adjustment arising from the approval of the 2026/2027 Academic Year fees in due course.",
-"Circular – Registration of First Semester Courses for the 2026/2027 Academic Year"
-],
-"hash": "657ae97acdb1d56f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "6a7b00b375d5",
 "url": "https://utas.edu.gh/how-to-apply",
-"title": "How To Apply - UTAS",
+"title": "How To Apply",
 "uni": "I4387153927",
 "uni_name": "University of Technology and Applied Sciences",
 "country": "GH",
@@ -2378,49 +1350,23 @@
 "snippets": [
 "2026/2027 ADMISSIONS"
 ],
+"summary": "Discover a step-by-step guide on how to apply to UTAS. Navigate the application process & access resources, requirements, & deadlines.",
+"facts": {},
 "hash": "2d11caea46c2c69c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "21734f938e2c",
-"url": "https://utas.edu.gh/nursing-midwifery-access-2026-2027",
-"title": "Call For Applications To The BSc Nursing/BSc Midwifery Access Programme For The 2026/2027 Academic Year - UTAS",
-"uni": "I4387153927",
-"uni_name": "University of Technology and Applied Sciences",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"2026/2027 ADMISSIONS",
-"Applications are invited from prospective students for admission to our BSc Nursing and BSc Midwifery Access Programme for the 2026/2027 academic year.",
-"Closing Date for Applications",
-"Circular to all Freshers – 2026/2027"
-],
-"hash": "b0123a955c244fb6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "7904a5b62265",
 "url": "https://utas.edu.gh/strato-google-phd-fellowship",
-"title": "PhD Candidate At CKT-UTAS Awarded With Google PhD Fellowship - UTAS",
+"title": "PhD Candidate At CKT-UTAS Awarded With Google PhD Fellowship",
 "uni": "I4387153927",
 "uni_name": "University of Technology and Applied Sciences",
 "country": "GH",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2431,153 +1377,20 @@
 "2026/2027 ADMISSIONS",
 "Call for Applications: Banga-Africa Project IV in Collaboration With UTAS-DRI Two-Day Intensive Hands-On Grant and Proposal Writing Workshop (January 11-12, 2027)"
 ],
+"summary": "Mr. Strato Angsoteng Bayitaa, a PhD candidate in the Department of Computer Science, School of Computing and Information Sciences, C. K. Tedam University of",
+"facts": {
+"duration": "GTEC Conducts 5-Year Cyclical Institutional Review On UTAS Campus"
+},
 "hash": "dd2352804ccd8b8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "75315ea9c4a4",
-"url": "https://usted.edu.gh/2026-2027-academic-calendar",
-"title": "2026/2027 ACADEMIC CALENDAR | USTED",
-"uni": "I4387154669",
-"uni_name": "University of Skills Training and Entrepreneurial Development",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Click to download a copy of the 2026/2027 Academic Calendar",
-"Tags: 2026/2027 Academic Calendar"
-],
-"hash": "9bd4af9f1d3d5399",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "3f548d112edb",
-"url": "https://usted.edu.gh/2026-2027-admission-application",
-"title": "2026-2027 Application | USTED",
-"uni": "I4387154669",
-"uni_name": "University of Skills Training and Entrepreneurial Development",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [],
-"hash": "3f08840e12761e11",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "e614051f9562",
-"url": "https://usted.edu.gh/2026-2027-matriculation-ceremony",
-"title": "2026/2027 Matriculation Ceremony | USTED",
-"uni": "I4387154669",
-"uni_name": "University of Skills Training and Entrepreneurial Development",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"We happy to inform members of the University Community and the general public that fresh students admitted to Diploma, Undergraduate, and Postgraduate programmes for the 2026/2027 Academic Year would be matriculated as follows:",
-"Tags: 2026/2027 Matriculation Ceremony, Matriculation Ceremony"
-],
-"hash": "4fac6c4bdcb76316",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "f922e2b634a0",
-"url": "https://usted.edu.gh/important-guidelines-for-newly-admitted-students-for-2026-2027-academic-year",
-"title": "Important Guidelines for Newly Admitted Students for 2026/2027 Academic Year | USTED",
-"uni": "I4387154669",
-"uni_name": "University of Skills Training and Entrepreneurial Development",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"The University of Skills Training and Entrepreneurial Development (USTED) warmly welcomes all newly admitted Full-Time and Weekend students for the 2026/2027 academic year, which officially begins on Friday, October 2, 2026.",
-"Tags: 2026/2027 Academic Calendar"
-],
-"hash": "b2bba22c3bd3fc89",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "73c123682f35",
-"url": "https://usted.edu.gh/provisional-fees-for-2026-2027-academic-year",
-"title": "Provisional Fees for 2026/2027 Academic Year | USTED",
-"uni": "I4387154669",
-"uni_name": "University of Skills Training and Entrepreneurial Development",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Download a PDF copy of the Provisional Fees Schedule for the 2026/2027 Academic Year below:",
-"Provisional Fees for 2026/2027 Academic Year (Regular & Part-Time/Weekend)",
-"Provisional Sandwich Programme Fees for 2026/2027",
-"Provisional Fees for International Foreign Students 2026/2027 Academic Year"
-],
-"hash": "f307a696560a1e5e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "60cf60c9a31f",
-"url": "https://usted.edu.gh/usted-matriculates-10096-fresh-students-for-2026-2027-academic-year",
-"title": "USTED Matriculates 10,096 Fresh Students for 2026/2027 Academic Year | USTED",
-"uni": "I4387154669",
-"uni_name": "University of Skills Training and Entrepreneurial Development",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"The University of Skills Training and Entrepreneurial Development (USTED) has held a matriculation ceremony for 10,096 newly admitted students enrolled in various undergraduate and postgraduate programmes for the 2026/2027 academic year.",
-"Tags: 2026/2027 Matriculation Ceremony, Matriculation Ceremony"
-],
-"hash": "2b953db44f2f3a3b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "d1956db1614a",
 "url": "https://bolgatu.edu.gh/how-to-apply",
-"title": "How to Apply – Bolgatanga Technical University",
+"title": "How to Apply",
 "uni": "I4399598459",
 "uni_name": "Bolgatanga Technical University",
 "country": "GH",
@@ -2588,16 +1401,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "We’ve made it easy and hassle-free for you to take the first step toward joining our respected academic community.",
+"facts": {},
 "hash": "5f5512cae2a7840e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "ba42e60dc17f",
 "url": "https://bolgatu.edu.gh/post-graduate-programmes",
-"title": "Post Graduate Programmes – Bolgatanga Technical University",
+"title": "Post Graduate Programmes",
 "uni": "I4399598459",
 "uni_name": "Bolgatanga Technical University",
 "country": "GH",
@@ -2610,33 +1425,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Applicants must possess a Bachelor’s degree, not lower than a Second Class Lower, in a related field from a recognized University or Institution’",
+"facts": {
+"duration": "TWO-YEAR {MASTER OF SCIENCE"
+},
 "hash": "5422ff8e66423a9a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "21ce02855184",
-"url": "https://bolgatu.edu.gh/vacancies",
-"title": "Vacancies – Bolgatanga Technical University",
-"uni": "I4399598459",
-"uni_name": "Bolgatanga Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "48e804c0b6e377a1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2657,10 +1453,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Check your Status Below 1. You can search using first name only, surname only, programme only, OR a combination of any of them 2. You will need your email address used in the application in order to print your letter as it is password protected. 3. If you applied though UDS or used any other method ",
+"facts": {},
 "hash": "35169cfd0a805354",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2688,16 +1486,21 @@
 "PROVISIONAL FEES FOR THE 2026/2027 ACADEMIC YEAR (GHANA CEDIS) UNDERGRADUATE LEVEL 200",
 "PROVISIONAL FEES FOR THE 2026/2027 ACADEMIC YEAR (ALL GHANA CEDIS) UNDERGRADUATE LEVEL 300"
 ],
+"summary": "Undergraduate Fees Schedule (ALL IN GHANA CEDIS) Download UNIVERSITY OF BUSINESS AND INTEGRATED DEVELOPMENT STUDIES APPROVED FEES FOR THE 2026/2027 ACADEMIC YEAR (GHANA CEDIS)UNDERGRADUATE FRESHERSFACULTY / PROGRAMMESAFUF (A)Other University Charges (B)Professional TrainingLevy/ Industrial Attacheme",
+"facts": {
+"tuition": "Tuition and feesUBIDS Corporate Affairs2026-09-07T17:29:37+00:00",
+"duration": "2 YEAR MASTER OF BUSINESS ADMINISTRATION IN"
+},
 "hash": "d8c050170d9b0829",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "44bfb0c4f184",
 "url": "https://ubids.edu.gh/announcements/ubibs-and-uva-invites-you-to-apply-for-an-erasmus-funded-student-exchange-project-feb-may-2027",
-"title": "UBIBS and UvA invites you to apply for an Erasmus+ funded student exchange project Feb-May 2027 - Univ. of Business and Integrated Dev't Studies",
+"title": "UBIBS and UvA invites you to apply for an Erasmus+ funded student exchange project Feb-May 2027 – Univ. of Business and Integrated Dev't Studies",
 "uni": "I4399657938",
 "uni_name": "Simon Diedong Dombo University of Business and Integrated Development Studies",
 "country": "GH",
@@ -2717,36 +1520,21 @@
 "Together, starting in late February 2027, the groups will get to know each other online by sharing experiences with and ideas about the meaning and practice of International Development Studies.",
 "Application deadline: Sunday, October 18, 2026 at 23:59 CET."
 ],
+"summary": "Introduction The Research Master in International Development Studies at the University of Amsterdam invites 6-8 students from the University of Business",
+"facts": {
+"language": "Instruction language",
+"funding": "We draw on various bodies of scholarship, including work on decolonisation and decentering, critical Whiteness studies, and feminist and regenerative approaches in teaching and development."
+},
 "hash": "cbc129404f957b1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "aa2301a9751a",
-"url": "https://apply.tatu.edu.gh/",
-"title": "Tamale Technical University | Admissions",
-"uni": "I4399657950",
-"uni_name": "Tamale Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "e36fa2ae32c7467d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "debceebc7454",
 "url": "https://tatu.edu.gh/admission-entry-requirement",
-"title": "Admission Entry Requirement - Tamale Technical University | TaTU",
+"title": "Admission Entry Requirement – TaTU",
 "uni": "I4399657950",
 "uni_name": "Tamale Technical University",
 "country": "GH",
@@ -2760,36 +1548,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Admission Entry Requirements Overview: Please review our official admission standards below carefully before processing your dynamic electronic applications. 1. Entry Requirements for Master's Programmes (M.Sc. / M.Phil.): Applicants who want…",
+"facts": {
+"duration": "Candidates must be at least 25 years of age and must show official documentary evidence of their age."
+},
 "hash": "4f3d8211210475df",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "4e6ea34faea3",
-"url": "https://tatu.edu.gh/how-to-apply",
-"title": "How To Apply - Tamale Technical University | TaTU",
-"uni": "I4399657950",
-"uni_name": "Tamale Technical University",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "3ec96f7f9fea7846",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "700f9b6920d2",
 "url": "https://upsa.edu.gh/academics/how-to-apply",
-"title": "How To Apply | UPSA",
+"title": "How To Apply",
 "uni": "I7589121",
 "uni_name": "University of Professional Studies",
 "country": "GH",
@@ -2801,22 +1573,23 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Undergraduate & Diploma Purchase of Online Serial Numbers (OSN): …",
+"facts": {},
 "hash": "d2b6623a0ced9693",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "0eb87f1c8a86",
 "url": "https://upsa.edu.gh/programme/phd-management",
-"title": "Doctor Of Philosophy (PhD) In Management | UPSA",
+"title": "Doctor Of Philosophy (PhD) In Management",
 "uni": "I7589121",
 "uni_name": "University of Professional Studies",
 "country": "GH",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2828,89 +1601,21 @@
 "snippets": [
 "Deadline for Application: Friday, 30th May, 2025"
 ],
+"summary": "Applications are invited from suitably qualified applicants for admission to …",
+"facts": {
+"duration": "Applications are invited from suitably qualified applicants for admission to the University’s 4-Year Doctor of Philosophy (PhD) in Management Programme for the 2025/2026 Academic Year.",
+"funding": "Congenial leveraging of UPSA’s uniqueness of well-established scholarship with professionalism."
+},
 "hash": "c8ad3068a4c36f8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "2d5384516b21",
-"url": "https://www.uds.edu.gh/admissions/application-procedure",
-"title": "How to Apply - University for Development Studies",
-"uni": "I83291730",
-"uni_name": "University for Development Studies",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanitarian",
-"medicine",
-"agriculture"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "890e2289303332a8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "7416f1032def",
-"url": "https://www.uds.edu.gh/admissions/cut-off-points",
-"title": "Admissions Cut-Off Points - University for Development Studies",
-"uni": "I83291730",
-"uni_name": "University for Development Studies",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanitarian",
-"medicine",
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "d7d78762e52cc04d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "5586494c59d6",
-"url": "https://www.uds.edu.gh/admissions/entry-requirements",
-"title": "General Entry Requirements - University for Development Studies",
-"uni": "I83291730",
-"uni_name": "University for Development Studies",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanitarian",
-"medicine",
-"business",
-"physical-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "383618ae92fa7ea1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "698e927cda1c",
 "url": "https://www.uds.edu.gh/admissions/postgraduate-admissions",
-"title": "Regular (fulltime) Postgraduate Programmes - University for Development Studies",
+"title": "Regular (fulltime) Postgraduate Programmes",
 "uni": "I83291730",
 "uni_name": "University for Development Studies",
 "country": "GH",
@@ -2920,10 +1625,10 @@
 "doctoral"
 ],
 "subjects": [
-"humanitarian",
 "business",
 "public-health",
-"physical-sciences"
+"physical-sciences",
+"medicine"
 ],
 "intake_2027": true,
 "snippets": [
@@ -2932,48 +1637,25 @@
 "The Department of Environmental and Occupational Health, School of Public Health, University for Development Studies, invites applications from suitably qualified candidates for its Master of Public Health in Environmental Health Science (MPH EHS) programme for the 2026/2027 academic year.",
 "Thesis work starts in the second year."
 ],
+"summary": "Regular (fulltime) Postgraduate Programmes - University for Development Studies (UDS)",
+"facts": {
+"duration": "16 months (i.e., one academic year, one trimester), MPhil."
+},
 "hash": "02781e6ae9e3479b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "08e976ba9684",
-"url": "https://www.uds.edu.gh/announcements/20262027-level-100-health-screening-and-procedure-anc",
-"title": "2026/2027 Level 100 Health Screening and Procedure",
-"uni": "I83291730",
-"uni_name": "University for Development Studies",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine",
-"humanities",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"2026/2027 Level 100 Health Screening and Procedure"
-],
-"hash": "612786eb0d0b797e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "360093f468ba",
 "url": "https://www.uds.edu.gh/announcements/call-for-applications-doctor-of-philosophy-phd-in-agricultural-science-education-anc",
-"title": "Call for Applications - Doctor of Philosophy (PhD) in Agricultural Science Education",
+"title": "Call for Applications – Doctor of Philosophy (PhD) in Agricultural Science Education",
 "uni": "I83291730",
 "uni_name": "University for Development Studies",
 "country": "GH",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2984,39 +1666,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "1a0d45bf8f1ee016",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"summary": "University News and Bulletin - University for Development Studies",
+"facts": {
+"funding": "UDS and Indian High Commissioner Discuss Scholarships and Joint Research"
 },
-{
-"id": "21e468e3671b",
-"url": "https://www.uds.edu.gh/students/international/how-to-apply",
-"title": "How to Apply - University for Development Studies",
-"uni": "I83291730",
-"uni_name": "University for Development Studies",
-"country": "GH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanitarian",
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "c2f8377a6f38745d",
+"hash": "8972675ba7136be3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "644f204200cc",
 "url": "https://site.gctu.edu.gh/2026-2027-admissions",
-"title": "2026-2027 Admissions - GCTU",
+"title": "2026-2027 Admissions",
 "uni": "I898088062",
 "uni_name": "Ghana Communication Technology University",
 "country": "GH",
@@ -3037,16 +1700,20 @@
 "2026/2027 UNDERGRADUATE ADMISSIONS (SEPTEMBER 2026 ADMISSIONS)",
 "It is announced for the information of prospective applicants and the general public that applications are invited for the study of Degree and Diploma programmes for the 2026/2027 Academic Year."
 ],
+"summary": "Ghana Communication Technology University (GCTU) is a public University established by the Ghana Communication Technology University Act, 2020 (Act 1022).",
+"facts": {
+"duration": "Undergraduate Degree Programmes (4 Years)"
+},
 "hash": "c583a7f7c2264ab9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "bc48c8e1045b",
 "url": "https://site.gctu.edu.gh/faqs/are-postgraduate-admissions-for-msc-oil-and-gas-management-ongoing.aspx",
-"title": "Are postgraduate admissions for Msc Oil and Gas management ongoing ? - GCTU",
+"title": "Are postgraduate admissions for Msc Oil and Gas management ongoing ?",
 "uni": "I898088062",
 "uni_name": "Ghana Communication Technology University",
 "country": "GH",
@@ -3059,16 +1726,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "905206351791df4f",
+"summary": "Home Page » faqs » Are postgraduate admissions for Msc Oil and Gas management ongoing ?",
+"facts": {},
+"hash": "c1b37dd135862e34",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "baf55f6f35b3",
 "url": "https://site.gctu.edu.gh/faqs/when-will-admission-start-for-phd-in-business-administration-by-cass-and-the-tuition-fee.aspx",
-"title": "When will admission start for PhD in business administration by CASS and the tuition fee? - GCTU",
+"title": "When will admission start for PhD in business administration by CASS and the tuition fee?",
 "uni": "I898088062",
 "uni_name": "Ghana Communication Technology University",
 "country": "GH",
@@ -3081,10 +1750,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "1cfb7e2e1622ba9f",
+"summary": "Home Page » faqs » When will admission start for PhD in business administration by CASS and the tuition fee?",
+"facts": {},
+"hash": "e48fc5a8c23ee953",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 }
 ]

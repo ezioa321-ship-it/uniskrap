@@ -8,16 +8,17 @@
 "country": "GE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Doctoral Program Vacancies for the 2025-2026 Academic Year (Starting from the First Semester)",
+"facts": {},
 "hash": "728bafe9852f6e22",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -37,41 +38,22 @@
 "1st starting date is available for Bachelor (Undergraduate) programs, Master (Graduate) programs, Single-Cycle programs and Transfer students.",
 "2nd starting date is available only for Bachelor (Undergraduate) programs and Single-Cycle programs."
 ],
+"summary": "International studentsWhy Study at UGOffice of International Student Services and International RelationsStudy ProgramsDiscover GeorgiaTuition and FeesInternational AccreditationVisa RequirementsTravel and transportationHealth insuranceFAQRepresentatives/Agents",
+"facts": {
+"tuition": "💡 Application fee ($170) is waived if you provide a Georgian translation of documents + NCEQE payment receipt (250 GEL).",
+"duration": "Students must present valid health insurance to the University within one month after signing the contract at the Registration desk of the University.",
+"funding": "🎁 Discounts & Scholarships"
+},
 "hash": "a58d3f589b52ff83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "a557dc834fb3",
-"url": "https://ibsu.edu.ge/en/entrant/tuition-fees",
-"title": "Tuition Fees - შავი ზღვის საერთაშორისო უნივერსიტეტი",
-"uni": "I50374818",
-"uni_name": "International Black Sea University",
-"country": "GE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"social-sciences",
-"computer-science",
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "04c13286111fdaf7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "e41516fe29a5",
 "url": "https://ibsu.edu.ge/en/iro/admission",
-"title": "Study at IBSU - შავი ზღვის საერთაშორისო უნივერსიტეტი",
+"title": "Study at IBSU – შავი ზღვის საერთაშორისო უნივერსიტეტი",
 "uni": "I50374818",
 "uni_name": "International Black Sea University",
 "country": "GE",
@@ -88,22 +70,25 @@
 "snippets": [
 "Academic Calendar 2026-2027"
 ],
+"summary": "შავი ზღვის საერთაშორისო უნივერსიტეტი არის საქართველოში აკრედიტირებული და ავტორიზებული უმაღლესი საგანმანათლებლო დაწესებულება რომელიც გთავაზობთ 26",
+"facts": {
+"duration": "b) for Georgian nationals who completed their last two years of a full general education program abroad and obtained a full general education there, or its equivalent;"
+},
 "hash": "3138dc54fc9406cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "a810133cc948",
 "url": "https://ibsu.edu.ge/en/programs/doctorate",
-"title": "Doctorate - შავი ზღვის საერთაშორისო უნივერსიტეტი",
+"title": "Doctorate – შავი ზღვის საერთაშორისო უნივერსიტეტი",
 "uni": "I50374818",
 "uni_name": "International Black Sea University",
 "country": "GE",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -112,16 +97,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "შავი ზღვის საერთაშორისო უნივერსიტეტი (IBSU) აცხადებს მიღებას 2026-2027 სასწავლო წელს შემდეგ სადოქტორო პროგრამებზე:",
+"facts": {},
 "hash": "dd36d9da63def1db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "4da56b191498",
 "url": "https://ibsu.edu.ge/en/programs/masters",
-"title": "Master's Programs - შავი ზღვის საერთაშორისო უნივერსიტეტი",
+"title": "Master's Programs – შავი ზღვის საერთაშორისო უნივერსიტეტი",
 "uni": "I50374818",
 "uni_name": "International Black Sea University",
 "country": "GE",
@@ -138,41 +125,18 @@
 "snippets": [
 "Applications and supporting documents from candidates seeking admission to IBSU’s master’s degree programs for the 2027-2028 academic year will be accepted in the summer of 2027. The exact application dates will be announced at a later stage."
 ],
+"summary": "2027-2028 სასწავლო წელს IBSU-ს სამაგისტრო პროგრამაზე ჩარიცხვის მსურველ კანდიდატთა საბუთების მიღება იწარმოებს 2027 წლის ზაფხულში. ვადები გამოქვეყნდება",
+"facts": {},
 "hash": "a71fec40e425bc93",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "2a7d8d7c6b95",
-"url": "https://ibsu.edu.ge/entrant/tuition-fees",
-"title": "Tuition Fees - შავი ზღვის საერთაშორისო უნივერსიტეტი",
-"uni": "I50374818",
-"uni_name": "International Black Sea University",
-"country": "GE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"social-sciences",
-"computer-science",
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "04c13286111fdaf7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "3e87c46ac04f",
 "url": "https://ibsu.edu.ge/iro/admission",
-"title": "Study at IBSU - შავი ზღვის საერთაშორისო უნივერსიტეტი",
+"title": "Study at IBSU – შავი ზღვის საერთაშორისო უნივერსიტეტი",
 "uni": "I50374818",
 "uni_name": "International Black Sea University",
 "country": "GE",
@@ -189,10 +153,14 @@
 "snippets": [
 "Academic Calendar 2026-2027"
 ],
+"summary": "შავი ზღვის საერთაშორისო უნივერსიტეტი არის საქართველოში აკრედიტირებული და ავტორიზებული უმაღლესი საგანმანათლებლო დაწესებულება რომელიც გთავაზობთ 26",
+"facts": {
+"duration": "b) for Georgian nationals who completed their last two years of a full general education program abroad and obtained a full general education there, or its equivalent;"
+},
 "hash": "3138dc54fc9406cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 }
 ]

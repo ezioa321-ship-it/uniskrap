@@ -1,135 +1,8 @@
 [
 {
-"id": "7b2dc7842089",
-"url": "http://inter.istu.ru/admission",
-"title": "Kalashnikov ISTU - Admission",
-"uni": "I104954885",
-"uni_name": "Izhevsk State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"humanities",
-"business",
-"physical-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "3affe16e2e70aa7f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "d2b15242cdc2",
-"url": "http://inter.istu.ru/admission/accommodation",
-"title": "Kalashnikov ISTU - Accommodation",
-"uni": "I104954885",
-"uni_name": "Izhevsk State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"humanities",
-"business",
-"physical-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "70944c02702b41b3",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "99154980fe27",
-"url": "http://inter.istu.ru/admission/contact-us",
-"title": "Kalashnikov ISTU - Contact us",
-"uni": "I104954885",
-"uni_name": "Izhevsk State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"humanities",
-"business",
-"physical-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "839ec55889fc7d0c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "1636a29523cd",
-"url": "http://inter.istu.ru/admission/foundation-program/admission-requirements",
-"title": "Kalashnikov ISTU - Admission requirements",
-"uni": "I104954885",
-"uni_name": "Izhevsk State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"humanities",
-"business",
-"physical-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "efd720d19afd0068",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "8851326b2680",
-"url": "http://inter.istu.ru/admission/foundation-program/study-program-and-tuition",
-"title": "Kalashnikov ISTU - Study program and tuition",
-"uni": "I104954885",
-"uni_name": "Izhevsk State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"physical-sciences",
-"humanities",
-"business"
-],
-"intake_2027": false,
-"snippets": [
-"The Russian language course starts every year on September 01 – November 01. Duration: September 01 (November 01) – June 30. The deadline for the documents submission: August 31 (October 31)."
-],
-"hash": "66603dd1e58c3918",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
 "id": "0918b574ee79",
 "url": "http://inter.istu.ru/admission/study-in-english/admission-requirements",
-"title": "Kalashnikov ISTU - Admission requirements",
+"title": "Kalashnikov ISTU – Admission requirements",
 "uni": "I104954885",
 "uni_name": "Izhevsk State Technical University",
 "country": "RU",
@@ -145,47 +18,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "when applying for bachelor programs, a student shall have the education level corresponding to the general secondary education;",
+"facts": {
+"duration": "Fill in the application form and email it to tdr@istu.ru with the enclosed scan of international passport (pages 1 and 2) valid for at least 1.5 years from the date of entering the Russian Federation and scans of educational documents."
+},
 "hash": "0bff9586c50c43bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "340eca9c6698",
-"url": "http://inter.istu.ru/admission/study-in-english/study-programs-and-tuition",
-"title": "Kalashnikov ISTU - Study programs and tuition",
-"uni": "I104954885",
-"uni_name": "Izhevsk State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"physical-sciences",
-"business",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "517dc7507a330693",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "e44fac6452c6",
 "url": "http://inter.istu.ru/admission/study-in-russian/study-programs-and-tuition",
-"title": "Kalashnikov ISTU - Study programs and tuition",
+"title": "Kalashnikov ISTU – Study programs and tuition",
 "uni": "I104954885",
 "uni_name": "Izhevsk State Technical University",
 "country": "RU",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -196,36 +47,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Institute of Modern Technologies in Mechanical and Automotive Engineering and Metallurgy",
+"facts": {},
 "hash": "af2838ab0f721d8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "62c183cc178b",
-"url": "http://en.psu.ru/admission",
-"title": "ADMISSION – Perm State University",
-"uni": "I105056648",
-"uni_name": "Perm State University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "7d68baf306e12de6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "5ba3ca3394cb",
 "url": "http://en.psu.ru/admission/step-by-step",
-"title": "STEP BY STEP – Perm State University",
+"title": "STEP BY STEP",
 "uni": "I105056648",
 "uni_name": "Perm State University",
 "country": "RU",
@@ -239,80 +72,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Please, send the following documents to the PSU International Department, via e-mail (international@psu.ru):",
+"facts": {
+"duration": "Your passport should be valid at least 18 months from the suggested date of entry to the Russian Federation.",
+"language": "Please mind, that the language of instruction at PSU is Russian."
+},
 "hash": "de34b45ceb8fbf42",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "e58bab6c6172",
-"url": "http://en.psu.ru/admission/step-by-step/application-form",
-"title": "Application Form – Perm State University",
-"uni": "I105056648",
-"uni_name": "Perm State University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "504ef25cd4c64416",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "cf2aee091d0c",
-"url": "http://en.psu.ru/admission/visa-issues",
-"title": "VISA ISSUES – Perm State University",
-"uni": "I105056648",
-"uni_name": "Perm State University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"In case of missing the deadline for the secondary migration registration, the foreign citizen is due to be departing from the Russian Federation immediately.",
-"In case of missing the deadline for the visa extension, the foreign citizen must departure from the Russian Federation immediately.",
-"In case of missing the deadline for migration registration extension, the foreign citizen should departure from the Russian Federation immediately."
-],
-"hash": "59ece701aec3bb12",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "10959941248a",
-"url": "http://en.psu.ru/apply-for-a-scholarship-in-romania-applications-due-to-30-april",
-"title": "Apply for a Scholarship in Romania! (Applications due to 30 April) – Perm State University",
-"uni": "I105056648",
-"uni_name": "Perm State University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "0b0ab078a9f3765c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "d47c5e020429",
 "url": "http://en.psu.ru/scholarship-opportunity-at-psu",
-"title": "Scholarship Opportunity at PSU – Perm State University",
+"title": "Scholarship Opportunity at PSU",
 "uni": "I105056648",
 "uni_name": "Perm State University",
 "country": "RU",
@@ -325,34 +99,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Perm State University (PSU) has announced a start for a mini-grant scholarship in History and Politics.",
+"facts": {
+"funding": "Looking for scholarship opportunities?"
+},
 "hash": "492c94021bb49adb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "8817a8b70f1f",
-"url": "https://tusur.ru/en/about-tusur/inostrannye-studenty-2026-2027-uchebnyy-god",
-"title": "TUSUR International",
-"uni": "I114376631",
-"uni_name": "Tomsk State University of Control Systems and Radio-Electronics",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "297a96dc4362e8a0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "d31ea082f794",
@@ -373,36 +128,22 @@
 "snippets": [
 "Plan your arrival as close as possible to the start date of your program, but no later than two months before your visa expires."
 ],
+"summary": "Для улучшения работы сайта мы используем cookies и сервисы Яндекс.Метрики и MyTracker.",
+"facts": {
+"duration": "Receive your invitation letter for entry into Russia within one month after you apply.",
+"tuition": "Tuition fees for full-time study at TUSUR for the 2026/27 academic year range from RUB 190,500 to RUB 250,500 per year for degree programs, and RUB 155,000 for the complete pre-university course.",
+"language": "To prepare for programs taught in Russian, international applicants are first expected to complete a preparatory course, which usually lasts one year."
+},
 "hash": "431d90313b573ef4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "12e33e0218b4",
-"url": "https://chesu.ru/scholarship-grants",
-"title": "Гранты, конкурсы, стажировки",
-"uni": "I114650741",
-"uni_name": "Chechen State University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "119f05f22337ef55",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "cc1172068545",
 "url": "http://admissions.hse.ru/en",
-"title": "International Admissions – HSE UniversityHSE Education Levels | International ApplicantHSE Program SearchUniversity Rankings | HSEPartners | Career and Internship Opportunities",
+"title": "International Admissions – HSE University",
 "uni": "I118501908",
 "uni_name": "National Research University Higher School of Economics",
 "country": "RU",
@@ -412,18 +153,23 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": true,
+"intake_2027": false,
 "snippets": [],
-"hash": "66c15c718887268d",
+"summary": "We use cookies in order to improve the quality and usability of the HSE website.",
+"facts": {
+"language": "Language of instruction",
+"funding": "International Applicants Can Win Government-Funded Places at Any of HSE University’s Campuses"
+},
+"hash": "2ea4aed61fc628ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "db12bf370a1b",
 "url": "https://admissions.hse.ru/en",
-"title": "International Admissions – HSE UniversityHSE Education Levels | International ApplicantHSE Program SearchUniversity Rankings | HSEPartners | Career and Internship Opportunities",
+"title": "International Admissions – HSE University",
 "uni": "I118501908",
 "uni_name": "National Research University Higher School of Economics",
 "country": "RU",
@@ -433,13 +179,18 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": true,
+"intake_2027": false,
 "snippets": [],
-"hash": "66c15c718887268d",
+"summary": "We use cookies in order to improve the quality and usability of the HSE website.",
+"facts": {
+"language": "Language of instruction",
+"funding": "International Applicants Can Win Government-Funded Places at Any of HSE University’s Campuses"
+},
+"hash": "2ea4aed61fc628ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "87bd3c07c9f5",
@@ -460,16 +211,20 @@
 "December 1 – February 12, 2027",
 "February 15–18, 2027"
 ],
-"hash": "db4147f3036963a9",
+"summary": "We use cookies in order to improve the quality and usability of the HSE website.",
+"facts": {
+"tuition": "Tuition from 200,000 RUB per year"
+},
+"hash": "304c54f4e0ab19a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "e5596b3f0702",
 "url": "https://admissions.hse.ru/en/graduate-apply/fees",
-"title": "Tuition Fees – Apply for Graduate Programmes at HSE University – HSE University",
+"title": "Tuition Fees – Apply for Graduate Programmes at HSE University",
 "uni": "I118501908",
 "uni_name": "National Research University Higher School of Economics",
 "country": "RU",
@@ -485,10 +240,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "We use cookies in order to improve the quality and usability of the HSE website.",
+"facts": {},
 "hash": "daf400beec0aa537",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -510,16 +267,20 @@
 "December 1 – February 12, 2027",
 "February 15–18, 2027"
 ],
-"hash": "db4147f3036963a9",
+"summary": "We use cookies in order to improve the quality and usability of the HSE website.",
+"facts": {
+"tuition": "Tuition from 200,000 RUB per year"
+},
+"hash": "304c54f4e0ab19a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "82d57d15dbcd",
 "url": "http://eng.timacad.ru/admission-requirements",
-"title": "Admission - RSAU-MTAA",
+"title": "RSAU-MTAA",
 "uni": "I11954620",
 "uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
 "country": "RU",
@@ -534,16 +295,20 @@
 "The following papers must be submitted before July, 15th (Ph.D.",
 "To be registered at the University the following papers are to be submitted before July, 15:"
 ],
+"summary": "An officially certified copy of the high/secondary school-leaving certificate or the «A» level examination results, translated into Russian;",
+"facts": {
+"duration": "A copy of the M.Sc.(or 5-year Specialist) diploma."
+},
 "hash": "69895c289682b306",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "f58a5e31e27f",
 "url": "http://eng.timacad.ru/admission-requirements/admission-requirements",
-"title": "Admission requirements - RSAU-MTAA",
+"title": "Admission requirements – RSAU-MTAA",
 "uni": "I11954620",
 "uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
 "country": "RU",
@@ -558,16 +323,20 @@
 "The following papers must be submitted before July, 15th (Ph.D.",
 "To be registered at the University the following papers are to be submitted before July, 15:"
 ],
+"summary": "An officially certified copy of the high/secondary school-leaving certificate or the «A» level examination results, translated into Russian;",
+"facts": {
+"duration": "A copy of the M.Sc.(or 5-year Specialist) diploma."
+},
 "hash": "6d960a207d7213d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "dd29bd1300dc",
 "url": "http://eng.timacad.ru/admission-requirements/admission-requirements-for-5-year-specialist-degree-program",
-"title": "Admission requirements and costs for 5-year “Specialist” degree program - RSAU-MTAA",
+"title": "Admission requirements and costs for 5-year “Specialist” degree program – RSAU-MTAA",
 "uni": "I11954620",
 "uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
 "country": "RU",
@@ -582,16 +351,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "You are here: Main Admission Admission requirements and costs for 5-year “Specialist” degree program",
+"facts": {
+"duration": "You are here: Main Admission Admission requirements and costs for 5-year “Specialist” degree program",
+"language": "Subjects taught in foreign languages"
+},
 "hash": "02dc549849588803",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "c4e278f8589d",
 "url": "http://eng.timacad.ru/admission-requirements/admission-requirements-for-master-m-sc-degree-programs",
-"title": "Admission requirements and costs for Master (M.Sc.) degree programs - RSAU-MTAA",
+"title": "Admission requirements and costs for Master (M.Sc.) degree programs – RSAU-MTAA",
 "uni": "I11954620",
 "uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
 "country": "RU",
@@ -607,22 +381,26 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "You are here: Main Admission Admission requirements and costs for Master (M.Sc.) degree programs",
+"facts": {
+"language": "Subjects taught in foreign languages",
+"duration": "Admission requirements and costs for 5-year “Specialist” degree program"
+},
 "hash": "154f289fd35d4f63",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "7ec3e3c1723c",
 "url": "http://eng.timacad.ru/admission-requirements/admission-requirements-for-ph-d-programs",
-"title": "Admission requirements and costs for Ph.D. programs - RSAU-MTAA",
+"title": "Admission requirements and costs for Ph.D. programs – RSAU-MTAA",
 "uni": "I11954620",
 "uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
 "country": "RU",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -630,16 +408,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Entrance examinations: subjects, types of examinations, Russian as a foreign language tests",
+"facts": {
+"duration": "3-4 years (depending on the subject",
+"tuition": "Tuition fee – from 165 000 Roubles per year."
+},
 "hash": "961a93d24b361b1d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "c03514aa9a6c",
 "url": "http://eng.timacad.ru/admission-requirements/preparatory-department-for-foreign-citizens",
-"title": "Preparatory department for foreign citizens - RSAU-MTAA",
+"title": "Preparatory department for foreign citizens – RSAU-MTAA",
 "uni": "I11954620",
 "uni_name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
 "country": "RU",
@@ -652,36 +435,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "(In case of closed borders, classes will begin remotely, students are to arrive after the borders are open)",
+"facts": {
+"duration": "Full-time education (two semesters)",
+"tuition": "The tuition fee is 190,000 rubles (for 1 year)."
+},
 "hash": "b708fd8b8b62d647",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "0e2d2d8dea0d",
-"url": "http://en.gubkin.ru/admission",
-"title": "Admission",
-"uni": "I119694697",
-"uni_name": "Gubkin Russian State University of Oil and Gas",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "a75d17b7352116f1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "f4c86a2d5b1a",
 "url": "http://en.gubkin.ru/admission/faq",
-"title": "FAQ",
+"title": "Frequently Asked Questions",
 "uni": "I119694697",
 "uni_name": "Gubkin Russian State University of Oil and Gas",
 "country": "RU",
@@ -693,10 +461,16 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "National University of Oil and Gas «Gubkin University» is the leading institution in the system of higher oil and gas education in Russia.",
+"facts": {
+"duration": "The academic year is divided into two semesters.",
+"language": "The language of instruction at Gubkin University is Russian.",
+"funding": "Are there any scholarships available?"
+},
 "hash": "5132394f2070ca03",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -714,36 +488,21 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "National University of Oil and Gas «Gubkin University» is the leading institution in the system of higher oil and gas education in Russia.",
+"facts": {
+"funding": "Special application procedure is set for prospective students applying through quotas (state scholarships) allocated by the Ministry for Education and Science of the Russian Federation.",
+"language": "The language of instruction at Gubkin University is Russian."
+},
 "hash": "d459718230d4d99a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "866edbd47943",
-"url": "http://en.gubkin.ru/admission/open-days",
-"title": "Open Days",
-"uni": "I119694697",
-"uni_name": "Gubkin Russian State University of Oil and Gas",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "781a6f68acb75d16",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "738b3c70e556",
 "url": "https://en.misis.ru/academics/masters-english/data-science-prog",
-"title": "Data Science — NUST MISIS",
+"title": "Data Science – NUST MISIS",
 "uni": "I12003341",
 "uni_name": "National University of Science and Technology",
 "country": "RU",
@@ -762,16 +521,22 @@
 "What is the application deadline?",
 "New applications are accepted till June 20. Keep in mind that this is also the deadline to submit the complete admission documents pack with notarized translations."
 ],
+"summary": "Data Science. Terms of admission, the number of budget and paid places, entrance tests, minimum score. Study in Russia at National University of Science and Technology MISIS.",
+"facts": {
+"duration": "120 ECTS Full-time mode",
+"tuition": "Tuition fee is 565 000 rubles per the 1st year (relevant for 2026/27 academic year).",
+"funding": "How can I get scholarship?"
+},
 "hash": "3b293b10ec3f6174",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "b9d2691dd08c",
 "url": "https://en.misis.ru/academics/masters-english/mining",
-"title": "Mining Geology — NUST MISIS",
+"title": "Mining Geology – NUST MISIS",
 "uni": "I12003341",
 "uni_name": "National University of Science and Technology",
 "country": "RU",
@@ -790,16 +555,21 @@
 "What is the application deadline?",
 "New applications are accepted till June 20. Keep in mind that this is also the deadline to submit the complete admission documents pack with notarized translations."
 ],
+"summary": "Mining Geology. Terms of admission, the number of budget and paid places, entrance tests, minimum score. Study in Russia at National University of Science and Technology MISIS.",
+"facts": {
+"duration": "120 ECTS Full-time mode",
+"funding": "How can I get scholarship?"
+},
 "hash": "f94aa02cf21c0da8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "88036190025a",
 "url": "https://en.misis.ru/academics/masters-english/quantum-physics",
-"title": "Quantum Physics for Advanced Materials Engineering — NUST MISIS",
+"title": "Quantum Physics for Advanced Materials Engineering – NUST MISIS",
 "uni": "I12003341",
 "uni_name": "National University of Science and Technology",
 "country": "RU",
@@ -818,23 +588,28 @@
 "What is the application deadline?",
 "New applications are accepted till June 20. Keep in mind that this is also the deadline to submit the complete admission documents pack with notarized translations."
 ],
+"summary": "Quantum Physics for Advanced Materials Engineering. Terms of admission, the number of budget and paid places, entrance tests, minimum score. Study in Russia at National University of Science and Technology MISIS.",
+"facts": {
+"duration": "120 ECTS Full-time mode",
+"tuition": "Tuition fee is 565 000 rubles per year (relevant for 2026/27 academic year).",
+"funding": "How can I get scholarship?"
+},
 "hash": "6bdaacb5d9b23af1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "820c74a34c17",
 "url": "https://en.misis.ru/applicants/admission/magistracy/faculties/lingmg/language",
-"title": "Language and Communication | Master's programs in Moscow - NUST MISIS",
+"title": "Language and Communication – Master's programs in Moscow",
 "uni": "I12003341",
 "uni_name": "National University of Science and Technology",
 "country": "RU",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "humanities",
@@ -846,23 +621,28 @@
 "What is the application deadline?",
 "New applications are accepted till June 20. Keep in mind that this is also the deadline to submit the complete admission documents pack with notarized translations."
 ],
+"summary": "Language and Communication | Master's programs in Moscow - NUST MISIS",
+"facts": {
+"duration": "2 years of study",
+"language": "The program is fully taught in English and brings together students from different countries.",
+"funding": "How can I get scholarship?"
+},
 "hash": "458c2c693126159e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "dcd11f72f878",
 "url": "https://en.misis.ru/applicants/admission/magistracy/faculties/materialsmag/am",
-"title": "Advanced Materials | Master's programs in Moscow - NUST MISIS",
+"title": "Advanced Materials – Master's programs in Moscow",
 "uni": "I12003341",
 "uni_name": "National University of Science and Technology",
 "country": "RU",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "engineering",
@@ -874,10 +654,15 @@
 "What is the application deadline?",
 "New applications are accepted till June 20. Keep in mind that this is also the deadline to submit the complete admission documents pack with notarized translations."
 ],
+"summary": "Advanced Materials | Master's programs in Moscow - NUST MISIS",
+"facts": {
+"duration": "2 years of study",
+"funding": "How can I get scholarship?"
+},
 "hash": "c00fa42a677d60c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -902,10 +687,16 @@
 "snippets": [
 "The third round of the Olympiad for the doctoral and postdoctoral tracks is held from December 22, 2026 to February 26, 2027 through online interviews with potential research supervisors and heads of research projects in accordance with the Olympiad schedule."
 ],
+"summary": "Admissions. Open Doors: Russian Scholarship Project",
+"facts": {
+"funding": "Open Doors: Russian Scholarship Project",
+"language": "Free tuition for the chosen study program, taught in English or Russian.",
+"tuition": "Housing fees are $29-78 per month."
+},
 "hash": "2a2dc194db97e91b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -925,16 +716,22 @@
 "snippets": [
 "Please note: Updated admission regulations for the 2027/2028 academic year will be published no later than January 20, 2027."
 ],
+"summary": "Admissions. Study at MISIS University under the Russian Government Quota",
+"facts": {
+"funding": "The government covers tuition fees, scholarship and preparatory courses.",
+"language": "Programs under the Russian Government Quota are taught in Russian and English at MISIS University.",
+"duration": "The Russian language preparatory course lasts 11 months."
+},
 "hash": "2d615aea5cb29e43",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "82e1187bdf63",
 "url": "https://www.skoltech.ru/admissions",
-"title": "Поступление | Сколтех",
+"title": "Поступление – Сколтех",
 "uni": "I125989756",
 "uni_name": "Skolkovo Institute of Science and Technology",
 "country": "RU",
@@ -949,71 +746,13 @@
 "Заполните форму ниже, чтобы получить уведомление об открытии набора в 2027.",
 "Заполните форму, чтобы получить уведомление об открытии набора в 2027."
 ],
-"hash": "a272ea5cd01b1cc4",
+"summary": "Узнайте о процессе приема в Сколтех! Мы предоставляем информацию о требованиях, сроках и процедурах для поступления на программы магистратуры и аспирантуры. Подготовьтесь к поступлению и станьте частью нашего инновационного сообщества!",
+"facts": {},
+"hash": "0019bef09c8dfecd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "f489f313f0b7",
-"url": "https://lengu.ru/inen/how-to-apply/how-to-apply-2",
-"title": "How to Apply",
-"uni": "I1288097491",
-"uni_name": "Pushkin Leningrad State University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4fda313847e58dc7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "3fb4044f643c",
-"url": "https://lengu.ru/inen/how-to-apply/programs",
-"title": "Programs",
-"uni": "I1288097491",
-"uni_name": "Pushkin Leningrad State University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "e84d607830214e4e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "d37aac84f5bc",
-"url": "https://ci.urfu.ru/ru/scholarships",
-"title": "Стипендии",
-"uni": "I130823665",
-"uni_name": "Ural Federal University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "0061051729d596b2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "bb1912b360e5",
@@ -1024,7 +763,6 @@
 "country": "RU",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1040,37 +778,44 @@
 "The application deadline for participation in the competition is at least one month from the date of posting the announcement on the university website http://www.stgau.ru from February 20, 2026 to March 23, 2026, inclusive.",
 "The application deadline for participation in the competition is at least one month from the date of posting the announcement on the university website http://www.stgau.ru, from November 26, 2025, to December 28, 2025, inclusive."
 ],
+"summary": "Список лиц профессорско-преподавательского состава, у которых срок трудового договора истекает в 2023-2024 учебном году",
+"facts": {
+"duration": "— copies of certificates of professional development completed within the last three years, relevant to the department’s profile (or the disciplines taught);"
+},
 "hash": "4a137777b780fc9a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "bd008a7d84fb",
 "url": "https://www.ksma.ru/en/doctoronutra",
-"title": "Doctoral Research Programmes - КубГМУ",
+"title": "Doctoral Research Programmes – КубГМУ",
 "uni": "I168528297",
 "uni_name": "Kuban State Medical University",
 "country": "RU",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "DRP is a form of postgraduate education in Russia aimed at preparing a dissertation for the degree of Doctor of Sciences (a higher doctoral degree, distinct from a Ph.D./Candidate of Sciences).",
+"facts": {
+"duration": "Duration: The standard preparation period is up to 3 years (a shorter period can be set by agreement)."
+},
 "hash": "ef105e7c6e6e62c0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "ac527a0ef8fc",
 "url": "https://www.ksma.ru/zh/doctorant",
-"title": "博士后研究 - 库班国立医科大学",
+"title": "博士后研究 – 库班国立医科大学",
 "uni": "I168528297",
 "uni_name": "Kuban State Medical University",
 "country": "RU",
@@ -1081,31 +826,13 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Мы стараемся улучшить нашу работу, для этого мы подключили аналитические инструменты.",
+"facts": {},
 "hash": "c4c2080d07dd88ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "6bc39774e338",
-"url": "https://mpei.ru/Admission/Pages/default.aspx",
-"title": "Абитуриентам",
-"uni": "I171241948",
-"uni_name": "Moscow Power Engineering Institute",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "5aff1c07009f9e4a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "be0dff4d91ec",
@@ -1121,10 +848,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Sechenov First Moscow State Medical University of the Ministry of Health of the Russian Federation (Sechenov University)",
+"facts": {},
 "hash": "aae8b93f39bdd049",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1143,10 +872,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Sechenov First Moscow State Medical University of the Ministry of Health of the Russian Federation (Sechenov University)",
+"facts": {},
 "hash": "cad77aad7279b9de",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1165,10 +896,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Sechenov First Moscow State Medical University of the Ministry of Health of the Russian Federation (Sechenov University)",
+"facts": {},
 "hash": "7f24330281763c8e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1187,10 +920,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Sechenov First Moscow State Medical University of the Ministry of Health of the Russian Federation (Sechenov University)",
+"facts": {
+"duration": "1. Document of completed higher education and qualification with either Bachelor’s degree in any field (at least 4 years) or Specialist’s degree with any speciality (at least 5 years)."
+},
 "hash": "70ae6d6dae453d3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1202,16 +939,17 @@
 "country": "RU",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Sechenov First Moscow State Medical University of the Ministry of Health of the Russian Federation (Sechenov University)",
+"facts": {},
 "hash": "9c4f9faa6f714252",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1230,10 +968,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Sechenov First Moscow State Medical University of the Ministry of Health of the Russian Federation (Sechenov University)",
+"facts": {},
 "hash": "d3e4d3b68b07f5e8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1250,16 +990,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Sechenov First Moscow State Medical University of the Ministry of Health of the Russian Federation (Sechenov University)",
+"facts": {},
 "hash": "fa678648554753e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "57d866970635",
 "url": "https://eusp.org/en/international/apply-now-old",
-"title": "Online application forms | EUSP.org",
+"title": "Online application forms – EUSP.org",
 "uni": "I183209874",
 "uni_name": "European University at Saint Petersburg",
 "country": "RU",
@@ -1275,100 +1017,16 @@
 "to start in September 2016",
 "to start in February 2017"
 ],
+"summary": "EUSP International Programs encourage students to explore all aspects of Russian and Eurasian Studies, consider diverse perspectives, and strive toward individual goals. Applicants should be prepared for intensive academic work and be desirous to nonacademic activities.",
+"facts": {
+"duration": "MA degree in 1 year",
+"language": "Language of instruction - English"
+},
 "hash": "ae0adc915baf2586",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "0ba987b07280",
-"url": "https://eng.ncfu.ru/admission/how-to-apply",
-"title": "How to apply",
-"uni": "I210043505",
-"uni_name": "North-Caucasus Federal University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences",
-"engineering",
-"computer-science",
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "ef8692233fb8ea8c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "7cfbb2b216df",
-"url": "https://eng.ncfu.ru/admission/location",
-"title": "Location",
-"uni": "I210043505",
-"uni_name": "North-Caucasus Federal University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"environment"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "b495055c726b33e0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "69cc0c9aa73d",
-"url": "https://eng.ncfu.ru/admission/visa-support",
-"title": "Visa Support",
-"uni": "I210043505",
-"uni_name": "North-Caucasus Federal University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "8c49cdcfafccf41d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "65bdb29de425",
-"url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/limm/admission-and-scholarship/admission-and-scholarship-337140.html",
-"title": "Admission and scholarship",
-"uni": "I21203515",
-"uni_name": "Kazan Federal University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "e3b0c44298fc1c14",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "6f38eac61625",
@@ -1384,10 +1042,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Attention! Training in postgraduate study is carried out only in Russian.If you don't know the Russian language, we can propose you the Russi",
+"facts": {},
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1404,140 +1064,13 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "The admission process for the 2021-2022 academic year will start on March 1, 2021, and will last until August 12, 2021.Please note",
+"facts": {},
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "0d50dc3d18ee",
-"url": "https://www.spbstu.ru/applicants/admission-of-foreign-citizens/admission-undergraduate-program-foreign-citizens",
-"title": "Поступление в бакалавриат и специалитет для иностранных граждан",
-"uni": "I212220629",
-"uni_name": "Peter the Great St. Petersburg Polytechnic University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "a582259ed0edfe81",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "8729f351a61c",
-"url": "https://new.spbgasu.ru/students/stipendii-materialnaya-pomoshch-bsk/index.php",
-"title": "Стипендии, материальная поддержка, БСК | СПбГАСУ",
-"uni": "I213615327",
-"uni_name": "Saint Petersburg State University of Architecture and Civil Engineering",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "645c1c2288bf52db",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "44cec118d564",
-"url": "https://www.spbgasu.ru/students/stipendii-materialnaya-pomoshch-bsk",
-"title": "Стипендии, материальная поддержка, БСК | СПбГАСУ",
-"uni": "I213615327",
-"uni_name": "Saint Petersburg State University of Architecture and Civil Engineering",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "645c1c2288bf52db",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "8f86e068f78c",
-"url": "https://en.unecon.ru/admission",
-"title": "Admission – St. Petersburg State University of Economics (UNECON)",
-"uni": "I2801267580",
-"uni_name": "Saint Petersburg State University of Economics",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "3786f338c2ab4ff2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "0af43257abbd",
-"url": "https://en.unecon.ru/admission/exchange-students",
-"title": "Exchange Students – St. Petersburg State University of Economics (UNECON)",
-"uni": "I2801267580",
-"uni_name": "Saint Petersburg State University of Economics",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "f6aa6d2748883276",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "ca6c82c8c3b5",
-"url": "https://en.unecon.ru/admission/freemovers",
-"title": "Freemovers – St. Petersburg State University of Economics (UNECON)",
-"uni": "I2801267580",
-"uni_name": "Saint Petersburg State University of Economics",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "966c7ce783712587",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "86bc03f1c059",
@@ -1556,16 +1089,22 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "In Russia, higher education is governed by the Ministry of Education and Science.",
+"facts": {
+"duration": "Level 1: Pre-university courses, which take 1 year to complete;",
+"tuition": "Registration fee is 300 Rub.",
+"language": "Some internationally oriented courses are taught in English."
+},
 "hash": "904364b98f40a491",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "fed6314ce70a",
 "url": "https://mrsu.ru/ru/admission/programs/master",
-"title": "Гид по специальностям — Поступающему — МГУ им. Н. П. Огарёва",
+"title": "Гид по специальностям – Поступающему",
 "uni": "I294094635",
 "uni_name": "National Research Mordovia State University",
 "country": "RU",
@@ -1576,16 +1115,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "54b948ed40f5",
 "url": "https://mrsu.ru/ru/admission/statistic/master",
-"title": "Поступающему — МГУ им. Н. П. Огарёва",
+"title": "Поступающему – МГУ им. Н. П. Огарёва",
 "uni": "I294094635",
 "uni_name": "National Research Mordovia State University",
 "country": "RU",
@@ -1596,16 +1137,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Национальный исследовательский Мордовский государственный университет имени Николая Платоновича Огарёва — раздел «Поступающему»: Официальный сайт Мордовского государственного университета им. Н. П. Огарёва",
+"facts": {},
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "2d1aac5629e5",
 "url": "https://mrsu.ru/ru/admission/statistic/masterfor",
-"title": "Поступающему — МГУ им. Н. П. Огарёва",
+"title": "Поступающему – МГУ им. Н. П. Огарёва",
 "uni": "I294094635",
 "uni_name": "National Research Mordovia State University",
 "country": "RU",
@@ -1616,197 +1159,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Национальный исследовательский Мордовский государственный университет имени Николая Платоновича Огарёва — раздел «Поступающему»: Официальный сайт Мордовского государственного университета им. Н. П. Огарёва",
+"facts": {},
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "1942b75c28cb",
-"url": "https://tpu.ru/student/scholarship",
-"title": "Стипендиальное обеспечение",
-"uni": "I30849647",
-"uni_name": "Tomsk Polytechnic University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "58d0db9554221d3f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "178760b8961e",
-"url": "https://samgtu.com/admission",
-"title": "Admission information | Samara Polytech",
-"uni": "I3123529209",
-"uni_name": "Samara State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "a4e4c7ff2c94e0f1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "456c4f715dad",
-"url": "https://samgtu.com/admission/why-samara",
-"title": "Samara Region | Samara Polytech",
-"uni": "I3123529209",
-"uni_name": "Samara State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "ccab2458ec90c4f8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "95cdb19f37e4",
-"url": "https://samgtu.com/admission/why-sstu",
-"title": "Why Samara Polytech? | Samara State Technical University",
-"uni": "I3123529209",
-"uni_name": "Samara State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "255646a15fafdb23",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "abc4d61614ee",
-"url": "https://samgtu.com/cn/foreign/admission",
-"title": "SAMARA POLYTECH Flagship University",
-"uni": "I3123529209",
-"uni_name": "Samara State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "15be41b4c0bc1ad0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "7d708a58459f",
-"url": "https://samgtu.com/es/foreign/admission",
-"title": "SAMARA POLYTECH Flagship University",
-"uni": "I3123529209",
-"uni_name": "Samara State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "15be41b4c0bc1ad0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "2a37c5a12746",
-"url": "https://samgtu.com/foreign/admission",
-"title": "Admission Procedure & entrance tests | Samara Polytech",
-"uni": "I3123529209",
-"uni_name": "Samara State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine",
-"humanities",
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"Admission policies for the enrollment of foreign citizens in SAMARA POLYTECH are given in Admission Rules for 2026/2027 academic year, section XII.",
-"The list of entrance tests according to training program (specialty) is given in Appendix 1 of Admission Rules for 2026/2027 academic year.",
-"The rules of entrance tests conducted by SAMARA POLYTECH can be found in section XII of Admission Rules for 2026/2027 academic year."
-],
-"hash": "7393c1ecd788d966",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "0adab570a037",
-"url": "https://samgtu.com/fr/foreign/admission",
-"title": "SAMARA POLYTECH Flagship University",
-"uni": "I3123529209",
-"uni_name": "Samara State Technical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "15be41b4c0bc1ad0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "7d192dbdfe25",
 "url": "https://rsmu.ru/academics/phd-school/phd-school-admission",
-"title": "РНИМУ им. Н.И. Пирогова - Подготовка к поступлению в аспирантуру",
+"title": "РНИМУ им. Н.И. Пирогова – Подготовка к поступлению в аспирантуру",
 "uni": "I337778094",
 "uni_name": "Pirogov Russian National Research Medical University",
 "country": "RU",
@@ -1817,16 +1181,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "7b45b37fb27fbe9f",
+"summary": "Отзывы пациентов и независимая оценка качества условий оказания услуг медицинской организации",
+"facts": {},
+"hash": "91cdba1f6f14e466",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "c21c2bfc0ed1",
 "url": "https://rsmu.ru/academics/phd-school/phd-school-admission/programmy-vsupitelnykh-ispytanii-aspirantury-po-specialnosti",
-"title": "РНИМУ им. Н.И. Пирогова - Программы всупительных испытаний аспирантуры по специальности",
+"title": "РНИМУ им. Н.И. Пирогова – Программы всупительных испытаний аспирантуры по специальности",
 "uni": "I337778094",
 "uni_name": "Pirogov Russian National Research Medical University",
 "country": "RU",
@@ -1837,11 +1203,13 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "073af4aa0ce37d6a",
+"summary": "Отзывы пациентов и независимая оценка качества условий оказания услуг медицинской организации",
+"facts": {},
+"hash": "6ff0c2f4c1576168",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "c3266dce104e",
@@ -1857,10 +1225,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "الموقع الرسمي لجامعة يوغرا الحكومية في خانتي-مانسيسك. معلومات عن القبول والبرامج الدراسية والرسوم الدراسية وطرق التواصل. الجامعة ضمن أفضل 20 في تصنيف hh.ru، وعضو في رابطة جامعات غازبروم، ومؤسسة أساسية في برنامج لقطاع الوقود والطاقة.",
+"facts": {},
 "hash": "c4944f0983e448be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -1877,10 +1247,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "尤格拉国立大学位于俄罗斯汉特-曼西斯克。了解本科与硕士招生、国际交流、科研项目和校园生活。",
+"facts": {},
 "hash": "0d322f79b36166c8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -1905,10 +1277,15 @@
 "Admission for study for foreign students in 2027/2028 at educational organizations of higher education in the Russian Federation by budgetary appropriations of federal budget within the quota determined with the Russian Government",
 "Copies of passport pages containing the information required for study visa, valid for at least 18 months from the start date of the entry student visa (clearly readable pages containing the setting data for invitation);"
 ],
+"summary": "Official website of Yugra State University: admission, educational programs, tuition fees, contacts. Khanty‑Mansiysk. Top 20 of the hh.ru rating. Member of the Gazprom “League of Universities”. Base organization of the Professionalism‑TEK program.",
+"facts": {
+"duration": "Bachelor (4 years):",
+"funding": "The Quota Scholarship Program offers fellowships to approve foreign students to study at YuSU."
+},
 "hash": "93e834c437d371de",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -1928,10 +1305,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Official website of Yugra State University: admission, educational programs, tuition fees, contacts. Khanty‑Mansiysk. Top 20 of the hh.ru rating. Member of the Gazprom “League of Universities”. Base organization of the Professionalism‑TEK program.",
+"facts": {},
 "hash": "0e66de60e01fe6cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -1950,10 +1329,14 @@
 "snippets": [
 "Admisión de estudiantes extranjeros a instituciones de educación superior de Rusia en 2027/2028, con financiación federal dentro del cupo establecido por el Gobierno ruso."
 ],
+"summary": "Sitio oficial de la Universidad Estatal de Yugrá en Janti-Mansisk. Consulta la oferta académica, los requisitos de admisión, los costes de matrícula, los servicios universitarios y los contactos.",
+"facts": {
+"funding": "El programa de becas del cupo ofrece a los estudiantes admitidos:"
+},
 "hash": "6ccb50223c0b4410",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -1970,10 +1353,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Sitio oficial de la Universidad Estatal de Yugrá en Janti-Mansisk. Consulta la oferta académica, los requisitos de admisión, los costes de matrícula, los servicios universitarios y los contactos.",
+"facts": {},
 "hash": "8b0f0dabc613e032",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -1990,38 +1375,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Site officiel de l’Université d’État de Iougra à Khanty-Mansiïsk. Retrouvez les informations sur les admissions, les formations, les frais de scolarité et les contacts. L’université figure parmi les 20 premières du classement hh.ru et fait partie du réseau des universités de Gazprom.",
+"facts": {},
 "hash": "ef03457257b72fe8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "45552e9d8159",
-"url": "https://usma.ru/en/about-the-university/vacancies-for-admission-transfer",
-"title": "Vacancies for admission (transfer) | Ural State Medical University",
-"uni": "I4210093938",
-"uni_name": "Ural State Medical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "28067bc6338ea583",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "f54079053210",
 "url": "https://usma.ru/en/news_en/lecturer-of-usmu-became-the-world-champion-in-powerlifting",
-"title": "Lecturer of USMU became the world champion in powerlifting | Ural State Medical University",
+"title": "Lecturer of USMU became the world champion in powerlifting",
 "uni": "I4210093938",
 "uni_name": "Ural State Medical University",
 "country": "RU",
@@ -2029,43 +1394,21 @@
 "degrees": [
 "masters"
 ],
-"subjects": [
-"medicine"
-],
+"subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "d174105928e46148",
+"summary": "Официальный сайт Уральского государственного медицинского университета. Получить высшее медицинское образование в Екатеринбурге можно у нас. Обзор институтов и специальностей. Информация для абитуриентов. Научные направления и достижения. Конференции. Издательская деятельность.",
+"facts": {},
+"hash": "ca704e2562658663",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "bb4c7c048135",
-"url": "https://usma.ru/en/office-for-international-education-and-cooperation/educational-programs-for-training-in-postgraduate-studies",
-"title": "Educational programs for training in postgraduate studies | Ural State Medical University",
-"uni": "I4210093938",
-"uni_name": "Ural State Medical University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "99dca2cd965c9391",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "9e6b55517df4",
 "url": "https://usma.ru/en/office-for-international-education-and-cooperation/educational-programs-on-master-degree-courses",
-"title": "Educational programs on master degree courses | Ural State Medical University",
+"title": "Educational programs on master degree courses",
 "uni": "I4210093938",
 "uni_name": "Ural State Medical University",
 "country": "RU",
@@ -2073,21 +1416,21 @@
 "degrees": [
 "masters"
 ],
-"subjects": [
-"medicine"
-],
+"subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "8014d85067c28899",
+"summary": "Официальный сайт Уральского государственного медицинского университета. Получить высшее медицинское образование в Екатеринбурге можно у нас. Обзор институтов и специальностей. Информация для абитуриентов. Научные направления и достижения. Конференции. Издательская деятельность.",
+"facts": {},
+"hash": "1efd1921baefe1bc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "76576911a207",
 "url": "https://usma.ru/en/programmes-tuition",
-"title": "Programmes & Tuition | Ural State Medical University",
+"title": "Programmes & Tuition",
 "uni": "I4210093938",
 "uni_name": "Ural State Medical University",
 "country": "RU",
@@ -2095,30 +1438,29 @@
 "degrees": [
 "masters"
 ],
-"subjects": [
-"medicine"
-],
+"subjects": [],
 "intake_2027": true,
 "snippets": [
 "Admission Committee 2026/2027",
 "Admission Committee 2026/2027(Specialist)"
 ],
-"hash": "ba4e0e5d4536d8d0",
+"summary": "Официальный сайт Уральского государственного медицинского университета. Получить высшее медицинское образование в Екатеринбурге можно у нас. Обзор институтов и специальностей. Информация для абитуриентов. Научные направления и достижения. Конференции. Издательская деятельность.",
+"facts": {},
+"hash": "a07a88c2cfb168dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "c62bf9d3d568",
 "url": "https://en.usue.ru/en/doctoral-programs",
-"title": "Doctoral programs - Ural State University of Economics",
+"title": "Doctoral programs",
 "uni": "I4210102461",
 "uni_name": "Ural State University of Economics",
 "country": "RU",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2126,39 +1468,44 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "“Aspirantura” is a third stage of higher education in Russia, it is equivalent to a Ph.D in American system.",
+"facts": {
+"duration": "Average length of the program is 4 years and after thesis (research project) defense student is awarded an academic rank “Candidate of Science”."
+},
 "hash": "44d7147ecbb8737c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "760e56b6d3d1",
 "url": "https://en.usue.ru/en/master-s-degree",
-"title": "Masters degree - Ural State University of Economics",
+"title": "Masters degree",
 "uni": "I4210102461",
 "uni_name": "Ural State University of Economics",
 "country": "RU",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business"
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "All below mentioned programs, except one (“International management”) are in Russian language.",
+"facts": {},
 "hash": "547ade6d9fba4e3f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "95c511d1ef80",
 "url": "https://en.usue.ru/en/scholarships",
-"title": "Scholarships - Ural State University of Economics",
+"title": "Scholarships",
 "uni": "I4210102461",
 "uni_name": "Ural State University of Economics",
 "country": "RU",
@@ -2172,258 +1519,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Russian government scholarship covers education fee and provides students with additional support ≈ 1484 rubles (23 dollars) per month.",
+"facts": {
+"funding": "Russian Government Scholarship",
+"tuition": "Russian government scholarship covers education fee and provides students with additional support ≈ 1484 rubles (23 dollars) per month."
+},
 "hash": "1499407cac305157",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "f4d007103e18",
-"url": "https://usfeu.ru/deyatelnost/mezhdunarodnaya-deyatelnost/cout-des-services-educatifs-payants-20262027",
-"title": "Coût des services éducatifs payants (2026/2027)",
-"uni": "I4210103273",
-"uni_name": "Ural State Forestry Engineering University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Coût des services éducatifs payants (2026/2027)",
-"Tuition Fees for Fee-Based Educational Programs (2026/2027)",
-"Annonce officielle: Tarifs des services éducatifs payants – Année universitaire 2026/2027",
-"L'Université d'État forestière de l'Oural invite les futurs étudiants à postuler pour ses programmes d'enseignement supérieur accrédités par l'État, avec des frais de scolarité transparents et fixes pour l'année universitaire 2026/2027. Tous les tarifs sont établis conformément à la Loi fédérale n° "
-],
-"hash": "487075924dc76076",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "0a9211ec3ca8",
-"url": "https://usfeu.ru/deyatelnost/mezhdunarodnaya-deyatelnost/en-tuition-fees-fee-based-educational-programs-20262027",
-"title": "Tuition Fees for Fee-Based Educational Programs (2026/2027)",
-"uni": "I4210103273",
-"uni_name": "Ural State Forestry Engineering University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"environment",
-"computer-science",
-"biotechnology"
-],
-"intake_2027": true,
-"snippets": [
-"Tuition Fees for Fee-Based Educational Programs (2026/2027)",
-"Coût des services éducatifs payants (2026/2027)",
-"Official Announcement: Tuition Rates for Fee-Based Educational Programs – Academic Year 2026/2027",
-"Ural State Forestry University invites prospective students to apply for state-accredited higher education programs with transparent, fixed tuition rates for the 2026/2027 academic year."
-],
-"hash": "80997b23c3cf49fd",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "69d1beba5177",
-"url": "https://usfeu.ru/studentu/stipendii-i-mateoialnaya-pomosh/stipendialnye-programmy",
-"title": "Стипендиальные программы",
-"uni": "I4210103273",
-"uni_name": "Ural State Forestry Engineering University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "df3405943a6a3c6c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "eb62867f1b60",
-"url": "https://usfeu.ru/studentu/stipendii-i-mateoialnaya-pomosh/stipendiya-imeni-d-belenkova",
-"title": "Стипендия имени Д.А. Беленкова",
-"uni": "I4210103273",
-"uni_name": "Ural State Forestry Engineering University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4f6f12aa625db640",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "99cee96c1e36",
-"url": "https://new.vyatsu.ru/admission/prep_admission/olympiads-and-competitions.php",
-"title": "Олимпиады и конкурсы ВятГУ",
-"uni": "I4210103655",
-"uni_name": "Vyatka State University",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"февраль 2027 года",
-"апрель 2027 года",
-"январь 2027 года",
-"февраль – март 2027 года"
-],
-"hash": "2b62922dd950fd95",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "e5964deac382",
-"url": "https://news.tyuiu.ru/27-studentov-tiu-stali-stipendiatami-prezidenta-i-pravitelstva-rf",
-"title": "Новости ТИУ -  27 студентов ТИУ стали стипендиатами Президента и Правительства РФ",
-"uni": "I4210119228",
-"uni_name": "Industrial University of Tyumen",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "7cb8f3ffe00bf785",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "77690a9c6260",
-"url": "https://www.tyuiu.ru/obrazovanie/stipendiii-i-mery-podderzki/materialnaia-pomoshh",
-"title": "Тюменский индустриальный университет - Материальная помощь",
-"uni": "I4210119228",
-"uni_name": "Industrial University of Tyumen",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "69c7f619e37b1867",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "fcc3c40c175b",
-"url": "https://www.istu.edu/studentu/stipendiya23",
-"title": "ИРНИТУ - Стипендия",
-"uni": "I4210122217",
-"uni_name": "Irkutsk National Research Technical University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "210e1f2d6c6d2e4f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "0f346ee015ae",
-"url": "https://www.istu.edu/studentu/stipendiya23/dokumenty",
-"title": "ИРНИТУ - Нормативные документы и приказы",
-"uni": "I4210122217",
-"uni_name": "Irkutsk National Research Technical University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "b0f1b638596d47ce",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "9dfaf93a0317",
-"url": "https://www.istu.edu/studentu/stipendiya23/mat_pod",
-"title": "ИРНИТУ - Иные виды материальной поддержки обучающихся",
-"uni": "I4210122217",
-"uni_name": "Irkutsk National Research Technical University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "637d6c4a87eea8b9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "f4623a2bd4b1",
-"url": "https://www.istu.edu/studentu/stipendiya23/vidy",
-"title": "ИРНИТУ - Виды стипендии",
-"uni": "I4210122217",
-"uni_name": "Irkutsk National Research Technical University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "57ea27f35fcb4e50",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "48e1ed0813f9",
 "url": "https://en.nntu.ru/content/education/postgraduate-study-department",
-"title": "Postgraduate Study Department | NNSTU n.a. R.E. Alekseev",
+"title": "Postgraduate Study Department – NNSTU n.a. R.E. Alekseev",
 "uni": "I4210138365",
 "uni_name": "Nizhny Novgorod State Technical University",
 "country": "RU",
@@ -2439,38 +1549,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Persons with master&#39;s or specialist&#39;s degrees are admitted to mastering postgraduate programs.",
+"facts": {},
 "hash": "85419e62e26a6221",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "a0e80daa3c4c",
-"url": "https://rzgmu.ru/admission/magistr",
-"title": "Магистратура",
-"uni": "I4210141419",
-"uni_name": "Ryazan State Medical University named after Academician I.P. Pavlov",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Реестр стоимости обучения для студентов РФ и стран СНГ на 2026-2027 учебный год, 1 курс"
-],
-"hash": "10af9f8e612ee256",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "885a405f0a22",
 "url": "http://eng.unn.ru/admission-calendar",
-"title": "Scholarship - Lobachevsky University",
+"title": "Lobachevsky University",
 "uni": "I79563041",
 "uni_name": "N. I. Lobachevsky State University of Nizhny Novgorod",
 "country": "RU",
@@ -2481,36 +1571,22 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Russian Ministry of Science & Higher Education announces the State Scholarship Open Contest for talented overseas applicants willing to study in Russia in the academic year 2025/2026 within the quota of the Russian Government.",
+"facts": {
+"funding": "The Russian Ministry of Science & Higher Education announces the State Scholarship Open Contest for talented overseas applicants willing to study in Russia in the academic year 2025/2026 within the quota of the Russian Government.",
+"language": "- DEGREE PROGRAMMES TAUGHT IN RUSSIAN (the required proficiency in written & oral academic Russian should be at B2 / upper-intermediate level or higher).",
+"duration": "- SHORT-TERM STUDY PROGRAMMES in Russian or in English language (learning traineeship / semester abroad course with a period of 1-10 months)."
+},
 "hash": "7325eb6ef989e1b5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "10d702309168",
-"url": "http://eng.unn.ru/admissions/arriving/arrival-information",
-"title": "Notice of arrival - Lobachevsky University",
-"uni": "I79563041",
-"uni_name": "N. I. Lobachevsky State University of Nizhny Novgorod",
-"country": "RU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "e17042ee9d15dc3d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "7cd81b672e28",
 "url": "http://eng.unn.ru/news2/mastering-arabic-unn-students-win-international-olympiad",
-"title": "Mastering Arabic: UNN students win International Olympiad - Lobachevsky University",
+"title": "Mastering Arabic: UNN students win International Olympiad – Lobachevsky University",
 "uni": "I79563041",
 "uni_name": "N. I. Lobachevsky State University of Nizhny Novgorod",
 "country": "RU",
@@ -2523,16 +1599,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Students of the UNN Institute of International Relations and World History (IIRWH) won the Dobrolyubov Nizhny Novgorod State Linguistic University's International Olympiad in Arabic.",
+"facts": {},
 "hash": "9dfb39c6e1b3827d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "e9dd33479fb4",
 "url": "http://eng.unn.ru/video/sociology-of-politics-and-international-relations-master-s-programme-at-unn",
-"title": "Sociology of politics and international relations Master's programme at UNN - Lobachevsky University",
+"title": "Sociology of politics and international relations Master's programme at UNN – Lobachevsky University",
 "uni": "I79563041",
 "uni_name": "N. I. Lobachevsky State University of Nizhny Novgorod",
 "country": "RU",
@@ -2545,16 +1623,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "5b1d8b92cc23779d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "34ecd7285828",
 "url": "https://eng.mephi.ru/academics/admissions",
-"title": "Budget-subsidized | National Research Nuclear University MEPhI",
+"title": "Budget-subsidized",
 "uni": "I887846188",
 "uni_name": "National Research Nuclear University MEPhI",
 "country": "RU",
@@ -2573,16 +1653,21 @@
 "Deadline for submission of consent to enrollment for priority admission stage (until 12:00 PM Moscow time)",
 "Deadline for submission of consent to enrollment for main admission stage (until 12:00 PM Moscow time)"
 ],
+"summary": "Ваш браузер безнадежно устарел, для работы с порталом его необходимо обновить или установить любой другой современный браузер.",
+"facts": {
+"duration": "a copy of your passport (valid for at least 18 months from the date of your expected arrival in Russia);",
+"funding": "Admission Dates for Bachelor’s and Specialist Programs (State-Funded Places)"
+},
 "hash": "c723da47216c7142",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "0f7074cd19a5",
 "url": "https://eng.mephi.ru/academics/admissions/open-doors",
-"title": "Open Doors | National Research Nuclear University MEPhI",
+"title": "Open Doors",
 "uni": "I887846188",
 "uni_name": "National Research Nuclear University MEPhI",
 "country": "RU",
@@ -2599,16 +1684,21 @@
 "22 December 2026 – 26 February 2027 – Third Stage",
 "10 January 2027 – Third Stage registration deadline"
 ],
+"summary": "Ваш браузер безнадежно устарел, для работы с порталом его необходимо обновить или установить любой другой современный браузер.",
+"facts": {
+"funding": "Open Doors: Russian Scholarship Project by Association “Global Universities”",
+"language": "Programs taught in English or Russian"
+},
 "hash": "cd5e71841705474d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "881006043d72",
 "url": "https://eng.mephi.ru/academics/admissions/preparatory-training",
-"title": "Preparatory Training Division of MEPhI Faculty of Foreign Students | National Research Nuclear University MEPhI",
+"title": "Preparatory Training Division of MEPhI Faculty of Foreign Students",
 "uni": "I887846188",
 "uni_name": "National Research Nuclear University MEPhI",
 "country": "RU",
@@ -2623,16 +1713,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Ваш браузер безнадежно устарел, для работы с порталом его необходимо обновить или установить любой другой современный браузер.",
+"facts": {
+"funding": "Russian Scholarship project"
+},
 "hash": "bdfc86077d76e9be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "f8d76866e415",
 "url": "https://eng.mephi.ru/academics/admissions/tuition-fee",
-"title": "Tuition Fee | National Research Nuclear University MEPhI",
+"title": "Tuition Fee",
 "uni": "I887846188",
 "uni_name": "National Research Nuclear University MEPhI",
 "country": "RU",
@@ -2649,23 +1743,26 @@
 "Deadline for signing tuition contracts for main admission stage",
 "Deadline for applicants taking entrance examinations (additional admission stage, if vacant places are available)"
 ],
+"summary": "Ваш браузер безнадежно устарел, для работы с порталом его необходимо обновить или установить любой другой современный браузер.",
+"facts": {
+"funding": "Russian Scholarship project"
+},
 "hash": "95fb73ce707a3349",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "22bb533497d8",
 "url": "https://eng.mephi.ru/academics/degrees-and-programs/msc",
-"title": "MSc | National Research Nuclear University MEPhI",
+"title": "MSc",
 "uni": "I887846188",
 "uni_name": "National Research Nuclear University MEPhI",
 "country": "RU",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "physical-sciences",
@@ -2675,22 +1772,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Ваш браузер безнадежно устарел, для работы с порталом его необходимо обновить или установить любой другой современный браузер.",
+"facts": {
+"funding": "Russian Scholarship project"
+},
 "hash": "0e77aa7198f36019",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "db52dd7723a3",
 "url": "https://eng.mephi.ru/academics/degrees-and-programs/phd",
-"title": "PhD | National Research Nuclear University MEPhI",
+"title": "PhD",
 "uni": "I887846188",
 "uni_name": "National Research Nuclear University MEPhI",
 "country": "RU",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2700,16 +1800,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Ваш браузер безнадежно устарел, для работы с порталом его необходимо обновить или установить любой другой современный браузер.",
+"facts": {
+"funding": "Russian Scholarship project"
+},
 "hash": "4f3ef0b9d5d6e269",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "6be0c25b48ae",
 "url": "https://eng.mephi.ru/admissions/contests",
-"title": "Contests | National Research Nuclear University MEPhI",
+"title": "Contests",
 "uni": "I887846188",
 "uni_name": "National Research Nuclear University MEPhI",
 "country": "RU",
@@ -2721,31 +1825,16 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Ваш браузер безнадежно устарел, для работы с порталом его необходимо обновить или установить любой другой современный браузер.",
+"facts": {
+"funding": "Open Doors: Russian Scholarship Project by Association “Global Universities”",
+"duration": "Free education in English or Russian for bachelor's, master's, and postgraduate programs; if you choose a program in Russian, you will have the opportunity to study Russian for free for one year"
+},
 "hash": "92f0ea76fe6698d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "47bd3c5db9be",
-"url": "https://mospolytech.ru/obuchauschimsya/stipendii",
-"title": "Стипендии в Московском Политехе",
-"uni": "I9115533",
-"uni_name": "Moscow Polytechnic University",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "055dce18511320b6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "763e6e8018fc",
@@ -2761,10 +1850,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Приём документов на поступление в Иркутский государственный университет осуществляется в электронно-цифровой форме для лиц, поступающих на общих основаниях и по договорам об оказании платных образовательных услуг: / через сервис «Единый портал ...",
+"facts": {},
 "hash": "3a8d29ae4881597f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2781,10 +1872,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Конкурс на бюджетные места за 2022-2023 год",
+"facts": {},
 "hash": "b3c0a73a1ccd962e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2801,10 +1894,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Особые права и преимущества при приёме на обучение",
+"facts": {},
 "hash": "194a839cf6c5c6a6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2821,10 +1916,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Приём документов на поступление в Иркутский государственный университет осуществляется в электронно-цифровой форме для лиц, поступающих на общих основаниях и по договорам об оказании платных образовательных услуг: / через сервис «Единый портал ...",
+"facts": {},
 "hash": "dd35d31f34d87da0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2841,10 +1938,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Особые права и преимущества при приёме на обучение",
+"facts": {},
 "hash": "587be7134f71f3d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2861,10 +1960,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Приём документов на поступление в Иркутский государственный университет осуществляется в электронно-цифровой форме для лиц, поступающих на общих основаниях и по договорам об оказании платных образовательных услуг: / через сервис «Единый портал ...",
+"facts": {},
 "hash": "1995266ac1d13331",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2881,10 +1982,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Конкурс на бюджетные места за 2023-2024 год",
+"facts": {},
 "hash": "31b17f13edeb08da",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2901,10 +2004,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Особые права и преимущества при приёме на обучение",
+"facts": {},
 "hash": "cd234494fccaa19a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 }
 ]

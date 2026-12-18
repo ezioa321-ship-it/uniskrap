@@ -2,7 +2,7 @@
 {
 "id": "95d3597cbaa4",
 "url": "https://net.centria.fi/en/education/how-to-apply/how-to-apply-for-masters/applying-with-education-completed-in-eu-eea",
-"title": "Applying with education completed in EU - Master’s degrees",
+"title": "Applying with education completed in EU – Master’s degrees",
 "uni": "I103547593",
 "uni_name": "Centria University of Applied Sciences",
 "country": "FI",
@@ -20,16 +20,20 @@
 "Applicants start the application process by filling an online application form during the application period at Studyinfo.fi.",
 "Eligible applicants are admitted throughout the application period on a first-come, first-served basis until all available study places have been filled."
 ],
+"summary": "Find information on how you can apply to our Master’s degree programmes on this page. Study in Finland at Centria University of Applied Sciences.",
+"facts": {
+"tuition": "The application fee is 100 euros."
+},
 "hash": "9e7e0dfaf240eafa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "ed3830909aa1",
 "url": "https://net.centria.fi/en/education/how-to-apply/how-to-apply-for-masters/applying-with-education-completed-outside-eu-eea",
-"title": "Applying with education completed outside the EU - Centria UAS",
+"title": "Applying with education completed outside the EU – Centria UAS",
 "uni": "I103547593",
 "uni_name": "Centria University of Applied Sciences",
 "country": "FI",
@@ -48,22 +52,27 @@
 "There are no expiration dates, but the language test results must be verifiable from the online verification service of the organiser throughout the period from 7 January to 22 March 2027. The TOEFL test cannot be verified after two years.",
 "Applicants start the application process by filling an online application form during the application period at Studyinfo.fi."
 ],
+"summary": "Find detailed information on how you can apply to Centria’s Master’s degree programmes.",
+"facts": {
+"duration": "There are no expiration dates, but the language test results must be verifiable from the online verification service of the organiser throughout the period from 7 January to 22 March 2027. The TOEFL test cannot be verified after two years.",
+"language": "The degree must be taught and assessed entirely in English, and the language of instruction must be clearly indicated on the educational documents.",
+"tuition": "The application fee is 100 euros."
+},
 "hash": "58a87ca738eaeb79",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "5eb353f009bb",
 "url": "https://www.abo.fi/en/research-at-aau/postgraduate-and-doctoral-studies/apply-for-doctoral-studies",
-"title": "Apply for a doctoral study right | Åbo Akademi",
+"title": "Apply for a doctoral study right",
 "uni": "I130217899",
 "uni_name": "Åbo Akademi University",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -74,58 +83,69 @@
 "Important: You must accept your study place within the deadline stated in the admission notification.",
 "The application periods for the academic year 2026–2027 for all faculties’ doctoral programmes are as follows:"
 ],
+"summary": "Admission to doctoral studies at Åbo Akademi University does not include funding from the university. Each doctoral researcher is responsible for securing her/",
+"facts": {
+"duration": "A funding must be included in the Individual Study and Follow-up Plan, which is to be completed within three months of accepting the study place.",
+"funding": "On the other hand, there are no scholarship programmes for doctoral researchers."
+},
 "hash": "487c8128d7dddfc4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "0365d5500e42",
 "url": "https://www.abo.fi/en/research-at-aau/postgraduate-and-doctoral-studies/funding-for-doctoral-researchers",
-"title": "ÅAU funding for doctoral researchers | Åbo Akademi",
+"title": "ÅAU funding for doctoral researchers",
 "uni": "I130217899",
 "uni_name": "Åbo Akademi University",
 "country": "FI",
 "kind": "research_position",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Åbo Akademi University announces funding for ÅAU doctoral researchers on a regular basis. Available applications can be found on the following webpages: In…",
+"facts": {
+"duration": "The Finland Fellowship funding is awarded for max 48 months."
+},
 "hash": "cb3e410f81321567",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "7f87e596dc69",
 "url": "https://www.abo.fi/en/research-at-aau/postgraduate-and-doctoral-studies/graduate-school/doctoral-networks-at-abo-akademi-university",
-"title": "Doctoral Networks at Åbo Akademi University | Åbo Akademi",
+"title": "Doctoral Networks at Åbo Akademi University",
 "uni": "I130217899",
 "uni_name": "Åbo Akademi University",
 "country": "FI",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Within the Graduate School at Åbo Akademi University there are several doctoral networks with four-year, funded doctoral positions. Through its posting of…",
+"facts": {
+"duration": "Within the Graduate School at Åbo Akademi University there are several doctoral networks with four-year, funded doctoral positions."
+},
 "hash": "6b99b5b09c5cf77e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "f7b5358d4530",
 "url": "https://www.abo.fi/en/study/apply/international-master-programmes/academic-requirements/admission-masters-programme-in-peace-2",
-"title": "Admission to MDP in Peace, Mediation and Conflict Research | Åbo Akademi",
+"title": "Admission to MDP in Peace, Mediation and Conflict Research",
 "uni": "I130217899",
 "uni_name": "Åbo Akademi University",
 "country": "FI",
@@ -140,16 +160,20 @@
 "snippets": [
 "No students will be admitted to this programme in 2027"
 ],
+"summary": "A completed, nationally recognized, three-year bachelor, master, or equivalent diploma in the Humanities, Social Sciences or Behavioral Sciences (e.g.",
+"facts": {
+"duration": "A completed, nationally recognised, three-year Bachelor´s, Master´s, or equivalent diploma in the Humanities, Social Sciences or Behavioral Sciences (e.g."
+},
 "hash": "e67c645cfdd7be6f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "08d5b2e29d8f",
 "url": "https://www.abo.fi/en/study/apply/international-master-programmes/academic-requirements/admission-to-masters-degree-programme-in-biomedical-imaging",
-"title": "Admission to Master’s Degree Programme in Biomedical Imaging | Åbo Akademi",
+"title": "Admission to Master’s Degree Programme in Biomedical Imaging",
 "uni": "I130217899",
 "uni_name": "Åbo Akademi University",
 "country": "FI",
@@ -164,16 +188,22 @@
 "snippets": [
 "The interviews will take place during weeks 10-11/2027 (8.-19.3.2027)."
 ],
+"summary": "Eligibility criteria The programme is open to those who have completed a lower university degree equivalent to a Finnish B.Sc. degree (180 ECTS) in relevant…",
+"facts": {
+"duration": "degree (180 ECTS) in relevant field of studies (see below).",
+"language": "Applicants to the Master’s degree programmes taught in English must always prove their knowledge of the English language.",
+"funding": "Scholarship programme for master students"
+},
 "hash": "28c7694a431e1a64",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "7a90014eb885",
 "url": "https://www.abo.fi/en/study/apply/international-master-programmes/admission-to-masters-degree-programme-in-social-exclusion",
-"title": "Admission to Master’s Degree Programme in Social Exclusion | Åbo Akademi",
+"title": "Admission to Master’s Degree Programme in Social Exclusion",
 "uni": "I130217899",
 "uni_name": "Åbo Akademi University",
 "country": "FI",
@@ -186,16 +216,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The applicant applies directly to the Master’s Degree Programme in Social Exclusion, Master of Arts or to the Master’s Degree Programme in Social Exclusion…",
+"facts": {
+"language": "Applicants to the International Master’s Programmes taught in English must have a Bachelor’s degree in a relevant field that is equivalent to a Finnish university Bachelor’s degree (kandidatexamen).",
+"duration": "As a rule of thumb the applicant should have the equivalence of 60 ECTS credits in the major subject."
+},
 "hash": "0a3d32eb184b6a9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "51a6ecd0fe0e",
 "url": "https://www.abo.fi/en/study/apply/international-master-programmes/scholarship-programme-for-master-students",
-"title": "Tuition fee scholarships (waivers) for master students | Åbo Akademi",
+"title": "Tuition fee scholarships (waivers) for master students",
 "uni": "I130217899",
 "uni_name": "Åbo Akademi University",
 "country": "FI",
@@ -210,23 +245,28 @@
 "Admitted students can claim the offer by accepting their study place and paying the tuition fee within a deadline specified in their admissions letter.",
 "Admitted students who do not accept their study place and do not pay the tuition fee within the deadline for the early commitment offer need to pay the full amount of 12000 €."
 ],
+"summary": "Åbo Akademi University offers a scholarship programme for tuition fee-paying students admitted to Åbo Akademi University. The scholarships are connected to the…",
+"facts": {
+"funding": "Tuition fee scholarships for master’s degree students",
+"duration": "Also note that the tuition fee scholarships (waivers) are granted only for the first two years of studies at ÅAU.",
+"tuition": "Åbo Akademi University grants an early commitment offer for students liable to pay tuition fees and who are admitted for studies starting in the autumn of 2026 or later."
+},
 "hash": "0972fd5c12693b30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "78ded8dc5c25",
 "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes",
-"title": "Apply to International master's programmes | University of Helsinki",
+"title": "Apply to International master's programmes",
 "uni": "I133731052",
 "uni_name": "University of Helsinki",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [],
 "intake_2027": true,
@@ -234,16 +274,22 @@
 "You can only submit your application during the application period.",
 "The application period for studies starting in autumn 2027 is from 5 to 19 Jan 2027."
 ],
-"hash": "3ae1dc5dbee00c10",
+"summary": "At the University of Helsinki, you can study in nearly 40 multidisciplinary Master's programmes with English as the language of instruction. Learn about the programmes and find out how to apply.",
+"facts": {
+"language": "At the University of Helsinki, you can study in nearly 40 multidisciplinary Master's programmes with English as the language of instruction.",
+"duration": "The scope is 120 ECTS credits to be completed with two years of full-time study.",
+"tuition": "The fee is a one-time national fee of 100 euros that covers all applications to studies beginning in the same academic term."
+},
+"hash": "3e6b203be3ab6d21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "a8c567e325f2",
 "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes/explore-our-international-masters-programmes",
-"title": "Explore our International Master's Programmes | University of Helsinki",
+"title": "Explore our International Master's Programmes",
 "uni": "I133731052",
 "uni_name": "University of Helsinki",
 "country": "FI",
@@ -262,16 +308,18 @@
 "New programmes starting in 2027:",
 "The application period for studies starting in autumn 2027 is from 5 to 19 January 2027."
 ],
+"summary": "At the University of Helsinki, you can choose from nearly 40 Master's programmes with teaching in English across a wide range of disciplines. Explore the full list and visit the programme websites to learn more.",
+"facts": {},
 "hash": "fba20dc526cdd95d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "f69b282f54b3",
 "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes/how-apply",
-"title": "How to apply to international master's programmes | University of Helsinki",
+"title": "How to apply to international master's programmes",
 "uni": "I133731052",
 "uni_name": "University of Helsinki",
 "country": "FI",
@@ -287,16 +335,20 @@
 "19 January 2027 at 23.59 (UTC +2): Application period ends and application form closes.",
 "The application form cannot be modified after the deadline."
 ],
+"summary": "Do you want to apply to an International Master’s Programme at the University of Helsinki? This quick guide gives you a general overview of the admissions schedule and the application process.",
+"facts": {
+"funding": "If you are liable to pay tuition fees, you can apply for a scholarship at the same time when applying to an international master’s programme."
+},
 "hash": "cd6919307a6b64b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "8032be550c70",
 "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes/international-masters-programmes-faq",
-"title": "International Master's Programmes F.A.Q. | University of Helsinki",
+"title": "International Master's Programmes F.A.Q.",
 "uni": "I133731052",
 "uni_name": "University of Helsinki",
 "country": "FI",
@@ -312,16 +364,18 @@
 "In this case you do not need to submit your degree certificate during the application period.",
 "All applications submitted to Admissions Services by the deadline and according to instructions will be assessed by the relevant degree programme."
 ],
+"summary": "Check out some frequently asked questions (FAQ) and answers related to the application process to our International Master's Programmes.",
+"facts": {},
 "hash": "db43a559361ebf4a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "4633c2defe86",
 "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-international-masters-programmes/required-application-attachments/country-specific-requirements-masters-admissions",
-"title": "Country-specific requirements - Master's admissions | University of Helsinki",
+"title": "Country-specific requirements – Master's admissions",
 "uni": "I133731052",
 "uni_name": "University of Helsinki",
 "country": "FI",
@@ -332,16 +386,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "21b0e0632acbc257",
+"summary": "On this page you can find country-specific requirements for submitting your educational documents as physical documents when applying to master's programmes.",
+"facts": {},
+"hash": "9d8a258f30c4310f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "d0f37d5a667d",
 "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/tuition-fees-and-scholarship-programme",
-"title": "Tuition fees and scholarship programme | University of Helsinki",
+"title": "Tuition fees and scholarship programme",
 "uni": "I133731052",
 "uni_name": "University of Helsinki",
 "country": "FI",
@@ -358,22 +414,28 @@
 "The deadline for tuition fee payment for the first academic year is 31 August 2027. Please note that your tuition fee payment must be registered by this due date and the payment process usually takes at least few days to complete.",
 "Documents stating that a student is not liable to pay tuition fees must be valid when the semester starts on 1 August 2027. If your document is valid e.g."
 ],
-"hash": "f0f230a6580beb84",
+"summary": "This page contains information about tuition fees for the University of Helsinki Bachelor's and Master’s Programmes in English and the scholarship programme of the university.",
+"facts": {
+"funding": "Tuition fees and scholarship programme",
+"tuition": "The fees for the University of Helsinki Master’s Programmes in English are 13,000, 15,000 and 18,000 EUR per academic year, depending on the programme.",
+"language": "1) If the degree programme is taught in English; and",
+"duration": "May I complete more than 60 credits during academic year as a tuition fee-liable student?"
+},
+"hash": "71dbca506ef9ad6e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "bd053d62b4b2",
 "url": "https://www.helsinki.fi/en/admissions-and-education/apply-doctoral-programmes/application-enclosures-doctoral-admissions",
-"title": "Application enclosures for doctoral admissions | University of Helsinki",
+"title": "Application enclosures for doctoral admissions",
 "uni": "I133731052",
 "uni_name": "University of Helsinki",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -384,22 +446,25 @@
 "If you are eligible, you do not need to submit your degree certificate during the application period.",
 "Instead, you must submit a statement by your study programme that all studies included in your degree have been completed, graded and approved by the end of the application period."
 ],
-"hash": "59163d3c968901d7",
+"summary": "On this page you will find detailed descriptions of the required educational documents, as well as the means of having your document copies officially certified / legalised and officially translated. Please read all the information and instructions carefully and make sure to follow them when you sub",
+"facts": {
+"duration": "Top-up degrees are, for example, higher national diplomas followed by a one-year bachelor’s top-up programme, or ordinary bachelor’s degree followed by a one-year bachelor honours degree."
+},
+"hash": "32b75c45c822400b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "656b58b43209",
 "url": "https://www.helsinki.fi/en/admissions-and-education/apply-doctoral-programmes/how-apply-doctoral-programmes",
-"title": "How to apply to doctoral programmes | University of Helsinki",
+"title": "How to apply to doctoral programmes",
 "uni": "I133731052",
 "uni_name": "University of Helsinki",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -410,16 +475,18 @@
 "2-15 April 2027 (some doctoral programmes)",
 "All the studies included in your eligibility giving degree - including a possible thesis - must be completed, approved and registered by the end of the application period."
 ],
-"hash": "72ac583ea4a80efe",
+"summary": "This page briefly introduces the application process in its individual stages. When applying to doctoral studies, it is very important to prepare carefully for the application process. Read this page for general instructions on how to prepare. Then check the programme-specific instructions on the ad",
+"facts": {},
+"hash": "14131d2a09e24c21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-14T08:46:29+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "768dfe507955",
 "url": "https://www.vamk.fi/en/ajankohtaista/webinar-for-applicants-january-2027",
-"title": "VAMK Webinar for Applicants - January 2027 - VAMK",
+"title": "VAMK Webinar for Applicants – January 2027",
 "uni": "I146978986",
 "uni_name": "Vaasa University of Applied Sciences",
 "country": "FI",
@@ -434,16 +501,20 @@
 "Date: Tuesday, 12th January 2027",
 "Upcoming application opportunities for September 2027 intakes"
 ],
+"summary": "Join our online webinar to learn more about the study opportunities and application process at Vaasa University of Applied Sciences (VAMK)!",
+"facts": {
+"language": "VAMK offers a wide range of degree programmes taught entirely in English at both Bachelor’s and Master’s levels."
+},
 "hash": "b8b9c1038e6f7d62",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "a6957659a0ee",
 "url": "https://www.vamk.fi/en/applicant/apply/rolling-admission-for-masters-degrees",
-"title": "Rolling Admission for Master’s Degrees 2 (Autumn 2027 Intake) - VAMK",
+"title": "Rolling Admission for Master’s Degrees 2 (Autumn 2027 Intake)",
 "uni": "I146978986",
 "uni_name": "Vaasa University of Applied Sciences",
 "country": "FI",
@@ -462,10 +533,15 @@
 "The application will open from 1 October 2026 until 30 April 2027 (until 15:00 UTC+3), or until all available study places are filled.",
 "This work experience must be completed by 31 July 2027 for applicants applying for the autumn intake"
 ],
+"summary": "In this admission round, we accept applications on a rolling basis during the application period for the Autumn 2027 intake.",
+"facts": {
+"duration": "Master Degree 90 ECTS",
+"tuition": "The application fee (100 €) must be paid for your application to be processed."
+},
 "hash": "80aa08f070b53e06",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -489,16 +565,20 @@
 "The mandatory appendices must be uploaded to the application by the deadline indicated on the form",
 "All required documents must be uploaded by the deadline stated in the application form."
 ],
+"summary": "Information about admission for the January 2028 intake will be published later.",
+"facts": {
+"duration": "Master Degree 90 ECTS"
+},
 "hash": "5c74efcc0a18c6f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "9c615ac58dbe",
 "url": "https://www.turkuamk.fi/en/education/guide-for-applicants/tuition-fees-and-scholarships",
-"title": "Tuition Fees and Scholarships - Turku AMK",
+"title": "Tuition Fees and Scholarships – Turku AMK",
 "uni": "I16231767",
 "uni_name": "Turku University of Applied Sciences",
 "country": "FI",
@@ -514,16 +594,23 @@
 "The annual tuition fee for the degree programmes starting in 2020-2025:",
 "The annual tuition fee in Turku UAS is 11 500 EUR per academic year (1 August – 31 July) for students who are not citizens of countries of the European Union (EU), European Economic Area (EEA) or Switzerland in Bachelor’s or Master’s degree programmes offered in English starting in 2020-2025."
 ],
+"summary": "Turku University of Applied Sciences will charge a tuition fee in the Bachelor’s and Master’s degree programmes offered in English from students who are not…",
+"facts": {
+"funding": "Tuition Fees and Scholarships",
+"tuition": "The annual tuition fee for the degree programmes starting in 2026 or later:",
+"language": "study in degree programmes taught in Finnish;",
+"duration": "the target time of completing the certificate is over three years."
+},
 "hash": "f28091eb8af87a1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "e617cc5e8b15",
 "url": "https://www.turkuamk.fi/en/education/master-school",
-"title": "Master School - Master’s studies - Turku AMK",
+"title": "Master School – Master’s studies",
 "uni": "I16231767",
 "uni_name": "Turku University of Applied Sciences",
 "country": "FI",
@@ -544,16 +631,20 @@
 "Apply in January joint application 2027",
 "The joint application period for degree programmes conducted in English is 7 – 21 January 2027 Studies are starting in Autumn 2027. See the detailed timetable."
 ],
+"summary": "We provide high quality expert and leadership education in a multidisciplinary and international community. Study for a Master’s Degree while working.",
+"facts": {
+"duration": "60 ECTS credits /1.5 years"
+},
 "hash": "08be81e68cf35230",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "888552cd3625",
 "url": "https://www.turkuamk.fi/en/studies/health-promotion",
-"title": "Health Promotion - Master School - Turku AMK",
+"title": "Health Promotion – Master School",
 "uni": "I16231767",
 "uni_name": "Turku University of Applied Sciences",
 "country": "FI",
@@ -571,16 +662,21 @@
 "Application period coming 7. – 21.1.2027",
 "Next application period TBC"
 ],
+"summary": "Deepen your expertise in health promotion. The degree programme is part of the Master School, where you study for a Master’s degree flexibly.",
+"facts": {
+"duration": "90 ECTS credits / 2 years",
+"language": "Teaching language"
+},
 "hash": "a0cc4bc4fe8f518c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "c210b3653c1d",
 "url": "https://www.tuni.fi/en/tau/news-and-events/go-global-apply-research-internship-montreal-2027-28-autumn-application-period",
-"title": "Go Global! Apply for a research internship in Montréal for 2027–28! The autumn application period ends on 16 November 2026 | Tampere University",
+"title": "Go Global! Apply for a research internship in Montréal for 2027–28! The autumn application period ends on 16 November 2026",
 "uni": "I166825849",
 "uni_name": "Tampere University",
 "country": "FI",
@@ -599,16 +695,18 @@
 "The number of awards available at ÉTS and the application schedule for the 2027–28 academic year have not yet been published.",
 "You do not need to have a confirmed internship position or an ÉTS supervisor by the end of Tampere University’s autumn application period."
 ],
-"hash": "428f4e4528dc7db5",
+"summary": "Would you like to advance your thesis or doctoral research, work in an international research group and build connections in Canada? An English-language...",
+"facts": {},
+"hash": "e161fc112cf9f1fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "c0759f1af374",
 "url": "https://www.tuni.fi/en/tau/news-and-events/go-global-apply-student-exchange-north-america-australia-and-africa-2027-28",
-"title": "Go Global! Apply for student exchange in North America, Australia and Africa in 2027–28! Application period ends on 16 November 2026 | Tampere University",
+"title": "Go Global! Apply for student exchange in North America, Australia and Africa in 2027–28! Application period ends on 16 November 2026",
 "uni": "I166825849",
 "uni_name": "Tampere University",
 "country": "FI",
@@ -616,9 +714,7 @@
 "degrees": [
 "masters"
 ],
-"subjects": [
-"business"
-],
+"subjects": [],
 "intake_2027": true,
 "snippets": [
 "Apply for student exchange in North America, Australia and Africa in 2027–28! Application period ends on 16 November 2026",
@@ -626,36 +722,18 @@
 "The autumn application round is the main application round for student exchange destinations outside Europe for the 2027–28 academic year.",
 "Apply by 16 November 2026 and take the next step towards your own exchange experience!"
 ],
-"hash": "443b583106db7ac8",
+"summary": "Would you like to study in a new environment, improve your language skills and explore your field from a different perspective? During the autumn applic...",
+"facts": {},
+"hash": "76e3ccada10cc0bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "c8e5ccfd7012",
-"url": "https://www.samk.fi/palvelut/kumppaniksi/senior-fellowship",
-"title": "Fellowship - SAMK – Satakunnan ammattikorkeakoulu",
-"uni": "I185914950",
-"uni_name": "Satakunta University of Applied Sciences",
-"country": "FI",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "0468b8e4acae0f38",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "12fb4118b546",
 "url": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/how-to-apply-for-masters-degrees",
-"title": "How to apply for Master's Degrees | Jamk",
+"title": "How to apply for Master's Degrees",
 "uni": "I19002584",
 "uni_name": "JAMK University of Applied Sciences",
 "country": "FI",
@@ -676,16 +754,22 @@
 "In case of an admission, accept the study place, enroll as an attending student and pay the possible tuition fee by the set deadline.",
 "Apply on 7 – 21 January 2027 by 3.00 p.m."
 ],
+"summary": "Application timetable and admission criteria for master's degree programmes conducted in English. Apply 7 - 21 January 2027 by 3.00 p.m.!",
+"facts": {
+"tuition": "An application fee of 100 euros concerns applicants from countries outside EU/EEA seeking education leading to a degree in higher education.",
+"duration": "copies of work certificates (minimum 2 years from the relevant field after graduation)",
+"funding": "Tuition fees and scholarships"
+},
 "hash": "d8ce22f5ada16153",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "7343250af6c9",
 "url": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/tuition-fees-and-scholarships",
-"title": "Tuition fees and scholarships | Jamk",
+"title": "Tuition fees and scholarships",
 "uni": "I19002584",
 "uni_name": "JAMK University of Applied Sciences",
 "country": "FI",
@@ -701,10 +785,17 @@
 "If a student does not pay the required tuition fee by the given deadline one will lose their study entitlement.",
 "if the applicant/student does not pay the tuition fee by the given deadline"
 ],
+"summary": "Read about the tuition fee and scholarship policy of Jamk UAS. The tuition fee for bachelor's degrees per academic year is 10 000€. The tuition fee for master's degrees per academic year is 12 000€. Scholarship available under certain conditions.",
+"facts": {
+"funding": "Tuition fees and scholarships",
+"tuition": "A legislation concerning tuition fees came into effect 1.1.2016 in Finland.",
+"language": "The legislation concerns degree programmes taught in English and leading to a bachelor's or master's degree.",
+"duration": "It is also possible to pay the tuition fee one semester at a time."
+},
 "hash": "5fc9911019c40f2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -726,38 +817,18 @@
 "Please remember to submit your application before the end of the application period.",
 "You can access the application form during the application period from the Studyinfo front page by clicking “Application form“."
 ],
+"summary": "Master programmes: How to apply in the Joint Application? Savonia University of Applied Sciences",
+"facts": {},
 "hash": "6a968f5e77c98def",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "3c823d9e75ac",
 "url": "https://www.savonia.fi/en/savonia-uas/apply/masters-degree/tuition-masters",
-"title": "Tuition fees for Master programmes - Savonia AMK",
-"uni": "I229325710",
-"uni_name": "Savonia University of Applied Sciences",
-"country": "FI",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"It is not possible extend the deadline for paying the tuition fee."
-],
-"hash": "21d8346e3d710603",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "411f6c527ffb",
-"url": "https://www.savonia.fi/en/study-with-us/apply/before-applying",
-"title": "Before Applying – Savonia University of Applied Sciences",
+"title": "Tuition fees for Master programmes – Savonia AMK",
 "uni": "I229325710",
 "uni_name": "Savonia University of Applied Sciences",
 "country": "FI",
@@ -766,22 +837,26 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": true,
+"intake_2027": false,
 "snippets": [
-"If you are applying through the joint application or direct application route, make sure that you have a qualification that provides eligibility for higher education studies or that you will graduate by the required deadline.",
-"When a student accepts an offer of admission to one study programme, all other offers of admissions to other study programmes will be cancelled automatically, and the student cannot be offered another admission to other study programmes starting in the same academic term.",
-"The rule applies only to study rights at Finnish higher education institutions and to programmes starting on 1 January 2027 or later."
+"It is not possible extend the deadline for paying the tuition fee."
 ],
-"hash": "baf5428263d9677d",
+"summary": "The legislation concerning tuition fees came into effect on 1 January 2016. According to the legislation, Universities of Applied Sciences are obliged to charge…",
+"facts": {
+"tuition": "For those Master students, who start their studies after 1 January 2025, the tuition fee is 10 500 euros per academic year.",
+"funding": "The tuition fee for the 2nd and upcoming academic years is 10 500 euros per academic year and there is also a scholarship scheme based on study success.",
+"duration": "To qualify for the scholarship the student must complete at least 40 credits during the previous academic year (two semesters)."
+},
+"hash": "21d8346e3d710603",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "d056dee3cb5c",
 "url": "https://kamk.fi/en/study-at-kamk/apply-to-kamk/applying-for-masters-degrees",
-"title": "Applying for Master's Degrees - Kajaanin ammattikorkeakoulu",
+"title": "Applying for Master's Degrees – Kajaanin ammattikorkeakoulu",
 "uni": "I2802209051",
 "uni_name": "Kajaani University of Applied Sciences",
 "country": "FI",
@@ -799,16 +874,23 @@
 "The scores must be received electronically directly from the test administrator by the deadline.",
 "Joint Application Spring 2027"
 ],
+"summary": "Applying to programmes conducted in English at Finnish Universities of Applied Sciences (UAS) takes place through a system of online application that is available at the website www.studyinfo.fi.",
+"facts": {
+"tuition": "The application fee is 100 euros.",
+"duration": "The TOEFL test cannot be verified after two years.",
+"language": "An English language test is not required if you have earned a higher education degree taught in English at a university or university of applied sciences in any country (on bachelor or master level).",
+"funding": "Tuition fees and Scholarship"
+},
 "hash": "066806300ebb49d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "c60017df1828",
 "url": "https://kamk.fi/en/study-at-kamk/apply-to-kamk/tuition-fees-and-scholarship",
-"title": "Tuition Fees and Scholarships - Kajaanin ammattikorkeakoulu",
+"title": "Tuition Fees and Scholarships – Kajaanin ammattikorkeakoulu",
 "uni": "I2802209051",
 "uni_name": "Kajaani University of Applied Sciences",
 "country": "FI",
@@ -824,16 +906,23 @@
 "All the credits must be marked in PAKKI by 31 August / 8 January depending on the deadline of the tuition fee payment.",
 "Scholarships After the First Year (KAMK Pathway), Studies Started After 1 August 2027"
 ],
+"summary": "Tuition fees are charged from citizens of a country outside the European Union (EU) and the European Economic Area (EEA) or Switzerland and they are based on the student’s study right and attendance.",
+"facts": {
+"funding": "Home / Study at KAMK / Apply to KAMK / Tuition Fees and Scholarships",
+"tuition": "If a student later receives a permit that can be used as a waiver for the tuition fee, a copy should be submitted to the Study Services by 31 July (for autumn semester payment) or 30 November (for spring semester payment).",
+"duration": "The scholarship provides a discount of 3 000 euros to the tuition fee from their second year onward, provided that they accomplish a minimum of 55 credits per academic year on Bachelor level.",
+"language": "The fee is not charged if the student studies in a degree programme taught in Finnish language."
+},
 "hash": "89b07cf973493049",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "c9f7e67c018a",
 "url": "https://www.karelia.fi/en/karelia-uas-gender-equality-and-non-discrimination-plan-2025-2027",
-"title": "Karelia UAS Gender Equality and Non-Discrimination Plan 2025-2027 - Karelia University of Applied SciencesKarelia UAS Gender Equality and Non-Discrimination Plan 2025-2027 - Karelia University of Applied Sciences",
+"title": "Karelia UAS Gender Equality and Non-Discrimination Plan 2025-2027",
 "uni": "I3132474087",
 "uni_name": "Karelia University of Applied Sciences",
 "country": "FI",
@@ -850,21 +939,23 @@
 ],
 "intake_2027": true,
 "snippets": [
+"Karelia UAS Gender Equality and Non-Discrimination Plan 2025-2027 - Karelia University of Applied Sciences",
 "Karelia UAS Gender Equality and Non-Discrimination Plan 2025-2027",
 "8 Measures and goals for the plan period 2025-2027",
-"Karelia UAS has joined the European agreement and coalition for advancing research assessment (CoARA) in 2023. Karelia’s CoARA Action Plan has been prepared for the years 2024–2027.",
-"The update of the Equality and Non-Discrimination plan for the years 2025–2027 was carried out at the end of the year 2024. The working group responsible for drafting the plan included HR-Specialist Aino Päivinen, Equality and Occupational Safety Representative, Lecturer Joni Ranta, Director of Huma"
+"Karelia UAS has joined the European agreement and coalition for advancing research assessment (CoARA) in 2023. Karelia’s CoARA Action Plan has been prepared for the years 2024–2027."
 ],
-"hash": "9e65684099685929",
+"summary": "Karelia UAS Gender Equality and Non-Discrimination Plan 2025-2027 - Karelia University of Applied Sciences",
+"facts": {},
+"hash": "6c7ac25ac976e01a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "331d16a30743",
 "url": "https://www.haaga-helia.fi/en/apply/tuition-fees-and-scholarships",
-"title": "Tuition fees and scholarships for international students in Finland | Haaga-Helia",
+"title": "Tuition fees and scholarships for international students in Finland",
 "uni": "I38186990",
 "uni_name": "Haaga-Helia University of Applied Sciences",
 "country": "FI",
@@ -882,16 +973,23 @@
 "Study Services will email you the tuition fee payment instructions a couple of months before each deadline.",
 "Spring payment deadline (for autumn semester)"
 ],
+"summary": "Haaga‑Helia University of Applied Sciences charges tuition fees from non‑EU/EEA and non‑Swiss students who study in degree programmes taught in English. Students from the EU/EEA area and Switzerland",
+"facts": {
+"funding": "Tuition fees and scholarships for international students in Finland",
+"language": "Haaga‑Helia University of Applied Sciences charges tuition fees from non‑EU/EEA and non‑Swiss students who study in degree programmes taught in English.",
+"tuition": "These updated fees apply to all new degree students beginning their studies from 1 August 2025 onwards.",
+"duration": "Accepted transfer students can pay one semester at the time."
+},
 "hash": "1e051db55ede5080",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "eb3eadd01dfc",
 "url": "https://www.haaga-helia.fi/fi/ajankohtaista/uutiset/ulysseus-entre-camp-kosice-2027-master-students-application-open-until",
-"title": "Ulysseus Entre Camp Košice 2027 for Master students , Application open until 18.12.2026 | Haaga-Helia",
+"title": "Ulysseus Entre Camp Košice 2027 for Master students , Application open until 18.12.2026",
 "uni": "I38186990",
 "uni_name": "Haaga-Helia University of Applied Sciences",
 "country": "FI",
@@ -907,16 +1005,18 @@
 "Following the great success of the previous Entre Camps Ulysseus European University will organise the sixth edition of Entre Camp, a 5 ECTS summer school, from 31 May – 4 June 2027 at the Technical University of Košice in Slovak.",
 "Online kick-off meeting 10.5.2027"
 ],
-"hash": "9aef0eb7c1ce9659",
+"summary": "Master student, apply now for the Ulysseus European University's Entre Camp in Košice. The application deadline is 18 December 2026.",
+"facts": {},
+"hash": "11507e4592adfca2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "657de5b4466c",
 "url": "https://www.xamk.fi/en/education-and-degrees/applying/rolling-admission-autumn",
-"title": "Rolling admission - August 2027 intake - Kaakkois-Suomen ammattikorkeakoulu Xamk",
+"title": "Rolling admission – August 2027 intake",
 "uni": "I4210153522",
 "uni_name": "South Eastern Finland University of Applied Sciences",
 "country": "FI",
@@ -938,16 +1038,23 @@
 "Fill in the application form during the application period.",
 "Upload required certificates to your application form by the deadline."
 ],
-"hash": "629faacafb881062",
+"summary": "Application closes when the study places for a degree programme are filled, or on 15 February 2027 at the latest. Degree programmes may close on different dates…",
+"facts": {
+"tuition": "The application fee is EUR 100, and it must be paid within seven days of submitting the application on Studyinfo.",
+"funding": "Conditions for the Early Bird scholarship (10% discount on the tuition fee)",
+"duration": "The test results must be verifiable from the online verification service of the test organiser at least two months after submitting the application.",
+"language": "Required documents: The relevant degree certificate and transcript of records, as well as a document showing the language of instruction and the country where the studies were completed."
+},
+"hash": "533892324783072d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "9c8dfb1d994a",
 "url": "https://www.xamk.fi/en/education-and-degrees/applying/rolling-admission-spring",
-"title": "Rolling admission - January 2027 intake - Kaakkois-Suomen ammattikorkeakoulu Xamk",
+"title": "Rolling admission – January 2027 intake",
 "uni": "I4210153522",
 "uni_name": "South Eastern Finland University of Applied Sciences",
 "country": "FI",
@@ -969,16 +1076,23 @@
 "Upload required certificates to your application form by the deadline.",
 "To be exempted from tuition fees, the exempting document must be valid when the semester starts on 1 January 2027."
 ],
+"summary": "The application closes when the study places are filled for each programme or on 15 August 2026 at the latest. Who is this for?",
+"facts": {
+"tuition": "The application fee is EUR 100, and it must be paid within seven days of submitting the application on Studyinfo.",
+"funding": "Conditions for the Early Bird scholarship (10% discount on the tuition fee)",
+"duration": "The test results must be verifiable from the online verification service of the test organizer at least two months after submitting the application.",
+"language": "The language of instruction must be clearly stated on official documents (also in cases where the official language of the degree awarding country is English)."
+},
 "hash": "2e540b73d68d00a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "009eb1d4bf85",
 "url": "https://www.xamk.fi/en/education-and-degrees/applying/tuition-fees",
-"title": "Tuition fees and Scholarships - Kaakkois-Suomen ammattikorkeakoulu Xamk",
+"title": "Tuition fees and Scholarships – Kaakkois-Suomen ammattikorkeakoulu Xamk",
 "uni": "I4210153522",
 "uni_name": "South Eastern Finland University of Applied Sciences",
 "country": "FI",
@@ -996,97 +1110,61 @@
 "The due date for the tuition fee is the same as the deadline for accepting the offer of admission.",
 "This refund policy applies to tuition fee-paying students from the August 2027 intake onwards."
 ],
+"summary": "Tuition fee policy Scholarship schemes Annual timetable EU/EEA citizens and students who have a status that exempts them from tuition fees in Finland do not pay…",
+"facts": {
+"funding": "Tuition fees and Scholarships",
+"language": "Tuition fees apply to students from outside the EU/EEA who study in degree programmes taught in languages other than Finnish or Swedish.",
+"duration": "One academic year consists of two semesters.",
+"tuition": "the fee for the first semester (50% of the annual fee) is paid upon admission, and"
+},
 "hash": "8b052a722e4fd1f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "eb59da2f4665",
-"url": "https://www.xamk.fi/en/graduates-scholarships-at-xamk-may-2026-graduation-ceremony",
-"title": "Graduates’ Scholarships at Xamk – May 2026 Graduation Ceremony - Kaakkois-Suomen ammattikorkeakoulu Xamk",
-"uni": "I4210153522",
-"uni_name": "South Eastern Finland University of Applied Sciences",
-"country": "FI",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "9d4f3a618dc8208e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "4d9678e6cfae",
-"url": "https://www.xamk.fi/en/ship-startup-festival-2027",
-"title": "*ship Startup Festival 2027 - Kaakkois-Suomen ammattikorkeakoulu Xamk",
-"uni": "I4210153522",
-"uni_name": "South Eastern Finland University of Applied Sciences",
-"country": "FI",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"*ship Startup Festival 2027",
-"Application period to Pitch Captain Competition is open!",
-"Our partners 2027"
-],
-"hash": "c211236ffa85332b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "c31b363f984c",
 "url": "https://www.hanken.fi/en/apply/programmes/phd-programme/financing-doctoral-studies",
-"title": "Financing doctoral studies | Hanken",
+"title": "Financing doctoral studies",
 "uni": "I5085271",
 "uni_name": "Hanken School of Economics",
 "country": "FI",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
 "business",
+"humanitarian",
 "environment",
-"law",
-"humanitarian"
+"law"
 ],
 "intake_2027": true,
 "snippets": [
 "For doctoral researchers starting their full-time studies in 2027, Hanken offers the following employment agreement:",
 "Study Plans 2025-2027"
 ],
-"hash": "ab202f7c682b2a41",
+"summary": "Employment contract For doctoral researchers starting their full-time studies in 2027, Hanken offers the following employment agreement:",
+"facts": {
+"duration": "Year 1: You will receive a full-time (100%) employment contract for 12 months.",
+"funding": "Scholarships from the Funds at Hanken can be applied for if/when these are announced."
+},
+"hash": "d44f43d6cf767ea7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "5c9ebb63aa93",
 "url": "https://www.hanken.fi/en/apply/programmes/phd-programme/what-do-doctoral-studies-involve",
-"title": "What do doctoral studies involve? | Hanken",
+"title": "What do doctoral studies involve?",
 "uni": "I5085271",
 "uni_name": "Hanken School of Economics",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1099,16 +1177,21 @@
 "snippets": [
 "Study Plans 2025-2027"
 ],
-"hash": "ab95b92bc769a80e",
+"summary": "You become part of our research environment Hanken is a research-intensive business school, which means that all our activities build on our own research. As a doctoral researcher, you become part of this knowledge-driven environment, where you contribute to generating new insights within your subje",
+"facts": {
+"duration": "Career survey: PhD graduates 3 years after graduation",
+"funding": "Tuition fees and scholarships"
+},
+"hash": "9e43c7fe3e3a3224",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "120c021eb985",
 "url": "https://www.hanken.fi/en/apply/study-hanken/international-students/tuition-fees-and-scholarships/gbsn-scholarship-students",
-"title": "GBSN Scholarship for students from developing countries | Hanken",
+"title": "GBSN Scholarship for students from developing countries",
 "uni": "I5085271",
 "uni_name": "Hanken School of Economics",
 "country": "FI",
@@ -1119,24 +1202,30 @@
 ],
 "subjects": [
 "business",
+"humanitarian",
 "environment",
-"law",
-"humanitarian"
+"law"
 ],
 "intake_2027": true,
 "snippets": [
 "Study Plans 2025-2027"
 ],
-"hash": "55490843ee0fabb1",
+"summary": "div.responsive-table table td, div.responsive-table table th {border: none; padding: 30px; vertical-align: top;} div.responsive-table table tr:nth-child(even), div.responsive-table table tr:hover {background: inherit;} What is the GBSN Network?",
+"facts": {
+"funding": "GBSN Scholarship for students from developing countries",
+"tuition": "Full tuition fee waiver for two academic years (equivalent to 15 000 EUR/year).",
+"duration": "Master's degree structure (120 ECTS)"
+},
+"hash": "ba15195dd099a457",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "ce0d302dadae",
 "url": "https://www.hanken.fi/en/students/sisu-study-system/study-plans-2025-2027",
-"title": "The Study Plan 2025-2027 | Hanken",
+"title": "The Study Plan 2025-2027",
 "uni": "I5085271",
 "uni_name": "Hanken School of Economics",
 "country": "FI",
@@ -1158,29 +1247,34 @@
 "To complete next year's teaching, you must either update entire study modules in your study plan or individual courses within the modules to the 2025-2027 version.",
 "In Sisu, there are several versions of each course: a new version is created every two years, so they have, for example, the years (2023-2025) or (2025-2027)."
 ],
-"hash": "9d65d82493644021",
+"summary": "div.responsive-table table td, div.responsive-table table th {border: none; padding: 5px 20px 20px; vertical-align: top;} div.responsive-table table tr:nth-child(even), div.responsive-table table tr:hover {background: inherit;}",
+"facts": {
+"duration": "In Sisu, there are several versions of each course: a new version is created every two years, so they have, for example, the years (2023-2025) or (2025-2027).",
+"language": "Removed from study plan as it changes instruction language to Swedish - If you've completed this course previously, add it to the study plan 2025-2027 through the free edit mode",
+"funding": "Tuition fees and scholarships"
+},
+"hash": "f3675a515c689f2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "65bb7a913c17",
 "url": "https://www.hanken.fi/en/students/study-programmes/phd-programme/information-doctoral-researcher/doctoral-studies/doctoral",
-"title": "Doctoral Courses | Hanken",
+"title": "Doctoral Courses",
 "uni": "I5085271",
 "uni_name": "Hanken School of Economics",
 "country": "FI",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
 "business",
+"humanitarian",
 "environment",
-"law",
-"humanitarian"
+"law"
 ],
 "intake_2027": true,
 "snippets": [
@@ -1189,29 +1283,33 @@
 "Kick-off for the mentorship programme 2027",
 "Study Plans 2025-2027"
 ],
-"hash": "b15e37d30e830f40",
+"summary": "The Doctoral and Licentiate degrees include 60 credits of doctoral courses. These consist of doctoral courses in the major and related subjects and doctoral courses in general methodology, or doctoral courses in the theory of science, or equivalent courses of a methodological character.",
+"facts": {
+"duration": "The Doctoral and Licentiate degrees include 60 credits of doctoral courses.",
+"funding": "Tuition fees and scholarships"
+},
+"hash": "b56e34c937748a2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "ac89764f9a5b",
 "url": "https://www.hanken.fi/en/students/study-programmes/phd-programme/information-doctoral-researcher/doctoral-studies/doctoral-0",
-"title": "Doctoral Studies Abroad | Hanken",
+"title": "Doctoral Studies Abroad",
 "uni": "I5085271",
 "uni_name": "Hanken School of Economics",
 "country": "FI",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
 "business",
+"humanitarian",
 "environment",
-"law",
-"humanitarian"
+"law"
 ],
 "intake_2027": true,
 "snippets": [
@@ -1220,29 +1318,33 @@
 "Info sessions on exchange studies autumn 2027",
 "Kick-off for the mentorship programme 2027"
 ],
-"hash": "98d422a96acc4367",
+"summary": "General information on doctoral studies and research abroad",
+"facts": {
+"funding": "Scholarships are available also for doctoral researchers and researchers.",
+"duration": "SCANCOR (Scandinavian Consortium for Organizational Research) at the Stanford University offers Hanken's doctoral researchers possibilities to study and research in the United States during a period of from one month to one year."
+},
+"hash": "a6bf47385e12b211",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "26323d929c56",
 "url": "https://www.hanken.fi/en/students/study-programmes/phd-programme/information-doctoral-researcher/funding-your-doctoral",
-"title": "Funding for your doctoral research studies | Hanken",
+"title": "Funding for your doctoral research studies",
 "uni": "I5085271",
 "uni_name": "Hanken School of Economics",
 "country": "FI",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
 "business",
 "law",
-"environment",
-"humanitarian"
+"humanitarian",
+"environment"
 ],
 "intake_2027": true,
 "snippets": [
@@ -1251,16 +1353,21 @@
 "Kick-off for the mentorship programme 2027",
 "Study Plans 2025-2027"
 ],
-"hash": "78483e83bf8e843c",
+"summary": "Depending on the year you were admitted to Hanken, the funding you receive from Hanken may differ. Below you can read more about the financing model that applies to you. If you have an employment contract, you will also find information about working hours as well as occupational health care and ins",
+"facts": {
+"funding": "For those who are granted a scholarship during their studies, there is also information about social security.",
+"duration": "Year 1: You will receive a full-time (100%) employment contract for 12 months."
+},
+"hash": "bfd64586a5bafb5b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "8d6604061b5f",
 "url": "https://www.hanken.fi/sv/studerande/sisu-studiesystemet/studieplanen-2025-2027",
-"title": "Studieplanen 2025-2027 | Hanken",
+"title": "Studieplanen 2025-2027",
 "uni": "I5085271",
 "uni_name": "Hanken School of Economics",
 "country": "FI",
@@ -1282,16 +1389,21 @@
 "För att avlägga nästa läsårs undervisning måste du antingen uppdatera hela studiehelheter eller enskilda studieavsnitt till versionen 2025-2027. Helheter i studieplanen är exempelvis ditt huvud- eller biämne, språkstudier och utlandstermin.",
 "Du kan se i tabellerna nedan hur varje ämnes studieplan ändras inför 2025-2027. Stegvisa instruktioner för hur ändringarna görs hittas längre ner på sidan, under \"Hur gör jag ändringarna i Sisu?\"."
 ],
-"hash": "0da0269eb6f9e1a0",
+"summary": "De nuvarande studieplanerna ändras från och med 1.8.2025, och de nya studieplanerna är i kraft läsåren 2025-2026 och 2026-2027. För att avlägga nästa läsårs undervisning måste du antingen uppdatera hela studiehelheter eller enskilda studieavsnitt till versionen 2025-2027. Helheter i studieplanen är ",
+"facts": {
+"funding": "Tuition fees and scholarships",
+"duration": "Master's degree structure (60 ECTS)"
+},
+"hash": "caf754dfd40c174e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "cc0aac78ae37",
 "url": "https://www.laurea.fi/en/education/apply-to-laurea/apply-for-transfer-of-study-right-to-laurea",
-"title": "Apply for transfer of study right to Laurea - Laurea University of Applied Sciences",
+"title": "Apply for transfer of study right to Laurea",
 "uni": "I5188418",
 "uni_name": "Laurea University of Applied Sciences",
 "country": "FI",
@@ -1307,16 +1419,21 @@
 "You may be registered as absent during the application period, but you must have been registered as present for at least one semester.",
 "Submit the supporting documents listed below no later than 25.5.2027 at 15:00. Incomplete applications and supporting documents received late will not be processed."
 ],
+"summary": "Education A student studying at another Finnish higher education institution can apply to transfer their right to study to Laurea University of Applied Sciences.",
+"facts": {
+"duration": "You have been registered as present at a Finnish higher education institution for at least one semester during the application period.",
+"language": "At Laurea University of Applied Sciences tuition fees are charged from students whose citizenship is outside of EU/EEA/Switzerland and are registered as present in a Bachelor or Master degree programme taught in English."
+},
 "hash": "040b60433bae3e82",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "7c2a891cc57d",
 "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships",
-"title": "Tuition Fees and Scholarships - Laurea University of Applied Sciences",
+"title": "Tuition Fees and Scholarships",
 "uni": "I5188418",
 "uni_name": "Laurea University of Applied Sciences",
 "country": "FI",
@@ -1334,115 +1451,23 @@
 "1 January for studies starting in the spring semester",
 "Note that in international separate application, the academic year starts from the start date of the studies and ends 12 months from start date of studies."
 ],
+"summary": "Applying to Laurea All information regarding Laurea Tuition fees and scholarships are available on this page. At Laurea University of Applied Sciences tuition…",
+"facts": {
+"funding": "Tuition fees and scholarships",
+"language": "The Laurea degree programmes taught in Finnish language do not have tuition fees.",
+"tuition": "Bachelor’s degree programmes tuition fees are EUR 9500 per academic year (4750 EUR per semester).",
+"duration": "The academic year is divided into two semesters."
+},
 "hash": "75d47cdc75ddd400",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "ea2a60201cbf",
-"url": "https://www.diak.fi/diak/organisaatio/lahjoitukset-ja-stipendit/stipendilahjoituslomake",
-"title": "Stipendilahjoituslomake - Diakonia-ammattikorkeakoulu",
-"uni": "I57175442",
-"uni_name": "Diaconia University of Applied Sciences",
-"country": "FI",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "6c1ff564e1120b51",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "90b4e724187c",
-"url": "https://www.diak.fi/en/education-and-learning/how-to-apply/faq-admissions",
-"title": "FAQ: Admissions - Diakonia-ammattikorkeakoulu",
-"uni": "I57175442",
-"uni_name": "Diaconia University of Applied Sciences",
-"country": "FI",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"For students whose study right at Diak starts on 1 August 2027 in an English-taught bachelor’s degree programme, the tuition fee is €10500 per academic year.",
-"Applicants can change their study programme choices only during the application period."
-],
-"hash": "3e69b55a1059b688",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "f6283e2c9de6",
-"url": "https://www.diak.fi/en/education-and-learning/how-to-apply/rolling-admission",
-"title": "Rolling Admission - Diakonia-ammattikorkeakoulu",
-"uni": "I57175442",
-"uni_name": "Diaconia University of Applied Sciences",
-"country": "FI",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"The application period starts on 30 October 2026.",
-"deadline for accepting the offer"
-],
-"hash": "18f7d0279e7823b4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "9f46afd488c1",
-"url": "https://www.diak.fi/en/student-guide/study-path/study-related-rules-and-regulations/tuition-fees-and-scholarships",
-"title": "Tuition fees and scholarships - Diakonia-ammattikorkeakoulu",
-"uni": "I57175442",
-"uni_name": "Diaconia University of Applied Sciences",
-"country": "FI",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"Pay the tuition fee by the given deadline if the student is liable to pay tuition fees.",
-"If the student does not pay the tuition fee by the deadline, they will lose their right to study.",
-"Start date of right to study",
-"1 August 2027 or after"
-],
-"hash": "388d6e53ab8c1b50",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "57fc366af832",
 "url": "https://lut.fi/en/studies/apply-lut/applying-masters-programmes/regular-admission-masters-studies/admission-0",
-"title": "Admission criteria for Business Analytics, Engineering Science | LUT University",
+"title": "Admission criteria for Business Analytics, Engineering Science – LUT University",
 "uni": "I63548447",
 "uni_name": "Lappeenranta-Lahti University of Technology",
 "country": "FI",
@@ -1461,16 +1486,20 @@
 "The application form for Technology is available at www.studyinfo.fi during the application period.",
 "If you can upload an obligatory document only during the 14-day supplementary period after the application deadline, you must upload a blank document for it, stating that the correct document is yet to be uploaded."
 ],
+"summary": "Admission criteria for Business Analytics, Engineering Science",
+"facts": {
+"duration": "3-4 years of full-time studies"
+},
 "hash": "21eb6222a20ff752",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "9050f567d09a",
 "url": "https://lut.fi/en/studies/apply-lut/applying-masters-programmes/regular-admission-masters-studies/admission-1",
-"title": "Admission criteria for Technical Physics | LUT University",
+"title": "Admission criteria for Technical Physics – LUT University",
 "uni": "I63548447",
 "uni_name": "Lappeenranta-Lahti University of Technology",
 "country": "FI",
@@ -1488,16 +1517,20 @@
 "The application form for Technology is available at www.studyinfo.fi during the application period.",
 "If you can upload an obligatory document only during the 14-day supplementary period after the application deadline, you must upload a blank document for it, stating that the correct document is yet to be uploaded."
 ],
+"summary": "Admission criteria for Technical Physics",
+"facts": {
+"duration": "3-4 years of full-time studies"
+},
 "hash": "b7e53ede6833e028",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "30af0a84db62",
 "url": "https://lut.fi/en/studies/apply-lut/applying-masters-programmes/regular-admission-masters-studies/admission-criteria",
-"title": "Admission criteria for Chemical Engineering | LUT University",
+"title": "Admission criteria for Chemical Engineering – LUT University",
 "uni": "I63548447",
 "uni_name": "Lappeenranta-Lahti University of Technology",
 "country": "FI",
@@ -1516,16 +1549,20 @@
 "If you can upload an obligatory document only during the 14-day supplementary period after the application deadline, you must upload a blank document for it, stating that the correct document is yet to be uploaded.",
 "Work experience related to the programme, completed by the end of the application period and proven on Certificate/s of Employment is given points in the evaluation process."
 ],
+"summary": "Admission criteria for Chemical Engineering",
+"facts": {
+"duration": "3-4 years of full-time studies"
+},
 "hash": "433dd93609600148",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "54075cee166e",
 "url": "https://lut.fi/en/studies/apply-lut/applying-masters-programmes/regular-admission-masters-studies/admission-criteria-biorefineries",
-"title": "Admission criteria for Biorefineries | LUT University",
+"title": "Admission criteria for Biorefineries – LUT University",
 "uni": "I63548447",
 "uni_name": "Lappeenranta-Lahti University of Technology",
 "country": "FI",
@@ -1544,16 +1581,20 @@
 "If not being able to upload your Degree Certificate or the Provisional Degree Certificate by the supplementary deadline, you must identify your status on the application form as \"not yet graduated\".",
 "Employment valid until further notice will be considered until the application deadline."
 ],
+"summary": "The programme will no longer be available for intake for the academic year of 2026-2027.",
+"facts": {
+"duration": "Applying with a combination of a 2-year Bachelor's + 2-year Master's Degree completed in certain countries is accepted when the combination of these two degrees is equivalent only to a Finnish Bachelor's Degree."
+},
 "hash": "5dd6d94d98e0bd4d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "0eb0e11b247a",
 "url": "https://lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/admission-criteria-applied-physics",
-"title": "Admission criteria for Applied Physics | LUT University",
+"title": "Admission criteria for Applied Physics – LUT University",
 "uni": "I63548447",
 "uni_name": "Lappeenranta-Lahti University of Technology",
 "country": "FI",
@@ -1572,16 +1613,20 @@
 "If you are unable to upload a degree certificate or a provisional degree certificate to your application by the supplementary document deadline, you must indicate on the application form that you have not yet graduated.",
 "Graduate by 31 July 2027."
 ],
+"summary": "You must apply based on your bachelor’s degree, even if you have already completed a master’s degree.",
+"facts": {
+"duration": "less than 50 ECTS credits = 0 points"
+},
 "hash": "4dc4ab4d36fce97f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "ce7f9b9d93e6",
 "url": "https://lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/admission-criteria-mechatronics",
-"title": "Admission criteria for Mechatronics | LUT University",
+"title": "Admission criteria for Mechatronics – LUT University",
 "uni": "I63548447",
 "uni_name": "Lappeenranta-Lahti University of Technology",
 "country": "FI",
@@ -1599,16 +1644,18 @@
 "If you are unable to upload a degree certificate or a provisional degree certificate to your application by the supplementary document deadline, you must indicate on the application form that you have not yet graduated.",
 "Graduate by 31 July 2027."
 ],
+"summary": "See further details on fields considered part of mechanical engineering in the section 'Relevant degree fields in mechanical engineering'.",
+"facts": {},
 "hash": "bf61a32766e87470",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "f7dda0f3a6e8",
 "url": "https://lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/early-bird-discount-and-scholarships-masters-studies",
-"title": "Discounts for master's programmes | LUT University",
+"title": "Discounts for master's programmes – LUT University",
 "uni": "I63548447",
 "uni_name": "Lappeenranta-Lahti University of Technology",
 "country": "FI",
@@ -1619,16 +1666,22 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "accept your study place and pay the remaining first-year tuition fee of EUR 10,000",
+"facts": {
+"duration": "The following information applies only to LUT’s two-year master’s programmes.",
+"funding": "Partner (joint) programmes have separate scholarship policies.",
+"tuition": "accept your study place and pay the remaining first-year tuition fee of EUR 10,000"
+},
 "hash": "2474990d44a42526",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "1edcf4f1dad3",
 "url": "https://lut.fi/en/studies/apply-lut/applying-masters-programmes/rolling-admission-masters-studies/tuition-fees",
-"title": "Tuition fees for master's programmes | LUT University",
+"title": "Tuition fees for master's programmes – LUT University",
 "uni": "I63548447",
 "uni_name": "Lappeenranta-Lahti University of Technology",
 "country": "FI",
@@ -1639,47 +1692,26 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Tuition fees apply to students from non-EU/EEA countries and Switzerland who are admitted to English-taught bachelor's or master's degree programmes.",
+"facts": {
+"tuition": "The rules governing tuition fee liability and exemptions were updated on 1 December 2024 following amendments to the Universities Act.",
+"duration": "a cohabiting partner (generally after at least two years of continuous cohabitation, unless you have joint custody of a child or there are other compelling reasons)"
+},
 "hash": "22b424da2e7ff8e1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "99e2308f2be0",
-"url": "https://oamk.fi/en/additional-application-round-for-exchange-in-europe-for-spring-2027-still-ongoing-until-27-9",
-"title": "Additional application round for exchange in Europe for spring 2027 still ongoing until 27.9. - oamk",
-"uni": "I63586086",
-"uni_name": "Oulu University of Applied Sciences",
-"country": "FI",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Additional application round for exchange in Europe for spring 2027 still ongoing until 27.9. The application period for study and traineeship exchange at European partner institutions of Oamk during the 2027 spring semester opens on September 1st and closes on September 27th, 2026.",
-"all the European destinations, where there are places left in spring term 2027"
-],
-"hash": "e60293d0d9887f0e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "a87ec387a041",
 "url": "https://www.jyu.fi/en/doctoral-education/apply-to-doctoral-studies/main-stages-in-applying-for-doctoral-training",
-"title": "Doctoral studies: Main stages in applying | University of Jyväskylä",
+"title": "Doctoral studies: Main stages in applying",
 "uni": "I94722563",
 "uni_name": "University of Jyväskylä",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1692,23 +1724,24 @@
 "After the application period ends, the eligibility and admission requirements of each applicant are checked.",
 "Once the application period has ended, the faculty will forward the applications for doctoral study rights to the relevant specialisation which will process and evaluate the applications in accordance with its own practices."
 ],
+"summary": "1) get to know the doctoral programmes, 2) check your eligibility, 3) think about a possible research topic and familiarize yourself with funding options 4) find out the availability of supervision, 5) submit your application, 6) check your email",
+"facts": {},
 "hash": "e1b74d6460d981ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "9649fdc5eac7",
 "url": "https://www.jyu.fi/en/study-with-us/aquatic-sciences-master-of-science-2-yrs-autumn-2027",
-"title": "Aquatic Sciences, Master of Science (2 yrs), autumn 2027 | University of Jyväskylä",
+"title": "Aquatic Sciences, Master of Science (2 yrs), autumn 2027",
 "uni": "I94722563",
 "uni_name": "University of Jyväskylä",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "physical-sciences",
@@ -1721,23 +1754,29 @@
 "In this case, you must graduate and submit officially certified copies of the final educational documents so that they are received by the University by the specified deadline.",
 "The deadline will be posted on the University’s website before the application period begins."
 ],
+"summary": "Freshwater systems, including lakes, rivers and wetlands, are essential parts of the landscape.",
+"facts": {
+"duration": "120 ECTS credits",
+"language": "Language of instruction",
+"funding": "No scholarships are offered for the first year.",
+"tuition": "A tuition fee scholarship of 5,000 € will be granted for your second year of studies if you complete at least 55 ECTS during the first academic year (and are liable to pay tuition fees)."
+},
 "hash": "23f114c364f83a2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "f296cf3cc0a5",
 "url": "https://www.jyu.fi/en/study-with-us/game-studies-master-of-arts-2-yrs-autumn-2027",
-"title": "Game Studies, Master of Arts (2 yrs), autumn 2027 | University of Jyväskylä",
+"title": "Game Studies, Master of Arts (2 yrs), autumn 2027",
 "uni": "I94722563",
 "uni_name": "University of Jyväskylä",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "humanities"
@@ -1749,23 +1788,29 @@
 "In this case, you must graduate and submit officially certified copies of the final educational documents so that they are received by the University by the specified deadline.",
 "The deadline will be posted on the University’s website before the application period begins."
 ],
+"summary": "The game industry is seeking new skill sets, and game technologies are being applied in expanding areas.",
+"facts": {
+"duration": "120 ECTS credits",
+"language": "Language of instruction",
+"funding": "No scholarships are offered for the first year.",
+"tuition": "A tuition fee scholarship of 3,000 € will be granted for your second year of studies if you complete at least 55 ECTS during the first academic year (and are liable to pay tuition fees)."
+},
 "hash": "dbfcb30c5a53cd05",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "75d8a2bcfb28",
 "url": "https://www.jyu.fi/en/study-with-us/music-and-science-master-of-arts-2-yrs-autumn-2027",
-"title": "Music and Science, Master of Arts (2 yrs), autumn 2027 | University of Jyväskylä",
+"title": "Music and Science, Master of Arts (2 yrs), autumn 2027",
 "uni": "I94722563",
 "uni_name": "University of Jyväskylä",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "humanities"
@@ -1777,23 +1822,29 @@
 "In this case, you must graduate and submit officially certified copies of the final educational documents so that they are received by the University by the specified deadline.",
 "The deadline will be posted on the University’s website before the application period begins."
 ],
+"summary": "Are you interested in learning how music influences our moods and emotions, or why music is so good at bringing people together?",
+"facts": {
+"duration": "120 ECTS credits",
+"language": "Language of instruction",
+"funding": "No scholarships are offered for the first year.",
+"tuition": "A tuition fee scholarship of 3,000 € will be granted for your second year of studies if you complete at least 55 ECTS during the first academic year (and are liable to pay tuition fees)."
+},
 "hash": "9016844c10eb1683",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "f9e8e883bec9",
 "url": "https://www.jyu.fi/en/study-with-us/nanoscience-master-of-science-2-yrs-autumn-2027",
-"title": "Nanoscience, Master of Science (2 yrs), autumn 2027 | University of Jyväskylä",
+"title": "Nanoscience, Master of Science (2 yrs), autumn 2027",
 "uni": "I94722563",
 "uni_name": "University of Jyväskylä",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "physical-sciences",
@@ -1806,23 +1857,29 @@
 "In this case, you must graduate and submit officially certified copies of the final educational documents so that they are received by the University by the specified deadline.",
 "The deadline will be posted on the University’s website before the application period begins."
 ],
+"summary": "cell structure and dynamics, virology and bioimaging (cell and molecular biology major).",
+"facts": {
+"duration": "120 ECTS credits",
+"language": "Language of instruction",
+"funding": "No scholarships are offered for the first year.",
+"tuition": "A tuition fee scholarship of 5,000 € will be granted for your second year of studies if you complete at least 55 ECTS during the first academic year (and are liable to pay tuition fees)."
+},
 "hash": "cb22840887bf1af6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "a352af8805d0",
 "url": "https://www.jyu.fi/en/study-with-us/physics-master-of-science-2-yrs-autumn-2027",
-"title": "Physics, Master of Science (2 yrs), autumn 2027 | University of Jyväskylä",
+"title": "Physics, Master of Science (2 yrs), autumn 2027",
 "uni": "I94722563",
 "uni_name": "University of Jyväskylä",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "physical-sciences"
@@ -1834,86 +1891,106 @@
 "In this case, you must graduate and submit officially certified copies of the final educational documents so that they are received by the University by the specified deadline.",
 "The deadline will be posted on the University’s website before the application period begins."
 ],
+"summary": "You will use many different study methods during your studies - self-studying, solving problems with pen, paper and computer, participating in small group and teamwork, planning and implementing measurements in laboratories, and participating in lectures and exercises.",
+"facts": {
+"duration": "120 ECTS credits",
+"language": "Language of instruction",
+"funding": "No scholarships are offered for the first year.",
+"tuition": "A tuition fee scholarship of 5,000 € will be granted for your second year of studies if you complete at least 55 ECTS during the first academic year (and are liable to pay tuition fees)."
+},
 "hash": "17c4cbef29051808",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "eb3d8434aefd",
 "url": "https://ulapland.fi/en/five-doctoral-defenses-from-the-culture-based-service-design-doctoral-programme",
-"title": "Five Doctoral Defenses from the Culture-based Service Design Doctoral Programme! - University of Lapland",
-"uni": "I95220073",
-"uni_name": "University of Lapland",
-"country": "FI",
-"kind": "research_position",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "79fe704cea27a004",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "089377df4032",
-"url": "https://ulapland.fi/en/new-career-stories-of-the-university-of-laplands-doctoral-graduates",
-"title": "New career stories of the University of Lapland’s doctoral graduates - University of Lapland",
+"title": "Five Doctoral Defenses from the Culture-based Service Design Doctoral Programme!",
 "uni": "I95220073",
 "uni_name": "University of Lapland",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"New Board of the University of Lapland for the term 2027–2029",
+"The university Board for the term 2027–2029 has been elected, and the Collegium confirmed its composition on 15…"
+],
+"summary": "Culture-based Service Design Doctoral Programme celebrates the publication of five doctoral dissertations this autumn. The candidates’ research topics are related to Wicked Problems, Artificial Intelligence, Northern Design, Service Design Workshops and Unconventional Computer-Mediated Emotional Com",
+"facts": {},
+"hash": "5df7c6bf0c058a1e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "089377df4032",
+"url": "https://ulapland.fi/en/new-career-stories-of-the-university-of-laplands-doctoral-graduates",
+"title": "New career stories of the University of Lapland’s doctoral graduates",
+"uni": "I95220073",
+"uni_name": "University of Lapland",
+"country": "FI",
+"kind": "admission",
+"degrees": [
 "doctoral"
 ],
 "subjects": [
 "humanities",
 "law"
 ],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [
-"The next application period is from 8 February to 1 March 2022."
+"The next application period is from 8 February to 1 March 2022.",
+"New Board of the University of Lapland for the term 2027–2029",
+"The university Board for the term 2027–2029 has been elected, and the Collegium confirmed its composition on 15…"
 ],
-"hash": "347bf826bd108fc7",
+"summary": "In our new YouTube videos, our doctoral graduates share their doctoral stories and tell about the significance of doctoral education to their careers.",
+"facts": {},
+"hash": "0606ecabdfccb7aa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "189d574374a9",
 "url": "https://ulapland.fi/en/the-nationwide-doctoral-education-day-in-rovaniemi-to-address-the-future-and-internationalisation-of-doctoral-education",
-"title": "The nationwide Doctoral Education Day in Rovaniemi to address the future and internationalisation of doctoral education - University of Lapland",
+"title": "The nationwide Doctoral Education Day in Rovaniemi to address the future and internationalisation of doctoral education",
 "uni": "I95220073",
 "uni_name": "University of Lapland",
 "country": "FI",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "83db61ef5b753a67",
+"intake_2027": true,
+"snippets": [
+"New Board of the University of Lapland for the term 2027–2029",
+"The university Board for the term 2027–2029 has been elected, and the Collegium confirmed its composition on 15…"
+],
+"summary": "What is the situation of doctoral education at the European level? What will doctoral education look like in Finland after ten years? What is the role of various doctoral education services in academia and what is expected of them?",
+"facts": {
+"duration": "“Yet another goal is to strongly establish the Arctic in a Changing World thematic doctoral programme that has been up and running for two years,” says Osmo Rätti."
+},
+"hash": "2aa2b2cdfd29013b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "ad2b9399d6a3",
 "url": "https://www.oulu.fi/en/apply/how-apply/applying-masters-programmes",
-"title": "Applying to master's programmes | University of OuluUniversity of Oulu front pageFacebookInstagramYoutubeLinkedInBluesky",
+"title": "Applying to master's programmes",
 "uni": "I98381234",
 "uni_name": "University of Oulu",
 "country": "FI",
@@ -1929,16 +2006,20 @@
 "Please note that we cannot assess your eligibility or evaluate your documents before the application period begins.",
 "The degree must be completed by the specified graduation deadline."
 ],
+"summary": "Applying to master's programmes at the University of Oulu",
+"facts": {
+"funding": "Tuition fees and scholarships"
+},
 "hash": "669ab74cccda771e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "83b10b33efd5",
 "url": "https://www.oulu.fi/en/apply/how-apply/applying-masters-programmes/deadlines",
-"title": "Master's application timeline and deadlines | University of OuluUniversity of Oulu front pageFacebookInstagramYoutubeLinkedInBluesky",
+"title": "Master's application timeline and deadlines",
 "uni": "I98381234",
 "uni_name": "University of Oulu",
 "country": "FI",
@@ -1954,23 +2035,24 @@
 "21 January 2027 at 15:00 (UTC+2)",
 "28 January 2027 at 15:00 (UTC+2)"
 ],
+"summary": "Key dates and deadlines for Master's admissions at the University of Oulu, including the application period, attachment deadlines, admission results, document verification, study place confirmation and tuition fee payment deadlines.",
+"facts": {},
 "hash": "519413d33dc46e32",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "1634208ede02",
 "url": "https://www.oulu.fi/en/apply/how-apply/applying-masters-programmes/language-requirements-for-masters-degrees",
-"title": "Language requirements for master's degrees | University of OuluUniversity of Oulu front pageFacebookInstagramYoutubeLinkedInBluesky",
+"title": "Language requirements for master's degrees",
 "uni": "I98381234",
 "uni_name": "University of Oulu",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [],
 "intake_2027": false,
@@ -1978,16 +2060,21 @@
 "It is your responsibility to book your language test and make sure that your test result is available by the deadline.",
 "The language test must be valid for at least one day between the start of the application period and the deadline for submitting application documents."
 ],
+"summary": "Find out how to meet the English language requirements for Master's degree studies at the University of Oulu. Check accepted language tests, exemptions, and alternative methods of proving your English proficiency.",
+"facts": {
+"duration": "IELTS Test Report Forms are valid for two years from the test date.",
+"language": "A certificate issued in English alone is not sufficient evidence of the language of instruction."
+},
 "hash": "af38e35d03119628",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "1d38a9076b35",
 "url": "https://www.oulu.fi/en/apply/how-apply/applying-masters-programmes/student-selection-masters-degrees",
-"title": "Student selection in master's degrees | University of OuluUniversity of Oulu front pageFacebookInstagramYoutubeLinkedInBluesky",
+"title": "Student selection in master's degrees",
 "uni": "I98381234",
 "uni_name": "University of Oulu",
 "country": "FI",
@@ -2000,22 +2087,23 @@
 "snippets": [
 "If you are offered admission, you must accept your study place by the given deadline."
 ],
+"summary": "Learn how applicants are selected for Master's degree programmes at the University of Oulu. Find information about admission requirements, selection criteria, eligibility, English language requirements, and programme-specific assessment methods.",
+"facts": {},
 "hash": "bb7a82cbcb0281a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "bac3a9a925ae",
 "url": "https://www.oulu.fi/en/education-search/future-phd-designing-expert-career-spring-2027",
-"title": "Future PhD: Designing an expert career, Spring 2027 | University of OuluUniversity of Oulu front pageFacebookInstagramYoutubeLinkedInBluesky",
+"title": "Future PhD: Designing an expert career, Spring 2027",
 "uni": "I98381234",
 "uni_name": "University of Oulu",
 "country": "FI",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2030,22 +2118,23 @@
 "17.03.2027 - 21.04.2027",
 "Independent work includes pre-assignments and learning tasks, which must be submitted by the given deadlines."
 ],
+"summary": "General and transferable skills study of doctoral education",
+"facts": {},
 "hash": "50b20415cd67720e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "6aa36addcec2",
 "url": "https://www.oulu.fi/en/education-search/introduction-doctoral-training-spring-2027",
-"title": "Introduction to Doctoral Training, Spring 2027 | University of OuluUniversity of Oulu front pageFacebookInstagramYoutubeLinkedInBluesky",
+"title": "Introduction to Doctoral Training, Spring 2027",
 "uni": "I98381234",
 "uni_name": "University of Oulu",
 "country": "FI",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2059,22 +2148,23 @@
 "Academic year 2026-2027",
 "01.01.2027 - 31.05.2027"
 ],
+"summary": "General and transferable skills study of doctoral education",
+"facts": {},
 "hash": "3d484d901233290f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "dc86a33b6bd2",
 "url": "https://www.oulu.fi/en/research/graduate-school/admission-doctoral-education/how-apply-doctoral-education",
-"title": "How to apply to doctoral education | University of OuluUniversity of Oulu front pageExternal linkFacebookInstagramYoutubeLinkedInBluesky",
+"title": "How to apply to doctoral education",
 "uni": "I98381234",
 "uni_name": "University of Oulu",
 "country": "FI",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2087,16 +2177,20 @@
 "Incomplete applications will be considered complete after the deadline has passed and will be processed as such.",
 "If the application is not completed by the given deadline, it will not proceed to evaluation and will be rejected."
 ],
+"summary": "This page contains important instructions for applying for doctoral study rights.",
+"facts": {
+"duration": "Should more than 60 credits be necessary, you will be advised to complete the appropriate master's degree before applying for the doctoral study rights."
+},
 "hash": "87eee764a7c20b2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "60ae7c14731a",
 "url": "https://www.aalto.fi/en/admission-services/masters-admissions-2027-results",
-"title": "Master's admissions 2027 results | Aalto University",
+"title": "Master's admissions 2027 results",
 "uni": "I9927081",
 "uni_name": "Aalto University",
 "country": "FI",
@@ -2114,16 +2208,21 @@
 "If an admitted applicant declines their offer of admission or does not accept the offer by the deadline, the applicant highest on the study option’s waiting list will be admitted.",
 "Applicants can be admitted off the waiting list until 14 June, 2027."
 ],
+"summary": "The results of Aalto University Master's admissions are published on 30 March, 2027. The applicants receive an email notification once the results are published. On this page, you can find further information about the waiting list procedure and explanations of the reasons for rejection.",
+"facts": {
+"funding": "Can I have a scholarship if I am admitted off the waiting list?",
+"tuition": "Students who are liable to tuition fees and are admitted off the waiting list must cover the tuition fee, living expenses (at least 800 euros per month) and other study related costs from their own financial resources."
+},
 "hash": "b390762ecb71c3d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "7a98629be08e",
 "url": "https://www.aalto.fi/en/admission-services/requesting-rectification-to-the-2027-student-admissions-to-masters-programmes",
-"title": "Requesting rectification to the 2027 student admissions to master’s programmes | Aalto University",
+"title": "Requesting rectification to the 2027 student admissions to master’s programmes",
 "uni": "I9927081",
 "uni_name": "Aalto University",
 "country": "FI",
@@ -2139,49 +2238,26 @@
 "Aalto University’s master’s admissions results will be published on 30 March 2027.",
 "The rectification request must be received by the Aalto University Registry by the deadline:"
 ],
+"summary": "It is possible to submit a written request to rectify the admission decision within 14 days of the publication of the results. The purpose of the rectification request procedure is to allow applicants to appeal against the admission decision on the grounds of an error in the decision-making.",
+"facts": {
+"funding": "Decisions on scholarships are final and cannot be appealed against.",
+"duration": "Aalto University will process all rectification requests within approximately 1–2 months."
+},
 "hash": "edb8bf7cd9e93437",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "8ee979f3ca5d",
-"url": "https://www.aalto.fi/en/collaboration/aalto-internal-funding-call-2026-2027-funding-for-strategic-engagement-with-the-usa",
-"title": "Aalto Internal Funding Call 2026–2027: Funding for Strategic Engagement with the USA | Aalto University",
-"uni": "I9927081",
-"uni_name": "Aalto University",
-"country": "FI",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities"
-],
-"intake_2027": true,
-"snippets": [
-"Aalto Internal Funding Call 2026–2027: Funding for Strategic Engagement with the USA",
-"Deadline for proposals is 24th of April 2026.",
-"Aalto Internal Funding Call 2026–2027",
-"Application deadline: 24 April 2026"
-],
-"hash": "f44b8b6c0d6d940d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "08e933e4a6d3",
 "url": "https://www.aalto.fi/en/corporate-collaboration/join-the-mec-funded-doctoral-pilot-at-aalto-university-2024-2027",
-"title": "Join the MEC-funded doctoral pilot at Aalto University 2024-2027 | Aalto University",
+"title": "Join the MEC-funded doctoral pilot at Aalto University 2024-2027",
 "uni": "I9927081",
 "uni_name": "Aalto University",
 "country": "FI",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2194,22 +2270,23 @@
 "The Ministry of Education and Culture provides funding to universities for piloting new practices in doctoral education in 2024–2027. The pilot aims to increase the mobility of doctoral graduates between universities, businesses, research institutes and other organisations.",
 "The Ministry of Education and Culture will allocate EUR 255 million to universities for piloting new practices in doctoral education in 2024–2027. This additional funding will be allocated to 1,000 doctoral researchers who will have a three-year employment contract to complete their doctoral degree."
 ],
+"summary": "Aalto University offers companies and organizations a unique opportunity to participate in the doctoral education pilot funded by MEC.",
+"facts": {},
 "hash": "c6e3c6725a70fed6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "01dcad73fe83",
 "url": "https://www.aalto.fi/en/doctoral-education/finland-fellowship-provided-seven-months-of-funding-for-joaquin-during-his-phd-studies",
-"title": "Finland Fellowship provided seven months of funding for Joaquín during his Ph.D studies | Aalto University",
+"title": "Finland Fellowship provided seven months of funding for Joaquín during his Ph.D studies",
 "uni": "I9927081",
 "uni_name": "Aalto University",
 "country": "FI",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2217,10 +2294,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Finland Fellowship covered seven months’ salary for Joaquín when he moved from Chile to pursue his Ph.D studies at Aalto University.",
+"facts": {
+"duration": "After that, I worked for three years in a consultancy firm related to the energy and sustainability sector.",
+"funding": "Aalto University awards Finland Fellowships to doctoral students as part of a national scholarship programme funded by the Ministry of Education and Culture."
+},
 "hash": "06dd30e2df17c0d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]

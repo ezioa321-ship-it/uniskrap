@@ -1,68 +1,8 @@
 [
 {
-"id": "f7a8603bc352",
-"url": "https://uasd.edu.do/admisiones-postgrado",
-"title": "admisiones postgrado - UASD",
-"uni": "I154348853",
-"uni_name": "Universidad Autónoma de Santo Domingo",
-"country": "DO",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "ec4524cf019bb82b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "cea852b39d1f",
-"url": "https://pucmm.edu.do/facultad-de-ciencias-humanidades-y-artes/educacion/becas-educacion",
-"title": "Formulario Becas Educación – Pontificia Universidad Católica Madre y Maestra",
-"uni": "I159110448",
-"uni_name": "Pontificia Universidad Católica Madre y Maestra",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "8e8ba0c0446d5cf0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "d1004404464c",
-"url": "https://pucmm.edu.do/financiamiento-educativo/becas-descuentos",
-"title": "Becas y descuentos | Financiamiento PUCMM",
-"uni": "I159110448",
-"uni_name": "Pontificia Universidad Católica Madre y Maestra",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "777a591667289107",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
 "id": "58ff6174b770",
 "url": "https://www.intec.edu.do/admisiones/solicitud-en-linea-postgrado/postgrado-paep",
-"title": "Instituto Tecnológico de Santo Domingo - Postgrado (PAEP)",
+"title": "Postgrado (PAEP)",
 "uni": "I319079062",
 "uni_name": "Instituto Tecnológico de Santo Domingo",
 "country": "DO",
@@ -73,16 +13,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "El INTEC es una universidad privada, de servicio público, sin fines de lucro, fundada en 1972 con sede en la capital de la República.",
+"facts": {},
 "hash": "df6e0aca26506af7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "7e1a44552c18",
 "url": "https://www.intec.edu.do/oferta-academica/postgrado/economia-y-negocios/item/mba-master-in-business-administration",
-"title": "Instituto Tecnológico de Santo Domingo - Master in Business Administration",
+"title": "Master in Business Administration",
 "uni": "I319079062",
 "uni_name": "Instituto Tecnológico de Santo Domingo",
 "country": "DO",
@@ -95,208 +37,44 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "El INTEC es una universidad privada, de servicio público, sin fines de lucro, fundada en 1972 con sede en la capital de la República.",
+"facts": {
+"duration": "Puede remitir una constancia de Residencia Permanente emitida por Ministerio de Relaciones Exteriores (MIREX) y que la misma muestre que es válida por 4 años o más."
+},
 "hash": "8ff4a5cd66e937f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "dcd6df1d1c12",
-"url": "https://www.unibe.edu.do/beca-cibo-a-la-investigacion",
-"title": "Beca CIBO a la investigación",
-"uni": "I335988729",
-"uni_name": "Universidad Iberoamericana",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"La Escuela de Comunicación y Cine, en rumbo a Uffest 2027, realizó su Mercadito Navideño en la Plazoleta Unibe."
-],
-"hash": "c87837aeea0351d0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "c7f589036ebb",
 "url": "https://www.unibe.edu.do/becas-de-excelencia-humano-seguros-2026",
-"title": "Becas de excelencia Humano Seguros 2026 - Unibe",
+"title": "Becas de excelencia Humano Seguros 2026 – Unibe",
 "uni": "I335988729",
 "uni_name": "Universidad Iberoamericana",
 "country": "DO",
 "kind": "scholarship",
 "degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"La Escuela de Comunicación y Cine, en rumbo a Uffest 2027, realizó su Mercadito Navideño en la Plazoleta Unibe."
-],
-"hash": "a4e627736a2ec790",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "d143ba814fd0",
-"url": "https://www.unibe.edu.do/estudiante-medicina-recibe-beca-pids",
-"title": "Estudiante Medicina recibe beca PIDS",
-"uni": "I335988729",
-"uni_name": "Universidad Iberoamericana",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"La Escuela de Comunicación y Cine, en rumbo a Uffest 2027, realizó su Mercadito Navideño en la Plazoleta Unibe."
-],
-"hash": "14fad83a48913b81",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "90c19f7625ef",
-"url": "https://www.unibe.edu.do/lideres-del-manana-2027",
-"title": "Líderes del Mañana 2027 - Unibe",
-"uni": "I335988729",
-"uni_name": "Universidad Iberoamericana",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Líderes del Mañana 2027",
-"Para la selección de los 16 Líderes del Mañana 2027 se tomaron en cuenta el índice de notas durante el bachillerato, la participación en actividades extracurriculares, la trayectoria en sus comunidades, la calidad del ensayo escrito, las habilidades de comunicación, la recomendación de cada uno de l",
-"La Escuela de Comunicación y Cine, en rumbo a Uffest 2027, realizó su Mercadito Navideño en la Plazoleta Unibe."
-],
-"hash": "958fbe19084fa897",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "40743df275ef",
-"url": "https://www.unibe.edu.do/unibe-otorga-beca-al-merito",
-"title": "BBA entrega Becas al Mérito - Unibe",
-"uni": "I335988729",
-"uni_name": "Universidad Iberoamericana",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"La Escuela de Comunicación y Cine, en rumbo a Uffest 2027, realizó su Mercadito Navideño en la Plazoleta Unibe."
-],
-"hash": "fd7e757ff0e21d8b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "d5b589279687",
-"url": "https://www.ucsd.edu.do/anuncian-primeras-becas-del-fondo-academico-y-cultural-alexandra-grullon",
-"title": "ANUNCIAN PRIMERAS BECAS DEL FONDO ACADÉMICO Y CULTURAL ALEXANDRA GRULLÓN.- UCSD",
-"uni": "I4210140792",
-"uni_name": "Universidad Católica Santo Domingo",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
+"doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "78d5ccf8ec0398fc",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"summary": "Cuatro estudiantes de la Universidad Iberoamericana (UNIBE) fueron seleccionados como beneficiarios de la primera edición del programa “Becas de Excelencia”",
+"facts": {
+"funding": "Becas de excelencia Humano Seguros 2026"
 },
-{
-"id": "05005ddfbd76",
-"url": "https://www.ucsd.edu.do/ministerio-de-juventud-otorga-30-becas-a-estudiantes-de-la-ucsd",
-"title": "MINISTERIO DE JUVENTUD OTORGA 30 BECAS A ESTUDIANTES DE LA UCSD.- UCSD",
-"uni": "I4210140792",
-"uni_name": "Universidad Católica Santo Domingo",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "29ded92c5df59376",
+"hash": "9e4b0e1ecc979b88",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "5927e96a9dde",
-"url": "https://www.ucsd.edu.do/ministerio-de-juventud-otorga-30-becas-a-estudiantes-de-la-ucsd-2",
-"title": "MINISTERIO DE JUVENTUD OTORGA 30 BECAS A ESTUDIANTES DE LA UCSD - UCSD",
-"uni": "I4210140792",
-"uni_name": "Universidad Católica Santo Domingo",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "d01c8f2a91fa6571",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "da0fb26487eb",
-"url": "https://www.ucsd.edu.do/ministerio-de-juventud-otorga-30-becas-a-estudiantes-de-la-ucsd-cloned-17880",
-"title": "LA UCSD CELEBRÓ EL DÍA DEL DOCENTE CON UN ENCUENTRO ESPECIAL DE MAESTROS - UCSD",
-"uni": "I4210140792",
-"uni_name": "Universidad Católica Santo Domingo",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "de081c471a94b8e7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"first_seen": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "726c2f915ce1",
 "url": "https://www.uniromana.edu.do/becas",
-"title": "Becas | Universidad de La Romana - UNIROMANA",
+"title": "Becas – UNIROMANA",
 "uni": "I4391767878",
 "uni_name": "Universidad de la Romana",
 "country": "DO",
@@ -307,16 +85,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "En la Universidad de La Romana queremos que no te quedes sin formación universitaria. Es por ello que UNIROMANA junto con otras instituciones tiene varias opciones de becas en función de los estudios que realices con nosotros. ¿Si quiero estudiar un Grado a qué Beca puedo postular? El Programa de BE",
+"facts": {
+"funding": "Es por ello que UNIROMANA junto con otras instituciones tiene varias opciones de becas en función de los estudios que realices con nosotros."
+},
 "hash": "f64b258fc9b58700",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "3b798651c05a",
 "url": "https://www.uniromana.edu.do/noticias/becas-primera-promocion-uniromana",
-"title": "Becas Primera Promoción UNIROMANA  | Universidad de La Romana - UNIROMANA",
+"title": "Becas Primera Promoción UNIROMANA – UNIROMANA",
 "uni": "I4391767878",
 "uni_name": "Universidad de la Romana",
 "country": "DO",
@@ -327,74 +109,14 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "La Universidad de La Romana (UNIROMANA) anuncia la apertura del período de postulación para la «Beca Primera Promoción UNIROMANA», destinada a estudiantes interesados en cursar alguno de los programas de grado para el próximo año académico, que iniciará en septiembre de 2025.",
+"facts": {
+"funding": "Becas Primera Promoción UNIROMANA"
+},
 "hash": "0ac9354404fe566e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "c7eaae85169c",
-"url": "https://www.uniromana.edu.do/noticias/uniromana-invita-participar-en-la-convocatoria-de-becas-ipma-nivel-d-funiber",
-"title": "UNIROMANA invita a participar en la convocatoria de becas IPMA Nivel D - FUNIBER | Universidad de La Romana - UNIROMANA",
-"uni": "I4391767878",
-"uni_name": "Universidad de la Romana",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "275352649bd09fd9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "9161b9cb001f",
-"url": "https://www.uniromana.edu.do/noticias/uniromana-invita-participar-en-la-convocatoria-de-becas-para-la-certificacion",
-"title": "UNIROMANA invita a participar en la convocatoria de becas para la Certificación Internacional IPMA Nivel D | Universidad de La Romana - UNIROMANA",
-"uni": "I4391767878",
-"uni_name": "Universidad de la Romana",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "a58ddb115b7758ef",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "9bc4e363efc7",
-"url": "https://www.uniromana.edu.do/uniromana-abre-las-inscripciones-para-sus-grados-de-febrero-de-2027-con-una-convocatoria-de-becas",
-"title": "UNIROMANA abre las inscripciones para sus programas de grado de febrero de 2027 y lanza una convocatoria de becas | Universidad de La Romana - UNIROMANA",
-"uni": "I4391767878",
-"uni_name": "Universidad de la Romana",
-"country": "DO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"UNIROMANA abre las inscripciones para sus programas de grado de febrero de 2027 y lanza una convocatoria de becas",
-"La Universidad de La Romana (UNIROMANA) abre su convocatoria de inscripciones para los programas de grado correspondientes al período académico de febrero de 2027. A través de esta convocatoria, la institución invita a los estudiantes interesados en iniciar su formación universitaria a conocer su of",
-"inscripción febrero 2027"
-],
-"hash": "07f7d8b8f80761ba",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 }
 ]

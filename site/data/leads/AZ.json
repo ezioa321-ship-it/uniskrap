@@ -1,35 +1,8 @@
 [
 {
-"id": "04196b0e6dcf",
-"url": "http://bsu.edu.az/en/content/admission_of_foreign_citizens_to_baku_state_university",
-"title": "Baku State University",
-"uni": "I194342707",
-"uni_name": "Baku State University",
-"country": "AZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences",
-"environment",
-"business"
-],
-"intake_2027": false,
-"snippets": [
-"List of documents to be submitted by foreign citizens",
-"Application start date: 13.05.2023"
-],
-"hash": "0b346255aad5f04d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
 "id": "e87b85f1961b",
 "url": "https://aztu.edu.az/en/students/admission",
-"title": "Admission | AzTU",
+"title": "AzTU",
 "uni": "I26889942",
 "uni_name": "Azerbaijan Technical University",
 "country": "AZ",
@@ -41,16 +14,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Admission to Azerbaijan Technical University: Bachelor's, Master's and doctoral levels, international applicants, programmes and contacts.",
+"facts": {
+"funding": "Admission, visa, accommodation and scholarship information for international applicants is in the Internationalization section."
+},
 "hash": "c83e3083a3dbbdde",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "868b99a1167c",
 "url": "https://ada.edu.az/en/admission/find-your-program",
-"title": "Find your Program\n |\r\n         ADA University",
+"title": "Find your Program",
 "uni": "I308136634",
 "uni_name": "ADA University",
 "country": "AZ",
@@ -67,36 +44,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "28be2626fcf3ddd1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "f87e0f6d1d82",
-"url": "https://www.ada.edu.az/en/admission/financial-aid",
-"title": "Financial Aid\n |\r\n         ADA University",
-"uni": "I308136634",
-"uni_name": "ADA University",
-"country": "AZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "3b6d16b351127d97",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "0374ed83cb16",
 "url": "https://www.ada.edu.az/en/admission/graduate",
-"title": "Graduate Admissions\n |\r\n         ADA University",
+"title": "Graduate Admissions",
 "uni": "I308136634",
 "uni_name": "ADA University",
 "country": "AZ",
@@ -117,36 +76,22 @@
 "Applicants may submit their English language scores prior to the late application deadline of June 1 even if they submit their application before the first deadline of April 1. Below dual-degree programs with the George Washington University have different minimum English test requirements.",
 "All applicants are encouraged to apply before the first deadline."
 ],
+"summary": "Whether you would like to start a new career or advance in your existing one, ADA University is the right destination for you.",
+"facts": {
+"tuition": "Once you have completed your online application and uploaded all documents, submit your application by paying a non-refundable application fee 100 AZN.",
+"language": "All applicants, except those applying to programs taught in Azerbaijani, must meet the English language proficiency requirement by submitting one of the following minimum test scores:",
+"funding": "See the details of all scholarships here."
+},
 "hash": "d9582099a1bacf51",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "2b92e810960b",
-"url": "https://www.ada.edu.az/en/admission/international",
-"title": "International\n |\r\n         ADA University",
-"uni": "I308136634",
-"uni_name": "ADA University",
-"country": "AZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "abb156e2ee969f69",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "2054950292dc",
 "url": "https://www.ada.edu.az/en/admission/phd-admissions",
-"title": "Phd Admissions\n |\r\n         ADA University",
+"title": "Phd Admissions",
 "uni": "I308136634",
 "uni_name": "ADA University",
 "country": "AZ",
@@ -159,16 +104,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "25d6af8a1e9494a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "a8c5e60f80e0",
 "url": "https://www.ada.edu.az/en/admission/tuition-costs",
-"title": "Tuition and Costs\n |\r\n         ADA University",
+"title": "Tuition and Costs",
 "uni": "I308136634",
 "uni_name": "ADA University",
 "country": "AZ",
@@ -183,16 +130,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Tuition Fee is a sum of money charged for teaching and instruction, providing all educational and academic services, as well as the operational costs of the delivery of the programs and services.",
+"facts": {
+"funding": "All students must pay this fee, regardless of their status and/or scholarship eligibility."
+},
 "hash": "6c9f36b6db524730",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "f9ebc914a860",
 "url": "https://beu.edu.az/az/admission/graduate",
-"title": "Magistratura və Doktorantura | BEU",
+"title": "Magistratura və Doktorantura",
 "uni": "I4210157156",
 "uni_name": "Baku Engineering University",
 "country": "AZ",
@@ -207,68 +158,24 @@
 "snippets": [
 "2026/2027-ci tədris ili üçün Bakı Mühəndislik Universitetinin magistratura səviyyəsi üzrə qəbul planı"
 ],
+"summary": "Baku Engineering University Official Website",
+"facts": {},
 "hash": "9e06ea5d3033942d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "4fd3de8a44af",
-"url": "https://beu.edu.az/az/admission/repeated-higher-education",
-"title": "Təkrar Ali Təhsil | BEU",
-"uni": "I4210157156",
-"uni_name": "Baku Engineering University",
-"country": "AZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Bakı Mühəndislik Universiteti 2026/2027-ci tədris ilində təkrar ali təhsil almaq üçün sənəd qəbulu elan edir",
-"Bakı Mühəndislik Universiteti, Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 6 sentyabr tarixli 163 nömrəli qərarı ilə təsdiq edilmiş “Əlavə təhsilin məzmunu, təşkili və əlavə təhsilin hər hansı istiqaməti üzrə təhsil almış şəxslərə müvafiq sənədin verilməsi qaydası”na uyğun olaraq, 2026/2"
-],
-"hash": "f098e5df15d79958",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "04e6bf7ef844",
-"url": "https://beu.edu.az/az/admission/undergraduate",
-"title": "Bakalavr Təhsili | BEU",
-"uni": "I4210157156",
-"uni_name": "Baku Engineering University",
-"country": "AZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"2026/2027-ci tədris ili üçün Bakı Mühəndislik Universitetinin bakalavriat səviyyəsi üzrə qəbul planı"
-],
-"hash": "6c16c84b2bd5695d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "b52df6b31545",
 "url": "http://www.ndu.edu.az/en/education/masters-and-doctorate-center/compilation-and-defense-of-the-masters-thesis-1",
-"title": "Compilation and defense of the master&#039;s thesis - Nakhchivan State University",
+"title": "Compilation and defense of the master&#039;s thesis",
 "uni": "I71333263",
 "uni_name": "Nakhchivan State University",
 "country": "AZ",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "social-sciences",
@@ -277,16 +184,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "contenteditable=&quot;10px; 100; align-items: center; gap: 0 2px 4px rgba(0,0,0.1); Delete 0; font-size: 600; line-height: 1.3; #ffffff; border-radius: 500; View Det...",
+"facts": {},
 "hash": "cb08e3b9f685fb6a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "473121eb186b",
 "url": "http://www.ndu.edu.az/en/education/masters-and-doctorate-center/documents-on-the-activities-of-the-masters-and-doctorate-center",
-"title": "Documents on the activities of the Master&#039;s and Doctorate center - Nakhchivan State University",
+"title": "Documents on the activities of the Master&#039;s and Doctorate center",
 "uni": "I71333263",
 "uni_name": "Nakhchivan State University",
 "country": "AZ",
@@ -302,22 +211,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "[AUTO-TRANSLATION FAILED] “Doktoranturaların yaradılması və doktoranturaya qəbul Qaydaları” Ətraflı Bax &quot;Fəlsəfə doktoru imtahanlarının keçirilmə Qaydası&quot; Ətraf...",
+"facts": {},
 "hash": "c3ad53d770853e99",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "862c4afc3683",
 "url": "http://www.ndu.edu.az/en/education/masters-and-doctorate-center/exam-questions-for-admission-to-doctoral-studies",
-"title": "Exam questions for admission to doctoral studies - Nakhchivan State University",
+"title": "Exam questions for admission to doctoral studies",
 "uni": "I71333263",
 "uni_name": "Nakhchivan State University",
 "country": "AZ",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -327,22 +237,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "contenteditable=&quot;10px; 100; align-items: center; gap: 0 2px 4px rgba(0,0,0.1); Delete 0; font-weight: 600; line-height: 1.3; color: #ffffff; border-radius: 500;...",
+"facts": {},
 "hash": "2c9f637b8fceb92b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "d9589e1a7401",
 "url": "http://www.ndu.edu.az/en/education/masters-and-doctorate-center/examination-programs-for-doctoral-students-and-dissertations-in-the-doctoral-program-in-the-field-of-specialization",
-"title": "Examination programs for doctoral students and dissertations in the doctoral program in the field of specialization - Nakhchivan State University",
+"title": "Examination programs for doctoral students and dissertations in the doctoral program in the field of specialization",
 "uni": "I71333263",
 "uni_name": "Nakhchivan State University",
 "country": "AZ",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -352,16 +263,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "contenteditable=&quot;10px; 100; align-items: center; gap: 0 2px 4px rgba(0,0,0.1); Delete 0; font-weight: 600; line-height: 2024 !text-decoration: 6px; font-size: 0...",
+"facts": {},
 "hash": "350f6e62379f8e6a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "22e26afee0bd",
 "url": "http://www.ndu.edu.az/en/education/masters-and-doctorate-center/graduate-study-schedule",
-"title": "Graduate Study Schedule - Nakhchivan State University",
+"title": "Graduate Study Schedule",
 "uni": "I71333263",
 "uni_name": "Nakhchivan State University",
 "country": "AZ",
@@ -377,23 +290,24 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "[AUTO-TRANSLATION FAILED] Aktyor ifaçılıq tarixi və nəzəriyyəsi.docxAzərbaycan tarixi və ədəbiyyatı metod.docxAzərbaycan dili.docxAzərbaycan ədəbiyyatı.docxBayt...",
+"facts": {},
 "hash": "38beef52b82bc4ce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "b2c73e662180",
 "url": "http://www.ndu.edu.az/en/education/masters-and-doctorate-center/masters-curriculum-and-study-program",
-"title": "Master&#039;s curriculum and study program - Nakhchivan State University",
+"title": "Master&#039;s curriculum and study program",
 "uni": "I71333263",
 "uni_name": "Nakhchivan State University",
 "country": "AZ",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "social-sciences",
@@ -402,16 +316,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "contenteditable=&quot;10px; 100; align-items: center; gap: 0 2px 4px rgba(0,0,0.1); Delete 0; font-size: 1.15rem; font-weight: 600; color: #1e293b; line-height: 1.3;...",
+"facts": {},
 "hash": "d81c86cb6914a7a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "e4c88c2ef1b7",
 "url": "http://www.ndu.edu.az/en/education/masters-and-doctorate-center/reception-plan-admission-and-registration",
-"title": "Reception plan. Admission and registration - Nakhchivan State University",
+"title": "Reception plan. Admission and registration",
 "uni": "I71333263",
 "uni_name": "Nakhchivan State University",
 "country": "AZ",
@@ -427,78 +343,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "[AUTO-TRANSLATION FAILED] Naxçıvan Dövlət Universiteti Magistratura səviyyəsi üzrə 2024-2025-ci tədris ili üçün qəbul planıSıra№İxtisasın şifriİxtisaslar üzrə i...",
+"facts": {},
 "hash": "b55eec968e4b58bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "feb98ec78d13",
-"url": "https://www.au.edu.az/az/admission/azerbaycan-universiteti-abituriyent-meslehet-merkezi",
-"title": "Abituriyent Məsləhət Mərkəzi | Azərbaycan Universiteti",
-"uni": "I87490745",
-"uni_name": "Azerbaijan University",
-"country": "AZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "3141077c2a7cbf83",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "e627fe8db30b",
-"url": "https://www.au.edu.az/az/admission/bakalavriata-gebul",
-"title": "Bakalavriata qəbul | Azərbaycan Universiteti",
-"uni": "I87490745",
-"uni_name": "Azerbaijan University",
-"country": "AZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"2026/2027-ci tədris ili üçün bakalavriat səviyyəsi üzrə qəbul planı"
-],
-"hash": "8674b489221714f6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "8302856f057c",
-"url": "https://www.au.edu.az/az/admission/doktoranturaya_qebul",
-"title": "Doktoranturaya qəbul | Azərbaycan Universiteti",
-"uni": "I87490745",
-"uni_name": "Azerbaijan University",
-"country": "AZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "12c8fc107a060e41",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "f8b84ad5e63c",
 "url": "https://www.au.edu.az/az/admission/magistraturaya-qebul",
-"title": "Magistraturaya qəbul | Azərbaycan Universiteti",
+"title": "Magistraturaya qəbul – Azərbaycan Universiteti",
 "uni": "I87490745",
 "uni_name": "Azerbaijan University",
 "country": "AZ",
@@ -513,70 +369,12 @@
 "snippets": [
 "2026/2027-ci tədris ili üçün magistratura səviyyəsinə qəbul planı"
 ],
+"summary": "Azərbaycanda özəl ali təhsilin bünövrəsini qoyan Azərbaycan Universiteti 1991-ci ildə fəaliyyətə başlayıb.",
+"facts": {},
 "hash": "b17c28b396ebd217",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "c095ca513d37",
-"url": "https://www.au.edu.az/az/admission/magistraturaya-qeydiyyat",
-"title": "Magistraturaya qeydiyyat | Azərbaycan Universiteti",
-"uni": "I87490745",
-"uni_name": "Azerbaijan University",
-"country": "AZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "5adeb43ad824d758",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "d22a7179b5f0",
-"url": "https://www.au.edu.az/az/admission/tekrar_ali_tehsil",
-"title": "Təkrar ali təhsil | Azərbaycan Universiteti",
-"uni": "I87490745",
-"uni_name": "Azerbaijan University",
-"country": "AZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "49036f764f767bb5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "6dd9666181bd",
-"url": "https://www.au.edu.az/az/admission/universitete_qebul_bakalavriata-qeydiyyat",
-"title": "Bakalavriata qeydiyyat | Azərbaycan Universiteti",
-"uni": "I87490745",
-"uni_name": "Azerbaijan University",
-"country": "AZ",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4661d44ddda311c2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 }
 ]

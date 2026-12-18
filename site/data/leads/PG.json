@@ -1,30 +1,5 @@
 [
 {
-"id": "205978068058",
-"url": "https://www.upng.ac.pg/admissions/2027-fee-structure-faqs",
-"title": "2027 Fee Structure FAQs",
-"uni": "I164061489",
-"uni_name": "University of Papua New Guinea",
-"country": "PG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"2027 Fee Structure FAQs",
-"1. Why has UPNG increased its tuition fees for 2027?",
-"The 2027 fee adjustment has been approved by the University Council to help address increasing operational costs and ensure UPNG can continue to improve quality teaching, learning, student services, and campus operations.",
-"For most PNG undergraduate students (TESAS, HELP and self-funded), compulsory fees have increased from K3,585 in 2026 to K4,500 in 2027.Corporate-sponsored students will pay K9,000. The increase forms part of a gradual approach rather than a significant one-off increase."
-],
-"hash": "121f16e73f5e6259",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
 "id": "f7b2d6470f0d",
 "url": "https://www.upng.ac.pg/admissions/postgraduate-admissions",
 "title": "Postgraduate Admissions",
@@ -39,10 +14,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Candidates with a good Bachelor degree are eligible to apply for Bachelor (Honours), Post-Graduate Diploma and Master programs.",
+"facts": {},
 "hash": "7d54f4ae3d4b198d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -67,37 +44,15 @@
 "2.3 New students must pay the Compulsory Fees, online, in full, by Monday 1st February 2027 to avoid the automatic withdrawal of your offer and place at the University.",
 "payment of the compulsory fees, plus at least 50% of the Board & Lodging fees by Wednesday 3rd February 2027."
 ],
+"summary": "All students, parents, and sponsors are advised of the UPNG Fee Structure for the 2027 Academic Year, as approved by the University Council 2026. Please ensure that you read the accompanying notes for clarification.",
+"facts": {
+"tuition": "All students, parents, and sponsors are advised of the UPNG Fee Structure for the 2027 Academic Year, as approved by the University Council 2026. Please ensure that you read the accompanying notes for clarification.",
+"funding": "3.1 Fees payable by students on TESAS Scholarships may be adjusted, based on the level of subsidy specified by the Department of Higher Education, Research, Science, and Technology (DHERST), under TESAS."
+},
 "hash": "459f77aaeaf53483",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "19b55b1d78d0",
-"url": "https://www.upng.ac.pg/admissions/undergraduate-admissions/undergraduate-fees-costs",
-"title": "Fees & Costs",
-"uni": "I164061489",
-"uni_name": "University of Papua New Guinea",
-"country": "PG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"All students, parents, and sponsors are advised of the UPNG Fee Structure for the 2027 Academic Year, as approved by the University Council 2026. Please ensure that you read the accompanying notes for clarification.",
-"2.2 All new students who have been selected to study at UPNG will receive a Letter of Offer and an Invoice prior to 1st February 2027.",
-"2.3 New students must pay the Compulsory Fees, online, in full, by Monday 1st February 2027 to avoid the automatic withdrawal of your offer and place at the University.",
-"payment of the compulsory fees, plus at least 50% of the Board & Lodging fees by Wednesday 3rd February 2027."
-],
-"hash": "f39ac4d8c72c215f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 }
 ]

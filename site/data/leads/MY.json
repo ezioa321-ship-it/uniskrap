@@ -1,54 +1,12 @@
 [
 {
-"id": "3ead8ed85ad8",
-"url": "https://admission.umpsa.edu.my/semakan",
-"title": "UMPSA Admission - UMPSEMAKAN",
-"uni": "I102913810",
-"uni_name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"SESI AKADEMIK 2026/2027"
-],
-"hash": "4f2bd36f487ce619",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "5ffaebd0d96a",
-"url": "https://ips.umpsa.edu.my/index.php/en/admission-ips",
-"title": "UMPSA - Admission",
-"uni": "I102913810",
-"uni_name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4bd358742676c4fe",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
 "id": "c5abd034e179",
 "url": "https://www.usim.edu.my/jameel-education-foundation-commits-to-funding-master-and-phd-students-for-2021-intake",
-"title": "Jameel Education Foundation commits to funding Master and PhD students for 2021 intake – Universiti Sains Islam MalaysiaUniversiti Sains Islam Malaysia (USIM)",
+"title": "Jameel Education Foundation commits to funding Master and PhD students for 2021 intake",
 "uni": "I112982808",
 "uni_name": "Universiti Sains Islam Malaysia",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters",
 "doctoral"
@@ -58,22 +16,26 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "b96960ad705b3517",
+"summary": "NILAI, July 26, 2021 – Jameel Education Foundation announces to sponsor eight students for first cohort beginning September 2021 which includes 2 doctoral candidates and 6 Master candidates. Successful PhD candidates will receive the funding for 6 semesters while 3 semesters for master candidates. A",
+"facts": {
+"duration": "Successful PhD candidates will receive the funding for 6 semesters while 3 semesters for master candidates.",
+"funding": "Successful applicants will be receiving tuition fee, stipend, book allowance, thesis examination fee, flight ticket from country of origin, visa, and insurance."
+},
+"hash": "9ed84bc4fa49048c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "7c1be300c51e",
 "url": "https://newinti.edu.my/academic-programmes/postgraduate/doctorate",
-"title": "Doctorate – INTI International University & CollegesWhatsApp",
+"title": "Doctorate",
 "uni": "I12649496",
 "uni_name": "INTI International University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -84,23 +46,26 @@
 ],
 "intake_2027": true,
 "snippets": [],
+"summary": "Join one of our postgraduate programmes for holistic career-focused development and be part of a community who are poised to become the leaders of tomorrow.",
+"facts": {
+"duration": "American University Program Degree 1+3 or 1.5+2.5 or 2+2 Years From RM 47,380"
+},
 "hash": "605a4091773f92eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "87c2dd4d71d8",
 "url": "https://newinti.edu.my/academic-programmes/postgraduate/masters",
-"title": "Masters – INTI International University & CollegesWhatsApp",
+"title": "Masters",
 "uni": "I12649496",
 "uni_name": "INTI International University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -110,16 +75,20 @@
 ],
 "intake_2027": true,
 "snippets": [],
+"summary": "Country/ Region of ResidenceMalaysiaAfghanistanAlbaniaAlgeriaAmerican SamoaAndorraAngolaAntigua and BarbudaArgentinaArmeniaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBermudaBhutanBoliviaBosnia and HerzegovinaBotswanaBrazilBruneiBulgariaBurkina FasoBurundiCambo",
+"facts": {
+"duration": "American University Program Degree 1+3 or 1.5+2.5 or 2+2 Years From RM 47,380"
+},
 "hash": "57c12c498553b3ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "60c3ca7adb06",
 "url": "https://newinti.edu.my/inti-international-university-rises-103-places-to-406-globally-in-qs-world-university-rankings-2027",
-"title": "INTI International University Rises 103 Places to 406 Globally in QS World University Rankings 2027 – INTI International University & CollegesWhatsApp",
+"title": "INTI International University Rises 103 Places to 406 Globally in QS World University Rankings 2027",
 "uni": "I12649496",
 "uni_name": "INTI International University",
 "country": "MY",
@@ -141,22 +110,25 @@
 "INTI International University has risen 103 places to rank 406th globally in the QS World University Rankings 2027, placing the University among the top 10 Malaysian institutions in this year’s rankings .",
 "The QS World University Rankings 2027 features over 1,500 universities worldwide, including 32 institutions in Malaysia"
 ],
-"hash": "c93fd30694bb1ea7",
+"summary": "INTI International University Rises 103 Places to 406 Globally in QS World University Rankings 2027",
+"facts": {
+"duration": "“As we celebrate 40 years of excellence, this latest ranking is especially meaningful."
+},
+"hash": "798f88e724d9b9a7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "05bd875c54cb",
 "url": "https://newinti.edu.my/programme/doctor-of-philosophy-phd-financial-technology",
-"title": "Doctor of Philosophy (PhD) (Financial Technology) (by Research) – INTI International University & CollegesWhatsAppWhatsApp",
+"title": "Doctor of Philosophy (PhD) (Financial Technology) (by Research)",
 "uni": "I12649496",
 "uni_name": "INTI International University",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -167,16 +139,20 @@
 ],
 "intake_2027": true,
 "snippets": [],
-"hash": "1e4a8f0d7e05af68",
+"summary": "The Doctor of Philosophy (Financial Technology) programme is a researchbased programme designed to equip students with the skills necessary to conduct scholarly research and be at the forefront of their specialised fields, and become credible authorities and experts to support the development and ad",
+"facts": {
+"duration": "Business PhD 4 years (PT), 3 years (FT) From RM 60,084"
+},
+"hash": "a7ca605681ccdd98",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "f2d888fe7ca3",
 "url": "https://newinti.edu.my/programme/doctor-of-philosophy-phd-in-data-science",
-"title": "Doctor of Philosophy (Data Science) (by Research) – INTI International University & CollegesWhatsAppWhatsApp",
+"title": "Doctor of Philosophy (Data Science) (by Research)",
 "uni": "I12649496",
 "uni_name": "INTI International University",
 "country": "MY",
@@ -193,22 +169,25 @@
 ],
 "intake_2027": true,
 "snippets": [],
-"hash": "bc80928c562ce687",
+"summary": "Doctor of Philosophy (Data Science) is a full research programme, which enables students to focus on specific areas of research while placing a strong emphasis on self-directed work.",
+"facts": {
+"duration": "Computing & IT PhD 4 years (PT), 3 years (FT) From RM 60,084"
+},
+"hash": "5012dd506e66a1c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "5a65bdef069c",
 "url": "https://newinti.edu.my/programme/doctor-of-philosophy-phd-information-systems",
-"title": "Doctor of Philosophy (PhD) in Information Systems (by Research) – INTI International University & CollegesWhatsAppWhatsApp",
+"title": "Doctor of Philosophy (PhD) in Information Systems (by Research)",
 "uni": "I12649496",
 "uni_name": "INTI International University",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -219,22 +198,25 @@
 ],
 "intake_2027": true,
 "snippets": [],
-"hash": "a38f49aa87e89fb9",
+"summary": "The programme enables students to undertake specialised and applied in-depth research work in computer science, network security, software engineering, business analytics, multimedia and games development, and other relevant areas as well as emerging disciplines, which can contribute to the body of ",
+"facts": {
+"duration": "Computing & IT PhD 4 years (PT), 3 years (FT) From RM 60,084"
+},
+"hash": "0c472b76a5c8ebec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "40d1f51a6092",
 "url": "https://newinti.edu.my/programme/doctor-of-philosophy-phd-management",
-"title": "Doctor of Philosophy (PhD) (Management) (by Research) – INTI International University & CollegesWhatsAppWhatsApp",
+"title": "Doctor of Philosophy (PhD) (Management) (by Research)",
 "uni": "I12649496",
 "uni_name": "INTI International University",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -245,37 +227,44 @@
 ],
 "intake_2027": true,
 "snippets": [],
-"hash": "740f25ea701f6861",
+"summary": "The programme enables students to undertake / conduct specialised, applied and in-depth research works in business, management, marketing, human resource, accounting, finance, entrepreneurship, industrial and organisational psychology, educational management, and other relevant emerging disciplines ",
+"facts": {
+"duration": "Business PhD 4 years (PT), 3 years (FT) From RM 60,084"
+},
+"hash": "c9d94913f123ecbc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "1e8f325689ba",
 "url": "https://sgs.upm.edu.my/financial_assistance_scholarships-1893",
-"title": "FINANCIAL ASSISTANCE & SCHOLARSHIPS | SCHOOL OF GRADUATE STUDIESToggle Menu",
+"title": "FINANCIAL ASSISTANCE & SCHOLARSHIPS – SCHOOL OF GRADUATE STUDIES",
 "uni": "I130343225",
 "uni_name": "Universiti Putra Malaysia",
 "country": "MY",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "1bb6f33bd1d7c21d",
+"summary": "This is about the FINANCIAL ASSISTANCE & SCHOLARSHIPS at UPM",
+"facts": {
+"funding": "FINANCIAL ASSISTANCE & SCHOLARSHIPS"
+},
+"hash": "019d4eadab9c1d63",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "4dcb48a0b8d2",
 "url": "https://upm.edu.my/admission/how_to_apply-14945",
-"title": "How To Apply | Universiti Putra MalaysiaExpandExpandExpandExpandExpandExpandExpandExpandExpandExpandExpandToggle MenuExpandExpandExpandExpandExpandExpandExpandExpandExpandExpandExpand",
+"title": "How To Apply",
 "uni": "I130343225",
 "uni_name": "Universiti Putra Malaysia",
 "country": "MY",
@@ -287,38 +276,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "c5535b79c21c62b0",
+"summary": "Applications for admission to UPM's undergraduate programs, including Diploma and Foundation in Science programs, are made through the UPUOnline system managed by the IPTA Student Admission Division (BKPA) under the Ministry of Higher Education.",
+"facts": {},
+"hash": "a50a750ff74e0981",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "6df40fb978fb",
-"url": "https://upm.edu.my/admission/programmes/foundation_studies-76278",
-"title": "Foundation Studies | Universiti Putra MalaysiaExpandExpandExpandExpandExpandExpandExpandExpandExpandExpandExpandToggle MenuExpandExpandExpandExpandExpandExpandExpandExpandExpandExpandExpand",
-"uni": "I130343225",
-"uni_name": "Universiti Putra Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"agriculture"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "78f26f128b748965",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "4b971521be4a",
 "url": "https://upm.edu.my/admission/programmes/postgraduate-76276",
-"title": "Postgraduate | Universiti Putra MalaysiaExpandExpandExpandExpandExpandExpandExpandExpandExpandExpandExpandToggle MenuExpandExpandExpandExpandExpandExpandExpandExpandExpandExpandExpand",
+"title": "Postgraduate",
 "uni": "I130343225",
 "uni_name": "Universiti Putra Malaysia",
 "country": "MY",
@@ -335,198 +304,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "4afe36996db6f885",
+"summary": "UPM offers more than 265 fields of postgraduate study in its effort to transform Malaysia into a higher education hub of excellence at the regional and international level.",
+"facts": {},
+"hash": "2022a04b52d21b90",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "7c465717957c",
-"url": "https://www.msu.edu.my/MSUnews/Aug2020-scholarship-Jabatan-Perkhidmatan-Awam-JPA-Malaysia",
-"title": "Employable, entrepreneurial receive JPA nod of approval",
-"uni": "I1336834208",
-"uni_name": "Management and Science University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "6dbe194621e4f246",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "812d084b16e9",
-"url": "https://www.msu.edu.my/MSUnews/MSUnews/Aug2020-scholarship-Jabatan-Perkhidmatan-Awam-JPA-Malaysia",
-"title": "404",
-"uni": "I1336834208",
-"uni_name": "Management and Science University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4de583fa62b6e5b4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "da4e94d55b91",
-"url": "https://www.msu.edu.my/MSUnews/MSUnews/MSUnews/Aug2020-scholarship-Jabatan-Perkhidmatan-Awam-JPA-Malaysia",
-"title": "404",
-"uni": "I1336834208",
-"uni_name": "Management and Science University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4de583fa62b6e5b4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "580aca225f2b",
-"url": "https://www.msu.edu.my/MSUnews/MSUnews/MSUnews/MSUnews/Aug2020-scholarship-Jabatan-Perkhidmatan-Awam-JPA-Malaysia",
-"title": "404",
-"uni": "I1336834208",
-"uni_name": "Management and Science University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4de583fa62b6e5b4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "58da40a14c2d",
-"url": "https://www.msu.edu.my/MSUnews/MSUnews/MSUnews/MSUnews/MSUnews/Aug2020-scholarship-Jabatan-Perkhidmatan-Awam-JPA-Malaysia",
-"title": "404",
-"uni": "I1336834208",
-"uni_name": "Management and Science University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4de583fa62b6e5b4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "446dee4b92c4",
-"url": "https://www.msu.edu.my/MSUnews/MSUnews/MSUnews/MSUnews/MSUnews/MSUnews/Aug2020-scholarship-Jabatan-Perkhidmatan-Awam-JPA-Malaysia",
-"title": "404",
-"uni": "I1336834208",
-"uni_name": "Management and Science University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4de583fa62b6e5b4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "ddd9d896f92c",
-"url": "https://www.msu.edu.my/MSUnews/MSUnews/MSUnews/MSUnews/MSUnews/MSUnews/MSUnews/Aug2020-scholarship-Jabatan-Perkhidmatan-Awam-JPA-Malaysia",
-"title": "404",
-"uni": "I1336834208",
-"uni_name": "Management and Science University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4de583fa62b6e5b4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "ce75bb61d8d6",
-"url": "https://www.msu.edu.my/MSUnews/MSUnews/MSUnews/MSUnews/MSUnews/MSUnews/MSUnews/MSUnews/Aug2020-scholarship-Jabatan-Perkhidmatan-Awam-JPA-Malaysia",
-"title": "404",
-"uni": "I1336834208",
-"uni_name": "Management and Science University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4de583fa62b6e5b4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "472b685ad645",
-"url": "https://www.usm.my/admission",
-"title": "Admission USM",
-"uni": "I139322472",
-"uni_name": "Universiti Sains Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "6dd2c75ecd6ed086",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "658768ad9d3f",
 "url": "https://curtin.edu.my/study/admission-requirements/postgraduate-admission-requirements",
-"title": "Postgraduate admission requirements  - Study",
+"title": "Postgraduate admission requirements",
 "uni": "I158949172",
 "uni_name": "Curtin University Sarawak",
 "country": "MY",
@@ -537,129 +326,21 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Postgraduate Studies by Coursework For admission into Curtin Malaysia, you must provide evidence of completion of a degree from a recognised unive ...",
+"facts": {
+"language": "As all courses at Curtin Malaysia are taught in English, you will need to meet Curtin’s English Language requirements based on the completion of a bachelor’s degree course in which English was the language of instruction.",
+"duration": "Results for IELTS and TOEFL are valid for two years."
+},
 "hash": "22b10cc299da37ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "bb91fc723175",
-"url": "https://curtin.edu.my/study/applying/how-to-apply",
-"title": "How to Apply: Your Path to Enrollment | Curtin Malaysia",
-"uni": "I158949172",
-"uni_name": "Curtin University Sarawak",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "efda80d164f9fcbf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "aaf4fa398d60",
-"url": "https://curtin.edu.my/study/scholarships/internal-scholarships/curtin-malaysia-merit-scholarship",
-"title": "Curtin Malaysia Merit Scholarship  - Study",
-"uni": "I158949172",
-"uni_name": "Curtin University Sarawak",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"*Value of scholarship will be effective in 2027."
-],
-"hash": "98274fad828985ba",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "3dae8b13d25e",
-"url": "https://curtin.edu.my/study/scholarships/internal-scholarships/pro-vice-chancellor-international-scholarship",
-"title": "Pro Vice-Chancellor Excellence Scholarship  - Study",
-"uni": "I158949172",
-"uni_name": "Curtin University Sarawak",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Closing date: 20 February 2026"
-],
-"hash": "7d5ebe1056923534",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "341aa388d732",
-"url": "https://www.mmu.edu.my/2026/08/fol-lecturer-selected-as-senior-research-fellow-for-naveen-jindal-young-global-research-fellowship-2026-2027",
-"title": "FOL Lecturer Selected as Senior Research Fellow for Naveen Jindal Young Global Research Fellowship 2026–2027 - Multimedia University",
-"uni": "I173029219",
-"uni_name": "Multimedia University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"FOL Lecturer Selected as Senior Research Fellow for Naveen Jindal Young Global Research Fellowship 2026–2027",
-"Lahveenya Panchalingam, a lecturer from the Faculty of Law (FOL), has been selected as a Senior Research Fellow (SRF) for the prestigious Naveen Jindal Young Global Research Fellowship (NJYGRF) 2026–2027 at O.P.",
-"The 2026–2027 cohort welcomes nearly 130 fellows from 26 countries and more than 70 universities, making it the largest in the fellowship’s history."
-],
-"hash": "1f930db1c7dd7b7b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "97937cc0b694",
-"url": "http://www.training.apu.edu.my/apu-holiday-schedule-2027",
-"title": "APU Holiday Schedule 2027 | APU",
-"uni": "I181397559",
-"uni_name": "Asia Pacific University of Technology & Innovation",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"APU Holiday Schedule 2027",
-"Holiday Schedule 2027",
-"01 February 2027",
-"05 February 2027"
-],
-"hash": "940d6c541b4f618b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "0e1e08a89fb9",
 "url": "http://www.training.apu.edu.my/postgraduate-scholarships",
-"title": "Postgraduate Scholarships 2027 | APU",
+"title": "Postgraduate Scholarships 2027",
 "uni": "I181397559",
 "uni_name": "Asia Pacific University of Technology & Innovation",
 "country": "MY",
@@ -677,90 +358,21 @@
 "Scholarships 2027",
 "APU Malaysian Scholarships & Merit Awards 2027"
 ],
-"hash": "e0deaa772236bf81",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"summary": "Please note that this form will only assist in sending you further relevant details.",
+"facts": {
+"funding": "Scholarships 2027",
+"duration": "20% discount if enrolling within 6 months after completion of the programme"
 },
-{
-"id": "42282590ed21",
-"url": "http://www.training.apu.edu.my/scholarships-financial-aids",
-"title": "Scholarships & Financial Aids | APU",
-"uni": "I181397559",
-"uni_name": "Asia Pacific University of Technology & Innovation",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"APU Malaysian Scholarships & Merit Awards 2027",
-"SPM Results Scholarships 2027",
-"BIASISWA SPM 2027",
-"UEC Scholarships 2027"
-],
-"hash": "4148a9dd9805a39d",
+"hash": "9ef79046b14ac9a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "567d7b04b7bf",
-"url": "http://www.training.apu.edu.my/spm-scholarships-2027-bm",
-"title": "SPM Scholarships 2027 (Bahasa Malaysia) - APU | APU",
-"uni": "I181397559",
-"uni_name": "Asia Pacific University of Technology & Innovation",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"BIASISWA SPM 2027",
-"Pelajar yang telah menduduki Peperiksaan Percubaan SPM boleh mengemukakan keputusan percubaan mereka bagi tujuan pertimbangan permohonan biasiswa untuk program Pra-Universiti dan Ijazah Sarjana Muda di APU bagi Pengambilan Februari 2027.",
-"Pengaturan khas ini terpakai bagi pelajar yang mendaftar dengan APU pada atau sebelum 31 Januari 2027. Penawaran biasiswa adalah terhad dan diberikan berasaskan prinsip siapa cepat, dia dapat (first-come, first-served), tertakluk kepada kekosongan peruntukan biasiswa yang sedia ada.",
-"Bagi pendaftaran selepas 31 Januari 2027, hanya Keputusan Rasmi Peperiksaan Akhir SPM sahaja yang akan diterima untuk pertimbangan biasiswa."
-],
-"hash": "94eb67ac4db3e3d6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "d4651d4adeb4",
-"url": "http://www.training.apu.edu.my/spm-scholarships-2027-chinese",
-"title": "SPM Scholarships 2027 (Chinese) - APU | APU",
-"uni": "I181397559",
-"uni_name": "Asia Pacific University of Technology & Innovation",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"已完成 SPM 预考的学生，可凭预考成绩申请 APU 2027 年 2 月入学的大学先修课程或文凭课程奖学金。",
-"符合资格的申请者，有机会依据所提交的 SPM 预考成绩获得奖学金。此项特别安排仅适用于在 2027 年 1 月 31 日或之前完成 APU 注册的学生。",
-"凡于 2027 年 1 月 31 日之后注册的学生，则须凭正式 SPM 考试成绩申请奖学金。"
-],
-"hash": "5aaeb3d04d0355d5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "464ebdc83215",
 "url": "http://www.training.apu.edu.my/thank-you-apu-masters-degree-scholarship-merit-award-application",
-"title": "Thank you - APU Masters Degree Scholarship & Merit Award Application | APU",
+"title": "Thank you – APU Masters Degree Scholarship & Merit Award Application",
 "uni": "I181397559",
 "uni_name": "Asia Pacific University of Technology & Innovation",
 "country": "MY",
@@ -771,84 +383,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "You've taken your first step towards online application process at Malaysia's Award-Winning University.",
+"facts": {
+"funding": "We will evaluate your scholarship application and you will be notified of the application outcome soon via e-mail."
+},
 "hash": "3664948e99ddb872",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "98e03ee2bf20",
-"url": "https://unisel.edu.my/academic-calendar-postgraduate",
-"title": "Academic Calendar - Postgraduate - UNISEL",
-"uni": "I188524465",
-"uni_name": "University of Selangor",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"ACADEMIC CALENDAR 2026/2027"
-],
-"hash": "a0c03fdcd3413a0c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "491ce98645db",
-"url": "https://unisel.edu.my/admission",
-"title": "Admission Local Student - UNISEL",
-"uni": "I188524465",
-"uni_name": "University of Selangor",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Application deadline",
-"You can apply by clicking the ( APPLY NOW) button."
-],
-"hash": "de571d60fb5117a7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "3f50122b66d4",
-"url": "https://unisel.edu.my/admission-international-student",
-"title": "International Students Admission - UNISEL",
-"uni": "I188524465",
-"uni_name": "University of Selangor",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Application deadline",
-"You can apply by clicking the ( APPLY NOW) button."
-],
-"hash": "ed2a0ef7ad693f94",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "bfbb820b99ab",
 "url": "https://unisel.edu.my/program-post/phd-in-management",
-"title": "Doctor of Philosophy in Management - UNISEL | Universiti Selangor",
+"title": "Doctor of Philosophy in Management – Universiti Selangor",
 "uni": "I188524465",
 "uni_name": "University of Selangor",
 "country": "MY",
@@ -863,36 +411,22 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Doctor of Philosophy (PhD) in Management at Universiti Selangor (UNISEL) is a rigorous research-oriented programme tailored for academics, professionals, and practitioners seeking to advance their expertise in business and management.",
+"facts": {
+"tuition": "Local tuition fee: RM16,200",
+"duration": "DURATION: 3- 8 years",
+"funding": "Scholarship & Financial Aid"
+},
 "hash": "2e8ade357101941e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "6ce236c4a0d5",
-"url": "https://www.utp.edu.my/admissions/general-admission",
-"title": "General Admission - Universiti Teknologi PETRONAS",
-"uni": "I203899302",
-"uni_name": "Universiti Teknologi Petronas",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "1dcdc9fef4411db5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "98e5d19eedbe",
 "url": "https://www.utp.edu.my/admissions/postgraduate",
-"title": "Postgraduate - Overview - Universiti Teknologi PETRONAS",
+"title": "Overview",
 "uni": "I203899302",
 "uni_name": "Universiti Teknologi Petronas",
 "country": "MY",
@@ -907,16 +441,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Postgraduate – Overview The University provides excellent research facilities and services for postgraduate students. This includes an experienced pool of academic not only from UTP, but also visiting lecturers from UTP partners and industry experts. In addition, students have access to industry dat",
+"facts": {
+"duration": "Minimum – 12 months ; Maximum – 36 months",
+"funding": "GA recipients will receive a stipend allowance of RM 3,000.00 (Ringgit Malaysia Three Thousand Only) per month, effective January 2026.​"
+},
 "hash": "66289de36ebb67dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "db6576f4d9be",
 "url": "https://www.utp.edu.my/admissions/postgraduate/international/how-to-apply",
-"title": "International - How to Apply - Universiti Teknologi PETRONAS",
+"title": "International – How to Apply",
 "uni": "I203899302",
 "uni_name": "Universiti Teknologi Petronas",
 "country": "MY",
@@ -932,16 +471,18 @@
 "Extended Deadline",
 "28 February 2027"
 ],
+"summary": "International – How to Apply Step 1: Before You Apply Please ensure you have scanned copies of the following documents ready (in PDF format) to upload during the application process: Copy of Passport (main page). Passport-size Photo – white background, JPEG/GIF format, front-facing. Size: 45mm (heig",
+"facts": {},
 "hash": "0fc3a11dc40c99eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "724dab14c66a",
 "url": "https://www.utp.edu.my/admissions/postgraduate/local/faq",
-"title": "Local - FAQ - Universiti Teknologi PETRONAS",
+"title": "Local",
 "uni": "I203899302",
 "uni_name": "Universiti Teknologi Petronas",
 "country": "MY",
@@ -953,95 +494,26 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Local – FAQ ​What are the entry qualifications for admission into Universiti Teknologi PETRONAS? Requirements Master By Research Requirements Engineering: BSc Degree with minimum CGPA 2.50/4.00, 62.5% or equivalent in relevant field. Science / Management / Social Science & Humanities: BSc Degree wit",
+"facts": {
+"duration": "Minimum – 12 months ; Maximum – 36 months",
+"funding": "GA recipients will receive a stipend allowance of RM 3,000.00 (Ringgit Malaysia Three Thousand Only) per month, effective January 2026.​"
+},
 "hash": "6d2469792c795e8c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "8b55dfbd88ef",
-"url": "https://www.utp.edu.my/admissions/postgraduate/local/how-to-apply",
-"title": "Local - How to Apply - Universiti Teknologi PETRONAS",
-"uni": "I203899302",
-"uni_name": "Universiti Teknologi Petronas",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"1 September 2027"
-],
-"hash": "974f2c609bfa8972",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "8f61b1d62f74",
-"url": "https://www.utp.edu.my/admissions/undergraduate/international/how-to-apply",
-"title": "International - How to Apply - Universiti Teknologi PETRONAS",
-"uni": "I203899302",
-"uni_name": "Universiti Teknologi Petronas",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Application Open",
-"Application Deadline",
-"28 February 2027",
-"Application is open throughout the year, but must be DONE and SUBMITTED before the given deadline for the desired intake."
-],
-"hash": "3a9f7c0585d9d507",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "5366446fc724",
-"url": "https://www.utp.edu.my/admissions/undergraduate/local/how-to-apply",
-"title": "Local - How to Apply - Universiti Teknologi PETRONAS",
-"uni": "I203899302",
-"uni_name": "Universiti Teknologi Petronas",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"Key Dates for the January 2027 Intake:",
-"4 – 10 January 2027"
-],
-"hash": "d2b49686ecf04458",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "43006e9ebb04",
 "url": "https://www.wou.edu.my/admissions-overview",
-"title": "Admissions Overview | WOU",
+"title": "Admissions Overview",
 "uni": "I204405542",
 "uni_name": "Wawasan Open University",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -1052,16 +524,21 @@
 "30 August 2027 – 3 January 2028",
 "You should apply for admission well in advance of the term start date."
 ],
+"summary": "Start your path to an accredited degree at WOU. Simple enrollment for bachelor's, master's, doctoral programs or courses. Leverage work experience with APEL. Scholarships, financial aid available.",
+"facts": {
+"funding": "At WOU, we are committed to supporting you with our scholarship fund and to provide advice on financial aid options.",
+"duration": "Each term in our academic calendar lasts for 4 months."
+},
 "hash": "b45da9ed5c97f1fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "dbd8bb51c9bc",
 "url": "https://www.wou.edu.my/scholarships-and-financial-aid",
-"title": "Scholarships & Financial Aid | WOU",
+"title": "Scholarships & Financial Aid",
 "uni": "I204405542",
 "uni_name": "Wawasan Open University",
 "country": "MY",
@@ -1076,80 +553,22 @@
 "snippets": [
 "When is the scholarship application deadline?"
 ],
+"summary": "We believe every individual deserves access to higher education and a lifetime of enriching learning experiences",
+"facts": {
+"funding": "Explore our scholarship offering and your financial aid options.",
+"duration": "Existing students: with a term CGPA ≥ 2.5 after completing one year at WOU.",
+"tuition": "WOU tuition fees qualify for a 6 month 0% easy payment scheme when you pay using a Maybank or Public Bank credit card."
+},
 "hash": "2155c90442d7823b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "84c6b865ff8e",
-"url": "https://www.wou.edu.my/tuition-fee",
-"title": "Tuition Fee | WOU",
-"uni": "I204405542",
-"uni_name": "Wawasan Open University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "37e40881a32999f3",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "80738ec21cb2",
-"url": "https://unirazak.edu.my/admission/intakes",
-"title": "Intakes - UNIRAZAKVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTub",
-"uni": "I207206903",
-"uni_name": "Universiti Tun Abdul Razak",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "2c55e6faaddbb064",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "8615a2c87092",
-"url": "https://unirazak.edu.my/admission/online-application",
-"title": "Online Application - UNIRAZAKVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit",
-"uni": "I207206903",
-"uni_name": "Universiti Tun Abdul Razak",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "51b275d846f22d69",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "bf66036349b4",
 "url": "https://unirazak.edu.my/admission/scholarships",
-"title": "Scholarships & Financial Assistance - UNIRAZAKVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit ",
+"title": "Scholarships & Financial Assistance",
 "uni": "I207206903",
 "uni_name": "Universiti Tun Abdul Razak",
 "country": "MY",
@@ -1163,16 +582,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+"facts": {
+"funding": "Scholarships & Financial Assistance",
+"duration": "Age must not exceed 25 years old on the date of application"
+},
 "hash": "6a33a467d5a5e46e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "3a58109ba9db",
 "url": "https://unirazak.edu.my/admission/scholarships-and-financial-assistance",
-"title": "Scholarships & Financial Assistance - UNIRAZAKVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit ",
+"title": "Scholarships & Financial Assistance",
 "uni": "I207206903",
 "uni_name": "Universiti Tun Abdul Razak",
 "country": "MY",
@@ -1186,16 +610,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+"facts": {
+"funding": "Scholarships & Financial Assistance",
+"duration": "Age must not exceed 25 years old on the date of application"
+},
 "hash": "6a33a467d5a5e46e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "b2c9cafdacca",
 "url": "https://unirazak.edu.my/programmes/master-degree",
-"title": "Master Degree - UNIRAZAKVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our ",
+"title": "Master Degree",
 "uni": "I207206903",
 "uni_name": "Universiti Tun Abdul Razak",
 "country": "MY",
@@ -1208,22 +637,26 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Centre for Foundation Studies (CFS)Centre of General Studies (CGS)Bank Rakyat School of Business, Innovation, Technology and Enterpreneurship (BRSBITE)School of Accounting and Taxation (SAT)School of Education and Humanities (SEH)Tun Ahmad Sarji School of Government and Public Services (TASSGPS)Tun ",
+"facts": {
+"duration": "Full Time: 1 year 4 months (minimum)",
+"funding": "Scholarships & Financial Assistance Intakes Online Application International Students Programmes Accreditations"
+},
 "hash": "209890d40c5ca6cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "441726f3bf3d",
 "url": "https://unirazak.edu.my/programmes/phd",
-"title": "PhD - UNIRAZAKVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube ch",
+"title": "PhD",
 "uni": "I207206903",
 "uni_name": "Universiti Tun Abdul Razak",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -1232,16 +665,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Centre for Foundation Studies (CFS)Centre of General Studies (CGS)Bank Rakyat School of Business, Innovation, Technology and Enterpreneurship (BRSBITE)School of Accounting and Taxation (SAT)School of Education and Humanities (SEH)Tun Ahmad Sarji School of Government and Public Services (TASSGPS)Tun ",
+"facts": {
+"duration": "Conventional : Full-Time (3 Years), Part-Time (4 Years)",
+"funding": "Scholarships & Financial Assistance Intakes Online Application International Students Programmes Accreditations"
+},
 "hash": "aef22f56854e9bf6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "1e12e6dac1de",
 "url": "https://unirazak.edu.my/scholarships",
-"title": "Scholarships & Financial Assistance - UNIRAZAKVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit our LinkedInVisit our YouTube channelVisit our FacebookVisit our InstagramVisit our TwitterVisit ",
+"title": "Scholarships & Financial Assistance",
 "uni": "I207206903",
 "uni_name": "Universiti Tun Abdul Razak",
 "country": "MY",
@@ -1255,16 +693,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+"facts": {
+"funding": "Scholarships & Financial Assistance",
+"duration": "Age must not exceed 25 years old on the date of application"
+},
 "hash": "6a33a467d5a5e46e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "d04788a7a071",
 "url": "https://www.cyberjaya.edu.my/admission/scholarships/master-in-physiotherapy-international-student-scholarship",
-"title": "Scholarship details | University of Cyberjaya",
+"title": "Scholarship details",
 "uni": "I2802910988",
 "uni_name": "University of Cyberjaya",
 "country": "MY",
@@ -1275,36 +718,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Eligibility, value and how to apply for financial aid at the University of Cyberjaya.",
+"facts": {
+"funding": "Master in Physiotherapy International Student Scholarship"
+},
 "hash": "7db285079c7d13c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "e0e0d0edb38d",
-"url": "https://www.cyberjaya.edu.my/admission/scholarships/uoc-alumni-postgraduate-scholarship",
-"title": "Scholarship details | University of Cyberjaya",
-"uni": "I2802910988",
-"uni_name": "University of Cyberjaya",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "bb53576bbc1c9d29",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "35ef085c12e9",
 "url": "https://www.cyberjaya.edu.my/admission/scholarships/uoc-postgraduate-taught-scholarship-international",
-"title": "Scholarship details | University of Cyberjaya",
+"title": "Scholarship details",
 "uni": "I2802910988",
 "uni_name": "University of Cyberjaya",
 "country": "MY",
@@ -1317,16 +744,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Eligibility, value and how to apply for financial aid at the University of Cyberjaya.",
+"facts": {
+"funding": "UOC Postgraduate-taught Scholarship for International Students"
+},
 "hash": "9ea40c0dc1a3dfad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "5e22f965fe8a",
 "url": "https://aimst.edu.my/admission",
-"title": "Admission, Scholarship, Financial Aids - AIMST University",
+"title": "Admission, Scholarship, Financial Aids",
 "uni": "I3018001382",
 "uni_name": "AIMST University",
 "country": "MY",
@@ -1345,104 +776,13 @@
 "snippets": [
 "INTAKE CALENDAR 2027"
 ],
+"summary": "Enrol to become a student of AIMST University in Malaysia today. Scholarships, financial aids and the PTPTN loan are available for qualified students.",
+"facts": {},
 "hash": "7f451e7106766748",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "66d1d5605e3a",
-"url": "https://aimst.edu.my/scholarships",
-"title": "Scholarships - AIMST UNIVERSITY",
-"uni": "I3018001382",
-"uni_name": "AIMST University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine",
-"engineering",
-"computer-science",
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "11ada196b2b8626c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "15e24ce5547a",
-"url": "https://aasd.um.edu.my/financial-aid-for-postgraduate",
-"title": "Academic Services Department (ASD)",
-"uni": "I33849332",
-"uni_name": "University of Malaya",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Application Deadline: 29 November 2026More Details",
-"Deadline : Open All Year",
-"Application Deadline: 31 December 2026More Details"
-],
-"hash": "6dd0c1c1aa654a94",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "29bf4d6dc279",
-"url": "https://aasd.um.edu.my/financial-aid-for-undergraduate",
-"title": "Academic Services Department (ASD)",
-"uni": "I33849332",
-"uni_name": "University of Malaya",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Application Deadline: 31 December 2026More Details"
-],
-"hash": "3d513547852fd841",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "f2bf23cd7973",
-"url": "https://apply.um.edu.my/",
-"title": "University Malaya Online Application",
-"uni": "I33849332",
-"uni_name": "University of Malaya",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"2026/2027 Semester I: Program Khas Bahasa Arab (PKBA)"
-],
-"hash": "16e104c7c788b2c9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "18f17e1f545b",
@@ -1466,76 +806,18 @@
 "APPLICATION PERIOD FOR DIPLOMA",
 "APPLICATION PERIOD FOR UNDERGRADUATE PROGRAMMES - (BACHELOR'S DEGREE)"
 ],
+"summary": "Marketing and Recruitment Department (MRD)",
+"facts": {},
 "hash": "3234a47e80eb463f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "c0043cec84c0",
-"url": "https://www.uow.edu.my/download-brochure-postgraduate",
-"title": "Download Brochure Postgraduate | UOW Malaysia",
-"uni": "I37445192",
-"uni_name": "University of Wollongong Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "87d459de7c36409c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "877e5b249ed9",
-"url": "https://www.uow.edu.my/download-brochure-scholarship",
-"title": "Download Brochure Scholarship | UOW Malaysia",
-"uni": "I37445192",
-"uni_name": "University of Wollongong Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "0c692fc03457e205",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "069893d19e76",
-"url": "https://www.uow.edu.my/graduate-attributes",
-"title": "Graduate Attributes | UOW Malaysia",
-"uni": "I37445192",
-"uni_name": "University of Wollongong Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "b8d24ab5cfd1c7f7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "48b35bd59d39",
 "url": "https://www.uow.edu.my/postgraduate_studies/by-coursework",
-"title": "By Coursework Archives | UOW Malaysia",
+"title": "By Coursework Archives – UOW Malaysia",
 "uni": "I37445192",
 "uni_name": "University of Wollongong Malaysia",
 "country": "MY",
@@ -1546,76 +828,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "de67dcb6ce3ebd87",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "2edf13c6d757",
-"url": "https://www.uow.edu.my/postgraduate_studies/by-research",
-"title": "By Research Archives | UOW Malaysia",
-"uni": "I37445192",
-"uni_name": "University of Wollongong Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "96ab65f3a1155266",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "37d60ad411a6",
-"url": "https://www.uow.edu.my/study-at-uow-malaysia/admissions-procedure",
-"title": "How to Apply | UOW Malaysia",
-"uni": "I37445192",
-"uni_name": "University of Wollongong Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "9d6a37f8d76476be",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "e5eef6f4da1b",
-"url": "https://nilai.edu.my/admission/how-to-apply-international-student",
-"title": "How to Apply - International Student - Nilai University",
-"uni": "I40798026",
-"uni_name": "Nilai University",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "ebeca360682a360f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "2e37ecba25dc",
 "url": "https://nilai.edu.my/admission/how-to-apply-malaysian-students",
-"title": "How to Apply - Malaysian Students - Nilai University",
+"title": "How to Apply – Malaysian Students",
 "uni": "I40798026",
 "uni_name": "Nilai University",
 "country": "MY",
@@ -1626,38 +850,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "How to Apply – Malaysian Students at Nilai University. Learn about entry requirements, intakes, fees and how to apply to join us.",
+"facts": {
+"tuition": "You may pay for Application Fee and Accommodation Fee the 1st semester’s fees via our fee payment channels as listed below:"
+},
 "hash": "a54d45ceb8402c8b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "217987b7c217",
-"url": "https://nilai.edu.my/news-event/apply-for-full-scholarship-using-uec-trial-results",
-"title": "Apply for Full Scholarship Using UEC Trial Results! - Nilai University",
-"uni": "I40798026",
-"uni_name": "Nilai University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Nilai University Record-High Achievement in QS South-Eastern Asia Rankings 2027"
-],
-"hash": "335626ae05d58161",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "28e8e0dfac39",
 "url": "https://nilai.edu.my/programme/master-of-business-administration-fully-online-postgrad",
-"title": "Master of Business Administration ODL - Nilai University",
+"title": "Master of Business Administration ODL",
 "uni": "I40798026",
 "uni_name": "Nilai University",
 "country": "MY",
@@ -1670,103 +876,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Master of Business Administration ODL at Nilai University. Explore the curriculum, entry requirements, intakes and career pathways of this programme.",
+"facts": {
+"duration": "Full time: 1 year; Part time: 2 years"
+},
 "hash": "a689abadf76ba07c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "375abf37fa09",
-"url": "https://www.unimas.my/admission",
-"title": "UNIMAS Official Website - Admission",
-"uni": "I41461413",
-"uni_name": "Universiti Malaysia Sarawak",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "2192b5526a7924e9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "0001c169f387",
-"url": "https://eadmission.kptm.edu.my/",
-"title": "Portal E-Admission : Login",
-"uni": "I4210111656",
-"uni_name": "Kolej Poly-Tech MARA",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"* Tarikh Mula Permohonan Sesi Mac 2027 KPTM - 07 Disember 2026 (2.00 petang)",
-"Tarikh Lapor Diri Kemasukan Sesi Mac 2027 KPTM - 20 Mac 2027 (Sabtu)",
-"* Tarikh Mula Permohonan Degree BAAF Sesi Januari 2027 KPTM - 15 September 2026",
-"Tarikh Lapor Diri (Online) Kemasukan Degree BAAF Sesi Januari 2027 KPTM - 30 Disember 2026 (Rabu)"
-],
-"hash": "3c682ca250dc3631",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "438d699065b1",
-"url": "https://manipal.edu.my/advanced-clinical-micro-endodontic-fellowship-programme",
-"title": "Advanced Clinical Micro-Endodontic Fellowship Programme - Manipal University College Malaysia | MUCMDocument",
-"uni": "I4210121274",
-"uni_name": "Manipal University College Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "e2542a6f874a1d46",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "7e10a082f608",
-"url": "https://manipal.edu.my/apply-now",
-"title": "Apply to Manipal University for a Premier Learning ExperienceDocument",
-"uni": "I4210121274",
-"uni_name": "Manipal University College Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "a3a8fa615d2ed729",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "05d4eb871464",
 "url": "https://manipal.edu.my/masters-in-dentistry-malaysia-the-roi-case-for-2026",
-"title": "Master's in dentistry Malaysia: the ROI case for 2026Document",
+"title": "Master's in dentistry Malaysia: the ROI case for 2026",
 "uni": "I4210121274",
 "uni_name": "Manipal University College Malaysia",
 "country": "MY",
@@ -1777,36 +900,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore the ROI of a Master's in Dentistry in Malaysia for 2026. Compare costs, career prospects, and why Manipal University is a smart choice.",
+"facts": {
+"duration": "Most programs run two to three years full-time, depending on the specialization and research component."
+},
 "hash": "bd822acbd86101b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "717146a3fdf1",
-"url": "https://manipal.edu.my/news-fellowship-in-oral-implantology",
-"title": "Fellowship in Oral Implantology | MUCM DentistryDocument",
-"uni": "I4210121274",
-"uni_name": "Manipal University College Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "bf3df961d0335fda",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "7ba56a0f0be3",
 "url": "https://manipal.edu.my/programs/master-of-science-dentistry",
-"title": "Master of Science in Dentistry at Manipal University MalaysiaDocument",
+"title": "Master of Science in Dentistry at Manipal University Malaysia",
 "uni": "I4210121274",
 "uni_name": "Manipal University College Malaysia",
 "country": "MY",
@@ -1820,16 +927,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Master of Science in Dentistry at Manipal University Malaysia offers advanced training and research opportunities for dental professionals seeking specialization.",
+"facts": {
+"duration": "Full-Time, 2 years (4 Semesters)",
+"tuition": "*Extended Semester fee of RM 2,000 per semester (for Domestic) and USD 500 per semester (for International)"
+},
 "hash": "bf0e97919ee8aed8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "b32cfcabb7db",
 "url": "https://manipal.edu.my/programs/master-of-science-in-medical-health-sciences",
-"title": "Master of Health Research Malaysia | Manipal UniversityDocument",
+"title": "Master of Health Research Malaysia",
 "uni": "I4210121274",
 "uni_name": "Manipal University College Malaysia",
 "country": "MY",
@@ -1845,42 +957,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Master of Health Research at Manipal University Malaysia provides advanced skills in health research methods to support evidence-based healthcare practice.",
+"facts": {
+"duration": "2 years (Full time)",
+"tuition": "*Extended Semester fee of RM 2,000 per semester (for domestic) and USD 500 per semester (for itnernational)"
+},
 "hash": "e81c6b45ec0903c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "50e641632e71",
-"url": "https://manipal.edu.my/scholarships-and-bursaries",
-"title": "Scholarships and Bursaries - Manipal University College Malaysia | MUCMDocument",
-"uni": "I4210121274",
-"uni_name": "Manipal University College Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences",
-"social-sciences",
-"life-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"Students who progress to an Allied Health Programme in 2027"
-],
-"hash": "22179a8348d40035",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "f4f8af3d98c7",
 "url": "https://klust.edu.my/admissions/scholarships-and-loans",
-"title": "Scholarships and Loans - Kuala Lumpur University of Science and Technology (KLUST)",
+"title": "Scholarships and Loans – Kuala Lumpur University of Science and Technology (KLUST)",
 "uni": "I4210125267",
 "uni_name": "Kuala Lumpur University of Science & Technology",
 "country": "MY",
@@ -1896,16 +987,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "We make your study more affordable. In addition, there are various grants and scholarships available to enable you to concentrate on your studies.",
+"facts": {
+"funding": "Home » Admissions » Scholarships and Loans"
+},
 "hash": "eb1994254c36a15f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "a86eb837832e",
 "url": "https://klust.edu.my/admissions/scholarships-and-loans/2026-your-future-starts-here-scholarships-promotions",
-"title": "2026 Your Future Starts Here - Scholarships & Promotions - Kuala Lumpur University of Science and Technology (KLUST)",
+"title": "2026 Your Future Starts Here – Scholarships & Promotions",
 "uni": "I4210125267",
 "uni_name": "Kuala Lumpur University of Science & Technology",
 "country": "MY",
@@ -1921,16 +1016,22 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "KLUST offers a range of tuition waivers, scholarships, and promotions for students enrolling in the March / April, June / July, and November / December",
+"facts": {
+"funding": "Home » Admissions » Scholarships and Loans » 2026 Your Future Starts Here – Scholarships & Promotions",
+"tuition": "Foundation Tuition Waiver: RM9,000",
+"duration": "Full tuition waiver for 1-year Foundation programme"
+},
 "hash": "4d5f6e97196bfc0e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "7d9c3c9714b2",
 "url": "https://klust.edu.my/admissions/scholarships-and-loans/affin-education-financing-i",
-"title": "AFFIN Education Financing-I - Kuala Lumpur University of Science and Technology (KLUST)",
+"title": "AFFIN Education Financing-I – Kuala Lumpur University of Science and Technology (KLUST)",
 "uni": "I4210125267",
 "uni_name": "Kuala Lumpur University of Science & Technology",
 "country": "MY",
@@ -1946,16 +1047,22 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Financing Amount – Up to RM400,000 (Note: Maximum facility amount of RM600,000 is eligible for Medical, Engineering, and Pilot courses only)",
+"facts": {
+"funding": "Home » Admissions » Scholarships and Loans » AFFIN Education Financing-I",
+"tuition": "Financing Margin – Up to 100%* of coursework fee +5% of Takaful coverage",
+"duration": "Minimum: 5 Years"
+},
 "hash": "8641c38cea37f0cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "2cc35dc384ac",
 "url": "https://klust.edu.my/admissions/scholarships-and-loans/free-foundation",
-"title": "Free Foundation Programme (with RM3,000 Rebate) - Kuala Lumpur University of Science and Technology (KLUST)",
+"title": "Free Foundation Programme (with RM3,000 Rebate) – Kuala Lumpur University of Science and Technology (KLUST)",
 "uni": "I4210125267",
 "uni_name": "Kuala Lumpur University of Science & Technology",
 "country": "MY",
@@ -1971,16 +1078,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "IUKL scholarships are made available to students who do well in their academic pursuits at the elementary levels, including SPM, STPM, O-Level, A-Level, UEC, Foundation Studies and Diploma.",
+"facts": {
+"funding": "Home » Admissions » Scholarships and Loans » Free Foundation Programme (with RM3,000 Rebate)"
+},
 "hash": "f237e5dcd4946fbf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "c0fbeac78cfd",
 "url": "https://klust.edu.my/admissions/scholarships-and-loans/klust-sports-excellence-scholarship",
-"title": "KLUST Sports Excellence Scholarship - Kuala Lumpur University of Science and Technology (KLUST)",
+"title": "KLUST Sports Excellence Scholarship – Kuala Lumpur University of Science and Technology (KLUST)",
 "uni": "I4210125267",
 "uni_name": "Kuala Lumpur University of Science & Technology",
 "country": "MY",
@@ -1996,16 +1107,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "This scholarship offered as a reward to students who have represented the state or the country in any sports competition, three years prior to joining IUKL.",
+"facts": {
+"funding": "Home » Admissions » Scholarships and Loans » KLUST Sports Excellence Scholarship",
+"duration": "This scholarship is for Malaysian students who have represented the state or the country in any sports competition, three years prior to joining KLUST."
+},
 "hash": "1a6312fdefa12b23",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "9277473be11e",
 "url": "https://klust.edu.my/admissions/scholarships-and-loans/study-loans",
-"title": "Study Loans - Kuala Lumpur University of Science and Technology (KLUST)",
+"title": "Study Loans – Kuala Lumpur University of Science and Technology (KLUST)",
 "uni": "I4210125267",
 "uni_name": "Kuala Lumpur University of Science & Technology",
 "country": "MY",
@@ -2023,22 +1139,25 @@
 "snippets": [
 "Agreement approval within 7 days after the closing date"
 ],
+"summary": "Malaysian students who study at IUKL can obtain study loans from various government bodies. IUKL’s programmes are fully approved by MOE and MQE.",
+"facts": {
+"funding": "Home » Admissions » Scholarships and Loans » Study Loans"
+},
 "hash": "8a7db9fe4dde0898",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "6b3d8dab88bf",
 "url": "https://klust.edu.my/programme/doctor-philosophy-phd-business-administration",
-"title": "Doctor of Philosophy (PhD) in Business Administration - Kuala Lumpur University of Science and Technology (KLUST)",
+"title": "Doctor of Philosophy (PhD) in Business Administration – Kuala Lumpur University of Science and Technology (KLUST)",
 "uni": "I4210125267",
 "uni_name": "Kuala Lumpur University of Science & Technology",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2049,42 +1168,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "9510bb6ea008b1e7",
+"summary": "The programme prepares candidates to acquire knowledge and skills to function at the highest academic and professional levels. Graduates will focus on a specialised area and will work to further develop their conceptual and intellectual knowledge and methodological tools necessary to design and cond",
+"facts": {
+"duration": "Duration: 3 Years (Graduate On Time Plan)"
+},
+"hash": "cd697d242789452d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "25825fdbf8d8",
-"url": "https://www.lincoln.edu.my/acu-fellowships",
-"title": "ACU Fellowships – Top Private University Degree College  In Malaysia",
-"uni": "I4210125414",
-"uni_name": "Lincoln University College",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "7285842099bec823",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "4c20ac493411",
 "url": "https://www.lincoln.edu.my/doctor-of-philosophy-phd-in-management-by-research",
-"title": "Doctor of Philosophy (PhD) in Management (By Research) – Top Private University Degree College  In Malaysia",
+"title": "Doctor of Philosophy (PhD) in Management (By Research) – Top Private University Degree College In Malaysia",
 "uni": "I4210125414",
 "uni_name": "Lincoln University College",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2096,22 +1198,26 @@
 "snippets": [
 "Submit them along with your application or by the deadline outlined by the university."
 ],
+"summary": "The primary objective of the Doctor of Philosophy (PhD) in Management programme in Lincoln University College is to prepare qualified students for careers in university-level teaching and research and for responsible positions in business and government and provide the student with a sound conceptua",
+"facts": {
+"duration": "Full Time: 3-5 Years",
+"funding": "Tuition fee and scholarship"
+},
 "hash": "60524ebb12b4558d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "9a17546ef5ea",
 "url": "https://www.lincoln.edu.my/doctor-of-philosophy-phd-in-medical-physiology-by-research",
-"title": "Doctor of Philosophy (PhD) in Medical Physiology (By Research) – Top Private University Degree College  In Malaysia",
+"title": "Doctor of Philosophy (PhD) in Medical Physiology (By Research) – Top Private University Degree College In Malaysia",
 "uni": "I4210125414",
 "uni_name": "Lincoln University College",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2122,22 +1228,26 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "We offer PhD program in varied research areas as far as medical physiology is concerned and the core areas include respiratory physiology, cardiovascular physiology, behavioral neuroscience and a few others as well.",
+"facts": {
+"duration": "Full Time : 3-6 Years | Part Time : 4-8 years",
+"funding": "Tuition Fee and Scholarship"
+},
 "hash": "6b3d81d9cf03037d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "4da17935bfa1",
 "url": "https://www.lincoln.edu.my/doctor-of-philosophy-phd-in-nursing-by-research",
-"title": "Doctor of Philosophy (PhD) in Nursing (By Research) – Top Private University Degree College  In Malaysia",
+"title": "Doctor of Philosophy (PhD) in Nursing (By Research) – Top Private University Degree College In Malaysia",
 "uni": "I4210125414",
 "uni_name": "Lincoln University College",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2148,22 +1258,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Doctor of Philosophy in Nursing program is designed for students to conduct research in the field of Nursing Sciences.",
+"facts": {
+"duration": "Full Time: 3-5 years | Part-Time: 4-6 years"
+},
 "hash": "73ae6104f1f465d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "cfd0ddd75fae",
 "url": "https://www.lincoln.edu.my/doctor-of-philosophy-phd-in-social-sciences-by-research",
-"title": "Doctor of Philosophy (PhD) in Social Sciences (By Research) – Top Private University Degree College  In Malaysia",
+"title": "Doctor of Philosophy (PhD) in Social Sciences (By Research) – Top Private University Degree College In Malaysia",
 "uni": "I4210125414",
 "uni_name": "Lincoln University College",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2174,161 +1287,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Doctor of Philosophy (PhD) in Social sciences is a well-balanced programme that imparts an understanding of the causes of social changes, or the relationships between individual and state.",
+"facts": {
+"duration": "Full time : 3 - 6 years |",
+"funding": "Tuition Fee and Scholarship"
+},
 "hash": "43a4b049f67cd6bc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "2df362658858",
-"url": "https://city.edu.my/admission-scholarships",
-"title": "Admission & Scholarships | City University Malaysia",
-"uni": "I4210132226",
-"uni_name": "City University Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "47feba613e9167b8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "ea47c486ae20",
-"url": "https://city.edu.my/admission-scholarships/apel",
-"title": "APEL.A Centre | City University Malaysia",
-"uni": "I4210132226",
-"uni_name": "City University Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "a32b8018650fc4fc",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "7ded780689cc",
-"url": "https://city.edu.my/admission-scholarships/apel/a",
-"title": "APEL.A Assessment | City University Malaysia",
-"uni": "I4210132226",
-"uni_name": "City University Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "6c7377dbc82d6ca5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "030b654340e7",
-"url": "https://city.edu.my/admission-scholarships/apel/c",
-"title": "APEL.C Credit Transfer | City University Malaysia",
-"uni": "I4210132226",
-"uni_name": "City University Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "b4323d44039d556e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "8f2b412c4d4b",
-"url": "https://city.edu.my/admission-scholarships/apel/q",
-"title": "APEL.Q Application | City University Malaysia",
-"uni": "I4210132226",
-"uni_name": "City University Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "b3fc8e9f25de6976",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "3b0f4a0ff2e4",
-"url": "https://city.edu.my/admission-scholarships/scholarships",
-"title": "Student Scholarships | City University Malaysia",
-"uni": "I4210132226",
-"uni_name": "City University Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "f0b85b3c4b0d8f23",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "5b35a1825fe9",
-"url": "https://apply.xmu.edu.my/",
-"title": "XMUM | Programme Application",
-"uni": "I4210134189",
-"uni_name": "Xiamen University Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"✦ 2026/2027 Intakes",
-"Applications are open for the 2026/2027 intakes.",
-"Intakes for 2026/2027",
-"15 February 2027"
-],
-"hash": "c0c9efdfd0426fb4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "4b027766e7e9",
 "url": "https://research.xmu.edu.my/postgraduate",
-"title": "Postgraduate – Research & Innovation | Xiamen University Malaysia",
+"title": "Research & Innovation",
 "uni": "I4210134189",
 "uni_name": "Xiamen University Malaysia",
 "country": "MY",
@@ -2340,16 +1313,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "PhD Student Wins Best Presenter Award at International Science and Technology Conference 2026",
+"facts": {},
 "hash": "9db810d87c3816f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "697be384a161",
 "url": "https://www.xmu.edu.my/admissions/download",
-"title": "Download | Xiamen University Malaysia",
+"title": "Download",
 "uni": "I4210134189",
 "uni_name": "Xiamen University Malaysia",
 "country": "MY",
@@ -2369,83 +1344,21 @@
 "Local Scholarship and Study Grant 2027.pdf (PDF, 403.95 KB)",
 "International Tuition Fees 2027.pdf (PDF, 584.33 KB)"
 ],
-"hash": "f4940064ff9d6fb8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"summary": "Bachelor of Arts (Honours) in English Language and Literature.pdf (PDF, 1.05 MB)",
+"facts": {
+"funding": "Scholarship and Study Grant Application Form.pdf (PDF, 424.32 KB)",
+"tuition": "Local Tuition Fees 2026.pdf (PDF, 366.41 KB)"
 },
-{
-"id": "3c6157a8d1d6",
-"url": "https://www.xmu.edu.my/admissions/faq",
-"title": "Frequently Asked Questions (FAQ) | Xiamen University Malaysia",
-"uni": "I4210134189",
-"uni_name": "Xiamen University Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"According to the \"2026–2027 Best Global Universities Rankings,” XMU is ranked 176th globally."
-],
-"hash": "23dbb7b1b48aca44",
+"hash": "ba3cbd34e6582317",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "bc5ba33ae6e8",
-"url": "https://www.xmu.edu.my/admissions/how-to-apply",
-"title": "How To Apply | Xiamen University Malaysia",
-"uni": "I4210134189",
-"uni_name": "Xiamen University Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "dda62b3e83bbc21c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "9c7e43e78cbd",
-"url": "https://www.xmu.edu.my/admissions/scholarships-financial-aid",
-"title": "Scholarships & Financial Aid | Xiamen University Malaysia",
-"uni": "I4210134189",
-"uni_name": "Xiamen University Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Our Scholarships & Study Grants for Academic Year 2027",
-"Merit Scholarships are offered in 2027 based on the academic achievements."
-],
-"hash": "7a7924501ba54c24",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "7eabcb437f24",
 "url": "https://www.xmu.edu.my/admissions/tuition-fees",
-"title": "Tuition Fees | Xiamen University Malaysia",
+"title": "Tuition Fees",
 "uni": "I4210134189",
 "uni_name": "Xiamen University Malaysia",
 "country": "MY",
@@ -2463,16 +1376,20 @@
 "snippets": [
 "Fees for Academic Year 2027"
 ],
+"summary": "Tuition fees at Xiamen University Malaysia (XMUM) are set prior to the commencement of each academic year to ensure transparency and affordability for prospective students.",
+"facts": {
+"tuition": "Fees for Academic Year 2027"
+},
 "hash": "63138c7be6483bc1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "a73e6fc2a759",
 "url": "https://www.xmu.edu.my/postgraduate-programmes",
-"title": "Postgraduate Programmes | Xiamen University Malaysia",
+"title": "Postgraduate Programmes",
 "uni": "I4210134189",
 "uni_name": "Xiamen University Malaysia",
 "country": "MY",
@@ -2488,10 +1405,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "At Xiamen University Malaysia (XMUM), students can advance their academic and professional journey through a wide range of thoughtfully designed postgraduate programmes, including Master’s and PhD degrees across a broad range of disciplines.",
+"facts": {
+"tuition": "New student – Admin Fees (RM 3,068)",
+"funding": "Scholarship & Grant Form (if applicable)"
+},
 "hash": "b8d98cd89af45750",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2511,11 +1433,17 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "f97977138d7b0e40",
+"summary": "Be a master of science research at Taylor's. Explore diverse research areas and develop impactful scientific discoveries that help the industry and humanity.",
+"facts": {
+"duration": "2 to 4-year (full time)",
+"funding": "To support your journey, you can also explore the scholarships offered here.",
+"tuition": "Fees shown in the Fee Schedule are exclusive of the 6% Service Tax."
+},
+"hash": "df4e0e946904a1a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "0b55470f501d",
@@ -2534,11 +1462,17 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "e27d269335ffddae",
+"summary": "This flexible programme combines Arts & Sciences to promote Business & Technology, whereby design researchers collaborate with organisations for their research.",
+"facts": {
+"duration": "2 to 4-year (Full Time)",
+"funding": "To support your journey, you can also explore the scholarships offered here.",
+"tuition": "Fees shown in the Fee Schedule are exclusive of the 6% Service Tax."
+},
+"hash": "a3ac05e0fb30e4f0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "a4dee49a753e",
@@ -2556,10 +1490,16 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore a research-oriented master's in education programme, tailored for those passionate about educational practice, leadership, administration and policy.",
+"facts": {
+"duration": "2 to 4-year (Full Time)",
+"funding": "To support your journey, you can also explore the scholarships offered here.",
+"tuition": "Fees shown in the Fee Schedule are exclusive of the 6% Service Tax."
+},
 "hash": "28f4c4265f4fba2b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2583,10 +1523,16 @@
 "snippets": [
 "Explore a university ranked #272 in the QS World University Rankings 2027, with a 100% graduate employment rate (2025 MOHE Graduate Tracer Study) and over RM60 million in scholarships and bursaries."
 ],
+"summary": "Learn how to apply for postgraduate studies in Malaysia at Taylor’s University. Explore requirements, application steps, and study modes.",
+"facts": {
+"funding": "Explore a university ranked #272 in the QS World University Rankings 2027, with a 100% graduate employment rate (2025 MOHE Graduate Tracer Study) and over RM60 million in scholarships and bursaries.",
+"tuition": "A non-refundable Enrolment Fee of RM 800 is required.",
+"language": "Students must include supporting evidence of English proficiency if the first language is not English, or if the undergraduate degree was not taught entirely in the English language."
+},
 "hash": "36fd6bb9236af07c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2604,7 +1550,7 @@
 "humanities",
 "business",
 "medicine",
-"law"
+"social-sciences"
 ],
 "intake_2027": true,
 "snippets": [
@@ -2613,11 +1559,15 @@
 "Taylor's University intake months for 2027, by school and programme.",
 "Most degrees start in February, April or September."
 ],
-"hash": "7386481696610d9d",
+"summary": "Find up-to-date fee information about studying at Taylor's University. This includes tuition, enrolment & resource fees. Refer to the latest fee schedules here.",
+"facts": {
+"funding": "Explore a university ranked #272 in the QS World University Rankings 2027, with a 100% graduate employment rate (2025 MOHE Graduate Tracer Study) and over RM60 million in scholarships and bursaries."
+},
+"hash": "8bfe2e32563926dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "2d31db1ff731",
@@ -2632,68 +1582,30 @@
 "doctoral"
 ],
 "subjects": [
-"medicine",
-"business",
 "humanities",
-"computer-science"
+"business"
 ],
 "intake_2027": true,
 "snippets": [
 "Application Deadline",
 "Application Deadline:"
 ],
-"hash": "b0fe0a2975d97a4c",
+"summary": "We want to support students involved with our postgraduate research financially so that they can become effective researchers and contribute to our community.",
+"facts": {
+"funding": "We offer various research-related postgraduate scholarships for students enrolled in our masters and doctoral programmes at Taylor’s University.",
+"duration": "100% for a maximum of 36 months (Full-time study)",
+"tuition": "The 100% tuition fee waiver and RM3,000 monthly stipend are subject to industry partner financial sponsorship."
+},
+"hash": "8519326007f1069e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "91ca9a71664f",
-"url": "https://must.edu.my/admission_financial_aid",
-"title": "Admission_Financial_Aid - MUST",
-"uni": "I4210147344",
-"uni_name": "Malaysia University of Science and Technology",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "153fd739572cdca6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "360e58b17a5f",
-"url": "https://must.edu.my/must-college-admissions",
-"title": "MUST College Admissions - MUSTAdmissions — MUST College",
-"uni": "I4210147344",
-"uni_name": "Malaysia University of Science and Technology",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Three intakes a year — January, May and September — with applications open year-round."
-],
-"hash": "a8f4784c664ad687",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "508ed49dc0c0",
 "url": "https://must.edu.my/programmes_its_master",
-"title": "Programmes_ITs_Master - MUST",
+"title": "Programmes_ITs_Master",
 "uni": "I4210147344",
 "uni_name": "Malaysia University of Science and Technology",
 "country": "MY",
@@ -2707,22 +1619,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "School of Computing & Artificial Intelligence enrol now Undergraduate Studies Center for Postgraduate Studies The MSc in Information Technology (MIT) program is by research where the candidate, under the supervision […]",
+"facts": {},
 "hash": "bcea7023451a3ed1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "7020d73eb845",
 "url": "https://must.edu.my/programmes_its_phd",
-"title": "Programmes_ITs_Phd - MUST",
+"title": "Programmes_ITs_Phd",
 "uni": "I4210147344",
 "uni_name": "Malaysia University of Science and Technology",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2730,16 +1643,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Information Technology enrol now Undergraduate Masters PhD Phd in Information Technology The PhD in Informatics is by research where the student, under the supervision of senior faculty, will undertake independent […]",
+"facts": {},
 "hash": "263502224cd2f9b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "df55ab5e9779",
 "url": "https://www.mediu.edu.my/admission-for-november-2026-intake-is-now-open",
-"title": "Admission for November 2026 Intake is Now Open! – Al-Madinah International University",
+"title": "Admission for November 2026 Intake is Now Open!",
 "uni": "I4210153375",
 "uni_name": "Al Madinah International University",
 "country": "MY",
@@ -2751,119 +1666,15 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Deanship of Admission and Registration of Al-Madinah International University (MEDIU) announces the opening of the admission for Bachelor’s, Master’s, and Doctoral/PhD programs for November 2026 intake with the payment terms as below:",
+"facts": {
+"tuition": "A student who wishes to pay the program fee on a semester basis will receive a 20% discount on the first semester fee."
+},
 "hash": "35cf1db07f645116",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "fcb670e64dd1",
-"url": "https://www.mediu.edu.my/apply-now",
-"title": "Apply Now – Al-Madinah International University",
-"uni": "I4210153375",
-"uni_name": "Al Madinah International University",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "841932ccd1cbe618",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "8b3ce03f486b",
-"url": "https://www.mediu.edu.my/scholarship-for-sudanese-students-30-tuition-fee-discount-september-2026-intake",
-"title": "Scholarship for Sudanese Students – 30% Tuition Fee Discount September 2026 Intake – Al-Madinah International University",
-"uni": "I4210153375",
-"uni_name": "Al Madinah International University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "0dcbe6a3aa3389f3",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "1488e3feb2f1",
-"url": "https://www.mediu.edu.my/student-admissions",
-"title": "Student Admissions – Al-Madinah International University",
-"uni": "I4210153375",
-"uni_name": "Al Madinah International University",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "6f849ef27ea8f505",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "250c53a582f9",
-"url": "https://sdsc.uts.edu.my/financial-assistance/scholarship",
-"title": "Scholarship – Student Development And Service Centre",
-"uni": "I4387156232",
-"uni_name": "University of Technology Sarawak",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"physical-sciences",
-"engineering",
-"business"
-],
-"intake_2027": false,
-"snippets": [
-"Application Period",
-"Deadline : 15.March.2026",
-"Deadline : 17 August 2025 (5pm)"
-],
-"hash": "18cc04a008b8587c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "1796eb0f23a3",
-"url": "https://www.uts.edu.my/admissions",
-"title": "Admissions",
-"uni": "I4387156232",
-"uni_name": "University of Technology Sarawak",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "6e4a72df9f6637ad",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "774f067be97b",
@@ -2884,60 +1695,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore tuition fees for local and international students across foundation, undergraduate and postgraduate programmes.",
+"facts": {
+"funding": "Under UTS Scholarship (RM)*",
+"tuition": "Other Fees are inclusive of: Study Resources Fee (RM100 per semester) and Security Deposit (RM250 payable upon registration, refundable)."
+},
 "hash": "a9cfbe4c9af18d59",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "a39173fcc5ff",
-"url": "https://mila.edu.my/bursary-financial-aids",
-"title": "Bursary & Financial Aid - MILA University",
-"uni": "I4403386478",
-"uni_name": "MILA University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "d91a32f8a30dfd69",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "f0fa253c5314",
-"url": "https://mila.edu.my/bursary-financial-aids-malaysian-students",
-"title": "Bursary & Financial Aid - Malaysian Students - MILA University",
-"uni": "I4403386478",
-"uni_name": "MILA University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "fcc9d93426457f02",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "7649a60927a2",
 "url": "https://mila.edu.my/jeddah-scholarship",
-"title": "Scholarship Application Day - MILA University",
+"title": "Scholarship Application Day",
 "uni": "I4403386478",
 "uni_name": "MILA University",
 "country": "MY",
@@ -2954,16 +1726,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "MILA University is ranked among Asia’s Top 500 and South-Eastern Asia’s Top 100 in the QS World University Rankings: Asia 2026, and rated Berdaya Saing",
+"facts": {
+"funding": "Explore 100% scholarship opportunities and bursaries for eligible international students."
+},
 "hash": "d280133acae7a157",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "c378e9894906",
 "url": "https://mila.edu.my/jeddah-scholarship-old",
-"title": "Scholarship Application Day - MILA University",
+"title": "Scholarship Application Day",
 "uni": "I4403386478",
 "uni_name": "MILA University",
 "country": "MY",
@@ -2980,16 +1756,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "MILA University is ranked among Asia’s Top 500 and South-Eastern Asia’s Top 100 in the QS World University Rankings: Asia 2026, and rated Berdaya Saing (Competitive) under Malaysia’s SETARA rating.",
+"facts": {
+"funding": "With 100% scholarship opportunities and bursaries for eligible international students, there may be more support available than you think."
+},
 "hash": "f504a3f72382cd0c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "560b679a8dac",
 "url": "https://mila.edu.my/mila-foon-yew-excellence-scholarship",
-"title": "MILA Foon Yew Excellence Scholarship - MILA University",
+"title": "MILA Foon Yew Excellence Scholarship",
 "uni": "I4403386478",
 "uni_name": "MILA University",
 "country": "MY",
@@ -3005,23 +1785,27 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Honouring Excellence. Empowering Future Leaders.",
+"facts": {
+"funding": "MILA Foon Yew Excellence Scholarship",
+"duration": "Our 1-year Foundation equips students with essential academic knowledge and hands-on skills, laying a strong groundwork for high-demand degrees in Business, Engineering, and Biotechnology."
+},
 "hash": "c9842cc3ae553c53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "15b383f0985b",
 "url": "https://mila.edu.my/programme/master-of-computer-science",
-"title": "Master of Computer Science - MILA University",
+"title": "Master of Computer Science",
 "uni": "I4403386478",
 "uni_name": "MILA University",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "computer-science",
@@ -3031,66 +1815,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "(N/0613/7/0047) (10/29) (MQA/PA17615) The Master of Computer Science programme is designed to equip students with in-depth knowledge and practical skills in software development, data analytics, and emerging technologies.",
+"facts": {
+"language": "Applicants who have completed an academic qualification taught in English may be eligible for exemption from the University English and MQA requirements.",
+"duration": "Full Time: 1 year 3 months - 2 years,"
+},
 "hash": "5059e3257ea9da39",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "c77acdf1ff68",
-"url": "https://mila.edu.my/scholarship-day",
-"title": "Scholarship Day - MILA University",
-"uni": "I4403386478",
-"uni_name": "MILA University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering",
-"computer-science",
-"biotechnology"
-],
-"intake_2027": true,
-"snippets": [],
-"hash": "683557aad971b430",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "32148f30cf86",
-"url": "https://mila.edu.my/uec-merit-scholarships",
-"title": "UEC Merit Scholarships - MILA University",
-"uni": "I4403386478",
-"uni_name": "MILA University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering",
-"computer-science",
-"biotechnology"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "9b30c088365d0620",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "7cd2cedbdfb9",
 "url": "https://www.reading.edu.my/admissions/apply-now",
-"title": "Apply Now | University of Reading Malaysia",
+"title": "Apply Now",
 "uni": "I4405276744",
 "uni_name": "University of Reading Malaysia",
 "country": "MY",
@@ -3110,10 +1849,14 @@
 "Pre-sessional English - July 2027",
 "International Foundation Programme 2027 Entries"
 ],
+"summary": "Submit your application to the University of Reading Malaysia and begin your journey towards a globally recognised UK degree.",
+"facts": {
+"tuition": "However, the RM530 application fee (inclusive of 6% SST) will be deducted from the tuition fee upon successful enrolment."
+},
 "hash": "1c739ffaf8253ce8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3130,43 +1873,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "023f90a6e5f3",
-"url": "https://www.reading.edu.my/admissions/scholarship-aid/ptptn",
-"title": "PTPTN Financial Aid | UoRM",
-"uni": "I4405276744",
-"uni_name": "University of Reading Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [
-"Complete all information in the myPTPTN app, upload the offer letter, and submit the application before the closing date.",
-"You may also log on to http://www.ptptn.gov.my/gateway/ to check your application status (7–10 working days after the closing date).",
-"Check application status: The status can be checked on the PTPTN website 14 working days after the closing date of the online application.",
-"Deadline for PTPTN Applications"
-],
-"hash": "3dac6d5f1f83cab3",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "a5c05ecb126e",
 "url": "https://www.reading.edu.my/admissions/scholarship-aid/scholarships-bursaries",
-"title": "Scholarships at UoRM | Financial Aid",
+"title": "Scholarships at UoRM",
 "uni": "I4405276744",
 "uni_name": "University of Reading Malaysia",
 "country": "MY",
@@ -3185,91 +1903,27 @@
 "Scholarship Application Submission Deadline​",
 "30 August 2027, 6pm​"
 ],
+"summary": "Find scholarships, bursaries and financial aid opportunities available for eligible students at UoRM.",
+"facts": {
+"funding": "Scholarships and Bursaries",
+"duration": "Senior High School Graduation Examination with 70% average (3 years high school) / GaoSan",
+"tuition": "Offering 100% tuition fee coverage, the scholarship is jointly funded by Sr (Dr.) Ong See Lian (50%) and the University of Reading Malaysia (50%), demonstrating a shared commitment to making quality higher education more accessible."
+},
 "hash": "b1ad6e058098be60",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "14eaca94fd8d",
-"url": "https://www.reading.edu.my/admissions/scholarship-aid/study-loan",
-"title": "Study Loans | University of Reading Malaysia",
-"uni": "I4405276744",
-"uni_name": "University of Reading Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "f2a5a737dceaf5a1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "e32c870bdfd9",
-"url": "https://www.reading.edu.my/admissions/tuition-fees/fee-structure",
-"title": "Tuition Fees | University of Reading Malaysia",
-"uni": "I4405276744",
-"uni_name": "University of Reading Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"social-sciences",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "7c350f010818358c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "46b9378e1675",
-"url": "https://www.reading.edu.my/open-days-january-2027",
-"title": "Open Days | University of Reading Malaysia",
-"uni": "I4405276744",
-"uni_name": "University of Reading Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Open Day 9 January 2027 Event",
-"Open Days 9 January 2027",
-"Join us for our Open Day on 9 January 2027 and take the next step towards your future.",
-"Date: 9 January 2027"
-],
-"hash": "183e89cee2f6c3bb",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "6a5a975c640f",
 "url": "https://www.unitar.my/academic-programmes/postgraduate/doctorate",
-"title": "Research-Based Doctorate (PhD) Programmes in Malaysia | UNITAR",
+"title": "Research-Based Doctorate (PhD) Programmes in Malaysia",
 "uni": "I4405276844",
 "uni_name": "UNITAR International University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -3279,10 +1933,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "UNITAR Malaysia offers PhD programmes—conventional or online—in specialised research areas like Business, Education, Management, and more. Apply today!",
+"facts": {
+"duration": "9 Semesters / 3 years",
+"funding": "Financial Aid & Scholarships"
+},
 "hash": "9f4f83a28626cd65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3292,62 +1951,38 @@
 "uni": "I4405276844",
 "uni_name": "UNITAR International University",
 "country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business",
-"social-sciences",
-"humanities",
-"education"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "101febec19df14ed",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "8015f5abb4ff",
-"url": "https://www.unitar.my/admissions/financial-aid/ptptn",
-"title": "The National Higher Education Fund (PTPTN) - UNITAR International University",
-"uni": "I4405276844",
-"uni_name": "UNITAR International University",
-"country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
 "subjects": [
 "business",
 "social-sciences",
-"humanities"
+"humanities",
+"education"
 ],
 "intake_2027": false,
-"snippets": [
-"Submission Deadline is 14 days after the approval date.",
-"Check your application status on myPTPTN 7 days after the deadline."
-],
-"hash": "2d6bac42d370b280",
+"snippets": [],
+"summary": "Explore postgraduate master degrees programs in Malaysia tailored to your career goals at UNITAR. Earn your master degree online or on-campus. Learn more!",
+"facts": {
+"funding": "For those who are keen to apply for financial aid, UNITAR offers various scholarships and also accepts applicants who are funded via the EPF Account II Withdrawal.",
+"duration": "3 Semesters / 1 Year"
+},
+"hash": "101febec19df14ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "dde3b0a218b2",
 "url": "https://www.unitar.my/programme/doctor-of-philosophy-phd-in-education",
-"title": "Doctor of Philosophy (PhD) in Education | UNITAR Malaysia",
+"title": "Doctor of Philosophy (PhD) in Education – UNITAR Malaysia",
 "uni": "I4405276844",
 "uni_name": "UNITAR International University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -3358,22 +1993,26 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "a5730f53253b15f5",
+"summary": "The Doctor of Philosophy (PhD) in Education provides students the opportunity to address the critical issues in education through research and improve teaching outcomes for all learners. Sign up for this course now!",
+"facts": {
+"duration": "9 Semesters / 3 Years",
+"funding": "Financial Aid & Scholarships"
+},
+"hash": "fde209541adebf3a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "94dbe8af401e",
 "url": "https://www.unitar.my/programme/doctor-of-philosophy-phd-in-management",
-"title": "PhD in Management Malaysia | UNITAR",
+"title": "PhD in Management Malaysia",
 "uni": "I4405276844",
 "uni_name": "UNITAR International University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -3384,22 +2023,26 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "87179fa96adb2ef8",
+"summary": "Conduct advanced research with UNITAR's MQA-accredited PhD in Management. Doctoral programme for professionals & academics pursuing scholarly excellence.",
+"facts": {
+"duration": "9 Semesters / 3 Years",
+"funding": "Financial Aid & Scholarships"
+},
+"hash": "c17177c5038dda48",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "eadcb27a79c6",
 "url": "https://www.unitar.my/programmes/postgraduate-study/doctorate",
-"title": "Research-Based Doctorate (PhD) Programmes in Malaysia | UNITAR",
+"title": "Research-Based Doctorate (PhD) Programmes in Malaysia",
 "uni": "I4405276844",
 "uni_name": "UNITAR International University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -3409,10 +2052,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "UNITAR Malaysia offers PhD programmes—conventional or online—in specialised research areas like Business, Education, Management, and more. Apply today!",
+"facts": {
+"duration": "9 Semesters / 3 years",
+"funding": "Financial Aid & Scholarships"
+},
 "hash": "9f4f83a28626cd65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3422,10 +2070,9 @@
 "uni": "I4405276844",
 "uni_name": "UNITAR International University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -3435,16 +2082,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore postgraduate master degrees programs in Malaysia tailored to your career goals at UNITAR. Earn your master degree online or on-campus. Learn more!",
+"facts": {
+"funding": "For those who are keen to apply for financial aid, UNITAR offers various scholarships and also accepts applicants who are funded via the EPF Account II Withdrawal.",
+"duration": "3 Semesters / 1 Year"
+},
 "hash": "101febec19df14ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "6899bbba3fcc",
 "url": "https://www.unitar.my/programmes/postgraduate-study/postgraduate-diploma",
-"title": "Postgraduate Diploma in Education (PGDE) Online | UNITAR",
+"title": "Postgraduate Diploma in Education (PGDE) Online",
 "uni": "I4405276844",
 "uni_name": "UNITAR International University",
 "country": "MY",
@@ -3466,20 +2118,25 @@
 "UNITAR University College Kuala Lumpur (R3/0414/4/0041)(07/2027) (A8129)",
 "(R3/0414/4/0041)(07/2027) (A8129)"
 ],
-"hash": "414b22b05c863717",
+"summary": "Earn your Postgraduate Diploma in Education (PGDE) at UNITAR. Study online with flexibility & advance to a Master’s with credit transfer. Apply now!",
+"facts": {
+"duration": "3 Semesters / 1 Year",
+"funding": "Enjoy competitive tuition fees and financial aid options including PTPTN, KWSP, and UNITAR scholarships."
+},
+"hash": "79a24d17c90faf58",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "d2ec94a8d39d",
 "url": "https://www.misi.edu.my/full-time-master/faq",
-"title": "FAQ - MISI UniversityFAQ - MISI University",
+"title": "Full Time Master - FAQ",
 "uni": "I4405277181",
 "uni_name": "MISI University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
@@ -3488,20 +2145,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "08e8dbc146917820",
+"summary": "While students with 3 to 8 years of work experience are in the best position to leverage the MSCM program, we have admitted students with less experience than this, including some directly from undergraduate studies.",
+"facts": {
+"funding": "In addition to this, there are also some industry sponsored scholarships available to qualified students.",
+"duration": "Should EMGS advise you at a later stage in the application process the need for you to take the English Test, you can still be admitted to the MSCM program but it is mandatory that you take the ELR within 6 months of arrival in Malaysia, test options are i.e."
+},
+"hash": "2025baac088e0312",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "2a11dd542862",
 "url": "https://www.misi.edu.my/part-time-master",
-"title": "Part Time Master in Supply Chain Management - MISI UniversityPart Time Master in Supply Chain Management - MISI University",
+"title": "Part Time Master in Supply Chain Management",
 "uni": "I4405277181",
 "uni_name": "MISI University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
@@ -3510,16 +2172,23 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "71689d61186c8aa2",
+"summary": "Get a Master while working. Improve your supply chain skills. Be part of the Massachusetts Institute of Technology (MIT) Global SCALE network community.",
+"facts": {
+"funding": "MYR 63,250 with 50% scholarship available",
+"duration": "Allows between 2 years to complete the program",
+"language": "Personally, the subjects taught in MISI are very relevant to the current industry requirements.",
+"tuition": "Payable – RM 2,200 registration fee (with early bird RM 2,000 reduction)"
+},
+"hash": "3ad082f63fd22ff4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "a291f62c25b0",
 "url": "https://www.misi.edu.my/part-time-master/faq",
-"title": "FAQ - MISI UniversityFAQ - MISI University",
+"title": "Part Time Master - FAQ",
 "uni": "I4405277181",
 "uni_name": "MISI University",
 "country": "MY",
@@ -3530,16 +2199,21 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "0850bff37046b19d",
+"summary": "Admission to the Program is open to students who hold a minimum first degree (in any discipline) from an accredited university.",
+"facts": {
+"funding": "Where applicable, letter of offer will include MISI scholarship",
+"tuition": "Student pays registration fee RM 2,200"
+},
+"hash": "f36ce6696f5a7de7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "36c0181c2402",
 "url": "https://www.misi.edu.my/yayasan-sultan-iskandar-johor-scholarship-for-malaysians-seeking-enrolment-into-the-mit-malaysia-master-of-science-in-supply-chain-management-program",
-"title": "Yayasan Sultan Iskandar Johor Scholarship for Malaysians Seeking Enrolment into the MIT-Malaysia Master of Science in Supply Chain Management program - MISI UniversityYayasan Sultan Iskandar Johor Scholarship for Malaysians Seeking Enrolment into the MIT-Malaysia Master of Science in Supply Chain Ma",
+"title": "Yayasan Sultan Iskandar Johor Scholarship for Malaysians Seeking Enrolment into the MIT-Malaysia Master of Science in Supply Chain Management program",
 "uni": "I4405277181",
 "uni_name": "MISI University",
 "country": "MY",
@@ -3552,40 +2226,22 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "999ba88176f5b4ca",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
+"summary": "MISI is honoured to have received a full scholarship award for the MIT-Malaysia Master of Science in Supply Chain Management (MSCM) program from Yayasan Sultan…",
+"facts": {
+"funding": "Yayasan Sultan Iskandar Johor Scholarship for Malaysians Seeking Enrolment into the MIT-Malaysia Master of Science in Supply Chain Management program - MISI University",
+"tuition": "YSIJ will pay the full MSCM fee and a subsistence allowance of RM2,500 per month.",
+"duration": "There is no service contract with the YSIJ but the student, upon graduation, must work in Malaysia for a period of 5 years."
 },
-{
-"id": "292ab6d6f744",
-"url": "https://amu.edu.my/admission-process",
-"title": "Admission Process - Asia Metropolitan UniversityVisit our FacebookVisit our InstagramVisit our YouTube channelclosealign-justifychevron-downchevron-circle-uplinkedinfacebookpinterestyoutubersstwitterinstagramfacebook-blankrss-blanklinkedin-blankpinterestyoutubetwitterinstagram",
-"uni": "I4405277267",
-"uni_name": "Asia Metropolitan University",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [
-"Upon receiving the Letter of Offer, students must ensure that they accept the offer before the deadline by making payment for the necessary tuition fee and visa application fee as stated in the letter."
-],
-"hash": "9856487271ded82b",
+"hash": "97b68f4a7e1698d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "0144a8fd0b5d",
 "url": "https://amu.edu.my/apply-with-apel",
-"title": "Apply with APEL - Asia Metropolitan UniversityVisit our FacebookVisit our InstagramVisit our YouTube channelclosefile-obookmarkalign-justifyeditcheck-circlechevron-downtrophyenvelopechevron-circle-upgraduation-capbooklinkedinfacebookpinterestyoutubersstwitterinstagramfacebook-blankrss-blanklinkedin-",
+"title": "Apply with APEL",
 "uni": "I4405277267",
 "uni_name": "Asia Metropolitan University",
 "country": "MY",
@@ -3600,30 +2256,14 @@
 "snippets": [
 "However, for those who have the certificate issued before 1 January 2023, the validity ends on 31 December 2027."
 ],
+"summary": "Turn your professional skills and experience into academic credits through our Assessment of Prior Experiential Learning (APEL) process.",
+"facts": {
+"duration": "Must be 21 years old and above"
+},
 "hash": "d827b379325a7ec3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "a79b33065d4b",
-"url": "https://amu.edu.my/campus-life/scholarship-and-financial-aid",
-"title": "Scholarship and Financial Aid - Asia Metropolitan UniversityVisit our FacebookVisit our InstagramVisit our YouTube channelclosealign-justifychevron-downchevron-circle-upchevron-downlinkedinfacebookpinterestyoutubersstwitterinstagramfacebook-blankrss-blanklinkedin-blankpinterestyoutubetwitterinstagra",
-"uni": "I4405277267",
-"uni_name": "Asia Metropolitan University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "59faf03089d83e5c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -3635,7 +2275,6 @@
 "country": "MY",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -3644,16 +2283,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Doctor of Philosophy in Management (PhD) programme aims at advancing leadership.",
+"facts": {
+"funding": "Attractive Scholarships Available",
+"duration": "Full Time: 72 months"
+},
 "hash": "5c77a52abac14f1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "43795487494e",
 "url": "https://amu.edu.my/programme/doctor-of-philosophy-in-management-phd",
-"title": "Doctor of Philosophy in Management - Asia Metropolitan UniversityVisit our FacebookVisit our InstagramVisit our YouTube channelclosealign-justifychevron-downchevron-circle-uppencilfile-emptygraduation-hathistorylayerslinkedinfacebookpinterestyoutubersstwitterinstagramfacebook-blankrss-blanklinkedin-",
+"title": "Doctor of Philosophy in Management",
 "uni": "I4405277267",
 "uni_name": "Asia Metropolitan University",
 "country": "MY",
@@ -3668,16 +2312,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "The Doctor of Philosophy in Management (PhD Management) programme equips graduates to become transformative leaders who shape the future of management.",
+"facts": {
+"duration": "Minimum 3 Years (Full Time) | Minimum 4 Years (Part Time)"
+},
 "hash": "e02c62ad5b4da71d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "ff8e19f88f55",
 "url": "https://www.umwales.edu.my/admissions",
-"title": "Admissions - UM-Wales",
+"title": "UM-Wales",
 "uni": "I4405278123",
 "uni_name": "Universiti Malaya-Wales",
 "country": "MY",
@@ -3698,16 +2346,22 @@
 "Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
 "100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
 ],
+"summary": "Join Us If you want more information or are ready to take the next step, get in touch. We’ll guide you through the process so you can soon begin the next part of your journey. Intakes Scholarships & Financial Aids Fees Accomodation Apply Now",
+"facts": {
+"funding": "Scholarships & Financial Aids",
+"duration": "I have been a student in Computer Science for over 2 years now, and have come to understand the struggles, requirements and expectations of each student, whether they are academic, personal, or related to one’s future.",
+"tuition": "5. At least one of the authors must register (pay the participation fee) for the conference before 2nd August 2021, to attend and present their papers."
+},
 "hash": "ed46471683a2a056",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "33bc375964a1",
 "url": "https://www.umwales.edu.my/admissions/apply-now",
-"title": "Apply Now - UM-Wales",
+"title": "UM-Wales",
 "uni": "I4405278123",
 "uni_name": "Universiti Malaya-Wales",
 "country": "MY",
@@ -3729,16 +2383,22 @@
 "Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
 "100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
 ],
+"summary": "The UM-Wales Family is Waiting to Welcome You To start the admissions process, simply fill out the form below, and you are one step closer to achieving your goals. Application Form Select Programme of interestFoundation – Foundation in ArtsFoundation – Foundation in Arts (ODL)Foundation – Foundation",
+"facts": {
+"tuition": "Registration fee of RM400 (non-refundable)",
+"funding": "Scholarships Malaysia",
+"duration": "I have been a student in Computer Science for over 2 years now, and have come to understand the struggles, requirements and expectations of each student, whether they are academic, personal, or related to one’s future."
+},
 "hash": "acabe42355e234b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "238d959e36df",
 "url": "https://www.umwales.edu.my/admissions/scholarships-malaysia",
-"title": "Scholarships Malaysia for UK Education - IUMW",
+"title": "Scholarships Malaysia for UK Education",
 "uni": "I4405278123",
 "uni_name": "Universiti Malaya-Wales",
 "country": "MY",
@@ -3760,16 +2420,22 @@
 "Authors who received a “Conditionally Accepted” or “Awaiting Decision” notification are requested to resubmit their revised (final) manuscripts before a specified date (the tentative deadline is 2nd August 2021).",
 "Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester."
 ],
+"summary": "IUMW offer a wide range of scholarships in Malaysia, fee waivers, study loans to assist students in pursuing their higher education at IUMW.",
+"facts": {
+"funding": "Scholarships Malaysia",
+"duration": "Senior Citizens: Age 60 years old and above.",
+"tuition": "40% off tuition fees10% off tuition fees"
+},
 "hash": "b4bf2ec153aec14a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "8fa91574a1d2",
 "url": "https://www.umwales.edu.my/admissions/scholarships-malaysia/financial-support-services-epf-withdrawal-faq",
-"title": "Financial Support Services – EPF withdrawal FAQ - UM-Wales",
+"title": "Financial Support Services – EPF withdrawal FAQ",
 "uni": "I4405278123",
 "uni_name": "Universiti Malaya-Wales",
 "country": "MY",
@@ -3790,16 +2456,21 @@
 "Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
 "100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
 ],
+"summary": "1. What do I need to do to apply for EPF withdrawal? You should complete and submit the EPF withdrawal form to the Financial Support Office.2. When will the Financial Support Office submit the application to the EPF office? Upon receiving the application form, the Financial Support Officer will gath",
+"facts": {
+"duration": "I have been a student in Computer Science for over 2 years now, and have come to understand the struggles, requirements and expectations of each student, whether they are academic, personal, or related to one’s future.",
+"tuition": "5. At least one of the authors must register (pay the participation fee) for the conference before 2nd August 2021, to attend and present their papers."
+},
 "hash": "5b2ddb968381a0cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "28a5558cf32b",
 "url": "https://www.umwales.edu.my/admissions/scholarships-malaysia/financial-support-services-ptptn-faq",
-"title": "Financial Support Services PTPTN - FAQ - UM-Wales",
+"title": "Financial Support Services PTPTN – UM-Wales",
 "uni": "I4405278123",
 "uni_name": "Universiti Malaya-Wales",
 "country": "MY",
@@ -3821,23 +2492,27 @@
 "Authors who received a “Conditionally Accepted” or “Awaiting Decision” notification are requested to resubmit their revised (final) manuscripts before a specified date (the tentative deadline is 2nd August 2021).",
 "Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester."
 ],
+"summary": "1. How do I apply for the PTPTN loan? The applicant must be a Malaysian citizen. The applicant must be 45 years old or below at the time of application. The application must fulfill the requirements of the programme’s entry qualification, as set by the Ministry of Education Malaysia (MOE) and the Ma",
+"facts": {
+"duration": "The applicant must be 45 years old or below at the time of application.",
+"tuition": "Yes, students who are applying/ or who have applied for the PTPTN loan are required to pay their current outstanding fees by every 7th of the month."
+},
 "hash": "99081989647ce9e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "8ef4d53b1641",
 "url": "https://www.umwales.edu.my/odl-masters",
-"title": "ODL Masters Degree - UM-Wales",
+"title": "ODL Masters Degree – UM-Wales",
 "uni": "I4405278123",
 "uni_name": "Universiti Malaya-Wales",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -3852,16 +2527,21 @@
 "Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
 "100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
 ],
+"summary": "Select Programme of interestFoundation - Foundation in ArtsFoundation - Foundation in Arts (ODL)Foundation - Foundation in ScienceFoundation - Foundation in Science (ODL)Degree - Bachelor of Professional Communication (Honours)Degree - Bachelor of Computer Science (Honours)Degree - Bachelor of Infor",
+"facts": {
+"duration": "I have been a student in Computer Science for over 2 years now, and have come to understand the struggles, requirements and expectations of each student, whether they are academic, personal, or related to one’s future.",
+"tuition": "5. At least one of the authors must register (pay the participation fee) for the conference before 2nd August 2021, to attend and present their papers."
+},
 "hash": "7cc20e603ffc2c63",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "1a467fc86098",
 "url": "https://www.umwales.edu.my/postgraduate",
-"title": "Postgraduate - UM-Wales",
+"title": "UM-Wales",
 "uni": "I4405278123",
 "uni_name": "Universiti Malaya-Wales",
 "country": "MY",
@@ -3882,16 +2562,21 @@
 "Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
 "100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
 ],
+"summary": "Postgraduate Studies at UM-Wales Great careers don’t happen by accident, so take charge of your future today. Whether you want to enhance your career prospects or further your subject expertise, now is the time to take that first step. Our courses are currently taught online or through a combination",
+"facts": {
+"duration": "I have been a student in Computer Science for over 2 years now, and have come to understand the struggles, requirements and expectations of each student, whether they are academic, personal, or related to one’s future.",
+"tuition": "5. At least one of the authors must register (pay the participation fee) for the conference before 2nd August 2021, to attend and present their papers."
+},
 "hash": "1597bfcb2588f5c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "c2bfa3435126",
 "url": "https://www.umwales.edu.my/postgraduate/postgraduate-studies",
-"title": "Postgraduate Studies - UM-Wales",
+"title": "Postgraduate Studies – UM-Wales",
 "uni": "I4405278123",
 "uni_name": "Universiti Malaya-Wales",
 "country": "MY",
@@ -3913,60 +2598,45 @@
 "Except for (a) above, 100% of tuition fee and resource fee will be refunded if the official withdrawal is submitted before commencement of the semester.",
 "100% of tuition fee and resource fee are transferable if official deferment request is submitted before commencement of the semester."
 ],
+"summary": "Prepare for the future Postgraduate study can be rewarding in its own right; but it will also open doors, enhance your career prospects, and strengthen your employment opportunities. Take charge of your future with a postgraduate programme at UM-Wales. We put employability at the core of all that we",
+"facts": {
+"duration": "I have been a student in Computer Science for over 2 years now, and have come to understand the struggles, requirements and expectations of each student, whether they are academic, personal, or related to one’s future.",
+"tuition": "5. At least one of the authors must register (pay the participation fee) for the conference before 2nd August 2021, to attend and present their papers."
+},
 "hash": "2849d7e2d8fd43fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "47de69ab0833",
 "url": "https://inos.umt.edu.my/a-story-of-perseverance-from-felda-settler-orphan-to-doctorate",
-"title": "A Story of Perseverance : From Felda Settler Orphan to Doctorate - INOS UMT | Institut Oseanografi dan Sekitaran",
+"title": "A Story of Perseverance : From Felda Settler Orphan to Doctorate – INOS UMT",
 "uni": "I4405280465",
 "uni_name": "Institut Oseanografi dan Sekitaran",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Written by: Siti Tafzilmeriam Binti Sheikh Abdul Kadir",
+"facts": {
+"duration": "Nurulafifah Yahya, a 34-year-old from Felda Maokil, Johor, who studied marine science at Institute Oceanography and Environment (INOS), Universiti Malaysia Terengganu, has become the first woman from Felda Maokil in history to earn a doctorate."
+},
 "hash": "789168ca3ba6c345",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "13959f997897",
-"url": "https://inos.umt.edu.my/global-recognition-inos-proudly-celebrates-prof-aidys-australia-awards-fellowship",
-"title": "Global Recognition: INOS Proudly Celebrates Prof. Aidy's Australia Awards Fellowship - INOS UMT | Institut Oseanografi dan Sekitaran",
-"uni": "I4405280465",
-"uni_name": "Institut Oseanografi dan Sekitaran",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanitarian",
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "7b507f0093c0cf66",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-17T06:13:13+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "2595dfd7042f",
 "url": "https://www.unikl.edu.my/apply/master-phd",
-"title": "Master & PhD - Universiti Kuala Lumpurtiktok",
+"title": "Master & PhD – Universiti Kuala Lumpur",
 "uni": "I4528857",
 "uni_name": "University of Kuala Lumpur",
 "country": "MY",
@@ -3983,16 +2653,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Home Section Menu Foundation Diploma Bachelor Master & PhD Transfer Degree Short Courses Flexible Courses Professional Certificates Ulul Albab Programmes Programmes Offered This page lists many of our academic areas — with links to programme summary pages that describe what’s offered, how to apply, ",
+"facts": {},
 "hash": "1058aedbe9bc629f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "4ffb415de35f",
 "url": "https://www.unikl.edu.my/category/master/electrical-master",
-"title": "Electrical - Universiti Kuala Lumpurtiktok",
+"title": "Electrical – Universiti Kuala Lumpur",
 "uni": "I4528857",
 "uni_name": "University of Kuala Lumpur",
 "country": "MY",
@@ -4006,104 +2678,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Everything that I learned at UniKL really helped put me above the competition in the field of business management.",
+"facts": {},
 "hash": "3670785c707995db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "d2f0243f5b24",
-"url": "https://www.unikl.edu.my/category/postgraduate/aerospace-postgraduate",
-"title": "Aerospace - Universiti Kuala Lumpurtiktok",
-"uni": "I4528857",
-"uni_name": "University of Kuala Lumpur",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "3670785c707995db",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "4aaa2c21c87e",
-"url": "https://www.unikl.edu.my/category/postgraduate/business-postgraduate",
-"title": "Business - Universiti Kuala Lumpurtiktok",
-"uni": "I4528857",
-"uni_name": "University of Kuala Lumpur",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "3670785c707995db",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "348f41b4b30a",
-"url": "https://www.unikl.edu.my/category/postgraduate/computing-it-postgraduate",
-"title": "Computing (IT) - Universiti Kuala Lumpurtiktok",
-"uni": "I4528857",
-"uni_name": "University of Kuala Lumpur",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "3670785c707995db",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "d3b10fed4038",
-"url": "https://www.unikl.edu.my/category/postgraduate/research-postgraduate",
-"title": "By Research - Universiti Kuala Lumpurtiktok",
-"uni": "I4528857",
-"uni_name": "University of Kuala Lumpur",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "3670785c707995db",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "b8375fe5e7cb",
 "url": "https://www.unikl.edu.my/postgraduate-admission",
-"title": "Postgraduate Admission - Universiti Kuala Lumpurtiktok",
+"title": "Postgraduate Admission – Universiti Kuala Lumpur",
 "uni": "I4528857",
 "uni_name": "University of Kuala Lumpur",
 "country": "MY",
@@ -4120,11 +2706,13 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "93512a7ed750fbe8",
+"summary": "Home Dive into your postgrade journey online, right here! For details & application, CLICK your prefered programme below: Master & PhD Programmes Master (Coursework) Master of Business Administration Master of Business Administration (Entrepreneurship) Master of Public Health Master of Science in Pu",
+"facts": {},
+"hash": "eafd5763e018596f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "ac83fb83df66",
@@ -4135,7 +2723,6 @@
 "country": "MY",
 "kind": "research_position",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -4143,11 +2730,13 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "1a956a202986e5f2",
+"summary": "Nurul Aina Anahar, a PhD candidate from Universiti Teknologi Malaysia, received the IKM Research Prize in Polymer and Materials Science 2026 for her research on hybrid composite materials. The award recognizes her outstanding ability and contributions to the field of polymer and materials science. H",
+"facts": {},
+"hash": "1555f3857473e795",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "91d0fd38af23",
@@ -4156,9 +2745,8 @@
 "uni": "I4576418",
 "uni_name": "University of Technology Malaysia",
 "country": "MY",
-"kind": "research_position",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -4169,157 +2757,15 @@
 "Ji Zhang returns with practical command of crystal growth, soft-chemical exfoliation and nanoscale characterisation, together with less visible skills: planning experiments against a deadline, troubleshooting quickly and presenting unfinished work to an international audience.",
 "Ji Zhang, who expects to complete his PhD in 2027, returns with techniques, instincts and contacts that no literature review could have supplied, convinced that a research career is best built alongside those who built the field."
 ],
-"hash": "c225a380651c7547",
+"summary": "A UTM PhD student, Tai Ji Zhang, spent 61 days at Japan's National Institute for Materials Science (NIMS) as a recipient of the NIMS Internship Program, where he learned to make and measure nanomaterials. During his stay, he gained hands-on experience with various instruments and techniques, includi",
+"facts": {
+"duration": "Once I started asking properly, the two months opened up.”"
+},
+"hash": "69a6c338dc4e293f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "f6375fedd990",
-"url": "https://www.utm.my/utm-and-the-access-group-malaysia-award-access-scholarship",
-"title": "UTM and The Access Group Malaysia award Access Scholarship – UTM NewsHub",
-"uni": "I4576418",
-"uni_name": "University of Technology Malaysia",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "33cdc4736bc7c013",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "a193b42fcbb1",
-"url": "https://www.unisza.edu.my/admission",
-"title": "Admission – UniSZA",
-"uni": "I51569856",
-"uni_name": "Sultan Zainal Abidin University",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "bc325e7c114186f8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "bf0759a3ea2f",
-"url": "https://www.unisza.edu.my/admission/sponsorships-financial-aids",
-"title": "Sponsorships & Financial Aids – UniSZA",
-"uni": "I51569856",
-"uni_name": "Sultan Zainal Abidin University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "78b8a9a839aaf1be",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "684c4b04a7a9",
-"url": "https://www.unisza.edu.my/job-vacancy-announcement-for-academic-staff",
-"title": "JOB VACANCY ANNOUNCEMENT FOR  ACADEMIC STAFF – UniSZA",
-"uni": "I51569856",
-"uni_name": "Sultan Zainal Abidin University",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"5. Applications that do not receive any feedback within six (6) months from the closing date of the job advertisement will be considered unsuccessful."
-],
-"hash": "4a9fcc858005c555",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "65ae01e170c8",
-"url": "https://www.unisza.edu.my/ms/job-vacancy-announcement-for-academic-staff-2",
-"title": "JOB VACANCY ANNOUNCEMENT FOR ACADEMIC STAFF – UniSZA",
-"uni": "I51569856",
-"uni_name": "Sultan Zainal Abidin University",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"5. Applications that do not receive any feedback within six (6) months from the closing date of the job advertisement will be considered unsuccessful."
-],
-"hash": "4a9fcc858005c555",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "43c98dc24204",
-"url": "https://www.ucsiuniversity.edu.my/geo/partner-scholarships",
-"title": "Partner Scholarships",
-"uni": "I55285296",
-"uni_name": "UCSI University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "02f566a8ee7ff9e3",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "e428502920c2",
-"url": "https://www.ucsiuniversity.edu.my/graduate-attributes",
-"title": "Graduate Attributes",
-"uni": "I55285296",
-"uni_name": "UCSI University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "d5f0887874e467e3",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "0216d9f0866b",
@@ -4337,10 +2783,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "At the helm of UCSI University’s postgraduate community and programmes is the Office of Postgraduate Studies – an office that acts as a liaison between the faculties and postgraduate learners. The Office is entrusted with the responsibility of coordinating, promoting and managing all activities – pe",
+"facts": {
+"funding": "Scholarships & Financial Aid (Malaysian)"
+},
 "hash": "3ca5fe70281259d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4359,10 +2809,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "In undertaking this programme, I hope to gain advanced skills in business scientific research methods and the critical thinking process, which is pertinent...",
+"facts": {
+"funding": "Scholarships & Financial Aid (Malaysian)"
+},
 "hash": "a6eb44b8ce5d895f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4388,10 +2842,15 @@
 "Able to start in Jan 2024",
 "Deadline: 30 October 2024 | Last Update: 31 July 2024"
 ],
+"summary": "Faculty/Department: UCSI Graduate Business School (GBS) Campus: Kuala Lumpur No Name and Email of Supervisor(s) Research Project Title & Funding Agency Monthly Stipend & Duration Academic and Research Skills Requirements 1",
+"facts": {
+"funding": "NoName and Email of Supervisor(s)Research Project Title & Funding AgencyMonthly Stipend & DurationAcademic and Research Skills Requirements",
+"duration": "RM 1500/month up to 12 months"
+},
 "hash": "dd49afb8f1f1ff1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4411,30 +2870,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "In undertaking this programme, I hope to gain advanced skills in business scientific research methods and the critical thinking process, which is pertinent...",
+"facts": {
+"funding": "UCSI University Trust Graduate Scholarship have made my dream come true, the scholarship covered all of my tuition as well as provided a monthly stipend."
+},
 "hash": "5bf62ad6737024c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "6672ab442c4a",
-"url": "https://www.ucsiuniversity.edu.my/scholarship-and-financial-aid-malaysian-students",
-"title": "Scholarship and Financial Aid for Malaysian Students",
-"uni": "I55285296",
-"uni_name": "UCSI University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "e646d0d59591bfe1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4459,23 +2902,29 @@
 "snippets": [
 "2027 Fee Structure"
 ],
+"summary": "Study MSc in Acupuncture, the first and only part-time programme in Malaysia designed for working professionals.",
+"facts": {
+"funding": "Scholarship & Bursary",
+"duration": "1.5 – 3 years (Full-time)",
+"tuition": "All listed fees are exclusive of the 6% Sales and Service Tax (SST), which will be applied to all international students where applicable.",
+"language": "All the courses are taught in English."
+},
 "hash": "a9271c994e6c66d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "31d9aac609aa",
 "url": "https://imu.edu.my/academics/postgraduates/counselling-master",
-"title": "Counselling (Master) - IMU University",
+"title": "Counselling (Master)",
 "uni": "I62370553",
 "uni_name": "IMU University",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "medicine",
@@ -4487,10 +2936,16 @@
 "snippets": [
 "2027 Fee Structure"
 ],
+"summary": "Counsellors dedicate their expertise to assisting clients dealing with various personal challenges and issues, which significantly impacts the overall well-being of their communities.",
+"facts": {
+"funding": "Scholarship & Bursary",
+"duration": "2 – 5 years (Full-Time)",
+"tuition": "All listed fees are exclusive of the 6% Sales and Service Tax (SST), which will be applied to all international students where applicable."
+},
 "hash": "ef91e4129e619230",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4515,10 +2970,16 @@
 "snippets": [
 "2027 Fee Structure"
 ],
+"summary": "Deepen your expertise and master research techniques. Join IMU's MSc or PhD in Medical and Health Sciences.",
+"facts": {
+"funding": "Scholarship & Bursary",
+"duration": "1 year (Full-time)",
+"tuition": "All listed fees are exclusive of the 6% Sales and Service Tax (SST), which will be applied to all international students where applicable."
+},
 "hash": "0c084b4a96a77dd0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4543,10 +3004,16 @@
 "snippets": [
 "2027 Fee Structure"
 ],
+"summary": "IMU's MSc in Molecular Medicine offers an advanced training in cellular and molecular biology, genetics and drug development, and treatment.",
+"facts": {
+"funding": "Scholarship & Bursary",
+"duration": "1 year (Full-time)",
+"tuition": "All listed fees are exclusive of the 6% Sales and Service Tax (SST), which will be applied to all international students where applicable."
+},
 "hash": "da4eed1864906a20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4572,10 +3039,16 @@
 "2027 Fee Structure",
 "When is the application deadline?"
 ],
+"summary": "Elevate your pharmacy career: IMU's Master in Pharmacy Practice enhances your skills and significantly impacts your professional trajectory.",
+"facts": {
+"funding": "Scholarship & Bursary",
+"duration": "1 year (Full-time)",
+"tuition": "All listed fees are exclusive of the 6% Sales and Service Tax (SST), which will be applied to all international students where applicable."
+},
 "hash": "fcd5d5f9e3a9fda6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4587,8 +3060,7 @@
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "public-health",
@@ -4600,16 +3072,23 @@
 "snippets": [
 "2027 Fee Structure"
 ],
+"summary": "Advance your public health career. IMU's MSc in Public Health empowers you to uplift community health. Enrol today.",
+"facts": {
+"funding": "Scholarship & Bursary",
+"duration": "1 year (Full-time)",
+"language": "This programme is taught in collaboration with various Public Health Departments under the Ministry of Health, Kuala Lumpur City Council, non-governmantal organisations and other public health-related institutions.",
+"tuition": "Additional tuition fee of approximately USD 10,000"
+},
 "hash": "c6592b9db6244b64",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "32fdf47d025f",
 "url": "https://imu.edu.my/admissions/financial-aid",
-"title": "Financial Aid - IMU University",
+"title": "Financial Aid",
 "uni": "I62370553",
 "uni_name": "IMU University",
 "country": "MY",
@@ -4631,16 +3110,21 @@
 "Students are responsible to pay tuition fees of every semester to IMU by deadline stated in the invoice.",
 "Applications open annually from the 8th of February to 8th of April."
 ],
+"summary": "Discover the financial support available to help you fund your IMU education. We offer various forms of need-based assistance to ensure that financial constraints don't hinder your academic pursuits.",
+"facts": {
+"funding": "Scholarship & Bursary",
+"duration": "Aged not more than 45 years on the date of application."
+},
 "hash": "cfff359c96caf37d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "39fac4f71052",
 "url": "https://imu.edu.my/admissions/scholarship-bursary",
-"title": "Scholarship & Bursary - IMU University",
+"title": "Scholarship & Bursary",
 "uni": "I62370553",
 "uni_name": "IMU University",
 "country": "MY",
@@ -4662,56 +3146,22 @@
 "23 May 2027 (For May/June 2027 sitting)",
 "The Foundation in Arts Scholarship recognises outstanding academic achievements in the 2026 SPM or 2026/2027 IGCSE/O-Level examinations."
 ],
+"summary": "Studying at university is a life-changing experience that often requires some support, which could help you achieve your dreams. At IMU, we offer a number of scholarships and bursaries to help you fully achieve your potential.",
+"facts": {
+"funding": "Scholarship & Bursary",
+"tuition": "Full Tuition Fee (100%) for full duration of programme; or",
+"duration": "Latest 3 years of Parents’ / Guardians’ BE Form / B Form of Lembaga Hasil Dalam Negeri (LHDN)"
+},
 "hash": "cc991e6aca57e5cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "ff2ae1a4ff53",
-"url": "https://www.unimap.edu.my/index.php/cn/admission-cn/postgraduate-cn?format=amp",
-"title": "Universiti Malaysia Perlis Official Website",
-"uni": "I65079550",
-"uni_name": "Universiti Malaysia Perlis",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "991919ee42ad2071",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "8d066efddaf2",
-"url": "https://www.unimap.edu.my/index.php/cn/admission-cn/undergraduate-cn?format=amp",
-"title": "Universiti Malaysia Perlis Official Website",
-"uni": "I65079550",
-"uni_name": "Universiti Malaysia Perlis",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "8723199181db5e43",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "1912513ba91b",
 "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/doctor-of-education",
-"title": "Doctor of Education - Open University Malaysia",
+"title": "Doctor of Education",
 "uni": "I72700828",
 "uni_name": "Open University Malaysia",
 "country": "MY",
@@ -4727,16 +3177,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "a1253f9c14e43aae",
+"summary": "Doctor of Education program prepares education scholars and leaders for the 21st century as it provides rigorous teaching in various areas in education, and research training that equips graduates to have broad impact in the worlds of policy and practice.",
+"facts": {
+"duration": "12 Semesters / 4 Years 0 Months",
+"tuition": "Processing fee: RM50"
+},
+"hash": "7306fa2eb115b813",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "4f8079e02aa7",
 "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/doctor-of-nursing",
-"title": "Doctor of Nursing - Open University Malaysia",
+"title": "Doctor of Nursing",
 "uni": "I72700828",
 "uni_name": "Open University Malaysia",
 "country": "MY",
@@ -4753,23 +3208,27 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "66d40e072ed6b4e7",
+"summary": "Doctor of Nursing program is for nurses to pursue their career pathway in clinical, education and research, while honing their critical and analytical thinking and decision making skills.",
+"facts": {
+"duration": "12 Semesters / 4 Years 0 Months",
+"tuition": "Processing fee: RM50"
+},
+"hash": "190b6c552c9f8d3c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "9db6fa8390d0",
 "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-in-data-science",
-"title": "Master in Data Science - Open University Malaysia",
+"title": "Master in Data Science",
 "uni": "I72700828",
 "uni_name": "Open University Malaysia",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "computer-science",
@@ -4779,46 +3238,54 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "d67fa7d266e51f68",
+"summary": "The Master in Data Science (MDS) program is meticulously designed to equip students with advanced knowledge and skills in data science, ensuring they are well-prepared for various professions requiring expertise in this field.",
+"facts": {
+"duration": "6 Semesters / 2 Years",
+"tuition": "Processing fee: RM50"
+},
+"hash": "8f85cf7a79f159da",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "c83cd06ad4a8",
 "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-counselling",
-"title": "Master of Counselling - Open University Malaysia",
+"title": "Master of Counselling",
 "uni": "I72700828",
 "uni_name": "Open University Malaysia",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "social-sciences"
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "ac545f48d54bb6d1",
+"summary": "The Master of Counselling (MC) degree is designed to meet the needs of those who interested in pursuing their studies at higher level in the area of counselling.",
+"facts": {
+"duration": "7 semesters / 2 years 4 months",
+"tuition": "Processing fee: RM50"
+},
+"hash": "13c1f4f690f33073",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "d05577e6c139",
 "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-education",
-"title": "Master of Education - Open University Malaysia",
+"title": "Master of Education",
 "uni": "I72700828",
 "uni_name": "Open University Malaysia",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -4828,23 +3295,27 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "350ed82c538ea81e",
+"summary": "The Master of Education is especially suited for teachers, school principals, college lecturers and other education personnel who wish to equip themselves with up-to-date knowledge and specialized skills for continuous personal improvement as well as career enhancement in their professions.",
+"facts": {
+"duration": "6 Semesters / 2 Years 0 Months",
+"tuition": "Processing fee: RM50"
+},
+"hash": "b99050ae181116e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "3e3f72915009",
 "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-management",
-"title": "Master of Management - Open University Malaysia",
+"title": "Master of Management",
 "uni": "I72700828",
 "uni_name": "Open University Malaysia",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -4853,23 +3324,27 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "eae737a2b206e0fd",
+"summary": "The Master of Management programme is designed to provide you with highly commendable managerial skills and competences to enhance your managerial career and professional development.",
+"facts": {
+"duration": "6 Semesters / 2 Years 0 Months",
+"tuition": "Processing fee: RM50"
+},
+"hash": "e0ec594e0d473553",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "49305392b09c",
 "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-nursing",
-"title": "Master of Nursing - Open University Malaysia",
+"title": "Master of Nursing",
 "uni": "I72700828",
 "uni_name": "Open University Malaysia",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "medicine",
@@ -4880,23 +3355,27 @@
 "snippets": [
 "Unfortunately, we require that your undergraduate degree be conferred no later than the application deadline, which is typically latest by December."
 ],
-"hash": "ea89c880cc13cc4a",
+"summary": "The Master of Nursing aims to produce nurse graduates who are capable nurse leaders to respond effectively and timely in the current complex health care environment.",
+"facts": {
+"duration": "6 Semesters / 2 Years 0 Months",
+"tuition": "Processing fee: RM50"
+},
+"hash": "ba5719099c72036a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "f1ee65f4bcda",
 "url": "https://www.oum.edu.my/programmes-offered-at-oum/postgraduate/master-of-psychology",
-"title": "Master of Psychology - Open University Malaysia",
+"title": "Master of Psychology",
 "uni": "I72700828",
 "uni_name": "Open University Malaysia",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "social-sciences",
@@ -4904,63 +3383,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "d58d5405bea67cc9",
+"summary": "The Master of Psychology (MPSY) programme is specially designed to expand your knowledge, sharpen your critical thinking skills and teach you how to evaluate problems and find solutions.",
+"facts": {
+"duration": "6 Semesters / 2 Years 0 Months",
+"tuition": "Processing fee: RM50"
+},
+"hash": "7417e8602bf365ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "74ad3d574506",
-"url": "http://www.uniten.edu.my/admission",
-"title": "Admission | UNITEN",
-"uni": "I79156528",
-"uni_name": "Universiti Tenaga Nasional",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Application Open",
-"Application Close",
-"January 2027 Intake",
-"14 December 2026 – 10 January 2027"
-],
-"hash": "3b9791b926e26a55",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "ff997b82ed9b",
-"url": "http://www.uniten.edu.my/apply-now",
-"title": "Apply Now | UNITEN",
-"uni": "I79156528",
-"uni_name": "Universiti Tenaga Nasional",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "16f4914929b045ff",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "27827d0b8712",
 "url": "https://apply.uniten.edu.my/myuniten",
-"title": "Home - UNITEN Online Application System",
+"title": "UNITEN Online Application System",
 "uni": "I79156528",
 "uni_name": "Universiti Tenaga Nasional",
 "country": "MY",
@@ -4973,30 +3410,12 @@
 "snippets": [
 "January 2027 (Structure A)"
 ],
+"summary": "",
+"facts": {},
 "hash": "a1a31fb7ebb50138",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "7955cc0d1e55",
-"url": "https://uitm.edu.my/en/admission/programmes/part-time-distance-learning",
-"title": "Part Time Distance Learning",
-"uni": "I82724352",
-"uni_name": "Universiti Teknologi MARA",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "bad1970cf0bc59bf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -5016,11 +3435,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "dffcec04bce69ca5",
+"summary": "Explore advanced learning opportunities with our Postgraduate programs. Enhance your skills, grow your career, and join a vibrant academic community today",
+"facts": {
+"funding": "UiTM is very committed to facilitating scholarship funding and assistance for postgraduate students."
+},
+"hash": "3570033142e1ec34",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "f90948518465",
@@ -5038,11 +3461,13 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "4ad9769a1f01ecd7",
+"summary": "Unlock your potential with Pre-Diploma programs designed to prepare you for academic success. Explore diverse courses and jumpstart your future today!",
+"facts": {},
+"hash": "9ab83c6ca1b5e8a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "de92c18223de",
@@ -5058,108 +3483,22 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "76c6d97f3194c18e",
+"summary": "Unlock your potential with Pre-Graduate! Explore resources, guidance, and support tailored for students preparing for their academic journey",
+"facts": {},
+"hash": "461dd22069f029c0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "c1ceea923a93",
-"url": "https://uitm.edu.my/en/discover-uitm/career-vacancies",
-"title": "Career Vacancies",
-"uni": "I82724352",
-"uni_name": "Universiti Teknologi MARA",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "f1367124af4bca78",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "7d299d65033c",
-"url": "https://sunwayuniversity.edu.my/admissions/orientation//postgraduate-research/roles-and-responsibilities",
-"title": "Roles and Responsibilities | Orientation, Sunway University",
-"uni": "I84339108",
-"uni_name": "Sunway University",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"environment"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "cc2c267e3e43e950",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "94030afe46cb",
-"url": "https://sunwayuniversity.edu.my/admissions/orientation/postgraduate-research/milestone-journey",
-"title": "Milestones | Orientation, Sunway University",
-"uni": "I84339108",
-"uni_name": "Sunway University",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"environment"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "b45dd36af2b8b87e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "7070cba55307",
-"url": "https://sunwayuniversity.edu.my/admissions/orientation/postgraduate-research/research-ethics-workshop",
-"title": "Research Ethics Workshop | Orientation, Sunway University",
-"uni": "I84339108",
-"uni_name": "Sunway University",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"environment"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "5b7a69c9b7a69808",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "08ab77758307",
 "url": "https://sunwayuniversity.edu.my/explore/alumni/how-vei-thong-masters-phd-journey-marketing",
-"title": "How Vei Thong: From Master’s to PhD – A Journey in Marketing | Explore, Sunway University",
+"title": "How Vei Thong: From Master’s to PhD – A Journey in Marketing",
 "uni": "I84339108",
 "uni_name": "Sunway University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters",
 "doctoral"
@@ -5170,22 +3509,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "ac6ba1c92b4b2fc5",
+"summary": "After graduating as a top-performing student and earning the prestigious Tan Sri Sir Jeffrey Cheah Scholastic Award, my academic journey through the Master of Marketing programme at Sunway Business School has been truly transformative. It not only deepened my passion for marketing but also laid a po",
+"facts": {
+"duration": "After completing my Bachelor’s degree and exploring options for further studies, I was drawn to Sunway Business School’s Master of Marketing programme for its accelerated one-year duration and prestigious dual award partnership with Lancaster University."
+},
+"hash": "870af6cb628d0ddb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "b9c276d0e318",
 "url": "https://sunwayuniversity.edu.my/phd-scholarship-hungarian-nationals",
-"title": "PhD Scholarship for Hungarian Nationals | Sunway University",
+"title": "PhD Scholarship for Hungarian Nationals",
 "uni": "I84339108",
 "uni_name": "Sunway University",
 "country": "MY",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -5198,20 +3540,24 @@
 "Applications Open: 1 Jan 2026",
 "Deadline: 30 April 2026"
 ],
-"hash": "c23c7677410249a2",
+"summary": "Other Costs: Visa, travel, accommodation, and living expenses borne by the recipient",
+"facts": {
+"funding": "PhD Scholarship for Hungarian Nationals"
+},
+"hash": "072f4d968202dfe1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "29f480ba7973",
 "url": "https://sunwayuniversity.edu.my/research/postgraduate-research/Masters",
-"title": "Masters by Research | Research, Sunway University",
+"title": "Masters by Research",
 "uni": "I84339108",
 "uni_name": "Sunway University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
@@ -5222,22 +3568,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "7d77100f47248836",
+"summary": "Unleash your research potential and explore our diverse Masters by Research program areas.",
+"facts": {
+"funding": "Apply Now Doctoral Scholarships"
+},
+"hash": "b1e9cbf39ccb1462",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "a33d41b16810",
 "url": "https://sunwayuniversity.edu.my/research/postgraduate-research/PhD",
-"title": "PhD Programmes | Research, Sunway University",
+"title": "PhD Programmes",
 "uni": "I84339108",
 "uni_name": "Sunway University",
 "country": "MY",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -5246,22 +3595,25 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "e6829ce9c4d82292",
+"summary": "Unlock your full academic potential and embark on a transformative journey of knowledge creation and discovery at Sunway University.",
+"facts": {
+"funding": "Apply Now Doctoral Scholarships"
+},
+"hash": "9428ed71fdd235f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "0f237bba4d8a",
 "url": "https://sunwayuniversity.edu.my/research/postgraduate-research/doctoral-scholarships",
-"title": "Doctoral Scholarships Available | Research, Sunway University",
+"title": "Doctoral Scholarships Available",
 "uni": "I84339108",
 "uni_name": "Sunway University",
 "country": "MY",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -5272,11 +3624,16 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "9efe74f85f93bede",
+"summary": "Doctoral Scholarships AvailableEmbark on Your Research Journey at Sunway University Image",
+"facts": {
+"funding": "Doctoral Scholarships Available",
+"duration": "Cost of living allowance of RM3,000 per month for 36 months"
+},
+"hash": "86217320fa1018ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "d29b192045cb",
@@ -5329,7 +3686,7 @@
 {
 "id": "9fe5a10ac215",
 "url": "https://uthm.edu.my/en/join-us/admission/part-time-programmes",
-"title": "Part Time Programmes - Official Web Portal of Universiti Tun Hussein Onn Malaysia",
+"title": "Part Time Programmes – Official Web Portal of Universiti Tun Hussein Onn Malaysia",
 "uni": "I930072361",
 "uni_name": "Tun Hussein Onn University of Malaysia",
 "country": "MY",
@@ -5340,16 +3697,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Universiti Tun Hussein Onn Malaysia UTHM. Programme and courses admission for PhD, Master, Bachelor Degree, Diploma full/part time",
+"facts": {
+"duration": "Professional development programme with a duration of more than 6 month or more than 150 credit hours."
+},
 "hash": "391c5fc8c55869d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "187ee2f79dc1",
 "url": "https://www.uthm.edu.my/en/join-us/admission",
-"title": "Join Now - Official Web Portal of Universiti Tun Hussein Onn Malaysia",
+"title": "Join Now – Official Web Portal of Universiti Tun Hussein Onn Malaysia",
 "uni": "I930072361",
 "uni_name": "Tun Hussein Onn University of Malaysia",
 "country": "MY",
@@ -5364,36 +3725,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Apply for full time or part time studies at Malaysia for undergraduate and postgraduate intake 2019",
+"facts": {},
 "hash": "99d6a44c6ed4e2a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "d197e29b0302",
-"url": "https://www.uthm.edu.my/en/join-us/admission/apel",
-"title": "UTHM APEL - Official Web Portal of Universiti Tun Hussein Onn Malaysia",
-"uni": "I930072361",
-"uni_name": "Tun Hussein Onn University of Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "9493d2d5736a7fd9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "c93b1890a134",
 "url": "https://www.uthm.edu.my/en/join-us/admission/international-students",
-"title": "INTERNATIONAL STUDENTS - Official Web Portal of Universiti Tun Hussein Onn Malaysia",
+"title": "INTERNATIONAL STUDENTS – Official Web Portal of Universiti Tun Hussein Onn Malaysia",
 "uni": "I930072361",
 "uni_name": "Tun Hussein Onn University of Malaysia",
 "country": "MY",
@@ -5407,16 +3750,20 @@
 "snippets": [
 "Please note – it is rare that our programmes are able to stay open (after the required date ) and therefore, applicants are strongly advised to comply with the deadline."
 ],
+"summary": "Universiti Tun Hussein Onn Malaysia UTHM. Programme and courses admission for PhD, Master, Bachelor Degree, Diploma full/part time",
+"facts": {
+"funding": "Graduate students play a valued and important role in the School's contribution to scholarship and research excellence."
+},
 "hash": "2e9a0a85e0a101d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "38e939bfc411",
 "url": "https://www.uthm.edu.my/en/join-us/admission/part-time-programmes",
-"title": "Part Time Programmes - Official Web Portal of Universiti Tun Hussein Onn Malaysia",
+"title": "Part Time Programmes – Official Web Portal of Universiti Tun Hussein Onn Malaysia",
 "uni": "I930072361",
 "uni_name": "Tun Hussein Onn University of Malaysia",
 "country": "MY",
@@ -5427,16 +3774,20 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Universiti Tun Hussein Onn Malaysia UTHM. Programme and courses admission for PhD, Master, Bachelor Degree, Diploma full/part time",
+"facts": {
+"duration": "Professional development programme with a duration of more than 6 month or more than 150 credit hours."
+},
 "hash": "391c5fc8c55869d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "1d7096febe93",
 "url": "https://www.uthm.edu.my/en/join-us/admission/programmes-offered",
-"title": "Programme Offered UTHM - Official Web Portal of Universiti Tun Hussein Onn Malaysia",
+"title": "Programme Offered UTHM – Official Web Portal of Universiti Tun Hussein Onn Malaysia",
 "uni": "I930072361",
 "uni_name": "Tun Hussein Onn University of Malaysia",
 "country": "MY",
@@ -5451,16 +3802,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Apply for full time or part time studies at Malaysia for undergraduate and postgraduate intake 2019",
+"facts": {},
 "hash": "99d6a44c6ed4e2a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "9d9766b77110",
 "url": "https://www.uthm.edu.my/en/malaysia-postgraduate",
-"title": "Postgraduate Courses - Official Web Portal of Universiti Tun Hussein Onn Malaysia",
+"title": "Postgraduate Courses – Official Web Portal of Universiti Tun Hussein Onn Malaysia",
 "uni": "I930072361",
 "uni_name": "Tun Hussein Onn University of Malaysia",
 "country": "MY",
@@ -5474,77 +3827,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Universiti Tun Hussein Onn Malaysia UTHM. Programme and courses admission for PhD, Master, Bachelor Degree, Diploma full/part time",
+"facts": {},
 "hash": "2e63374e27da3a88",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "8f7a83270c36",
-"url": "https://swinburne.edu.my/apply-now/bp40/en.html",
-"title": "BP40 Bursary Scheme | Swinburne University of Technology Sarawak Campus",
-"uni": "I96413208",
-"uni_name": "Swinburne University of Technology Sarawak Campus",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Application Period:",
-"16 Dec 2026 – 16 Jan 2027",
-"12 Feb 2027 – 12 Mar 2027",
-"7 Apr 2027 – 7 May 2027"
-],
-"hash": "1b4e9752e076d869",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "ff63571e0369",
-"url": "https://www.swinburne.edu.my/admission",
-"title": "Admission | Swinburne University, Sarawak, Malaysia",
-"uni": "I96413208",
-"uni_name": "Swinburne University of Technology Sarawak Campus",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "f0f3f614d500c3cc",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "b790df0a3880",
-"url": "https://www.swinburne.edu.my/apply-now/diploma",
-"title": "Diploma Programs | Swinburne University of Technology Sarawak Campus",
-"uni": "I96413208",
-"uni_name": "Swinburne University of Technology Sarawak Campus",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "1799e624dc70a1cf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
 }
 ]

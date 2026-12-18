@@ -1,96 +1,30 @@
 [
 {
-"id": "d8ad055ec915",
-"url": "http://www.balamand.edu.lb/ProspectiveStudents/AdmissionsCriteria/Pages/AdmissionsFOM.aspx",
-"title": "University of Balamand | \r\n\tAdmissions FOM",
-"uni": "I168913471",
-"uni_name": "University of Balamand",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"To apply to the Faculty of Medicine & Medical Sciences for the academic year 2027-2028, applicants must follow the guidelines listed below:",
-"For applicants who would receive an answer by March 19, 2027:",
-"- Apply by January 29, 2027. Include an official transcript covering the freshman (if applicable), sophomore, junior years and the first semester of the senior year.",
-"The deadline for receipt of MCAT scores is February 26, 2027."
-],
-"hash": "09d32860599e3dbf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "868b1e601e42",
-"url": "http://www.balamand.edu.lb/ProspectiveStudents/Pages/GraduateAdmissions.aspx",
-"title": "University of Balamand | \r\n\tGraduate Admissions",
-"uni": "I168913471",
-"uni_name": "University of Balamand",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "fdcda9d6437968ff",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "36e8f4cb376b",
-"url": "https://forms.balamand.edu.lb/TuitionCalculator",
-"title": "UOB Tuition Calculator",
-"uni": "I168913471",
-"uni_name": "University of Balamand",
-"country": "LB",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "d5e08d9513a4474b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
 "id": "d4419f8e1495",
 "url": "https://usj.edu.lb/fr/admission/admis-doctorat",
-"title": "Admission en Doctorat - admission | Université Saint-Joseph de Beyrouth",
+"title": "Admission en Doctorat – Université Saint-Joseph de Beyrouth",
 "uni": "I184679254",
 "uni_name": "Saint Joseph University",
 "country": "LB",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Les conditions d'admission et d'inscription en doctorat à l'USJ dépendent généralement de deux critères :",
+"facts": {},
 "hash": "e8b7e8dd7c822d07",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "e5203d61aa13",
 "url": "https://usj.edu.lb/fr/admission/admis-master",
-"title": "Admission en master - admission | Université Saint-Joseph de Beyrouth",
+"title": "Admission en master – Université Saint-Joseph de Beyrouth",
 "uni": "I184679254",
 "uni_name": "Saint Joseph University",
 "country": "LB",
@@ -101,42 +35,22 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Les conditions d'admission et d'inscription en master à l'USJ dépendent généralement de deux critères :",
+"facts": {},
 "hash": "8148008bd0ab93a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "01559a93b845",
-"url": "https://usj.edu.lb/fr/admission/demande",
-"title": "Demande d'admission - admission | Université Saint-Joseph de Beyrouth",
-"uni": "I184679254",
-"uni_name": "Saint Joseph University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Ces frais sont non remboursables et payés une seule fois pour les 3 périodes d'admission ainsi que pour le second semestre de l'année 2027-2028."
-],
-"hash": "9e99ceed1dc5d70e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "140bb59d67f0",
 "url": "https://usj.edu.lb/fr/e-doors/masters",
-"title": "homepage - e-doors master | Université Saint-Joseph de Beyrouth",
+"title": "homepage – e-doors master",
 "uni": "I184679254",
 "uni_name": "Saint Joseph University",
 "country": "LB",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
@@ -146,16 +60,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Master en relations islamo-chrétiennes (Arabe) - الماستر في العلاقات الإسلاميّة -المسيحيّة",
+"facts": {
+"funding": "Aides financières et bourses"
+},
 "hash": "0aae136637a5553c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "2462388d872f",
 "url": "https://www.usj.edu.lb/admission",
-"title": "Admission à L'USJ | Université Saint-Joseph de Beyrouth",
+"title": "Admission à L'USJ – Université Saint-Joseph de Beyrouth",
 "uni": "I184679254",
 "uni_name": "Saint Joseph University",
 "country": "LB",
@@ -167,139 +85,42 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "La période anticipée d’admission sera ouverte à partir du 19 octobre 2026 pour tous les programmes.",
+"facts": {},
 "hash": "034b5827657dcba0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "f2ea88f7979c",
 "url": "https://www.usek.edu.lb/apply",
-"title": "University Admissions in Lebanon | Holy Spirit University of Kaslik (USEK)",
+"title": "University Admissions in Lebanon",
 "uni": "I189998669",
 "uni_name": "Holy Spirit University of Kaslik",
 "country": "LB",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Apply to the Holy Spirit University of Kaslik (USEK). Learn about admission requirements, application deadlines, tuition, scholarships, and the steps to join one of Lebanon's leading universities.",
+"facts": {
+"funding": "University Scholarships and Financial Aid"
+},
 "hash": "8d882b5442013073",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "444df6d8158f",
-"url": "https://ua.edu.lb/en/financial-aid/apply",
-"title": "Home | Université Antonine | UA",
-"uni": "I20307877",
-"uni_name": "Antonine University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "aecaf6323b317c44",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "0a541365acaa",
-"url": "https://ua.edu.lb/en/financial-aid/financial-aid-and-scholarships",
-"title": "Home | Université Antonine | UA",
-"uni": "I20307877",
-"uni_name": "Antonine University",
-"country": "LB",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "aecaf6323b317c44",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "fe30f9945a76",
-"url": "https://ua.edu.lb/en/main-m/admissions/graduate/tuition-fees",
-"title": "Home | Université Antonine | UA",
-"uni": "I20307877",
-"uni_name": "Antonine University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "aecaf6323b317c44",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "27adcbaf928b",
-"url": "https://ua.edu.lb/french/admission-a-lua/guide-dadmission",
-"title": "Guide d’admission | Université Antonine | UA",
-"uni": "I20307877",
-"uni_name": "Antonine University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [],
-"hash": "7b386f2751e88b79",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "e8afbd4638db",
-"url": "https://ua.edu.lb/french/international/bourses/bourse-fuce",
-"title": "Bourse FUCE   | Université Antonine | UA",
-"uni": "I20307877",
-"uni_name": "Antonine University",
-"country": "LB",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Programme d’études sur les États-Unis (SUSI) pour les universitaires – 2027"
-],
-"hash": "0004903c2726f1fe",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
 "id": "2e8c81ce7b57",
 "url": "https://ua.edu.lb/french/international/bourses/bourse-master-2-international-ubinet",
-"title": "Bourse Master 2 International UBINET | Université Antonine | UA",
+"title": "Bourse Master 2 International UBINET – Université Antonine",
 "uni": "I20307877",
 "uni_name": "Antonine University",
 "country": "LB",
@@ -312,40 +133,72 @@
 "snippets": [
 "Programme d’études sur les États-Unis (SUSI) pour les universitaires – 2027"
 ],
-"hash": "7533851a8b448826",
+"summary": "Appel &agrave; candidatures 2021 Bourse d&rsquo;&eacute;tudes cofinanc&eacute;es L&rsquo;Ambassade de France au Liban/Institut fran&ccedil;ais du Liban et ses partenaires, l&rsquo;Institut national de recherche en informatique et en automatique (Inria) et l&rsquo;Universit&eacute; C&ocirc;te...",
+"facts": {
+"funding": "Bourse Master 2 International UBINET | Université Antonine | UA"
+},
+"hash": "cfcfbcf8535daf25",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "38108686e1c1",
-"url": "https://ua.edu.lb/french/international/bourses/bourse-mbs",
-"title": "Bourse MBS  | Université Antonine | UA",
-"uni": "I20307877",
-"uni_name": "Antonine University",
+"id": "6dd168d544df",
+"url": "https://mubs.edu.lb/en/faculties/cmu/programs/postgraduate-level/7733.aspx",
+"title": "MBA Master of Business Administration in Marketing- CMU",
+"uni": "I3132890902",
+"uni_name": "Modern University for Business and Science",
 "country": "LB",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
 "subjects": [
 "business"
 ],
-"intake_2027": true,
-"snippets": [
-"Programme d’études sur les États-Unis (SUSI) pour les universitaires – 2027"
-],
-"hash": "0780025d9ce2a4b2",
+"intake_2027": false,
+"snippets": [],
+"summary": "Modern University for Business & Science (MUBS), Lebanon: evalag-accredited programs in business, health sciences, arts and sciences, and fine arts and design.",
+"facts": {
+"duration": "Marketing (20 credits)"
+},
+"hash": "ab6ca7a1443f87a1",
 "status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"first_seen": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T17:41:00+00:00"
+},
+{
+"id": "b1f42fda045f",
+"url": "https://mubs.edu.lb/en/faculties/cmu/programs/postgraduate-level/7741.aspx",
+"title": "MBA Master of Business Administration (General)- CMU",
+"uni": "I3132890902",
+"uni_name": "Modern University for Business and Science",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Modern University for Business & Science (MUBS), Lebanon: evalag-accredited programs in business, health sciences, arts and sciences, and fine arts and design.",
+"facts": {
+"duration": "• Accounting for Decision-Makers (20 credits)"
+},
+"hash": "95a711dade7c9cfd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
 "id": "ee6ebdf3f21f",
 "url": "https://www.bau.edu.lb/Admissions/GraduateStudents",
-"title": "Graduate Students | Beirut Arab University",
+"title": "Graduate Students",
 "uni": "I36314861",
 "uni_name": "Beirut Arab University",
 "country": "LB",
@@ -364,91 +217,21 @@
 "Deadline: Friday, January 15th, 2027",
 "Programs Offered for the 2026/2027 Academic Year"
 ],
+"summary": "Beirut Arab University, is amoung the top universities in lebanon devoted to achieve excellence in teaching, research, and services through advancing knowledge and addressing the needs of the society.",
+"facts": {
+"funding": "Graduate Scholarships & Awards",
+"tuition": "Non-refundable application fee of $50. Additional Documents for PHD admissions"
+},
 "hash": "a22a67ccfc1b061b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "6d025191dff4",
-"url": "https://www.bau.edu.lb/UnderGraduate/Tuition-Fees",
-"title": "Tuition Fees | Beirut Arab University",
-"uni": "I36314861",
-"uni_name": "Beirut Arab University",
-"country": "LB",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"medicine",
-"business",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "1e5381c16cf2e8cf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "0f0044c7cc1c",
-"url": "https://www.bau.edu.lb/Undergraduate/Tuition-Fees",
-"title": "Tuition Fees | Beirut Arab University",
-"uni": "I36314861",
-"uni_name": "Beirut Arab University",
-"country": "LB",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"medicine",
-"business",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "ab4ea5fae51faaea",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "860b47729276",
-"url": "https://www.bau.edu.lb/registration/Announcement/Financial-Aid-Application-Academic-Year-2026-2027",
-"title": "Financial Aid Application Academic Year 2026 2027 | Beirut Arab University",
-"uni": "I36314861",
-"uni_name": "Beirut Arab University",
-"country": "LB",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Financial Aid Application Academic Year 2026 2027",
-"Financial Aid Application – Academic Year 2026/2027",
-"We are pleased to announce that the university’s online financial aid application for undergraduate level for the 2026/2027 academic year will open on November 3, 2026, and remain accessible until December 4, 2026.",
-"Your previous financial aid percentage will be automatically applied for the 2026/2027 academic year, provided your GPA has not decreased."
-],
-"hash": "e07b4d61c0341daa",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "2d622dc78dd9",
 "url": "https://web.aou.edu.lb/admission/pages/graduate-apply.aspx",
-"title": "Apply - Graduate",
+"title": "Admission",
 "uni": "I4210090878",
 "uni_name": "Arab Open University",
 "country": "LB",
@@ -462,10 +245,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Arab Open University - Lebanon, Faculty of Business Studies,Faculty of Computer Studies, Faculty of Language Studies,academics, Student Information System (SIS)",
+"facts": {
+"duration": "(For the test scores to be valid, they should have been obtained within the past 2 years.)"
+},
 "hash": "74b7e31fecef636d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -484,10 +271,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Arab Open University - Lebanon, Faculty of Business Studies,Faculty of Computer Studies, Faculty of Language Studies,academics, Student Information System (SIS)",
+"facts": {
+"duration": "​​​The MBA and MSc programmers take typically two years of study.",
+"tuition": "​​​​Your tuition fees can be divided into 4 payments during each semester.​"
+},
 "hash": "0bf9fbbf47d5a534",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -506,10 +298,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Arab Open University - Lebanon, Faculty of Business Studies,Faculty of Computer Studies, Faculty of Language Studies,academics, Student Information System (SIS)",
+"facts": {},
 "hash": "0b99a568a1733701",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -529,10 +323,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Arab Open University - Lebanon, Faculty of Business Studies,Faculty of Computer Studies, Faculty of Language Studies,academics, Student Information System (SIS)",
+"facts": {},
 "hash": "0339223fb8fa4503",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -552,140 +348,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Arab Open University - Lebanon, Faculty of Business Studies,Faculty of Computer Studies, Faculty of Language Studies,academics, Student Information System (SIS)",
+"facts": {
+"duration": "(For the test scores to be valid, they should have been obtained within the past 2 years.)"
+},
 "hash": "5bb91b10a40b63a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "2163805645b7",
-"url": "https://web.aou.edu.lb/admission/pages/undergraduate-faq.aspx?list=faq_undergraduate",
-"title": "FAQ for Admission and Registration",
-"uni": "I4210090878",
-"uni_name": "Arab Open University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "76a7885ab8483b3e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "25a11f8786e7",
-"url": "https://web.aou.edu.lb/admission/pages/undergraduate-fees.aspx",
-"title": "Admission Fees",
-"uni": "I4210090878",
-"uni_name": "Arab Open University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "5dc585dc672ba087",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T13:05:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "b2d8d18bad44",
-"url": "https://www.rhu.edu.lb/admission/fees-expenses",
-"title": "Fees & Expenses -Rafik Hariri University",
-"uni": "I4210106106",
-"uni_name": "Rafik Hariri University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Tuition & Fees 2026-2027"
-],
-"hash": "d1a2d1c68f79931e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "12c98ad14f98",
-"url": "https://www.rhu.edu.lb/admission/financial-aid-and-scholarship-programs",
-"title": "Scholarships And Financial Assistance Programs -Rafik Hariri University",
-"uni": "I4210106106",
-"uni_name": "Rafik Hariri University",
-"country": "LB",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"The deadline of submission is by August 15, 2025 ."
-],
-"hash": "660d84b659419a35",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "47ec452165ca",
-"url": "https://www.rhu.edu.lb/admission/graduate/campus-facilities",
-"title": "Campus Facilities -Rafik Hariri University",
-"uni": "I4210106106",
-"uni_name": "Rafik Hariri University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "1476cee23682cc78",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "6fdeedfbf677",
-"url": "https://www.rhu.edu.lb/admission/student-catalog",
-"title": "Student Catalog -Rafik Hariri University",
-"uni": "I4210106106",
-"uni_name": "Rafik Hariri University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"RHU Undergraduate Catalog 2026-2027",
-"RHU Graduate Catalog 2026-2027"
-],
-"hash": "f9dc9f4a67fb3007",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "9c535d888c2b",
@@ -696,7 +367,6 @@
 "country": "LB",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -704,30 +374,14 @@
 ],
 "intake_2027": true,
 "snippets": [],
+"summary": "Rafik Hariri University, located in the beautiful Mechref village of Damour city, is a leading university in Lebanon. Since its establishment in September 1999,RHU has preserved the legacy of the man behind the institution in providing quality higher education that pushes boundaries beyond what seem",
+"facts": {
+"funding": "Scholarships And Financial Assistance Programs"
+},
 "hash": "283c8ed3ee72657b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "6708d7cbc847",
-"url": "https://www.rhu.edu.lb/apply",
-"title": "Online Application Forms -Rafik Hariri University",
-"uni": "I4210106106",
-"uni_name": "Rafik Hariri University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "7475403d5b1a61f1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -748,16 +402,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Generate prompt-based images, guided photo edits, and short animations with Fapify AI, choosing realistic, anime, or stylized visuals.",
+"facts": {},
 "hash": "3564aaa7a5dba03b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "198d6710ef4b",
 "url": "https://www.iul.edu.lb/admission-policy",
-"title": "Welcome, Inform and Orient – Islamic University of Lebanon",
+"title": "Welcome, Inform and Orient",
 "uni": "I4210138457",
 "uni_name": "Islamic University of Lebanon",
 "country": "LB",
@@ -773,10 +429,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Welcome, Inform and OrientThe IUL decided to get a High school strategy to play its part by providing information and study guidance.",
+"facts": {
+"funding": "This is the occasion for them to discover the various aspects of the institution and the environment: administrative management, scholarship, cultural environment, transport, restaurant and student organizations."
+},
 "hash": "94786dadc923a274",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -797,16 +457,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Generate prompt-based images, guided photo edits, and short animations with Fapify AI, choosing realistic, anime, or stylized visuals.",
+"facts": {
+"funding": "Scholarship and Financial Aid Office is responsible for receiving applications"
+},
 "hash": "7d2b320db720a3b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "9cc6b99fa715",
 "url": "https://www.iul.edu.lb/law-masters-degree-thesis",
-"title": "Law Master’s Degree Thesis – Islamic University of Lebanon",
+"title": "Law Master’s Degree Thesis",
 "uni": "I4210138457",
 "uni_name": "Islamic University of Lebanon",
 "country": "LB",
@@ -821,16 +485,18 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "إنها فرصة لتوليد عمل ذي منحة دراسية عظيمة من خلال المهارات الأكاديمية التي طورتها",
+"facts": {},
 "hash": "eb171830cd7f6b41",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "13a6972deef5",
 "url": "https://www.iul.edu.lb/masters-degree-theses",
-"title": "FEBA Master’s Degree Thesis – Islamic University of Lebanon",
+"title": "FEBA Master’s Degree Thesis",
 "uni": "I4210138457",
 "uni_name": "Islamic University of Lebanon",
 "country": "LB",
@@ -845,16 +511,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "FEBA Master’s Degree ThesisYour thesis gives you an opportunity to write up a significant piece of academic work on a subject of interest to you.",
+"facts": {
+"funding": "It is an opportunity to generate a work of great scholarship through the academic skills you have evolved."
+},
 "hash": "37688850e4010817",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "e8fa8aa7543b",
 "url": "https://www.iul.edu.lb/sdg-1-2-1-proportion-of-students-receiving-financial-aid-because-of-poverty",
-"title": "SDG 1.2.1: Proportion of students receiving financial aid because of poverty – Islamic University of Lebanon",
+"title": "SDG 1.2.1: Proportion of students receiving financial aid because of poverty",
 "uni": "I4210138457",
 "uni_name": "Islamic University of Lebanon",
 "country": "LB",
@@ -869,16 +539,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Imam Sayyid Musa al-Sadr came to Lebanon, and that was in 1957, to settle there permanently in 1959. Despite the opposition inside and outside the sect, Imam Musa al-Sadr held a press conference on 6/15/1966, in which he presented the pain of the sect and the manifestations of its deprivation, expla",
+"facts": {
+"funding": "The percentage of students who won scholarships because of their financial situation"
+},
 "hash": "a19a35397445feba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "09c32a1f36bb",
 "url": "https://www.iul.edu.lb/undergraduate",
-"title": "Admission Requirements – Islamic University of Lebanon",
+"title": "Admission Requirements",
 "uni": "I4210138457",
 "uni_name": "Islamic University of Lebanon",
 "country": "LB",
@@ -893,78 +567,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Generate prompt-based images, guided photo edits, and short animations with Fapify AI, choosing realistic, anime, or stylized visuals.",
+"facts": {},
 "hash": "317824e7ab368580",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
-"id": "c8b407f85f4a",
-"url": "https://www.aub.edu.lb/graduatecouncil/Pages/admissionsrequirements.aspx",
-"title": "Graduate Admissions Requirements",
-"uni": "I98635879",
-"uni_name": "American University of Beirut",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "03870c4538966cde",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "9e31fd39d86a",
-"url": "https://www.aub.edu.lb/graduatecouncil/Pages/boardofgraduatestudies.aspx",
-"title": "Board of Graduate Studies (BGS)",
-"uni": "I98635879",
-"uni_name": "American University of Beirut",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "b9c62632929950f8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "1adb638d1673",
-"url": "https://www.aub.edu.lb/graduatecouncil/Pages/fundingopportunities.aspx",
-"title": "Funding Opportunities",
-"uni": "I98635879",
-"uni_name": "American University of Beirut",
-"country": "LB",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "bc4b534674a08618",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "13760dd310a7",
-"url": "https://www.aub.edu.lb/graduatecouncil/Pages/graduateresearchthesispublishingseries.aspx",
-"title": "Graduate Research, Thesis, and Publishing Series",
-"uni": "I98635879",
-"uni_name": "American University of Beirut",
+"id": "4a2abda6b76d",
+"url": "https://www.gu.edu.lb/graduate-programs",
+"title": "Graduate ADMISSIONS",
+"uni": "I904090387",
+"uni_name": "Global University",
 "country": "LB",
 "kind": "admission",
 "degrees": [
@@ -975,11 +591,15 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"hash": "fffaaeb8095e1b25",
+"summary": "Explore graduate and diploma programs at Global University — master's degrees and professional diplomas taught across Health Sciences, Administrative Sciences, and Literature & Humanities.",
+"facts": {
+"duration": "A signed NSSF declaration form (for students under 30 years old)"
+},
+"hash": "2f04571e42cf5c6b",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-18T17:41:00+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
+"last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
 "id": "f35335b979e8",
@@ -988,17 +608,21 @@
 "uni": "I98635879",
 "uni_name": "American University of Beirut",
 "country": "LB",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "​Around 5​0% of master's students benefit from a wide range of financial support options that include graduate fellowships and assistantships, scholarships, and financial aid.",
+"facts": {
+"funding": "​Around 5​0% of master's students benefit from a wide range of financial support options that include graduate fellowships and assistantships, scholarships, and financial aid."
+},
 "hash": "1b19e2f0938cbe9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1008,18 +632,21 @@
 "uni": "I98635879",
 "uni_name": "American University of Beirut",
 "country": "LB",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "​​​Most admitted PhD students receive full financial support through fellowships and generous scholarships.",
+"facts": {
+"funding": "​​​Most admitted PhD students receive full financial support through fellowships and generous scholarships."
+},
 "hash": "155ef75e2d485826",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1036,10 +663,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Before any new graduate program is proposed, please submit a 2-page Notice of Intent to the Dean.",
+"facts": {},
 "hash": "4ea1e01296322182",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1056,10 +685,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Explore AUB Graduate Studies: Master's & PhD programs, scholarships, cutting-edge research, and a vibrant campus in Beirut. Start your journey today!",
+"facts": {},
 "hash": "476adee778b69557",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]

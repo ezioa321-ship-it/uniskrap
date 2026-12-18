@@ -1,39 +1,13 @@
 [
 {
-"id": "350fdb10365a",
-"url": "https://www.um.edu.mt/study/admissionsadvice",
-"title": "Admissions and advice - L-Università ta' Malta",
-"uni": "I197854408",
-"uni_name": "University of Malta",
-"country": "MT",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Applications for courses commencing in February 2027 and October 2027 are open.",
-"Refer to the official Lists of Courses to verify which programmes are being offered for the February 2027 [PDF] and October List [PDF] intakes.",
-"Applicants who intend to apply for an undergraduate UM course starting in October 2026 and will be presenting MATSEC qualifications following their examinations in 2026, should submit their application immediately after they receive their first result slip following the May/June Examinations session",
-"Applicants who will be sitting for resit examinations in the September 2026 session should not wait until their resit results are issued but apply for their preferred course before the first deadline as indicated on our list of courses."
-],
-"hash": "33b8d96566e269ea",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
 "id": "4b68af6e883c",
 "url": "https://www.um.edu.mt/study/feesfunding",
-"title": "Fees and funding - L-Università ta' Malta",
+"title": "Fees and funding – L-Università ta' Malta",
 "uni": "I197854408",
 "uni_name": "University of Malta",
 "country": "MT",
 "kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -44,50 +18,16 @@
 "The application processing fee for applicants holding local qualifications is EUR 35 until the first deadline of applications.",
 "Late applications, for those courses which accept applications following the first deadline, is EUR 75. Change of course fees"
 ],
+"summary": "The application processing fee for applicants holding overseas qualifications is EUR 100 until the first deadline of applications.",
+"facts": {
+"tuition": "The application processing fee for applicants holding overseas qualifications is EUR 100 until the first deadline of applications.",
+"duration": "The annual enrolment fee is payable in full for each academic year, even where the academic year comprises only one semester.",
+"funding": "From time to time, research entities within the University of Malta publish calls for funded opportunities as part of research programmes, including scholarships for postgraduate and doctoral research."
+},
 "hash": "06e6c889b107f0e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "45a6ff49a66a",
-"url": "https://mcast.edu.mt/admissions",
-"title": "Admissions – MCASTAccessibility ToolsIncrease TextDecrease TextGrayscaleHigh ContrastNegative ContrastLight BackgroundLinks UnderlineReadable FontReset",
-"uni": "I4210124908",
-"uni_name": "Malta College of Arts, Science and Technology",
-"country": "MT",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "9c73d3e4f4527114",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "b1ff6401c7fe",
-"url": "https://mcast.edu.mt/stipends-office",
-"title": "Stipends Office – MCASTMCAST Student Maintenance Grants 2025-2026Accessibility ToolsIncrease TextDecrease TextGrayscaleHigh ContrastNegative ContrastLight BackgroundLinks UnderlineReadable FontReset",
-"uni": "I4210124908",
-"uni_name": "Malta College of Arts, Science and Technology",
-"country": "MT",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "48e347641f817ef0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
 }
 ]

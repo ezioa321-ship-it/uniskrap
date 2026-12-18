@@ -2,7 +2,7 @@
 {
 "id": "c57086efe21d",
 "url": "https://www.mu.edu.mm/admissions",
-"title": "Admissions | Mandalay University - Myanmar",
+"title": "Myanmar",
 "uni": "I133821349",
 "uni_name": "Mandalay University",
 "country": "MM",
@@ -14,76 +14,22 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Our goal is to ensure that every faculty member is has the tools available to them to help their student succeed.",
+"facts": {
+"duration": "Duration for the first degree is four years (Law degree if five years).",
+"funding": "PROCEDURE FOR REGISTRATION (FOR SHARE SCHOLARSHIP PROGRAM)",
+"tuition": "Application Fees (ENTRANCE EXAM FEES – U$$ (150)"
+},
 "hash": "e98b1d21e0ff5a8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "93ae4cc2d8b9",
-"url": "https://www.mu.edu.mm/international-admission",
-"title": "International Admission | Mandalay University - Myanmar",
-"uni": "I133821349",
-"uni_name": "Mandalay University",
-"country": "MM",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "a03980b4cb4419ec",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "d79c063b8109",
-"url": "https://www.mu.edu.mm/post-graduate",
-"title": "Postgraduate | Mandalay University - Myanmar",
-"uni": "I133821349",
-"uni_name": "Mandalay University",
-"country": "MM",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "43c0818c3209cf9f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-17T23:53:25+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "4ef20e8dff30",
-"url": "http://www.ytu.edu.mm/admin-earns-scholarship",
-"title": "Admin earns scholarship - YTU",
-"uni": "I3131622653",
-"uni_name": "Yangon Technological University",
-"country": "MM",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "8d83ce2405035b37",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "f3dbea1148d5",
 "url": "http://www.ytu.edu.mm/admission",
-"title": "Admission - YTU",
+"title": "Admission",
 "uni": "I3131622653",
 "uni_name": "Yangon Technological University",
 "country": "MM",
@@ -104,10 +50,15 @@
 "The first semester starts in June and ends in September.",
 "The second semester starts in December and ends in March."
 ],
+"summary": "The programme is carefully designed to enable students to be competent in analyzing, solving, managing and taking responsibility for complex engineering problems and activities.",
+"facts": {
+"duration": "Undergraduate courses are taught in two semesters in a year.",
+"language": "Undergraduate courses are taught in two semesters in a year."
+},
 "hash": "db993f3c98e59370",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -119,7 +70,6 @@
 "country": "MM",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -127,10 +77,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Applicant holding the master's degree in agriculture or an equivalent degree from a recognized University is eligible.",
+"facts": {
+"duration": "3 to 4 years for regular students and"
+},
 "hash": "8560e4045f9979ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -142,18 +96,19 @@
 "country": "MM",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "humanities"
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "462d7ff673e120d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -165,18 +120,21 @@
 "country": "MM",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "agriculture"
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Master of Agricultural Science M.Agr. Sc",
+"facts": {
+"duration": "Two-three years enrollment in M.Agr.Sc."
+},
 "hash": "fa03bfde546b2d48",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -194,10 +152,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "0a3731969ff6d4d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -209,7 +169,6 @@
 "country": "MM",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -217,68 +176,20 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "Applicant holding the Master Degree in Agriculture or an equivalent degree from a recognized University is eligible.",
+"facts": {
+"duration": "This program is only offered to the applicant who is over 45 years old, must be outstanding in academic and research works, and or his/her current work is highly contribute to the agricultural development of the country."
+},
 "hash": "8c7555c52b716e36",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
-},
-{
-"id": "6241d50b398b",
-"url": "https://www.um1ygn.edu.mm/post/announcements/2027-cardiovascular-perfusion-certificate-admission",
-"title": "၂၀၂၇ ပညာသင်နှစ် Certificate Training Programme for Cardiovascular Perfusion သင်တန်းအတွက် ဝင်ခွင့်လျှောက်လွှာခေါ်ယူခြင်း | University of Medicine (1) Yangon",
-"uni": "I4210156666",
-"uni_name": "University Of Medicine 1 Yangon",
-"country": "MM",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine",
-"business",
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"2027-Cardiovascular-Perfusion-Certificate-Admission"
-],
-"hash": "aa84226be4a42283",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
-"id": "74c21e68515d",
-"url": "https://www.um1ygn.edu.mm/post/announcements/2027-mmedsc-admission-additional-call",
-"title": "၂၀၂၇ ပညာသင်နှစ် ဆေးပညာမဟာသိပ္ပံဘွဲ့လွန်သင်တန်းများအတွက် ဝင်ခွင့်ထပ်မံလျှောက်လွှာခေါ်ယူခြင်း | University of Medicine (1) Yangon",
-"uni": "I4210156666",
-"uni_name": "University Of Medicine 1 Yangon",
-"country": "MM",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine",
-"business",
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"2027-MMedSc-Admission-Additional-Call"
-],
-"hash": "601947d991511eed",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
 "id": "9738e4ba589c",
 "url": "https://www.uy.edu.mm/admission",
-"title": "Admission |  University of Yangon",
+"title": "Admission",
 "uni": "I90923520",
 "uni_name": "University of Yangon",
 "country": "MM",
@@ -290,10 +201,15 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Students who have had the High School Completion Certificate and passed the Matriculation Examination and who apply for admission to University of Yangon are selected by the University on the basis of aggregate marks and on principles laid down by the University Council.",
+"facts": {
+"duration": "Duration for the first degree is four years (Law degree is five years).",
+"funding": "PROCEDURE FOR REGISTRATION (FOR SHARE SCHOLARSHIP PROGRAMME)"
+},
 "hash": "f889990361c5e62c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-17T13:28:20+00:00",
+"last_checked": "2026-12-18T18:07:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 }
 ]
