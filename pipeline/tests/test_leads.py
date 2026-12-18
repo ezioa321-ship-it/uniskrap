@@ -89,3 +89,42 @@ def test_crawler_survives_relative_sitemaps_and_broken_sites(monkeypatch, tmp_pa
     leads, info = asyncio.run(run())
     assert info["status"] == "ok" and leads[0]["url"] == "https://demo.example/graduate/phd-scholarship"
     assert leads[0]["kind"] == "scholarship" and leads[0]["intake_2027"]
+
+
+A11Y = """<html><head><title>» Doctorado en Astrofísica y Astroinformática | Universidad de Antofagasta</title>
+<meta name="description" content="Programa de doctorado acreditado en astrofísica observacional y astroinformática, con becas ANID."></head>
+<body><div class="a11y"><svg><title>Herramientas de accesibilidad</title></svg><svg><title>Aumentar texto</title></svg></div>
+<h1>Doctorado en Astrofísica y Astroinformática</h1>
+<p>El programa tiene una duración de 4 años (8 semestres) y se imparte en español.</p>
+<p>Postulaciones 2027 abiertas hasta el 30 de octubre de 2026. Los estudiantes pueden postular a becas ANID de doctorado nacional.</p>
+<p>The programme is taught in English and Spanish; doctoral students receive a monthly stipend.</p>
+<p>Programa de doctorado con líneas en astronomía. Más información sobre el doctorado y la postulación.</p></body></html>"""
+
+
+def test_svg_titles_are_not_page_title_and_programme_pages_stay_programmes():
+    from ggo.leads import clean_title, summary
+    p = parse_html(A11Y)
+    assert "accesibilidad" not in p.title and p.h1 == "Doctorado en Astrofísica y Astroinformática"
+    title = clean_title(p.title, p.h1, "Universidad de Antofagasta")
+    assert title == "Doctorado en Astrofísica y Astroinformática"
+    lead = classify("https://www.uantof.cl/doctorados/doctorado-en-astrofisica", title, p.text, SUBJECTS, p.description)
+    assert lead["kind"] == "admission" and lead["degrees"] == ["doctoral"]  # mentions becas, but it is a programme page
+    assert lead["summary"].startswith("Programa de doctorado acreditado")
+    assert "4 años" in lead["facts"]["duration"] and "taught in English" in lead["facts"]["language"]
+    assert "becas" in lead["facts"]["funding"]
+    assert summary("", "short\nThis is a long enough first sentence that describes the programme well and in detail.") .startswith("This is")
+
+
+def test_clean_title_prefers_h1_over_generic_titles():
+    from ggo.leads import clean_title
+    assert clean_title("Admissions | University of Oslo", "Master's programmes in Informatics", "University of Oslo") == "Master's programmes in Informatics"
+    assert clean_title("MSc Food Safety - Admissions - Wageningen University", "", "Wageningen University & Research") == "MSc Food Safety"
+
+
+def test_degree_words_are_whole_words_and_acronym_suffixes_dropped():
+    from ggo.leads import DEGREE, clean_title
+    assert not DEGREE["masters"].search("Doctorado en Física Matemática, Management and Marine studies")
+    assert DEGREE["masters"].search("Maestría en Ingeniería") and DEGREE["masters"].search("MA in History")
+    assert not DEGREE["masters"].search("ma questo è")  # lower-case Italian "ma" is not an MA
+    assert clean_title("Full Scholarships Available - AUBG", "", "American University in Bulgaria") == "Full Scholarships Available"
+    assert clean_title("Apply Now - Admissions | AUBG", "Executive MBA admissions", "American University in Bulgaria") == "Executive MBA admissions"

@@ -18,7 +18,7 @@ from urllib.robotparser import RobotFileParser
 
 import httpx
 
-from ggo.leads import classify, lead_id, load_subjects, parse_html, text_hash, url_score
+from ggo.leads import classify, clean_title, lead_id, load_subjects, parse_html, text_hash, url_score
 from ggo.paths import DATA, ROOT
 
 UA = "GGO-Bot/0.2 (graduate-opportunity indexer; " + (os.environ.get("GGO_BOT_CONTACT") or "respects robots.txt") + ")"
@@ -135,13 +135,36 @@ class DomainCrawler:
             if r is None or r.status_code != 200 or not same_site(str(r.url), self.domain) \
                     or "html" not in r.headers.get("content-type", ""):
                 continue  # off-site redirect (e.g. login) or non-HTML. shortcut: PDFs skipped until PDF text extraction is added
-            page = parse_html(r.text)
-            info = classify(url, page.title, page.text, self.subjects)
-            if info:
-                leads.append({"id": lead_id(url), "url": url, "title": page.title.strip()[:300] or url,
-                              "uni": self.uni["id"], "uni_name": self.uni["name"], "country": self.uni["country"],
-                              **info, "hash": text_hash(page.text), "status": "unverified_discovery"})
+            lead = self.lead(url, r.text)
+            if lead:
+                leads.append(lead)
         return leads, {"status": "ok", "discovery": source, "candidates": len(candidates), "leads": len(leads)}
+
+    def lead(self, url: str, html: str) -> dict | None:
+        page = parse_html(html)
+        title = clean_title(page.title, page.h1, self.uni["name"])
+        info = classify(url, title, page.text, self.subjects, page.description)
+        if not info:
+            return None
+        return {"id": lead_id(url), "url": url, "title": title or url, "uni": self.uni["id"], "uni_name": self.uni["name"],
+                "country": self.uni["country"], **info, "hash": text_hash(page.text), "status": "unverified_discovery"}
+
+    async def refresh(self, urls: list[str]) -> dict[str, dict | None]:
+        """Re-read known lead pages (same politeness rules). url → new lead, None = no longer a lead; missing = fetch failed."""
+        await self.load_robots()
+        out = {}
+        if self.robots.disallow_all or self.delay > 30:
+            return {u: None for u in urls} if self.robots.disallow_all else {}
+        for url in urls:
+            if not self.allowed(url):
+                out[url] = None
+                continue
+            r = await self.get(url)
+            if r is None or r.status_code >= 500:
+                continue  # transient: keep the old lead
+            ok = r.status_code == 200 and same_site(str(r.url), self.domain) and "html" in r.headers.get("content-type", "")
+            out[url] = self.lead(url, r.text) if ok else None
+        return out
 
 
 def load_json(path, default):
@@ -217,13 +240,57 @@ async def crawl(batch: int, only: set[str] | None, concurrency: int) -> None:
     print(f"crawled {len(results)} domains, {sum(v[2]['requests'] for v in results.values())} requests, {n} leads")
 
 
+async def refresh(limit: int, concurrency: int) -> None:
+    """Re-read the `limit` least-recently-checked known leads, so parser fixes reach existing data without a full re-crawl."""
+    providers = [{**p, "domain": urlsplit(p["homepage"]).hostname.removeprefix("www.")} for p in load_json(DATA / "providers.json", [])]
+    by_id = {u["id"]: u for u in providers + load_json(DATA / "universities.json", [])}
+    files = {path: load_json(path, []) for path in sorted(LEADS.glob("*.json"))}
+    todo = sorted((lead for leads in files.values() for lead in leads if not lead.get("extracted") and lead["uni"] in by_id),
+                  key=lambda lead: lead.get("last_checked", ""))[:limit]
+    groups: dict[str, list[str]] = {}
+    for lead in todo:
+        groups.setdefault(lead["uni"], []).append(lead["url"])
+    subjects, sem, fresh = load_subjects(), asyncio.Semaphore(concurrency), {}
+
+    async def one(client, uni_id, urls):
+        async with sem:
+            dc = DomainCrawler(client, by_id[uni_id], subjects)
+            try:
+                fresh.update(await asyncio.wait_for(dc.refresh(urls), timeout=60 + 10 * len(urls)))
+            except Exception:  # one broken site must never sink the run; its leads stay as they were
+                pass
+
+    async with httpx.AsyncClient(headers={"User-Agent": UA}, timeout=20, follow_redirects=True,
+                                 limits=httpx.Limits(max_connections=concurrency * 2), max_redirects=5) as client:
+        await asyncio.gather(*(one(client, u, urls) for u, urls in groups.items()))
+    ts, updated, dropped = now(), 0, 0
+    for path, leads in files.items():
+        out = []
+        for old in leads:
+            if old["url"] not in fresh:
+                out.append(old)
+            elif (new := fresh[old["url"]]) is None:
+                dropped += 1
+            else:
+                new.update(first_seen=old.get("first_seen", ts), last_checked=ts,
+                           last_changed=ts if new["hash"] != old.get("hash") else old.get("last_changed", ts))
+                out.append(new)
+                updated += 1
+        path.write_text(json.dumps(out, ensure_ascii=False, indent=0))
+    print(f"refreshed {updated} leads, dropped {dropped}, {len(todo) - updated - dropped} unchanged (fetch failed)")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--batch", type=int, default=150)
     ap.add_argument("--concurrency", type=int, default=20)
     ap.add_argument("--domains", help="comma-separated domains to crawl (testing)")
+    ap.add_argument("--refresh", type=int, default=0, help="re-read this many known leads instead of crawling new sites")
     a = ap.parse_args()
-    asyncio.run(crawl(a.batch, set(a.domains.split(",")) if a.domains else None, a.concurrency))
+    if a.refresh:
+        asyncio.run(refresh(a.refresh, a.concurrency))
+    else:
+        asyncio.run(crawl(a.batch, set(a.domains.split(",")) if a.domains else None, a.concurrency))
 
 
 if __name__ == "__main__":
