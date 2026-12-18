@@ -435,5 +435,103 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-16T03:57:48+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "577924a8253f",
+"url": "https://upeace.org/admission-form",
+"title": "Admission Form – UPEACE",
+"uni": "I4210091247",
+"uni_name": "University for Peace",
+"country": "CR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law",
+"medicine",
+"humanitarian",
+"environment"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "6509e6523acd44a0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "b75266c8e74d",
+"url": "https://upeace.org/alumni-second-masters",
+"title": "Second Master’s Pathway – UPEACE",
+"uni": "I4210091247",
+"uni_name": "University for Peace",
+"country": "CR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "a72dc4a28a8251d7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "1d0b864d7022",
+"url": "https://upeace.org/doctorate-tnf",
+"title": "TNF Doctorate Programme in Peace and Conflict Studies – UPEACE",
+"uni": "I4210091247",
+"uni_name": "University for Peace",
+"country": "CR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Programme Start Date",
+"Deadline for submission of applications is 15 August 2026.",
+"Applications received by the established deadline will first be reviewed for completeness by the UPEACE Admissions Office.",
+"Only applications completed before the application deadline will be considered at the Doctoral Committee Admissions Meeting."
+],
+"hash": "c5f60ca6c742046b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "c20243ae5e2f",
+"url": "https://upeace.org/scholarship-opportunities",
+"title": "UPEACE Scholarship Opportunities – UPEACE",
+"uni": "I4210091247",
+"uni_name": "University for Peace",
+"country": "CR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Applicants are only eligible for one scholarship per application period.",
+"Special Scholarship Opportunities for the 2027-2028 Academic Year"
+],
+"hash": "5613293938ca2222",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
 }
 ]

@@ -93,6 +93,105 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "9c362bf5229e",
+"url": "https://admission.dit.ac.tz/",
+"title": "Admission",
+"uni": "I195608997",
+"uni_name": "Dar es Salaam Institute of Technology",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Application for Bachelor Degree Academic Year 2026/2027 Round 3 is closed.",
+"Application for Ordinary Diploma Academic Year 2026/2027 Round 3 is closed.",
+"Application for NVA I-III Information Technology Academic Year 2026/2027 Round 1 is closed.",
+"Application for Masters Degree Academic Year 2026/2027 Round 1 is closed."
+],
+"hash": "859891dcb4fcff4d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "6c69814026f1",
+"url": "https://dit.ac.tz/academic/admission/fees",
+"title": "Dar es Salaam Institute of Technology",
+"uni": "I195608997",
+"uni_name": "Dar es Salaam Institute of Technology",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "907d4c2fc3ef7db8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "a3617ba0fce6",
+"url": "https://dit.ac.tz/academic/admission/programme",
+"title": "Dar es Salaam Institute of Technology",
+"uni": "I195608997",
+"uni_name": "Dar es Salaam Institute of Technology",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "7f01f047a40d79fe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "58c9fb1e2ea3",
+"url": "https://dit.ac.tz/academic/admission/requirements",
+"title": "Dar es Salaam Institute of Technology",
+"uni": "I195608997",
+"uni_name": "Dar es Salaam Institute of Technology",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "fc07d5bfdeb81d82",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
 "id": "7164a17c58e1",
 "url": "https://bugando.ac.tz/programmes.php",
 "title": "HOME|CATHOLIC UNIVERSITY OF HEALTH AND ALLIED SCIENCES",
@@ -383,6 +482,170 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-16T23:18:43+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "98921cd41ea0",
+"url": "https://www.cbe.ac.tz/academics/masters-degrees",
+"title": "Masters Degrees",
+"uni": "I4210161264",
+"uni_name": "College of Business Education",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "e14549d99a1d7f7f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "ef7eabc666cd",
+"url": "https://www.cbe.ac.tz/academics/phd",
+"title": "PHD",
+"uni": "I4210161264",
+"uni_name": "College of Business Education",
+"country": "TZ",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ac9badd3edf5be96",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "8d66b1139de9",
+"url": "https://www.cbe.ac.tz/admission/admission-criteria",
+"title": "Admission Criteria",
+"uni": "I4210161264",
+"uni_name": "College of Business Education",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "14511389892ceb18",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "c34eafdb9cbd",
+"url": "https://www.cbe.ac.tz/admission/cbe-prospectus",
+"title": "CBE Prospectus",
+"uni": "I4210161264",
+"uni_name": "College of Business Education",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"CBE Prospectus for Academic Year 2026/2027"
+],
+"hash": "4e42dfa420d58546",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "503186896514",
+"url": "https://www.cbe.ac.tz/admission/course-fees",
+"title": "Course Fees",
+"uni": "I4210161264",
+"uni_name": "College of Business Education",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ca31f255eaf23ed7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "1564343b526a",
+"url": "https://www.cbe.ac.tz/admission/students-guide",
+"title": "Welcome Students Guide",
+"uni": "I4210161264",
+"uni_name": "College of Business Education",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "c27c65f94ea707f9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "0e05dec3b2e2",
+"url": "https://www.cbe.ac.tz/vacancies",
+"title": "Job Vacancies",
+"uni": "I4210161264",
+"uni_name": "College of Business Education",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "e2b66e0ba58ad6e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "e777e3e744f2",

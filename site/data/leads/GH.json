@@ -622,6 +622,71 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "3c2150da3097",
+"url": "https://pentvars.edu.gh/admission-forms",
+"title": "Application Forms – Pentecost University",
+"uni": "I2800079435",
+"uni_name": "Pentecost University College",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "04600108874e7fd4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "2d0889ffccff",
+"url": "https://pentvars.edu.gh/graduate-school/admission-requirements",
+"title": "Admission Requirements – Pentecost University",
+"uni": "I2800079435",
+"uni_name": "Pentecost University College",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "ed6c7e907594411c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "5f8d02b1e059",
+"url": "https://pentvars.edu.gh/scholarship",
+"title": "Scholarship – Pentecost University",
+"uni": "I2800079435",
+"uni_name": "Pentecost University College",
+"country": "GH",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"hash": "f630ce233f70436b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
 "id": "e47b4ab38e02",
 "url": "https://kstu.edu.gh/academics/calendar/20262027-academic-calendar",
 "title": "2026/2027 Academic Calendar | Kumasi Technical University",
@@ -1066,6 +1131,198 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-16T15:37:50+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "471b54feba09",
+"url": "https://admissions.vvu.edu.gh/",
+"title": "Valley View University - Admissions Portal",
+"uni": "I3133169337",
+"uni_name": "Valley View University",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Application window: 15 May 2026 - 01 Jan 2027.",
+"Log in, fill out your details, upload documents, and submit before 01 Jan 2027.",
+"15 May 2026 - 01 Jan 2027"
+],
+"hash": "c8887fbd4b66edc0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "686669a7883e",
+"url": "https://admissions.vvu.edu.gh/admissions/website",
+"title": "Valley View University - Admissions Portal",
+"uni": "I3133169337",
+"uni_name": "Valley View University",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Application window: 15 May 2026 - 01 Jan 2027.",
+"Log in, fill out your details, upload documents, and submit before 01 Jan 2027.",
+"15 May 2026 - 01 Jan 2027"
+],
+"hash": "c8887fbd4b66edc0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "ab5929c4ba14",
+"url": "https://vvu.edu.gh/admissions.php",
+"title": "Admissions - Valley View University",
+"uni": "I3133169337",
+"uni_name": "Valley View University",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "7836b9548af98d0f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "29878a1971ea",
+"url": "https://vvu.edu.gh/apply.php",
+"title": "Valley View University - Admissions Portal",
+"uni": "I3133169337",
+"uni_name": "Valley View University",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Application window: 15 May 2026 - 01 Jan 2027.",
+"Log in, fill out your details, upload documents, and submit before 01 Jan 2027.",
+"15 May 2026 - 01 Jan 2027"
+],
+"hash": "c8887fbd4b66edc0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "b881182efba9",
+"url": "https://vvu.edu.gh/graduate.php",
+"title": "School of Graduate Studies - Valley View University",
+"uni": "I3133169337",
+"uni_name": "Valley View University",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "6762a4d4bc4b33c6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "4483d96f0870",
+"url": "https://vvu.edu.gh/provisional_admission_list.php",
+"title": "Provisional Admission List - Valley View University",
+"uni": "I3133169337",
+"uni_name": "Valley View University",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Secure your spot by paying the required commitment fee before the deadline."
+],
+"hash": "b3255952966fec1d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "13cf5e5fb6ad",
+"url": "https://vvu.edu.gh/scholarships-forms.php",
+"title": "Scholarship Forms - Valley View University",
+"uni": "I3133169337",
+"uni_name": "Valley View University",
+"country": "GH",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "2376bc851a7f3275",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "18ac7f97db86",
+"url": "https://vvu.edu.gh/scholarships.php",
+"title": "Scholarships & Financial Aid - Valley View University",
+"uni": "I3133169337",
+"uni_name": "Valley View University",
+"country": "GH",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"hash": "b8b9e9c6fb6a158e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T05:41:42+00:00",
+"last_checked": "2026-12-18T05:41:42+00:00",
+"last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
 "id": "e66c6083899e",
