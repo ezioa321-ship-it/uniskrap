@@ -230,6 +230,92 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "34922ddcebef",
+"url": "https://www.lgu.edu.lb/admissions",
+"title": "Admissions",
+"uni": "I41535483",
+"uni_name": "Lebanese German University",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "At LGU, we believe education should be more than just a stepping stone—it should be a transformative journey.",
+"facts": {
+"funding": "Learn about scholarships and flexible payment plans that make your education at LGU accessible."
+},
+"hash": "b6142ce0e7a5d926",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "bd17acd71eb4",
+"url": "https://www.lgu.edu.lb/admissions/graduate-studies",
+"title": "Graduate Studies",
+"uni": "I41535483",
+"uni_name": "Lebanese German University",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Advance your career with our comprehensive graduate programs designed to provide you with the knowledge, skills, and expertise needed for professional success.",
+"facts": {
+"duration": "Our Master's programs typically require 1-2 years of study and provide specialized knowledge in your chosen field.",
+"funding": "Our Doctoral programs focus on research and advanced scholarship, preparing students for academic and research careers."
+},
+"hash": "3301a4bfe6291463",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "c0cca1183180",
+"url": "https://www.lgu.edu.lb/admissions/undergraduate-studies",
+"title": "Admissions",
+"uni": "I41535483",
+"uni_name": "Lebanese German University",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Application Period:",
+"Application Deadline for Early Admissions (Fall 2027):",
+"Application Deadline for Spring 2027:",
+"February 11, 2027"
+],
+"summary": "At LGU, we believe education should be more than just a stepping stone—it should be a transformative journey.",
+"facts": {
+"funding": "Learn about scholarships and flexible payment plans that make your education at LGU accessible.",
+"duration": "To apply as a sophomore to undergraduate studies at LGU, you must have completed 12 years of schooling and be currently pursuing or have successfully completed one of the following qualifications:",
+"language": "Applicants are required to demonstrate language proficiency in the language of instruction for their chosen program—English or French.",
+"tuition": "Application Fee$50 (upon admission and re-admission)"
+},
+"hash": "dada6bcdca760596",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
 "id": "2d622dc78dd9",
 "url": "https://web.aou.edu.lb/admission/pages/graduate-apply.aspx",
 "title": "Admission",
@@ -758,6 +844,60 @@
 "first_seen": "2026-12-18T05:41:42+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "b652d104bbbb",
+"url": "https://pu.edu.lb/graduate-master-business-administration",
+"title": "Master of Business Administration (MBA)",
+"uni": "I4405259017",
+"uni_name": "Phoenicia University",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Phoenicia University offers a targeted graduate program designed to provide specialized education and advanced training in high-demand fields. Our MBA program focusing on Data Science and Artificial Intelligence - stands out - by equipping students with essential skills in emerging technologies. Led",
+"facts": {
+"language": "Applicants from universities where English is not the language of instruction must provide evidence of English proficiency by taking either the IELTS, TOEFL, Duolingo, or undergoing the Graduate PU English Placement Test",
+"duration": "Full-time students have up to four years to meet their degree requirements, while part-time students can take up to five years to attain their degree."
+},
+"hash": "948b66a579fae795",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "34d9c97c9c01",
+"url": "https://pu.edu.lb/graduate-master-laws-llm-program",
+"title": "Master of Laws (LL.M.) Program",
+"uni": "I4405259017",
+"uni_name": "Phoenicia University",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Phoenicia University offers a distinguished graduate program designed to deliver advanced legal education and cultivate specialized expertise in key areas of law. Our Master of Laws (LL.M.) in Commercial Regulation, Litigation, and Arbitration is distinguished by its comprehensive curriculum that eq",
+"facts": {
+"duration": "A Bachelor's degree in Law (three or four years) from a recognized university accredited by the Lebanese Ministry of Education is required, along with official equivalency of the degree",
+"language": "Applicants from universities where English is not the language of instruction must demonstrate English proficiency by submitting scores from the IELTS, TOEFL, Duolingo English Test, or by taking the Graduate PU English Placement Test"
+},
+"hash": "1f654e94da249754",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
 "id": "643489ee1c62",

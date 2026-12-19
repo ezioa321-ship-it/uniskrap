@@ -18,7 +18,7 @@
 "hash": "728bafe9852f6e22",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -46,6 +46,125 @@
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
+"id": "9230fc1e81ce",
+"url": "https://ciu.edu.ge/en/apply-to-ciu",
+"title": "Apply to CIU",
+"uni": "I4210090041",
+"uni_name": "Caucasus International University",
+"country": "GE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Completed TEMPUS ProjectsK1: LEARNING MOBILITY OF INDIVIDUALSK2: COOPERATION AMONG ORGANISATIONS AND INSTITUTIONS",
+"facts": {
+"tuition": "You can handle this process independently, or CIU can assist you for a fee of $250. CIU handles the process with a fast-processing time - approximately 2 weeks after payment confirmation."
+},
+"hash": "6e5344ca7ec9d658",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "5115367b6840",
+"url": "https://ciu.edu.ge/en/doctoral-degrees/admission-preconditions",
+"title": "Admission preconditions",
+"uni": "I4210090041",
+"uni_name": "Caucasus International University",
+"country": "GE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Completed TEMPUS ProjectsK1: LEARNING MOBILITY OF INDIVIDUALSK2: COOPERATION AMONG ORGANISATIONS AND INSTITUTIONS",
+"facts": {
+"language": "An individual who has graduated from a BA or MA program where the language of instruction was English does not have to submit a language proficiency certificate."
+},
+"hash": "c9345cd71c824d4d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "cbda2808ed06",
+"url": "https://ciu.edu.ge/en/postgraduate-studies/admission-preconditions",
+"title": "Admission preconditions",
+"uni": "I4210090041",
+"uni_name": "Caucasus International University",
+"country": "GE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Completed TEMPUS ProjectsK1: LEARNING MOBILITY OF INDIVIDUALSK2: COOPERATION AMONG ORGANISATIONS AND INSTITUTIONS",
+"facts": {},
+"hash": "f1981f8210e6afaa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "30edbb4f3e9c",
+"url": "https://ciu.edu.ge/ka/doctoral-degrees/admission-preconditions",
+"title": "Დაშვების წინაპირობა",
+"uni": "I4210090041",
+"uni_name": "Caucasus International University",
+"country": "GE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "TEMPUS-ის დასრულებული პროექტებიK1: ინდივიდების სასწავლო მობილობაK2: თანამშრომლობა ორგანიზაციებსა და ინსტიტუციებს შორის",
+"facts": {},
+"hash": "44bd655c2d916d3b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "8d3cfe9da6cc",
+"url": "https://ciu.edu.ge/ka/postgraduate-studies/admission-preconditions",
+"title": "Ჩარიცხვის წინაპირობები",
+"uni": "I4210090041",
+"uni_name": "Caucasus International University",
+"country": "GE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "TEMPUS-ის დასრულებული პროექტებიK1: ინდივიდების სასწავლო მობილობაK2: თანამშრომლობა ორგანიზაციებსა და ინსტიტუციებს შორის",
+"facts": {},
+"hash": "46734c03b4426f60",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
 "id": "86854d60655e",
 "url": "https://www.ug.edu.ge/ge/how-to-apply",
 "title": "How to Apply",
@@ -71,7 +190,7 @@
 "hash": "a58d3f589b52ff83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -97,6 +216,110 @@
 "first_seen": "2026-12-18T23:56:24+00:00",
 "last_checked": "2026-12-18T23:56:24+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "1629d2dffb5e",
+"url": "https://newvision.ge/en/admission/masters",
+"title": "Master's Programs",
+"uni": "I4405279158",
+"uni_name": "New Vision University",
+"country": "GE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore New Vision University's master's programs and find the one that fits your goals.",
+"facts": {},
+"hash": "ca16f8742279765b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "a8dc528edd6e",
+"url": "https://newvision.ge/en/admission/phd",
+"title": "Doctoral programmes",
+"uni": "I4405279158",
+"uni_name": "New Vision University",
+"country": "GE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"law",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"For the 2026-2027 academic year, New Vision University is opening admission to the following doctoral programmes:",
+"The theme of the 2026–2027 academic year cohort is \"Education for Sustainable Development (ESD)\".",
+"Application Submission Deadline"
+],
+"summary": "Doctoral programmes in business, education and law at New Vision University — admission requirements, registration and consultation.",
+"facts": {
+"duration": "60 ECTS / 3 Years"
+},
+"hash": "e587a8e1850dc87e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "d3cff255136c",
+"url": "https://newvision.ge/ka/admission/masters",
+"title": "სამაგისტრო პროგრამები",
+"uni": "I4405279158",
+"uni_name": "New Vision University",
+"country": "GE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "გაეცანი ნიუ ვიჟენ უნივერსიტეტის სამაგისტრო პროგრამებს და აირჩიე შენზე მორგებული.",
+"facts": {},
+"hash": "3d2d9c7f1e3243a0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "fad95d14dcdb",
+"url": "https://newvision.ge/ka/admission/phd",
+"title": "სადოქტორო პროგრამები – ნიუ ვიჟენ უნივერსიტეტი",
+"uni": "I4405279158",
+"uni_name": "New Vision University",
+"country": "GE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2026-2027 სასწავლო წლისთვის ნიუ ვიჟენ უნივერსიტეტი აცხადებს მიღებას შემდეგ სადოქტორო პროგრამებზე:",
+"2026-2027 სასწავლო წლის კოჰორტის თემაა \"Education for Sustainable Development (ESD)\" და წარმოდგენილი სადოქტორო კვლევის გეგმები უნდა შეესაბამებოდეს კოჰორტის ფართო თემას.იხილეთ კოჰორტის კვლევის თემატიკის აღწერა."
+],
+"summary": "ბიზნესის, განათლებისა და სამართლის სადოქტორო პროგრამები ნიუ ვიჟენ უნივერსიტეტში — მიღების პირობები, რეგისტრაცია და კონსულტაცია.",
+"facts": {
+"duration": "სადოქტორო პროგრამა შედგება სასწავლო (60 ECTS კრედიტი) და კვლევითი კომპონენტებისგან."
+},
+"hash": "0da68be9524fc1ef",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-19T05:31:29+00:00",
+"last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
 "id": "e41516fe29a5",
@@ -125,7 +348,7 @@
 "hash": "3138dc54fc9406cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -150,7 +373,7 @@
 "hash": "dd36d9da63def1db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -178,7 +401,7 @@
 "hash": "a71fec40e425bc93",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -208,7 +431,7 @@
 "hash": "3138dc54fc9406cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 }
 ]
