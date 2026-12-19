@@ -1167,6 +1167,58 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "272c18a14a13",
+"url": "https://www.csvs.cz/en/current-projects/eurograduate",
+"title": "EUROGRADUATE – CSVŠ",
+"uni": "I4210090211",
+"uni_name": "Centre for Higher Education Studies",
+"country": "CZ",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "EUROGRADUATE 2022, running from 2022-2024, is the second phase of a European pilot survey of heigher education institution graduates.",
+"facts": {
+"funding": "Otázka na (ne)dostatečnost 15 000 Kč jako základního doktorského stipendia"
+},
+"hash": "706bcdd6df4c6960",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "dc3f29d40193",
+"url": "https://www.mvso.cz/en/master-of-economics-management",
+"title": "Master of Economics & Management – MVŠO",
+"uni": "I4210094628",
+"uni_name": "Moravská Vysoká Skola Olomouc",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Moravská vysoká škola Olomouc nabízí vzdělání v oblastech ekonomiky a managementu",
+"facts": {
+"duration": "Duration: 2 years",
+"tuition": "Fee: €5 900 (year)"
+},
+"hash": "272cf473993c6ef4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
 "id": "990b7d125662",
 "url": "https://en.vsem.cz/admission.html",
 "title": "Admission",

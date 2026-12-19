@@ -1200,7 +1200,7 @@
 "hash": "83a89bddf970f2b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1225,7 +1225,7 @@
 "hash": "702eb556be6ea474",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1249,7 +1249,7 @@
 "hash": "d6cf545684812a9f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1273,7 +1273,7 @@
 "hash": "9145ceb9d6847470",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -7542,6 +7542,167 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
+"id": "2f4573ba0bb2",
+"url": "https://ices.fr/comment-trouver-son-master",
+"title": "Comment trouver son master ? – ICES (Institut catholique de Vendée)",
+"uni": "I4210125635",
+"uni_name": "Institut catholique d’études supérieures",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Au-delà du portail national \"trouvermonmaster.gouv.fr\", il existe d'autres pistes de recherche possible pour trouver son master.",
+"facts": {
+"funding": "Bourses et aides financières"
+},
+"hash": "bce6b759ed1d9a66",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "cb0a5ebf185a",
+"url": "https://ices.fr/evenements/porte-ouverte-en-ligne-masters-ices-2027",
+"title": "Porte ouverte en ligne des Masters de l'ICES : 16 février 2027 – Évènement ICES",
+"uni": "I4210125635",
+"uni_name": "Institut catholique d’études supérieures",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Accueil - Événements - Porte ouverte en ligne des Masters de l’ICES : 16 février 2027",
+"Porte ouverte en ligne des Masters de l’ICES : 16 février 2027",
+"L'ICES organise une porte ouverte en ligne dédiée à ses formations de Master, le 16 février 2027. Cet événement permet aux futurs étudiants de découvrir les programmes, les modalités d'admission et les débouchés professionnels, tout en échangeant avec les équipes pédagogiques."
+],
+"summary": "Participez à la porte ouverte en ligne des Masters de l'ICES le 16 février 2027 : découvrez les formations et échangez avec les responsables.",
+"facts": {},
+"hash": "6e71cdb44c468730",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "2fe2053b34bd",
+"url": "https://ices.fr/formation/master-droit-fiscal",
+"title": "Master Droit fiscal – ICES (Institut catholique de Vendée)",
+"uni": "I4210125635",
+"uni_name": "Institut catholique d’études supérieures",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Semestre 1 en formation initiale : 3 895€ (tarif 2026-2027), détails et tarifs préférentiels en documents PDF téléchargeables."
+],
+"summary": "L'ICES propose un master de droit fiscal dans un contexte d'école. Reconnue par l'État. Méthodologie renforcée et accompagnement personnalisé.",
+"facts": {
+"duration": "2 ans (4 semestres)",
+"funding": "Bourses et aides financières"
+},
+"hash": "f942234a30373b98",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "644ed5f49031",
+"url": "https://ices.fr/formation/master-droit-social",
+"title": "Master Droit Social – ICES (Institut catholique de Vendée)",
+"uni": "I4210125635",
+"uni_name": "Institut catholique d’études supérieures",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Semestre 1 en formation initiale : 3 895€ (tarif 2026-2027), détails et tarifs préférentiels en documents PDF téléchargeables."
+],
+"summary": "L'ICES propose un master de droit social dans un contexte d'école. Reconnue par l'État. Méthodologie renforcée et accompagnement personnalisé.",
+"facts": {
+"duration": "2 ans (4 semestres)",
+"funding": "Bourses et aides financières"
+},
+"hash": "24129fd0503b287c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "01590ebdbebf",
+"url": "https://ices.fr/formation/master-histoire",
+"title": "Master Histoire, enseignement et recherche – ICES (Institut catholique de Vendée)",
+"uni": "I4210125635",
+"uni_name": "Institut catholique d’études supérieures",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "L'ICES propose un master Histoire, Civilisations et Patrimoine en convention avec l'Université de Poitiers. Ce diplôme d'État offre 2 parcours spécialisés.",
+"facts": {
+"duration": "2 ans (4 semestres)",
+"funding": "Bourses et aides financières"
+},
+"hash": "db4cbf4b7c63ef1c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "56aedc796943",
+"url": "https://ices.fr/type-diplome/masters-et-post-masters",
+"title": "Masters et Post-Masters – ICES (Institut catholique de Vendée)",
+"uni": "I4210125635",
+"uni_name": "Institut catholique d’études supérieures",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"MS® Expert en ingénierie patrimoniale (ouverture 2027)"
+],
+"summary": "Plusieurs formations en Masters et Post-Masters sont dispensées à l'ICES : Droit, Histoire, Lettres, Science politique, Biologie... mais également des DU disponibles en formation professionnelle.",
+"facts": {},
+"hash": "6f840d4e98ede882",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
 "id": "1f354e24ca8b",
 "url": "https://www.epf.fr/en/actualite/sciences-po-urban-school-opens-its-masters-student-and-young-graduates-epf",
 "title": "Sciences Po Urban School opens its masters to student and young graduates of EPF",
@@ -10227,6 +10388,122 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "9798191343da",
+"url": "https://www.lyon.archi.fr/admissions",
+"title": "ENSA Lyon",
+"uni": "I4210161214",
+"uni_name": "École Nationale Supérieure d'Architecture de Lyon",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Nouvelles modalités Parcoursup 2027-2028",
+"Pour la rentrée 2027-2028, la procédure d'admission sur Parcoursup évolue pour 19 écoles nationales supérieures d’architecture.",
+"Dès 2027, un seul vœu permettra de candidater à 19 ENSA quel que soit votre profil.",
+"Procédure d’admission 2026-2027"
+],
+"summary": "L’ENSAL accueille des étudiantes et étudiants aux profils et aux horizons variés. Elle accueille 115 élèves en première année, en enseignement supérieur souhaitant se réorienter, et les professionnels en activité dans le domaine de l’architecture. Retrouvez dans cette rubrique toutes les procédures ",
+"facts": {
+"funding": "Si vous êtes bénéficiez d'une bourse, vous pouvez bénéficier d'une aide à la mobilité."
+},
+"hash": "5e0bea077b32621c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "0a36f5f9ae9e",
+"url": "https://www.lyon.archi.fr/en/admissions",
+"title": "ENSA Lyon",
+"uni": "I4210161214",
+"uni_name": "École Nationale Supérieure d'Architecture de Lyon",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities",
+"engineering",
+"physical-sciences",
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"New Parcoursup Procedures for 2026–2027",
+"For the 2026–2027 academic year, ENSAL is updating its PARCOURSUP admissions process to promote diversity and encourage all applicants to apply for architecture programs.",
+"Admissions Process 2026–2027",
+"2027–2028 Admissions Process"
+],
+"summary": "ENSAL welcomes students from a variety of backgrounds and with diverse profiles. It enrolls 115 first-year students, higher education students seeking to change career paths, and professionals currently working in the field of architecture. Find all admission procedures in this section.",
+"facts": {
+"funding": "Scholarship recipients are exempt from this fee.",
+"tuition": "For your information: Tuition for the 2025–2026 academic year is €390 per year for a bachelor’s degree and €535 per year for a master’s degree.",
+"duration": "If you are enrolled in higher education (at least two years beyond high school)"
+},
+"hash": "86ee7ca7306b679d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "142b34cd5a28",
+"url": "https://www.lyon.archi.fr/es/formaciones/doctorado",
+"title": "Doctorado – ENSA Lyon",
+"uni": "I4210161214",
+"uni_name": "École Nationale Supérieure d'Architecture de Lyon",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "El tercer ciclo conduce a la obtención del título nacional de doctorado regulado por el Estado.",
+"facts": {
+"funding": "Existen posibilidades de financiación para acceder a este ciclo: contratos de doctorado, becas y Convenios Industriales de Formación mediante la Investigación (CIFRE).",
+"tuition": "Las tasas de matrícula para el doctorado ascienden a 458 euros al año."
+},
+"hash": "d28bb976e4f5e601",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "c8ed1c40bfdc",
+"url": "https://www.lyon.archi.fr/formations/doctorat",
+"title": "Doctorat – ENSA Lyon",
+"uni": "I4210161214",
+"uni_name": "École Nationale Supérieure d'Architecture de Lyon",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Le troisième cycle conduit à la délivrance du diplôme national de doctorat contrôlé par l’État.",
+"facts": {
+"funding": "Des financements sont possibles pour accéder à ce cycle : contrats doctoraux, bourses, Conventions Industrielles de Formation par la Recherche - CIFRE."
+},
+"hash": "151bd4c37e54a892",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
 "id": "db7a75e7d199",
 "url": "https://www.bordeaux.archi.fr/les-admissions-2",
 "title": "Les admissions",
@@ -10356,6 +10633,60 @@
 "first_seen": "2026-12-19T05:31:29+00:00",
 "last_checked": "2026-12-19T05:31:29+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "f1d33e7845a3",
+"url": "https://www.ensad.fr/fr/admissions",
+"title": "Admissions",
+"uni": "I4210166784",
+"uni_name": "École Nationale Supérieure des Arts Décoratifs",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Deux façons d'être admis à l'École des Arts Décoratifs : Le concours d'entrée en 1ère année de licence s'organise en deux étapes d'admissibilité et d'admission pour l'accès au premier cycle de l'École.",
+"facts": {},
+"hash": "6faff2f97820d22e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "8f0e8db53bb7",
+"url": "https://www.ensad.fr/fr/journees-portes-ouvertes-2027",
+"title": "Journées Portes Ouvertes 2027",
+"uni": "I4210166784",
+"uni_name": "École Nationale Supérieure des Arts Décoratifs",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Journées Portes Ouvertes 2027",
+"Vendredi 29 janvier et Samedi 30 janvier 2027 – École des Arts Décoratifs - PSL.",
+"◴ Vendredi 29 janvier 2027 :",
+"◴ Samedi 30 janvier 2027 :"
+],
+"summary": "Vendredi 29 janvier et Samedi 30 janvier 2027 – École des Arts Décoratifs - PSL.",
+"facts": {},
+"hash": "6981aec16ee1955b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
 "id": "86d6342f1f04",
@@ -11184,6 +11515,191 @@
 "first_seen": "2026-12-18T23:56:24+00:00",
 "last_checked": "2026-12-18T23:56:24+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "fbd3b3843844",
+"url": "https://sciencespo-lille.eu/admissions/cycle-master",
+"title": "Admission en cycle master",
+"uni": "I4387155604",
+"uni_name": "Sciences Po Lille",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Sciences Po Lille offre plusieurs possibilités d’intégrer directement son cycle master (4e et 5e années) aux étudiantes et étudiants ayant validé un diplôme de niveau bac+3 ou justifiant de 180 ECTS (ou d’un niveau équivalent).",
+"facts": {
+"duration": "Sciences Po Lille offre plusieurs possibilités d’intégrer directement son cycle master (4e et 5e années) aux étudiantes et étudiants ayant validé un diplôme de niveau bac+3 ou justifiant de 180 ECTS (ou d’un niveau équivalent)."
+},
+"hash": "1b524ff0f6cbb068",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "07e63e5b3d80",
+"url": "https://sciencespo-lille.eu/admissions/cycle-master/admission-en-cycle-master",
+"title": "Admission en cycle master, filière générale",
+"uni": "I4387155604",
+"uni_name": "Sciences Po Lille",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Pour la majeure Multilateralism and Transnational Governance (MTG), les candidates et candidats peuvent postuler via la procédure internationale (du 15 décembre 2026 au 31 janvier 2027) ou la procédure d’admission en cycle master (du 15 février au 28 mars 2027).",
+"Du 15 février au 28 mars 2027",
+"Jeudi 1er avril 2027 (dans l’espace candidat)",
+"Du 1er au 15 avril 2027"
+],
+"summary": "La procédure d’admission en cycle master est ouverte aux étudiantes et étudiants ayant obtenu au moins 180 crédits ECTS et équivalents, aux étudiantes et étudiants titulaires d’un diplôme « Bac+3 » ou susceptibles d’obtenir ce diplôme avant la date de rentrée universitaire qui suit l’examen.",
+"facts": {
+"funding": "Notification définitive de bourse de l’année en cours pour les candidats boursiers"
+},
+"hash": "d89e1840dcccad0e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "d5acd7724afe",
+"url": "https://sciencespo-lille.eu/admissions/cycle-master/admission-en-cycle-master/la-procedure-de-mutualisation-inter-sciences-po",
+"title": "La procédure de mutualisation inter-Sciences Po",
+"uni": "I4387155604",
+"uni_name": "Sciences Po Lille",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"La liste des parcours de master ouverts à la mutualisation, les modalités de candidature ainsi que le calendrier de la campagne 2027-2028 seront publiés prochainement.",
+"La liste des majeures ouvertes à la mutualisation, les modalités de candidature ainsi que le calendrier de la campagne 2027-2028 seront publiés prochainement."
+],
+"summary": "La procédure de mutualisation est ouverte aux étudiantes et étudiants inscrits en troisième année du diplôme de Sciences Po Lille (filière générale uniquement), sous réserve de la validation de leur année de mobilité.",
+"facts": {},
+"hash": "327e473d8813bd10",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "d334f813d622",
+"url": "https://sciencespo-lille.eu/admissions/cycle-master/double-diplome-esj-lille",
+"title": "Concours d'entrée au double diplôme Sciences Po Lille / ESJ Lille - Sciences Po Lille",
+"uni": "I4387155604",
+"uni_name": "Sciences Po Lille",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ce concours est ouvert aussi bien aux candidates et candidats extérieurs qu’aux étudiantes et étudiants de Sciences Po Lille.",
+"facts": {},
+"hash": "249a6059e87e2ea1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "0a0f42c816f4",
+"url": "https://sciencespo-lille.eu/admissions/cycle-master/filiere-franco-allemande",
+"title": "Admission en cycle master, filière franco-allemande",
+"uni": "I4387155604",
+"uni_name": "Sciences Po Lille",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Du 15 février au 28 mars 2027",
+"Jeudi 1er avril 2027 (dans l’espace candidat)",
+"Du 1er au 15 avril 2027",
+"Jeudi 15 avril 2027"
+],
+"summary": "La procédure d’admission directe en cycle master est ouverte aux étudiantes et étudiants ayant obtenu au moins 180 crédits ou équivalents, titulaires d’une Licence ou d’un Bachelor universitaire (ou d’un niveau de diplôme supérieur, ou susceptibles d’obtenir ce diplôme avant la date de rentrée unive",
+"facts": {
+"funding": "Droits d’inscription à la procédure d’admission : 110€ / 15€ pour les candidates et candidats bénéficiaires d’une bourse d’enseignement supérieur sur critères sociaux pour l’année universitaire en cours 2026‑2027."
+},
+"hash": "dbde2b2ef313a4f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "269dfd6b301e",
+"url": "https://sciencespo-lille.eu/admissions/cycle-master/mutualisation-inter-sciences-po",
+"title": "La procédure de mutualisation inter-Sciences Po",
+"uni": "I4387155604",
+"uni_name": "Sciences Po Lille",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"La liste des parcours de master ouverts à la mutualisation, les modalités de candidature ainsi que le calendrier de la campagne 2027-2028 seront publiés prochainement.",
+"La liste des majeures ouvertes à la mutualisation, les modalités de candidature ainsi que le calendrier de la campagne 2027-2028 seront publiés prochainement."
+],
+"summary": "La procédure de mutualisation est ouverte aux étudiantes et étudiants inscrits en troisième année du diplôme de Sciences Po Lille (filière générale uniquement), sous réserve de la validation de leur année de mobilité.",
+"facts": {},
+"hash": "ad20cf006ab07cea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "e145a8856da0",
+"url": "https://sciencespo-lille.eu/en/admission/international-graduate-admissions-procedure",
+"title": "International graduate admissions procedure",
+"uni": "I4387155604",
+"uni_name": "Sciences Po Lille",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Application deadline: Sunday, January 31, 2027",
+"Interview (if eligible): February 15–19, 2027 (online)",
+"Results: March 1, 2027",
+"To apply, candidates must complete our application form and upload the following documents to this Drive that will open from December 15th to January 31st 2027:"
+],
+"summary": "International students interested in a master’s program at Sciences Po Lille must submit an online application.",
+"facts": {
+"duration": "The Lafayette Fellowship, an initiative of the French Embassy in the United States and Villa Albertine, is offering you the opportunity to pursue one year of master’s-level studies in France.",
+"language": "Sciences Po Lille’s Multilateralism and Transnational Governance (MTG) master’s program, which is taught entirely in English, is eligible for the Fellowship.",
+"funding": "A monthly stipend of €1,500"
+},
+"hash": "31d09393bc890843",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
 "id": "175a21361b18",
@@ -12737,6 +13253,192 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "a232c9d657b4",
+"url": "https://www.iseg.fr/instrument-numerique-masterclass",
+"title": "Instrument numérique : une nouvelle façon de faire de la musique",
+"uni": "I4405260941",
+"uni_name": "ISEG",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Pascal Joguet, passionné par la musique et la technologie est Président et co-fondateur de Joué Music Instrument. Accompagné de sa responsable marketing Marjorie Bresson, il a partagé avec nos étudiants son expérience dans la musique et l’innovation. En quoi consiste l’instrument numérique ? L’instr",
+"facts": {},
+"hash": "5c53fc3ff456b2b9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "04bd1f9491ce",
+"url": "https://www.iseg.fr/masterclass-cesar-wallois-castorama",
+"title": "Castorama : masterclass avec César Wallois",
+"uni": "I4405260941",
+"uni_name": "ISEG",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Bien plus qu’une conférence ordinaire, la rencontre avec César Wallois, ancien étudiant de l’ISEG, a été une plongée fascinante dans le monde du commerce et du marketing. Diplômé de l’ISEG en 2001, César Wallois a gravi les marches du succès avec brio. Son stage chez Castorama dans le service market",
+"facts": {},
+"hash": "a958f24ac3ce36d0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "330189e9e481",
+"url": "https://www.iseg.fr/masterclass-christophe-cougnaud",
+"title": "Masterclass : Christophe Cougnaud, CEO, directeur associé du Groupe Cougnaud",
+"uni": "I4405260941",
+"uni_name": "ISEG",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Le mercredi 17 mars dernier, Christophe Cougnaud, CEO, directeur associé du Groupe Cougnaud, est venu partager son expérience auprès des étudiants de 3e année de l’ISEG Nantes. Il a notamment échangé sur la communication en grande entreprise. Retour sur ce rendez-vous, avec un article de Marie Pinea",
+"facts": {},
+"hash": "406337e53fe376b4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "d0fe37fa9ebf",
+"url": "https://www.iseg.fr/masterclass-david-roue-medef-44",
+"title": "MASTERCLASS : David Roué, chargé de communication évènementiel au MEDEF 44",
+"uni": "I4405260941",
+"uni_name": "ISEG",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Le 17 février 2021, les étudiants de 3e année de l’ISEG Nantes ont reçu David Roué, chargé de communication et de l’évènementiel au sein du MEDEF 44. Il s’est notamment confié aux étudiants sur son parcours et son métier. Il a longuement échangé avec les ISEGiens sur l’événementiel qui doit se renou",
+"facts": {},
+"hash": "e0406e10d619eb9a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "5a7fa68b8fff",
+"url": "https://www.iseg.fr/masterclass-esther-villaroya-iseg-nantes",
+"title": "MASTERCLASS : Esther Villaroya, Responsable Grands Comptes",
+"uni": "I4405260941",
+"uni_name": "ISEG",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Chaque semaine, les étudiants de 3e année ont l’opportunité d’assister à des conférences animées par des professionnels de la communication et du marketing. Le 3 février dernier, c’est Esther Villaroya qui est venue partager son expérience et ses précieux conseils avec les ISEGiens nantais. Retour s",
+"facts": {},
+"hash": "b88540ee46d09d32",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "84f594fefe8d",
+"url": "https://www.iseg.fr/masterclass-etudiants-audrey-martin-iseg",
+"title": "MASTER CLASS : 5 conseils pour réussir sa carrière par Audrey Martin",
+"uni": "I4405260941",
+"uni_name": "ISEG",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Audrey Martin est une ancienne étudiante de l’ISEG à Bordeaux. Elle est co-fondatrice des deux restaurants : « Chez Thérèse » et « Le Moony ». Elle a animé en mars, une Master Class pour partager quelques conseils avec nos étudiants de 3e année. Retrouvez ses précieux conseils qui serviront à coup s",
+"facts": {},
+"hash": "745c88c0b9269b79",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "e5a82c7eec3f",
+"url": "https://www.iseg.fr/masterclass-gulfstream-communication",
+"title": "Masterclass : Nicolas Couvret et Mathieu Sirot, Gulfstream Communication",
+"uni": "I4405260941",
+"uni_name": "ISEG",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "La passion est au centre des métiers de la communication. C’est ce que les étudiants ont pu comprendre grâce à l’intervention de Nicolas Couvret et de Mathieu Sirot, ce mardi 22 novembre 2022, lors de leur intervention à propos du groupe Gulfstream auprès des élèves de 3e année de l’ISEG Nantes, éco",
+"facts": {},
+"hash": "154a8f90d83360bc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "ef4215450df0",
+"url": "https://www.iseg.fr/masterclass-manuella-piou-comwell",
+"title": "MASTERCLASS : Manuella Piou, dirigeante associée de l'agence Comwell",
+"uni": "I4405260941",
+"uni_name": "ISEG",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Le 24 mars dernier, les étudiants de 3e année de l’ISEG ont reçu Manuella Piou pour une Masterclass. Manuella Piou est dirigeante associée de l’Agence Comwell. Elle a partagé son parcours professionnel et son expérience de création d’entreprise avec les ISEGiens. Retour sur cet échange via un articl",
+"facts": {},
+"hash": "478fd452c8bdb1f0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
 "id": "64e856b6ecad",

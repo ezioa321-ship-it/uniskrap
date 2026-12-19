@@ -278,7 +278,7 @@
 {
 "id": "fc5c16041bea",
 "url": "https://www.brur.ac.bd/admission/mphil",
-"title": "Begum Rokeya University, Rangpur -",
+"title": "MPhil",
 "uni": "I168889406",
 "uni_name": "Begum Rokeya University",
 "country": "BD",
@@ -289,10 +289,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "77c9878b1f196c30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -309,16 +311,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "c7a4a8cb4d42e075",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "6b1cfa5c2d56",
 "url": "https://www.brur.ac.bd/admission/postgraduate",
-"title": "Begum Rokeya University, Rangpur -",
+"title": "Postgraduate",
 "uni": "I168889406",
 "uni_name": "Begum Rokeya University",
 "country": "BD",
@@ -329,16 +333,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "e1d0ea62575596a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
 "id": "d10b705b4559",
 "url": "https://www.brur.ac.bd/admission/professional-mba",
-"title": "Begum Rokeya University, Rangpur -",
+"title": "Professional MBA",
 "uni": "I168889406",
 "uni_name": "Begum Rokeya University",
 "country": "BD",
@@ -351,10 +357,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "",
+"facts": {},
 "hash": "51f9a5c63e714a92",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-16T15:37:50+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2882,6 +2890,86 @@
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
+"id": "a2b8353cb072",
+"url": "https://cub.edu.bd/admission.php",
+"title": "Leading Private University",
+"uni": "I4405257723",
+"uni_name": "Canadian University of Bangladesh",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"public-health",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore the transformative power of applied learning at Canadian University of Bangladesh, a leading private university with guaranteed job placement. Don't miss the chance to enroll and enjoy an exclusive admission special discount, taught by our world-class faculty members.",
+"facts": {
+"duration": "High School Diploma, IB Diploma Program (IB-DP) or any other degree equivalent to 12 years of study (must have the equivalence",
+"funding": "SCHOLARSHIP AND FINANCIAL AID"
+},
+"hash": "176f8a8a19c25c53",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "52646837319f",
+"url": "https://cub.edu.bd/admission_mtl.php",
+"title": "MTL Admission – Leading Private University",
+"uni": "I4405257723",
+"uni_name": "Canadian University of Bangladesh",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"𝐀𝐝𝐦𝐢𝐬𝐬𝐢𝐨𝐧 𝐎𝐩𝐞𝐧 𝐟𝐨𝐫 Spring 2027"
+],
+"summary": "Explore the transformative power of applied learning at Canadian University of Bangladesh, a leading private university with guaranteed job placement. Don't miss the chance to enroll and enjoy an exclusive admission special discount, taught by our world-class faculty members.",
+"facts": {},
+"hash": "fa0941b5e918d4ae",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "69c78555a66b",
+"url": "https://cub.edu.bd/apply.php",
+"title": "Leading Private University",
+"uni": "I4405257723",
+"uni_name": "Canadian University of Bangladesh",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"public-health"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore the transformative power of applied learning at Canadian University of Bangladesh.",
+"facts": {},
+"hash": "604944696d5e96d5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
 "id": "9fa1a6b6a7b7",
 "url": "https://su.edu.bd/admission",
 "title": "Admission | Sonargaon University",
@@ -2904,6 +2992,59 @@
 "first_seen": "2026-12-18T19:08:32+00:00",
 "last_checked": "2026-12-18T19:08:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "1df21a4fb96b",
+"url": "https://zhsust.ac.bd/admission",
+"title": "Admission | Z. H. Sikder University of Science and Technology",
+"uni": "I4405259765",
+"uni_name": "Z. H. Sikder University of Science and Technology",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Apply To University The Z. H. Sikder University of Science and Technology—a privately owned, co-educational university—is dedicated to advancing knowledge and educating students Home Detail About How To Apply Admission Requirements Undergraduate Programs Students must have at least 2nd division …",
+"facts": {
+"duration": "The BBA program is a four year degree which covers all major aspects of"
+},
+"hash": "64a86e43cea99de7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "fef93b5bac02",
+"url": "https://zhsust.ac.bd/graduate-programs",
+"title": "Graduate Programs",
+"uni": "I4405259765",
+"uni_name": "Z. H. Sikder University of Science and Technology",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Our Programs Click here for admission requirements Master of Business Administration (MBA-Regular) Course Duration: 01 YearTotal Semester : 02Total Credit : 39Admission Form : 500/-Admission Fees : 12000/-Total Credit Fee : 46800/-Per Semester Fees : 10200/-Total Semester Fees : 20400/-Total …",
+"facts": {
+"duration": "Course Duration: 01 Year"
+},
+"hash": "3c6d8a23d3b93f9c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
 "id": "c8b19716bf7b",

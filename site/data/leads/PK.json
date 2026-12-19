@@ -2281,22 +2281,25 @@
 "FALL 2026–2027 Admission Advertisement",
 "Admission Policy 2026–2027"
 ],
+"summary": "Admissions Open for Selected BS, BS Bridging, MS/MPhil and PhD Programs –Fall 2026–27",
+"facts": {
+"duration": "BS Degree Programs (5-Year)"
+},
 "hash": "57510b0b8d0a16b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "6f19f8e2a7aa",
 "url": "https://gcuf.edu.pk/rules/semester-system/rules-semester-phd",
-"title": "PhD Programs – GCUF",
+"title": "PhD Programs",
 "uni": "I194348271",
 "uni_name": "Government College University, Faisalabad",
 "country": "PK",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [],
@@ -2304,30 +2307,14 @@
 "snippets": [
 "If the thesis, submitted by a candidate for final evaluation, is proved to be copied / plagiarized, it will be liable to be rejected."
 ],
+"summary": "A student admitted to the course shall take a comprehensive examination within two semesters after he/she has successfully completed the approved course work.",
+"facts": {
+"duration": "A student admitted to the course shall take a comprehensive examination within two semesters after he/she has successfully completed the approved course work."
+},
 "hash": "ce74e725f4ce43b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "d75b7e5a07de",
-"url": "https://gcuf.edu.pk/scholarships",
-"title": "Scholarships – GCUF",
-"uni": "I194348271",
-"uni_name": "Government College University, Faisalabad",
-"country": "PK",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [],
-"hash": "23ae7819282f6bb0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7254,6 +7241,28 @@
 "first_seen": "2026-12-19T05:31:29+00:00",
 "last_checked": "2026-12-19T05:31:29+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "2345a5f3d134",
+"url": "https://demontmorency.edu.pk/postgraduates-admissions",
+"title": "Postgraduates Admissions",
+"uni": "I4405264899",
+"uni_name": "de'Montmorency College of Dentistry",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "ADMISSION NOTICE (Session 2025–26): In pursuance of the admission policies notified by the Specialized Healthcare & Medical Education (SHC&ME) Department, Government of Punjab dated 22 August 2025, the University of Health Sciences (UHS), Lahore invites online applications from eligible candidates f",
+"facts": {},
+"hash": "137209d64b1f3045",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
 "id": "166d4068efeb",

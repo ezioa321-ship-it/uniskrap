@@ -1491,36 +1491,13 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
-"id": "f18c84a97449",
-"url": "https://undiksha.ac.id/en/election-of-undiksha-rector-for-2023-2027-period-prof-lasmawan-elected-as-rector",
-"title": "Election of Undiksha Rector for 2023-2027 Period, Prof. Lasmawan Elected as Rector - Universitas Pendidikan Ganesha",
-"uni": "I4210090826",
-"uni_name": "Universitas Pendidikan Ganesha",
-"country": "ID",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Election of Undiksha Rector for 2023-2027 Period, Prof.",
-"Singaraja- The Rector Election of Universitas Pendidikan Ganesha for 2023-2027 was conducted on Wednesday (11/1/2023)."
-],
-"hash": "64a503d3b90de3d6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
 "id": "09ab8a7eb08c",
 "url": "https://undiksha.ac.id/en/the-18th-doctorate-at-postgraduate-program-graduated-in-the-covid-19-pandemic",
-"title": "the 18th Doctorate at Postgraduate Program Graduated in the Covid-19 Pandemic - Universitas Pendidikan Ganesha",
+"title": "the 18th Doctorate at Postgraduate Program Graduated in the Covid-19 Pandemic",
 "uni": "I4210090826",
 "uni_name": "Universitas Pendidikan Ganesha",
 "country": "ID",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters",
 "doctoral"
@@ -1528,10 +1505,14 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Singaraja – Postgraduate Program of Universitas Pendidikan Ganesha (Undiksha) graduated a new doctorate student. She is Ni Kadek Juliantari from […]",
+"facts": {
+"duration": "She completed her two-year study with summa cum laude and a GPA of 3.98. Although her public exam was held in the Covid-19 pandemic, it did not reduce Juniantari’s passion to show her best-quality to present her dissertation."
+},
 "hash": "0cb6f9e43da8f1cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2888,6 +2869,80 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "6a497df1363a",
+"url": "https://akb.ac.id/project/graduate-admission",
+"title": "Graduate Admission",
+"uni": "I4405274666",
+"uni_name": "Akademi Komunitas Negeri Putra Sang Fajar Blitar",
+"country": "ID",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Integer bibendum, ligula a dapibus bibendum, massa lectus condimentum augue, sit amet rhoncus nibh arcu ut urna.",
+"facts": {},
+"hash": "f04af1e47912df85",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "f08b8782bf15",
+"url": "https://badrussholeh.ac.id/scholarships",
+"title": "Scholarships - Institut Agama Islam Badrus Sholeh",
+"uni": "I4405275347",
+"uni_name": "Institut Agama Islam Badrus Sholeh",
+"country": "ID",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university.",
+"facts": {
+"funding": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university."
+},
+"hash": "42a8d68ac2be7dc3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "8a91572f8920",
+"url": "https://stietribhakti.ac.id/scholarships",
+"title": "Tri Bhakti Business School",
+"uni": "I4405275466",
+"uni_name": "Sekolah Tinggi Ilmu Ekonomi Tri Bhakti",
+"country": "ID",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university.",
+"facts": {
+"funding": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university."
+},
+"hash": "23de859baf9aa960",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-19T12:31:17+00:00",
+"last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
 "id": "259c16f9a98c",
 "url": "https://unidha.ac.id/pendaftaran-beasiswa-indsnesia-austria-scholarship-programme-iasp-tahun-2018",
 "title": "Pendaftaran Beasiswa Indonesia – Austria Scholarship Programme (IASP) Tahun 2018",
@@ -3014,7 +3069,7 @@
 {
 "id": "edfcaa4066b4",
 "url": "https://stiesia.ac.id/scholarship-program",
-"title": "scholarship-program - STIESIA Surabaya",
+"title": "scholarship-program – STIESIA Surabaya",
 "uni": "I4405276028",
 "uni_name": "Sekolah Tinggi Ilmu Ekonomi Indonesia Surabaya",
 "country": "ID",
@@ -3025,10 +3080,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Program Beasiswa Untuk memberikan pendidikan yang setara untuk semua. STIESIA memiliki program beasiswa untuk mahasiswa maupun calon mahasiswa yang berpretasi. Beasiswa Perpendiknas Beasiswa Perpendiknas Beasiswa ini diberikan kepada mahasiswa yang mempunyai nilai Indeks Prestasi Kumulatif (IPK) ter",
+"facts": {},
 "hash": "638a38d6d4d35284",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-17T19:15:41+00:00",
+"last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
