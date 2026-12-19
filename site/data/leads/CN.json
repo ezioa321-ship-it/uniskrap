@@ -457,11 +457,13 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "d25e3e426ad4cbd5",
+"summary": "",
+"facts": {},
+"hash": "b7ddddf58f30eba8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-19T00:00:19+00:00",
+"last_changed": "2026-12-19T00:00:19+00:00"
 },
 {
 "id": "1e50f300083b",
@@ -477,11 +479,13 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"hash": "f32482cacfc33183",
+"summary": "",
+"facts": {},
+"hash": "17171b3073439b1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-19T00:00:19+00:00",
+"last_changed": "2026-12-19T00:00:19+00:00"
 },
 {
 "id": "bf7607580fbe",
@@ -774,6 +778,74 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "0d6c4a0faa32",
+"url": "https://www.hkct.edu.hk/admission/non-local-admission",
+"title": "非本地生入學資訊",
+"uni": "I2800531931",
+"uni_name": "Hong Kong College of Technology",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"按此瀏覽或下載章程 2027-28"
+],
+"summary": "合資格非本地生可升讀政府認可高級文憑，網頁提供入學要求、讀書及生活費用、簽證安排等資訊。",
+"facts": {},
+"hash": "fa8f5744f37c8f92",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "a5ec13858962",
+"url": "https://www.hkct.edu.hk/admission/scholarship-government-assistance/fee",
+"title": "費用",
+"uni": "I2800531931",
+"uni_name": "Hong Kong College of Technology",
+"country": "CN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "請到標註有「繳費易」的「銀通」自動櫃員機繳交。 選擇「繳費服務」>「商戶編號輸入」> 輸入商戶編號 [9277] > 輸入 [01] 以識別繳費類別 > 輸入賬單編號（可參閱取錄通知書） > 輸入所需繳付費用的總金額。請保留入數紙以作日後查詢用途。",
+"facts": {},
+"hash": "a81ee20cad7ef8f6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "73f10c21f03a",
+"url": "https://www.hkct.edu.hk/admission/scholarship-government-assistance/scholarship",
+"title": "新生入學獎學金",
+"uni": "I2800531931",
+"uni_name": "Hong Kong College of Technology",
+"country": "CN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "港專特別為新生設立入學獎學金，以表揚學業成績傑出的學生，並推動他們在本校勤奮學習，課程涵蓋文憑至碩士學位，立即了解申請資格及流程。",
+"facts": {},
+"hash": "47ef32362c8731ea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
 "id": "a67998829a43",
@@ -1687,36 +1759,14 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Introduction to \"One Belt One Road\" International Master's Degree Programs Taught in Engli...",
+"facts": {
+"language": "Introduction to Programs taught in Chinese"
+},
 "hash": "e760a89133b37d07",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "b3c007b85ed6",
-"url": "https://english.bucea.edu.cn/Admission/Undergraduate/4a52df66eacf4b8dbf3efc5bab45e3b9.htm",
-"title": "北京建筑大学英文网",
-"uni": "I62853816",
-"uni_name": "Beijing University of Civil Engineering and Architecture",
-"country": "CN",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"business"
-],
-"intake_2027": false,
-"snippets": [
-"Application Deadline",
-"June 16, 2025 (application will not be accepted after the deadline)"
-],
-"hash": "4a3766f03d9c4960",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1740,10 +1790,15 @@
 "II.Application Deadline:",
 "June 16, 2024 (application will not be accepted after the deadline)"
 ],
+"summary": "Beijing University of Civil Engineering & Architecture (BUCEA), whichoriginated from Capital Elementary Industrial School in 1907, got its currentname with the approval of the Ministry of Education, P.",
+"facts": {
+"duration": "2. Applicants for master’s degree generally shall be no more than 35 years old (as of September 1, 2024).",
+"funding": "11. Applicants can provide proof of internship or work, proof of awards or scholarships, and proof of participation in academic activities as supplementary materials."
+},
 "hash": "f0680d60254bed68",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1760,10 +1815,15 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "Scholarship Management and Implementation Measures for International Student of Beijing Un...",
+"facts": {
+"language": "Introduction to Bachelor’s Programs Taught in Chinese",
+"funding": "Scholarship Management and Implementation Measures for International Student of Beijing Un..."
+},
 "hash": "236c8b646fd055f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2093,10 +2153,12 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
+"summary": "BSU began offering postgraduate education since 1953. It is the first and highest institution of higher learning in China to cultivate postgraduates in sports, the first university in China’s sport system to confer the doctoral degrees and among the first universities to confer master degrees, as we",
+"facts": {},
 "hash": "feda2c9311705d85",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2119,10 +2181,12 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "BSU was founded in 1953 as the Central Institute of Physical Education, and was renamed the Beijing Institute of Physical Education in 1956 then Beijing Sport University (BSU) in 1993. It is one of the National Key Universities and also a “Project 211” University under direct leadership of the Gener",
+"facts": {},
 "hash": "613302b29629429f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-16T23:18:43+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {

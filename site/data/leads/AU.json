@@ -193,7 +193,7 @@
 "hash": "8d10549a4627e812",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -225,7 +225,7 @@
 "hash": "ea869d9cdbd822cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -256,7 +256,7 @@
 "hash": "6782fddc208757da",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -283,7 +283,7 @@
 "hash": "22a5d571af555e8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1586,6 +1586,64 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "eb900b59edcf",
+"url": "https://science.org.au/news-events/news-views/new-max-day-fellowship",
+"title": "The new Max Day Fellowship",
+"uni": "I271264259",
+"uni_name": "Australian Academy of Science",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"environment"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A major donation from Dr Maxwell Day AO FAA, is being used to establish the annual Max Day Environmental Science Fellowship Award of up to $20 000, which will help PhD students or early-career researchers meet costs associated with their research or to supplement PhD scholarships.",
+"facts": {},
+"hash": "fb61b8f138a4a4ec",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "a7c651c98882",
+"url": "https://science.org.au/our-work/awards-programs/awards-opportunities/japan-society-promotion-science-fellowships-2027-2028",
+"title": "Japan Society for the Promotion of Science Fellowships 2027–2028",
+"uni": "I271264259",
+"uni_name": "Australian Academy of Science",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities",
+"environment",
+"business",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Japan Society for the Promotion of Science Fellowships 2027–2028",
+"Submission deadline:",
+"Applications close.",
+"As per section 5 (note 3) of the JSPS application guidelines, maternity or parental leave can be deducted from the time since receiving the PhD degree, should this reduce the time to less than the eligible period of within six years as of 1 April 2027. For this career interruption to be included, pl"
+],
+"summary": "Postdoctoral fellowships for Australian researchers to undertake collaborative projects with Japanese host researchers at JSPS-affiliated institutes in Japan for between 12 and 24 months.",
+"facts": {
+"duration": "Postdoctoral fellowships for Australian researchers to undertake collaborative projects with Japanese host researchers at JSPS-affiliated institutes in Japan for between 12 and 24 months."
+},
+"hash": "3cdea4ebc9ec7b60",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
 "id": "dc6d3d7eb354",
 "url": "https://www.acn.edu.au/nurseclick/my-advice-on-applying-for-graduate-programs",
 "title": "The Scrubs that Fit: My advice on applying for graduate programs",
@@ -2225,6 +2283,137 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "c683bc612f47",
+"url": "https://www.chc.edu.au/courses/education/master-of-education",
+"title": "Master of Education",
+"uni": "I4210092310",
+"uni_name": "Christian Heritage College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"education",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Advance your teaching career with CHC's Master of Education. Develop Christian perspectives and professional practices. 1-2 years. Study your Christian M Ed anywhere in Australia with this online course.",
+"facts": {
+"duration": "Results are to be no more than two years old as at the commencement of the course of study.",
+"funding": "CHC offers a range of scholarships; find out if you're eligible!Find Out More"
+},
+"hash": "4e89ce6770661b85",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "985ed259c0a1",
+"url": "https://www.chc.edu.au/courses/education/master-of-teaching-primary",
+"title": "Master of Teaching (Primary)",
+"uni": "I4210092310",
+"uni_name": "Christian Heritage College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"education"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Earn your Master of Teaching (Primary) at CHC. 2-year program with specialisations in English or Mathematics. On-campus and online options available.",
+"facts": {
+"duration": "Applicants with a Bachelor degree (other than Education) with a GPA of at least 4.0 and at least one year (full-time equivalent) of studies relevant to one or more areas of the primary school curriculum are eligible for admission to this course.",
+"funding": "CHC offers a range of scholarships; find out if you're eligible!Find Out More"
+},
+"hash": "0f0c6cf38971fbcb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "a92a3160da25",
+"url": "https://www.chc.edu.au/more-on/apply",
+"title": "How to Apply",
+"uni": "I4210092310",
+"uni_name": "Christian Heritage College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Applications from onshore international applicants are to be submitted by the dates below:",
+"Applications from offshore international applicants are to be submitted by the dates below:"
+],
+"summary": "Apply to CHC as a domestic, international, cross-institutional, or audit student. Find the right application pathway for your study goals.",
+"facts": {
+"duration": "Students who have studied at CHC within the past two years and who wish to recommence their course or to transfer to a new course are to apply directly to CHC."
+},
+"hash": "01e48433669eb26a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "a577badf4644",
+"url": "https://www.chc.edu.au/more-on/scholarships",
+"title": "Scholarships & Financial Aid",
+"uni": "I4210092310",
+"uni_name": "Christian Heritage College",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Applications for Semester 1, 2027  scholarships close 19 February 2027"
+],
+"summary": "Explore scholarships and financial aid at CHC. Support for First Nations students, regional equity, teaching scholarships, and international students.",
+"facts": {
+"funding": "Achieve more with a Scholarship",
+"duration": "Valued up to $8,000 per year for the length of the course (up to four years for undergraduate courses and up to two years for postgraduate courses)."
+},
+"hash": "cfdc0c3d61b5f23d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "b2d8fd85ed73",
+"url": "https://www.chc.edu.au/study/postgraduate-study",
+"title": "Postgraduate Study",
+"uni": "I4210092310",
+"uni_name": "Christian Heritage College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Advance your career with postgraduate degrees at CHC. Explore masters programs in Business, Education, Arts, Ministry and Social Sciences.",
+"facts": {},
+"hash": "2f771808b79e43f4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
 "id": "eb21a5db41b2",

@@ -6446,6 +6446,56 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "dfb8031b5b03",
+"url": "https://www.msa.ac.uk/study/apply",
+"title": "How to Apply",
+"uni": "I3132256593",
+"uni_name": "Manchester School of Architecture",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Manchester School of Architecture is a joint school of The University of Manchester and Manchester Metropolitan University",
+"facts": {},
+"hash": "58b392bc2f764604",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "0c766c0df6c5",
+"url": "https://www.mihe.ac.uk/legal/admissions-policies-and-procedures",
+"title": "Admissions Policies and Procedures",
+"uni": "I3132562144",
+"uni_name": "Markfield Institute of Higher Education",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Offers at the agreed level are made to applicants who can demonstrate that they meet the academic entry requirements for the programme at the level that the Institute has identified for admission before the course start date."
+],
+"summary": "Read the admissions policies and procedures of Markfield Institute of Higher Education.",
+"facts": {
+"duration": "However, it is important to note that custodial sentences of more than four years in duration will never be considered spent."
+},
+"hash": "6a243993e0a08f2c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
 "id": "d7a59d59696b",
 "url": "https://www.ucb.ac.uk/university/postgraduate/courses/dietetics-msc",
 "title": "Dietetics",
@@ -6970,6 +7020,159 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "b6fd2627838f",
+"url": "https://www.cornwall.ac.uk/courses/msc-conservation-project-management-full-time",
+"title": "MSc Conservation Project Management – Full time",
+"uni": "I4210088380",
+"uni_name": "Cornwall College",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"environment",
+"humanities",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Start date: 21 September 2027",
+"Location and start date",
+"Cornwall College University Centre Newquay - 21 September 2027",
+"Location & start date(s)"
+],
+"summary": "The MSc in Conservation Project Management is an interdisciplinary, full-time postgraduate degree designed to equip students with the skills, knowledge, and practical experience needed to plan, manage, and evaluate biodiversity conservation and natural resource projects.",
+"facts": {
+"duration": "For over 20 years, Newquay University Centre Cornwall College has inspired thousands of science graduates to make a difference, using their passion as a guide.",
+"tuition": "Tuition Fees: £11500.00"
+},
+"hash": "52a64ab68d3619b2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "4bb15b07da4f",
+"url": "https://www.cornwall.ac.uk/courses/msc-conservation-project-management-part-time",
+"title": "MSc Conservation Project Management – Part time",
+"uni": "I4210088380",
+"uni_name": "Cornwall College",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"environment",
+"life-sciences",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Start date: 21 September 2027",
+"Location and start date",
+"Cornwall College University Centre Newquay - 21 September 2027",
+"Location & start date(s)"
+],
+"summary": "This part-time MSc in Conservation Project Management is designed for professionals and aspiring leaders in the conservation and environmental sectors. Combining scientific understanding with strategic project management, the course equips you with the tools, knowledge, and confidence to design, man",
+"facts": {
+"duration": "For over 20 years, Newquay University Centre Cornwall College has inspired thousands of science graduates to make a difference, using their passion as a guide.",
+"tuition": "Tuition Fees: £5750.00"
+},
+"hash": "c78f4272061407a7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "ea6c6631eff9",
+"url": "https://www.cornwall.ac.uk/courses/postgraduate-certificate-in-education-full-time",
+"title": "Postgraduate Certificate in Education (Full-Time)",
+"uni": "I4210088380",
+"uni_name": "Cornwall College",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Start date: 24 September 2027",
+"Location and start date",
+"Cornwall College Camborne - 24 September 2027",
+"Location & start date(s)"
+],
+"summary": "The Post Graduate Certificate in Education (inc DET) at Cornwall College has been designed for people with commitment to teaching in various settings, inculding further education.",
+"facts": {
+"tuition": "Tuition Fees: £10050.00"
+},
+"hash": "144607bb534514a9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "476f3c3f98cc",
+"url": "https://www.cornwall.ac.uk/courses/postgraduate-certificate-in-education-part-time",
+"title": "Postgraduate Certificate in Education (Part-Time)",
+"uni": "I4210088380",
+"uni_name": "Cornwall College",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Start date: 22 September 2027",
+"Location and start date",
+"Cornwall College Camborne - 22 September 2027",
+"Location & start date(s)"
+],
+"summary": "The Part Time Post Graduate Certificate in Education (inc DET) at Cornwall College has been designed for people with commitment to teaching in various settings, inculding further education.",
+"facts": {
+"duration": "Duration 2 Years",
+"tuition": "Tuition Fees: £5025.00"
+},
+"hash": "8222181f904c597b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "724d903627e7",
+"url": "https://www.cornwall.ac.uk/how-to-apply",
+"title": "How to Apply",
+"uni": "I4210088380",
+"uni_name": "Cornwall College",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"PLEASE NOTE: We are different to larger universities in that we accept applications at any time throughout the year subject to availability of places (usually the deadline is 15th January via the UCAS service)."
+],
+"summary": "Detailed information on how to apply for courses and degrees",
+"facts": {},
+"hash": "67db4290d4ecd649",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
 "id": "2b61cced8717",
@@ -10677,6 +10880,35 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "408a0c0a0c0e",
+"url": "https://www.ruskin.ac.uk/about-us/policies-and-procedures/tuition-fee-policy",
+"title": "Tuition fee policy – University of West London",
+"uni": "I63885303",
+"uni_name": "Ruskin College",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanitarian"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Find out more about Ruskin College's tuition fee policy.",
+"facts": {
+"funding": "Discounts, scholarships and bursaries",
+"duration": "i) Are a UK national or have permanent residence in the UK and have been resident in the UK for the past three years;",
+"tuition": "The early settlement discount is not applicable for tuition fees of £250 or less, single modules and courses lasting less than an academic year (less than 30 teaching weeks)."
+},
+"hash": "8c5b255fe5c2183a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
 "id": "5a4474d4bb27",
 "url": "https://www.uca.ac.uk/study-at-uca/scholarships",
 "title": "UCA scholarships and fee discounts",
@@ -12848,6 +13080,56 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-18T18:28:51+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "92a818fc06cb",
+"url": "https://www.rcs.ac.uk/news-stories/honorary-doctorates-and-fellowship-summer-graduation",
+"title": "RCS graduation",
+"uni": "I900159353",
+"uni_name": "Royal Conservatoire of Scotland",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Christopher Bruce CBE, John Butt OBE and Roberta Doyle honoured at RCS graduation 2026.",
+"facts": {},
+"hash": "dc3d75c133ead9e4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "d4f4df05f582",
+"url": "https://www.rcs.ac.uk/news-stories/summer-graduation-2026-honorary-doctorates-fellowship",
+"title": "RCS graduation",
+"uni": "I900159353",
+"uni_name": "Royal Conservatoire of Scotland",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Royal Conservatoire of Scotland will honour Christopher Bruce CBE, John Butt OBE and Roberta Doyle at its summer graduation.",
+"facts": {},
+"hash": "84fe7200338bb28e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
 "id": "b68a97924f70",

@@ -575,7 +575,7 @@
 "hash": "6ae420f3f5132726",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -597,7 +597,7 @@
 "hash": "1313f202fc1a46f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -630,7 +630,7 @@
 "hash": "2aa812081b655df7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -662,7 +662,7 @@
 "hash": "e97aec7a1117efe6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -686,7 +686,7 @@
 "hash": "7b3780bde30efbbb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -710,7 +710,7 @@
 "hash": "bf1a1eea55314f4f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -735,7 +735,7 @@
 "hash": "2b0ddc355640e943",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -759,7 +759,7 @@
 "hash": "aec4e8053661307e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -900,7 +900,7 @@
 "hash": "a901db1535d14b92",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -924,7 +924,7 @@
 "hash": "71b230b6bd5f94a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -948,8 +948,93 @@
 "hash": "dea9a35ca3fcad3f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
+},
+{
+"id": "da0fe0d569bf",
+"url": "https://www.aauni.edu/admissions/financial-aid-scholarships/accommodation-scholarship",
+"title": "Accommodation Scholarship",
+"uni": "I304688913",
+"uni_name": "Anglo-American University",
+"country": "CZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"New Student Orientation Spring 2027"
+],
+"summary": "We are an international private American college located in Prague, Czech Republic, providing double accredited bachelor, master and study abroad programs.",
+"facts": {
+"funding": "Accommodation Scholarship",
+"duration": "Has not exceeded the standard period of study of three years for BA programs and two years for MA programs"
+},
+"hash": "50391d48e3a66ac2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "d8b648f5a30e",
+"url": "https://www.aauni.edu/admissions/financial-aid-scholarships/alumni-scholarship",
+"title": "Alumni Scholarship",
+"uni": "I304688913",
+"uni_name": "Anglo-American University",
+"country": "CZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"New Student Orientation Spring 2027"
+],
+"summary": "We are an international private American college located in Prague, Czech Republic, providing double accredited bachelor, master and study abroad programs.",
+"facts": {
+"funding": "Alumni Scholarship"
+},
+"hash": "eb931ff701f2e3c6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "d392ef05c9db",
+"url": "https://www.aauni.edu/admissions/graduate-admission/graduate-nostrification-instructions",
+"title": "Graduate Nostrification Instructions",
+"uni": "I304688913",
+"uni_name": "Anglo-American University",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"What is my nostrification deadline?",
+"We recommend asking the Nostrification Specialist to find out what specifically your nostrification deadline is.",
+"In general, if you are an incoming student first enrolled in the American accreditation only, your nostrification deadline is the end of your second semester.",
+"Nostrification must be completed by the end of your deadline, in special approved cases the deadline can be extended."
+],
+"summary": "We are an international private American college located in Prague, Czech Republic, providing double accredited bachelor, master and study abroad programs.",
+"facts": {
+"duration": "For visa-seeking students: If you plan to remain in the Czech Republic after graduation to work, holding a diploma from a Czech-accredited program allows you to apply for a 9-month job-seeking visa.",
+"funding": "4. Accomodation Scholarship"
+},
+"hash": "2f8d311eef1d3052",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
 "id": "df204ed6ceb4",
@@ -977,7 +1062,7 @@
 "hash": "f0f83e5c21247e9a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1006,7 +1091,7 @@
 "hash": "eb3ef8577e0144a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1030,7 +1115,7 @@
 "hash": "d6650ba8202c49d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1054,7 +1139,7 @@
 "hash": "db48559c076561db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1078,15 +1163,45 @@
 "hash": "d2ebf94d3c478eed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
-"id": "1911d336ddeb",
-"url": "https://www.vstecb.cz/en/admission-process",
-"title": "Admission process – VŠTE České Budějovice",
-"uni": "I4210159643",
-"uni_name": "Institute of Technology and Business",
+"id": "990b7d125662",
+"url": "https://en.vsem.cz/admission.html",
+"title": "Admission",
+"uni": "I4210130357",
+"uni_name": "University of Economics and Management",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"THE APPLICATION DEADLINE 1ST OCTOBER",
+"Choose your own starting date (January, April)!",
+"Secure your place and choose a study start date that suits you."
+],
+"summary": "The admission proceedings are aimed at assessing the applicant’s abilities needed to handle challenging academic studies, as well as their motivation for learning, along with their vision for future professional development.",
+"facts": {
+"tuition": "VŠEM TUITION FEES FROM EUR 4 000 / year",
+"funding": "23/06/19 Can I get a scholarship at VŠEM?"
+},
+"hash": "aeda9b4e201dd4de",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "a1230b72f877",
+"url": "https://en.vsem.cz/how-to-apply.html",
+"title": "How to apply",
+"uni": "I4210130357",
+"uni_name": "University of Economics and Management",
 "country": "CZ",
 "kind": "admission",
 "degrees": [
@@ -1096,18 +1211,206 @@
 "business"
 ],
 "intake_2027": false,
-"snippets": [],
-"summary": "Admission process 2019/2020 for Bachelor’s degree courses and Master’s degree courses. Study Programmes are taught in English.",
+"snippets": [
+"All materials/documents/attachments must be submitted no later than on the day of the admission proceedings depending on the starting date.",
+"THE APPLICATION DEADLINE 1ST OCTOBER",
+"Choose your own starting date (January, April)!",
+"Secure your place and choose a study start date that suits you."
+],
+"summary": "Overview of administrative tasks for applicants for studies at VŠEM from submitting the E-application till the completion of the Administrative enrollment to the first year of studies.",
 "facts": {
-"duration": "The bachelor’s degree programmes are focused on the implementation of full-time and part-time professional study programmes over 3 or 4 years.",
-"language": "Study Programmes are taught in English.Application fee – 35 EUR",
-"tuition": "Study Programmes are taught in English.Application fee – 35 EUR"
+"tuition": "Administrative fee for submitting and registration of E-application is 100 EUR (refundable, in case of starting the studies at VŠEM).",
+"funding": "23/06/19 Can I get a scholarship at VŠEM?"
 },
-"hash": "efa4cae5a05b596b",
+"hash": "ced8b1944222400f",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "a0c48db58476",
+"url": "https://en.vsem.cz/job-vacancies.html",
+"title": "Job Vacancies",
+"uni": "I4210130357",
+"uni_name": "University of Economics and Management",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"THE APPLICATION DEADLINE 1ST OCTOBER",
+"Choose your own starting date (January, April)!",
+"Secure your place and choose a study start date that suits you."
+],
+"summary": "Only at VŠEM can you study according to your individual needs and choose from 5 different forms of study.",
+"facts": {
+"tuition": "VŠEM TUITION FEES FROM EUR 4 000 / year",
+"funding": "23/06/19 Can I get a scholarship at VŠEM?"
+},
+"hash": "62140c7011ad93bb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "223d6cb4a483",
+"url": "https://en.vsem.cz/master-msc.html",
+"title": "Master (Ing./MSc.)",
+"uni": "I4210130357",
+"uni_name": "University of Economics and Management",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"THE APPLICATION DEADLINE 1ST OCTOBER",
+"Choose your own starting date (January, April)!",
+"Secure your place and choose a study start date that suits you."
+],
+"summary": "The two-year master's degree program (Corporate Management) with field specializations is realized in both Czech and English language (full-time, part-time and distance form of study).",
+"facts": {
+"tuition": "VŠEM TUITION FEES FROM EUR 4 000 / year",
+"funding": "23/06/19 Can I get a scholarship at VŠEM?"
+},
+"hash": "b773a7091f7fda63",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "de56364900e5",
+"url": "https://en.vsem.cz/master-of-business-administration-mba-graduates.html",
+"title": "Master of Business Administration (MBA) Graduates",
+"uni": "I4210130357",
+"uni_name": "University of Economics and Management",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"THE APPLICATION DEADLINE 1ST OCTOBER",
+"Choose your own starting date (January, April)!",
+"Secure your place and choose a study start date that suits you."
+],
+"summary": "Only at VŠEM can you study according to your individual needs and choose from 5 different forms of study.",
+"facts": {
+"tuition": "VŠEM TUITION FEES FROM EUR 4 000 / year",
+"funding": "23/06/19 Can I get a scholarship at VŠEM?"
+},
+"hash": "7d161c9dec9976d7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "269e10355414",
+"url": "https://en.vsem.cz/promotion-vsem.html",
+"title": "Promotion VŠEM",
+"uni": "I4210130357",
+"uni_name": "University of Economics and Management",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"THE APPLICATION DEADLINE 1ST OCTOBER",
+"Choose your own starting date (January, April)!",
+"Secure your place and choose a study start date that suits you."
+],
+"summary": "Overview of advertising campaigns of University of Economics and Management, respectively of the main motives, faces of VŠEM and advertising media (internet, print media, outdoor advertisement).",
+"facts": {
+"tuition": "VŠEM TUITION FEES FROM EUR 4 000 / year",
+"funding": "23/06/19 Can I get a scholarship at VŠEM?"
+},
+"hash": "949d6e0a2f59bf96",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "1cb93810707d",
+"url": "https://en.vsem.cz/tuition-fees.html",
+"title": "Tuition Fees",
+"uni": "I4210130357",
+"uni_name": "University of Economics and Management",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"THE APPLICATION DEADLINE 1ST OCTOBER",
+"Choose your own starting date (January, April)!",
+"Secure your place and choose a study start date that suits you."
+],
+"summary": "The tuition fee is guaranteed throughout the standard period (continuous) of studies.",
+"facts": {
+"language": "Tuition fees for programmes taught in English",
+"duration": "(12 months: September - August)",
+"tuition": "VŠEM TUITION FEES FROM EUR 4 000 / year",
+"funding": "23/06/19 Can I get a scholarship at VŠEM?"
+},
+"hash": "a9e4cfeda0f3c2df",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "ebc69d03a2eb",
+"url": "https://en.vsem.cz/vsem-promotion.html",
+"title": "VSEM Promotion",
+"uni": "I4210130357",
+"uni_name": "University of Economics and Management",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"THE APPLICATION DEADLINE 1ST OCTOBER",
+"Choose your own starting date (January, April)!",
+"Secure your place and choose a study start date that suits you."
+],
+"summary": "Only at VŠEM can you study according to your individual needs and choose from 5 different forms of study.",
+"facts": {
+"tuition": "VŠEM TUITION FEES FROM EUR 4 000 / year",
+"funding": "23/06/19 Can I get a scholarship at VŠEM?"
+},
+"hash": "c4862f06fb0f099b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-18T23:56:24+00:00",
+"last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
 "id": "1d397ddd38a4",
@@ -1192,7 +1495,7 @@
 "hash": "45ac4d486b3ba0e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1216,7 +1519,7 @@
 "hash": "81c80e13c503e3ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1244,7 +1547,7 @@
 "hash": "23073da528102822",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1266,7 +1569,7 @@
 "hash": "a25ea57f75a87a46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1288,7 +1591,7 @@
 "hash": "a25ea57f75a87a46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1310,7 +1613,7 @@
 "hash": "fc9242149f7254ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1332,7 +1635,7 @@
 "hash": "a25ea57f75a87a46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1354,7 +1657,7 @@
 "hash": "3ba7450aacb20c9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1376,7 +1679,7 @@
 "hash": "3ba7450aacb20c9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1398,7 +1701,7 @@
 "hash": "8c77e7564eb0ee8d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1420,7 +1723,7 @@
 "hash": "3ba7450aacb20c9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 }
 ]
