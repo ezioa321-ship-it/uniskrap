@@ -7176,6 +7176,33 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "ffed2d51d6d7",
+"url": "https://www.versailles.archi.fr/fr/nous-rejoindre/admission/les-procedures-dadmission-en-licence-et-master",
+"title": "Les procédures d'admission en Licence et Master – ÉNSA Versailles",
+"uni": "I4210118682",
+"uni_name": "École Nationale Supérieure d'Architecture de Versailles",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Les procédures pour s'inscrire à l'ÉNSA Versailles pour l’année universitaire 2027/2028",
+"Admission Parcoursup 2027/2028 — Une candidature commune pour 19 écoles d’architecture",
+"Pour la rentrée 2027/2028, 19 écoles nationales supérieures d’architecture (ENSA) adoptent une procédure d’admission commune sur Parcoursup, à l’exception des ENSA de Grenoble et de Paris-Belleville.",
+"→ Consultez le calendrier Parcoursup 2027 ICI"
+],
+"summary": "Les procédures pour s'inscrire à l'ÉNSA Versailles pour l’année universitaire 2027/2028",
+"facts": {},
+"hash": "96c83e3497eff671",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
 "id": "07dc1747312a",
 "url": "https://www.estaca.fr/en/admissions",
 "title": "Admissions",
@@ -10123,6 +10150,156 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "24774d6a2789",
+"url": "https://www.itech.fr/en/admission-international-students",
+"title": "Admission for international students – ITECH Lyon",
+"uni": "I4210150352",
+"uni_name": "Institut Textile et Chimique",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"engineering",
+"business",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"If you do not live in a country subject to the Études en France procedure, or if you are applying outside of the Études en France application period, you must follow the institute’s own application procedure and check the key dates that apply to your situation.",
+"Please note: We advise international (non-European) students who do not live in France to apply by mid-March at the latest, so that they have enough time to complete all the administrative formalities before starting their studies and that ITECH Lyon can help with accommodation.",
+"An admissions committee meets once a month (starting in January for eligibility review and in February for admission decisions)."
+],
+"summary": "Explore admission for international students at ITECH Lyon. Learn about entry requirements, application process, and the benefits of studying in France",
+"facts": {
+"tuition": "Tuition fees: €8,600 / year",
+"duration": "The Formulator and Color Technician program is open to applicants who have completed at least two years of higher education (equivalent to a Bac +2) in a scientific discipline, ideally with a concentration in chemistry.",
+"funding": "Scholarships and grants"
+},
+"hash": "b8e39cf439953e58",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "e48acd71a946",
+"url": "https://www.itech.fr/en/programs/advanced-masters",
+"title": "Advanced Master's programs – ITECH Lyon",
+"uni": "I4210150352",
+"uni_name": "Institut Textile et Chimique",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "ITECH Lyon has 4 different Advanced Master’s programs: Advanced Master’s in Innovation Project Management for Industry 4.0 Advanced Master’s in Innovation Project Management for Sustainable Luxury Advanced Master’s in Innovation Project Management for the Circular Economy Advanced Master’s in Cosmet",
+"facts": {
+"funding": "Scholarships and grants"
+},
+"hash": "0d263798b162ed84",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "63dba3be7c43",
+"url": "https://www.itech.fr/en/programs/master-engineering-applied-chemistry",
+"title": "Master of Engineering in Applied Chemistry – ITECH Lyon",
+"uni": "I4210150352",
+"uni_name": "Institut Textile et Chimique",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Students can choose to follow the English-taught program starting in the second year, or the French-taught program in either the first or second year.",
+"For the 2027 intake, tuition fees are €8,600 per year.",
+"*For the academic year 2027-2028"
+],
+"summary": "ITECH Lyon, engineering school in France, offers an English-taught Master of Engineering in Applied Chemistry.",
+"facts": {
+"duration": "In the third year, students participate in an industrial research project and deepen their expertise, culminating in a 6-month internship that prepares them for a successful career in applied chemistry.",
+"language": "All four of ITECH’s majors are taught in English or French: Formulation Chemistry, Plastic Materials, Textile Materials and Leather Manufacturing.",
+"tuition": "For the 2027 intake, tuition fees are €8,600 per year.",
+"funding": "Scholarships and grants"
+},
+"hash": "b831b034f42ce65b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "a7a2d92d5516",
+"url": "https://www.itech.fr/formations/mastere-specialise",
+"title": "Nos Mastères Spécialisés – ITECH Lyon",
+"uni": "I4210150352",
+"uni_name": "Institut Textile et Chimique",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "L’ITECH Lyon propose trois programmes Mastères Spécialisés adossés à la certification « Manager de projet d’innovation (MS) » Manager de Projet d’Innovation en Industrie 4.0 Manager de Projet d’Innovation en Économie Circulaire Manager de Projet d’Innovation en Luxe Responsable et un programme Mastè",
+"facts": {
+"funding": "Bourses de mobilité"
+},
+"hash": "266483eae0a40b7f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "99179aaad287",
+"url": "https://www.itech.fr/international/venir-etudier/bourses",
+"title": "Bourses d'études – ITECH Lyon",
+"uni": "I4210150352",
+"uni_name": "Institut Textile et Chimique",
+"country": "FR",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Annonce des résultats : début avril 2027"
+],
+"summary": "Nous sommes conscients que l’aspect financier est un aspect important pour tous les étudiants, y compris les étudiants internationaux. De ce fait, ITECH accompagne au maximum les étudiants internationaux : avant de candidater, pendant le processus d’admission et une fois qu’ils sont arrivés en Franc",
+"facts": {
+"funding": "Bourses d’études"
+},
+"hash": "b53c9e6d783a86b8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
 "id": "11310035e564",

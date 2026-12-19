@@ -1301,6 +1301,77 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "00c111fd9b37",
+"url": "http://www.cwu.edu.bd/admission",
+"title": "Admission",
+"uni": "I3131688573",
+"uni_name": "Central Women's University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "b6ec412b2f40cef4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "6f00265e678c",
+"url": "http://www.cwu.edu.bd/admission/eligibility",
+"title": "Admission Eligibility",
+"uni": "I3131688573",
+"uni_name": "Central Women's University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "To get admission in undergraduate programs of CWU, a candidate must meet the following requirements:",
+"facts": {},
+"hash": "79591db07337c1f2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "886e7173202a",
+"url": "http://www.cwu.edu.bd/admission/tuition-fees",
+"title": "Tuition and Other Fees",
+"uni": "I3131688573",
+"uni_name": "Central Women's University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The total tuition fee may reduce if the UGC (University Grants Commission) decides to decrease credit hours.",
+"facts": {
+"duration": "Four-year undergraduate programs and fees (BBA, BA, BSS & B.Sc degrees)."
+},
+"hash": "2dd6b66f91dc2a8a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
 "id": "bf7354f8d399",
 "url": "https://ulab.edu.bd/graduate-programs/executive-master-business-administration-scholarships-financial-aid",
 "title": "Executive Master of Business Administration Scholarships & Financial Aid – University of the future",
@@ -1643,6 +1714,52 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "e07c8720f360",
+"url": "https://vub.edu.bd/master-of-arts-in-english",
+"title": "Victoria University of Bangladesh",
+"uni": "I4210087710",
+"uni_name": "Victoria University of Bangladesh",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Arts in English is a comprehensive one whose purpose is to expand students’ intellectual horizons and offer language proficiency skills that enhance career choices.",
+"facts": {},
+"hash": "aeb8fb2137a49adf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "b72c295afccc",
+"url": "https://vub.edu.bd/tuition-fees",
+"title": "Victoria University of Bangladesh",
+"uni": "I4210087710",
+"uni_name": "Victoria University of Bangladesh",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"duration": "MA in Eng (1 year)"
+},
+"hash": "d1bf4061af94c3d0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
 "id": "b4cd459bb386",
@@ -2725,6 +2842,28 @@
 "last_changed": "2026-12-19T00:00:19+00:00"
 },
 {
+"id": "2e43ee25da03",
+"url": "https://hau.ac.bd/master-admission",
+"title": "Master's Admission Instruction",
+"uni": "I4402554057",
+"uni_name": "Habiganj Agricultural University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "One of the world's leading research and teaching institutions. Catalyzing discovery, accelerating solutions, sustaining life on Earth, and preparing students for active citizenship.",
+"facts": {},
+"hash": "1b006f13820a4c5e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
 "id": "c9717c4294c4",
 "url": "https://bmu.edu.bd/admission/masters-programs/admission-requirements",
 "title": "Admission Requirements – Master's Programs",
@@ -2938,6 +3077,169 @@
 "first_seen": "2026-12-17T23:53:25+00:00",
 "last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "8582d7c6205d",
+"url": "https://neu.ac.bd/postgraduate-admission",
+"title": "Postgraduate Admission",
+"uni": "I4403928269",
+"uni_name": "Netrokona University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Postgraduate Admission - Netrokona University",
+"facts": {},
+"hash": "ac9bce89b5d034fa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "966beb65cf6e",
+"url": "https://ugv.edu.bd/admission/show",
+"title": "Admission Information",
+"uni": "I4405256154",
+"uni_name": "University of Global Village (UGV)",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Important Date & Deadline",
+"Admission Deadline",
+"Registration Deadline"
+],
+"summary": "Or, O'Level in 5 subjects with minimum GPA 2.50 & A'Level in 2 subjects with GPA 2.00",
+"facts": {
+"duration": "Before 5 months of Final Exam",
+"funding": "Full Tuition Waiver"
+},
+"hash": "deee3219dff30ae6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "cf456e5d24ba",
+"url": "https://ugv.edu.bd/courses/master-of-arts-in-english-1-year-11",
+"title": "Course Details",
+"uni": "I4405256154",
+"uni_name": "University of Global Village (UGV)",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Arts in English (MA in English) program offers an in-depth study of English language, literature, linguistics, and critical theory.",
+"facts": {
+"duration": "Master of Arts in English ( 1 Year)"
+},
+"hash": "fb51eaf03128c284",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "d5f2fc49b681",
+"url": "https://ugv.edu.bd/courses/master-of-arts-in-english-2-years-14",
+"title": "Course Details",
+"uni": "I4405256154",
+"uni_name": "University of Global Village (UGV)",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Arts in English (MA in English) is a comprehensive postgraduate program designed to deepen students’ knowledge of English literature, language, and critical analysis.",
+"facts": {
+"duration": "Master of Arts in English (2 Years)"
+},
+"hash": "359d6e14f806be25",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "eed9cb014c78",
+"url": "https://ugv.edu.bd/courses/master-of-public-health-mph-9",
+"title": "Course Details",
+"uni": "I4405256154",
+"uni_name": "University of Global Village (UGV)",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"public-health",
+"epidemiology",
+"nutrition",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Public Health Science (MPH) program provides a rigorous and interdisciplinary education in public health, focusing on improving population health, preventing diseases, and promoting wellness.",
+"facts": {
+"duration": "M.Sc in Computer Science And Engineering (2 Years)"
+},
+"hash": "fc9151c89a97efc2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "42c76689a666",
+"url": "https://ugv.edu.bd/scholarship",
+"title": "Scholarship Of UGV",
+"uni": "I4405256154",
+"uni_name": "University of Global Village (UGV)",
+"country": "BD",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "scholarships specifically designed to support talented Palestinian students like you in achieving",
+"facts": {
+"funding": "Scholarship Of UGV",
+"duration": "4 year food + accommodation, total cost $4500",
+"tuition": "Exam fees: $35/semester"
+},
+"hash": "913d9891802e1dd7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-19T23:17:40+00:00",
+"last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
 "id": "5e577d757bb0",
