@@ -2429,6 +2429,56 @@
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
+"id": "2abf64ec365e",
+"url": "https://siu.edu.bd/admission/graduate",
+"title": "GRADUATE ADMISSION CRITERIA",
+"uni": "I4210161952",
+"uni_name": "Sylhet International University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The admission office advises the prospective student and guardians regarding admission to SIU.",
+"facts": {},
+"hash": "0c2e04a6b6b8581f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "8d3361684640",
+"url": "https://siu.edu.bd/admission/tuition-fees",
+"title": "Tuition fee",
+"uni": "I4210161952",
+"uni_name": "Sylhet International University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"duration": "in CSE (Day)(4 years)"
+},
+"hash": "995f655cb03b3288",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "4a7aed8061f7",
 "url": "https://feniuniversity.ac.bd/content/admission",
 "title": "FENI-UNIVERSITY",
@@ -2565,6 +2615,62 @@
 "first_seen": "2026-12-18T19:08:32+00:00",
 "last_checked": "2026-12-18T19:08:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "75d69a01ddee",
+"url": "https://npiub.edu.bd/admission-graduate",
+"title": "Graduate Admission – NPI University of Bangladesh",
+"uni": "I4388891877",
+"uni_name": "North Pacific International University of Bangladesh",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Graduate (Master) programmes, requirements and how to apply.",
+"facts": {
+"duration": "MBA · 2 years · Business AdministrationView programme ↗",
+"funding": "Merit- and need-based tuition waivers are available."
+},
+"hash": "82fbf73e5774a7db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "3195e876afb8",
+"url": "https://npiub.edu.bd/admissions",
+"title": "NPI University of Bangladesh",
+"uni": "I4388891877",
+"uni_name": "North Pacific International University of Bangladesh",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admission process, requirements and inquiry for NPI University of Bangladesh.",
+"facts": {
+"duration": "GraduateMaster of Business Administration (MBA)2 years · Business Administration↗",
+"funding": "Fees, scholarships & aid."
+},
+"hash": "b310d6f7b786aaa0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "a375ef76bdcf",
@@ -2970,6 +3076,91 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
+"id": "1c3ca4832acd",
+"url": "https://admission.isu.ac.bd/",
+"title": "Admission Events",
+"uni": "I4405259275",
+"uni_name": "International Standard University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "ISU aims to produce a global community of people, ideas and innovation dedicated to",
+"facts": {
+"funding": "Scholarship & Waiver"
+},
+"hash": "01ed52d936a4b6cf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "4532de20bf1d",
+"url": "https://www.isu.ac.bd/academics/3/7/masters-of-business-administration",
+"title": "Master of Business Administration",
+"uni": "I4405259275",
+"uni_name": "International Standard University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Teach students the techniques and tools useful for financial analysis and control in today’s business climate",
+"facts": {
+"duration": "have to complete usually 36 credits for the MBA degree."
+},
+"hash": "a9246cc3512cab2c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "7bf7d6548870",
+"url": "https://www.isu.ac.bd/academics/9/10/master-of-public-health",
+"title": "Master of Public Health (MPH)",
+"uni": "I4405259275",
+"uni_name": "International Standard University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"public-health",
+"business",
+"medicine",
+"epidemiology"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"duration": "interdisciplinary program typically spans two years of full-time study"
+},
+"hash": "221043a628307c2f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "9fa1a6b6a7b7",
 "url": "https://su.edu.bd/admission",
 "title": "Admission | Sonargaon University",
@@ -3168,6 +3359,110 @@
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
+"id": "9c55de993b9e",
+"url": "https://www.aibasavar.edu.bd/academics/courses/master-of-business-administration",
+"title": "Master of Business Administration – Army IBA",
+"uni": "I4405259906",
+"uni_name": "Army Institute of Business Administration, Savar",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"This committee is responsible for evaluating the report submitted by the intern.",
+"After the grades have been submitted by the faculty advisors, the placement officer will compile all and forward a grade sheet to the chairman."
+],
+"summary": "The MBA program at AIBA is designed to build strong business fundamentals, leadership skills, and practical knowledge for future professionals and entrepreneurs.",
+"facts": {
+"duration": "2 months before attachment",
+"funding": "Scholarship Policies"
+},
+"hash": "bce0c89e44ea2355",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "f6f93fb7869a",
+"url": "https://www.aibasavar.edu.bd/admission",
+"title": "Admission Information – Army Institute of Business Administration (AIBA) Savar",
+"uni": "I4405259906",
+"uni_name": "Army Institute of Business Administration, Savar",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore undergraduate and graduate admission pathways at AIBA.",
+"facts": {},
+"hash": "b593ea2f9a5d2214",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "5b060fe83c37",
+"url": "https://www.aibasavar.edu.bd/admission/information",
+"title": "Admission Information – Army Institute of Business Administration (AIBA) Savar",
+"uni": "I4405259906",
+"uni_name": "Army Institute of Business Administration, Savar",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore undergraduate and graduate admission pathways at AIBA.",
+"facts": {},
+"hash": "b593ea2f9a5d2214",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "5de2809af599",
+"url": "https://ccnust.ac.bd/scholarship",
+"title": "CCN-UST Scholarship Calculator & Tuition Waiver",
+"uni": "I4405260333",
+"uni_name": "CCN University of Science and Technology",
+"country": "BD",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"CCN-UST Admission is Ongoing for Spring-2027 (January to June)"
+],
+"summary": "Estimate scholarship or tuition-waiver eligibility using the available calculator. Review current criteria and confirm final awards with the university.",
+"facts": {
+"funding": "Scholarship Calculator"
+},
+"hash": "3ce7a041af0ec02e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "2de536ca5784",
 "url": "https://ius.edu.bd/admission",
 "title": "Admission",
@@ -3331,6 +3626,235 @@
 "first_seen": "2026-12-18T19:08:32+00:00",
 "last_checked": "2026-12-18T19:08:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "47ecb94313c2",
+"url": "https://awmc.addinmedical.org/admissions",
+"title": "Admissions",
+"uni": "I4405275697",
+"uni_name": "Ad-din Women's Medical College",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"duration": "FCPS One Year Training"
+},
+"hash": "90969853092c81f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "f9b2c182d970",
+"url": "https://awmc.addinmedical.org/admissions/diploma-in-nursing",
+"title": "Diploma in Nursing",
+"uni": "I4405275697",
+"uni_name": "Ad-din Women's Medical College",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admission to Fatema Nursing College, Dhaka 3 years Diploma in Nursing Science and Midwifery Course will be subject to the following qualifications and conditions.. Preliminary Qualifications The candidate must be a woman, unmarried and a permanent citizen of Bangladesh Applicant’s height should have",
+"facts": {
+"duration": "FCPS One Year Training"
+},
+"hash": "8de87b2607c431b5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "1ba30c30510b",
+"url": "https://awmc.addinmedical.org/admissions/diploma-in-pediatrics",
+"title": "Diploma in Pediatrics",
+"uni": "I4405275697",
+"uni_name": "Ad-din Women's Medical College",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ad-din Women’s Medical College offers 02-years Post-graduate Diploma in Pediatrics course affiliated by Bangladesh Medical University (BMU). The principal aim of this course is to produce quality doctors who will serve underprivileged children across the nation. Key Admission Requirements: Education",
+"facts": {
+"duration": "FCPS One Year Training"
+},
+"hash": "df053f17b2ed3730",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "279a66141a3b",
+"url": "https://awmc.addinmedical.org/admissions/masters-in-public-health",
+"title": "Masters in Public Health",
+"uni": "I4405275697",
+"uni_name": "Ad-din Women's Medical College",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"public-health",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"duration": "FCPS One Year Training"
+},
+"hash": "cc872227a58ada70",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "ab29ce026b0f",
+"url": "https://www.dsce.edu.bd/dhaka-school-of-economics-announces-the-masters-admission-test-result-for-the-academic-session-2026-2027",
+"title": "DScE",
+"uni": "I4405283348",
+"uni_name": "Dhaka School of Economics",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Dhaka School of Economics Announces the Master’s Admission Test Result for the Academic Session 2026–2027 – Dhaka School of Economics – DScE"
+],
+"summary": "Dhaka School of Economics Announces the Master’s Admission Test Result for the Academic Session 2026–2027 – Dhaka School of Economics – DScE",
+"facts": {},
+"hash": "bc6f5252a0144ea9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "3de6f40d7acf",
+"url": "https://www.dsce.edu.bd/master-of-economics-admission-2026-2027-application-deadline-extended-to-15-july-2026",
+"title": "DScE",
+"uni": "I4405283348",
+"uni_name": "Dhaka School of Economics",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Master’s Admission Test 2026–27 Rescheduled: Application Deadline Extended to 28 July 2026 – Dhaka School of Economics – DScE"
+],
+"summary": "Master’s Admission Test 2026–27 Rescheduled: Application Deadline Extended to 28 July 2026 – Dhaka School of Economics – DScE",
+"facts": {},
+"hash": "c9ead7002413b22a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "8abfb38a8177",
+"url": "https://www.dsce.edu.bd/masters-admission-2026-2027-application-deadline-extended-admission-test-scheduled-for-14-august-2026",
+"title": "DScE",
+"uni": "I4405283348",
+"uni_name": "Dhaka School of Economics",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Master’s Admission 2026–2027: Application Deadline Extended & Admission Test Scheduled for 14 August 2026 – Dhaka School of Economics – DScE"
+],
+"summary": "Master’s Admission 2026–2027: Application Deadline Extended & Admission Test Scheduled for 14 August 2026 – Dhaka School of Economics – DScE",
+"facts": {},
+"hash": "5cfef6669032ca7d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "c93c81e474aa",
+"url": "https://www.dsce.edu.bd/masters-admission-test-2026-2027-seat-plan",
+"title": "DScE",
+"uni": "I4405283348",
+"uni_name": "Dhaka School of Economics",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Masters Admission Test 2026–2027 – Seat Plan – Dhaka School of Economics – DScE"
+],
+"summary": "",
+"facts": {},
+"hash": "0ab0aa3fac14b555",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "f88156f2cf3a",
+"url": "https://www.dsce.edu.bd/masters-programme-2026-2027-admission-deadline-extension",
+"title": "DScE",
+"uni": "I4405283348",
+"uni_name": "Dhaka School of Economics",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Masters Programme 2026–2027 – Admission Deadline Extension – Dhaka School of Economics – DScE"
+],
+"summary": "Masters Programme 2026–2027 – Admission Deadline Extension – Dhaka School of Economics – DScE",
+"facts": {},
+"hash": "1d5514ee48cc643f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "d74955caa1da",

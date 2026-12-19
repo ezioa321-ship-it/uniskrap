@@ -5857,6 +5857,132 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "368761a19c37",
+"url": "https://www.paris-belleville.archi.fr/bourses-de-master",
+"title": "bourses de Master – ENSA-PB",
+"uni": "I4210103429",
+"uni_name": "École Nationale Supérieure d'Architecture de Paris-Belleville",
+"country": "FR",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Candidatez aux bourses de l'Office allemand d'échanges universitaires.",
+"facts": {
+"funding": "bourses de Master"
+},
+"hash": "3a8ac48533baf026",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "88807d83e30f",
+"url": "https://www.paris-belleville.archi.fr/bourses-de-master-ou-complement-de-formation-architecture",
+"title": "bourses de Master offertes par le DAAD – ENSA-PB",
+"uni": "I4210103429",
+"uni_name": "École Nationale Supérieure d'Architecture de Paris-Belleville",
+"country": "FR",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Candidatez avant le 25 septembre à une bourse vous permettant de poursuivre votre Master en Allemagne.",
+"facts": {
+"funding": "bourses de Master offertes par le DAAD"
+},
+"hash": "d64bdaff424b82a4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "fdbd3649b3c1",
+"url": "https://www.paris-belleville.archi.fr/formations/admission/admission-en-1ere-annee-de-licence",
+"title": "Candidater à l’ENSA Paris-Belleville – Parcoursup 2027",
+"uni": "I4210103429",
+"uni_name": "École Nationale Supérieure d'Architecture de Paris-Belleville",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"En 2027, l’Énsa Paris-Belleville ne participe pas à la procédure de sélection mutualisée des écoles nationales supérieures d’architecture.",
+"Les admissions 2027 en chiffres",
+"Le conseil d’administration de l’Énsa Paris-Belleville a adopté à l’unanimité, le 30 novembre 2026, une nouvelle procédure de sélection pour la rentrée 2027. Cette démarche s’inscrit dans une réflexion engagée depuis 2023 en faveur de l’ouverture sociale et de la diversité des profils.",
+"11 et 12 mai 2027 — exclusivement en visioconférence"
+],
+"summary": "Candidater à l’ENSA Paris-Belleville (ENSA-PB) : Parcoursup 2027, 135 places, modalités d’admission, entretien et sélection hors mutualisation.",
+"facts": {
+"funding": "Comment faire une demande de bourse ?"
+},
+"hash": "8cf3063a5475db9f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "c18eaf8ec625",
+"url": "https://www.paris-belleville.archi.fr/formations/admission/doctorat",
+"title": "admission en doctorat – ENSA-PB",
+"uni": "I4210103429",
+"uni_name": "École Nationale Supérieure d'Architecture de Paris-Belleville",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "public concerné L’étudiant doit être titulaire :",
+"facts": {},
+"hash": "30b52644076b7e6e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "1daeb3f48178",
+"url": "https://www.paris-belleville.archi.fr/journee-portes-ouvertes-2027",
+"title": "journée portes ouvertes 2027 – ENSA-PB",
+"uni": "I4210103429",
+"uni_name": "École Nationale Supérieure d'Architecture de Paris-Belleville",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"journée portes ouvertes 2027",
+"samedi 30 janvier 2027",
+"En 2027, Paris-Belleville conserve une procédure de",
+"Livret Admission 2027"
+],
+"summary": "Une formation en licence structurée autour d’un enseignement collégial en première année.",
+"facts": {},
+"hash": "32459b72b5eb413b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "6082d728b5fd",
 "url": "https://www.isima.fr/master-informatique",
 "title": "Master Informatique au sein de l’ISIMA",
@@ -5944,6 +6070,121 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "8c09cf874c2d",
+"url": "https://www.ict-toulouse.fr/actualite/admissions-en-master-de-psychologie",
+"title": "Admissions en master de psychologie",
+"uni": "I4210104245",
+"uni_name": "Institut catholique de toulouse",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admissions au Master Psychologie Clinique de la Santé : infos sur les convocations et le déroulé des auditions.",
+"facts": {},
+"hash": "654dc9330ff10efb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "ed5c8d42f806",
+"url": "https://www.ict-toulouse.fr/admission",
+"title": "Admission",
+"uni": "I4210104245",
+"uni_name": "Institut catholique de toulouse",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Comment s'inscrire à l'ICT grâce à la plateforme parcoursup, monmaster, ou sur toutes nos autres formations",
+"facts": {},
+"hash": "ee1a9d97ecae90f0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "59d55abc7aba",
+"url": "https://www.ict-toulouse.fr/admission/candidater-en-master",
+"title": "Candidater en Master",
+"uni": "I4210104245",
+"uni_name": "Institut catholique de toulouse",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Procédure d’admission classique : début février 2027",
+"Procédure d’admission complémentaire (pour les masters ayant des places encore disponibles) : de mi-juin à mi-juillet 2027",
+"Je télécharge le dossier que je demande au secrétariat de la formation (dossier disponible à partir de début février 2027)",
+"L’inscription administrative et financière est à réaliser en juillet 2027 en ligne."
+],
+"summary": "Une licence en poche ? Candidatez à l’un de nos masters sur monmaster.gouv.fr Titulaire d’un master 1, découvrez la procédure pour entrer en master 2.",
+"facts": {},
+"hash": "ce8e199e87969da5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "c37765cf4fd6",
+"url": "https://www.ict-toulouse.fr/admission/inscriptions-en-formation-continue",
+"title": "Inscriptions en formation continue",
+"uni": "I4210104245",
+"uni_name": "Institut catholique de toulouse",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Vous souhaitez améliorer vos compétences professionnelles, élargir vos connaissances ou votre culture générale, les procédures sont ici.",
+"facts": {},
+"hash": "5e79f2659b589738",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "e2632849139b",
+"url": "https://www.ict-toulouse.fr/admission/vivre-une-annee-de-cesure",
+"title": "Vivre une année de césure",
+"uni": "I4210104245",
+"uni_name": "Institut catholique de toulouse",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "L'année de césure est une période pendant laquelle un étudiant inscrit à l'ICT en formation initiale suspend temporairement ses études.",
+"facts": {},
+"hash": "607677bc3651bdd9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "512dc9b7bb87",
@@ -9795,6 +10036,61 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
+"id": "09c5e674c58b",
+"url": "https://www.nancy.archi.fr/fr/admissions.html",
+"title": "Ecole Nationale Supérieure d'Architecture de Nancy",
+"uni": "I4210148337",
+"uni_name": "École Nationale Supérieure d'Architecture de Nancy",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Procédure Parcoursup 2027 - rentrée 2027/2028",
+"Les entretiens du centre de passage de Nancy auront lieu le jeudi 29 avril 2027.",
+"Calendrier et modalités de candidatures - rentrée 2027/2028",
+"du 18 janvier au 11 mars 2027 voir les modalités"
+],
+"summary": "La procédure Parcoursup est mutualisée avec 19 ENSA dont l'ENSA de Nancy.Candidater en école d'architecture devient plus simple et plus accessible !",
+"facts": {
+"duration": "En règle générale les candidats qui n'ont pas suivi, au cours de leurs études, au minimum 4 semestres de formation à la conception architecturale et urbaine ne peuvent prétendre à une inscription dans cette formation.",
+"funding": "des boursiers étrangers du gouvernement français, d'organismes internationaux ou de gouvernements étrangers dont les bourses sont gérées par un organisme français agréé ;"
+},
+"hash": "bdab86af89f14cd8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "7e591bb0d7aa",
+"url": "https://www.nancy.archi.fr/fr/doctorat.html",
+"title": "Doctorat – Formation",
+"uni": "I4210148337",
+"uni_name": "École Nationale Supérieure d'Architecture de Nancy",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "L'école d'architecture de Nancy est partenaire de deux écoles doctorales pour la délivrance de doctorats en sciences de l'architecture (ED IAEM), en histoire, en art ou en philosophie (ED Humanités nouvelles - Fernand Braudel).",
+"facts": {},
+"hash": "041506586501c712",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "6ef2272b6b59",
 "url": "https://escp.eu/programmes/specialised-masters-MSc/MSc-finance",
 "title": "Master of Science (MSc) – Finance",
@@ -12467,6 +12763,78 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "30bb9b37b7fb",
+"url": "https://www.isit-paris.fr/annales-dadmission",
+"title": "Annales d’admission – Isit",
+"uni": "I4405259355",
+"uni_name": "Institut de management et de communication interculturels",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Vous souhaitez vous inscrire à l'ISIT ? Retrouvez les différentes annales, regroupées par spécialités, dédiées aux entrées d’admission.",
+"facts": {},
+"hash": "316dfe5ec4fe6be9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "1c960be7bde5",
+"url": "https://www.isit-paris.fr/en/admission-tests",
+"title": "Admission tests – Isit",
+"uni": "I4405259355",
+"uni_name": "Institut de management et de communication interculturels",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Retrouvez les différentes annales, regroupées par spécialités, dédiées aux entrées d’admission de master à l'ISIT.",
+"facts": {},
+"hash": "65d1a779cd1e3486",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "b993fc031cb2",
+"url": "https://www.isit-paris.fr/en/applying-to-isit",
+"title": "Applying to ISIT – Isit",
+"uni": "I4405259355",
+"uni_name": "Institut de management et de communication interculturels",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Don't wait any longer, join ISIT now! Check out the admission requirements and key dates, and get ready to enroll.",
+"facts": {},
+"hash": "f9b553cc72848b2c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "72dafb3ccd6c",
 "url": "https://brest-bs.com/formation/master-of-science-international-business",
 "title": "Master of Science in International Business",
@@ -13253,6 +13621,249 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "aea938e70d6b",
+"url": "https://www.ifmparis.fr/en/programs/degree-certificate/doctoral-studies-program-in-fashion-design-dfd",
+"title": "Doctoral Studies Program in Fashion Design",
+"uni": "I4405260733",
+"uni_name": "Institut français de la mode",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Applications for 2027 intake are not yet open."
+],
+"summary": "The Doctoral Studies Program in Fashion Design is a unique PhD program focused on research through fashion design developed by IFM in collaboration with Conservatoire National des Arts et Métiers, in Paris.",
+"facts": {
+"duration": "3 years Full time or 5 years Part time",
+"language": "The language of instruction of the doctoral program is English.",
+"funding": "The doctoral student benefits from a doctoral research scholarship awarded by a state or private institution in another country or is employed by a company, an administration or another school or university.",
+"tuition": "A yearly fee of €45,000 is required to fund the doctoral studies at IFM."
+},
+"hash": "f3233a61e72275e6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "2df21302e9a3",
+"url": "https://www.ifmparis.fr/en/programs/degree-certificate/doctorat",
+"title": "Fashion Theories and Practice – PhD Studies Program",
+"uni": "I4405260733",
+"uni_name": "Institut français de la mode",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities",
+"business",
+"law",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "IFM and Paris 1 Panthéon-Sorbonne University have jointly devised a doctoral program entirely dedicated to fashion and luxury.",
+"facts": {
+"duration": "establishing an estimated 3-year research timeline;"
+},
+"hash": "fb4c2c60a5cd1439",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "51176eeada7c",
+"url": "https://www.ifmparis.fr/en/programs/degree-certificate/executive-master-fashion-luxury",
+"title": "Executive MSc in Strategic Management of Fashion and Luxury",
+"uni": "I4405260733",
+"uni_name": "Institut français de la mode",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"Fees for academic year 2027/2028:",
+"This fee applies if full payment is made before 31 August, 2027.",
+"Module 1 | Creation & Design (online): launch 14 September 2027",
+"Module 2 | Luxury Brand Strategies (on campus): 11–15 October 2027"
+],
+"summary": "IFM's Executive MSc is a comprehensive, part-time blended program aimed at experienced executives, looking to work or boost their careers in the fashion and luxury industry.",
+"facts": {
+"duration": "1 year (4 on-campus modules and 5 online modules)",
+"tuition": "Early Bird fee: €29,040 (incl.",
+"language": "Taught entirely in English, the programme delivers a total of 375 hours of learning."
+},
+"hash": "cb3d727c06c6a1f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "419c1afe3d17",
+"url": "https://www.ifmparis.fr/en/programs/degree-certificate/master-of-arts-in-fashion-design",
+"title": "Master of Arts in Fashion Design (Pathways in Accessory Design, Fashion Design, Knitwear…",
+"uni": "I4405260733",
+"uni_name": "Institut français de la mode",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"for academic year 2027/2028",
+"Tuition fees for academic year 2027/2028*:",
+"The application portal for the 2027 intake will open between 5 and 7 January 2027 (by the evening of the 7th at the latest).",
+"Session 1 – January 2027"
+],
+"summary": "Study fashion in Paris: the Master of Arts in Fashion Design offers 4 specializations: Accessory Design, Fashion Design, Knitwear Design and Fashion Image. The course offers students ways to express a strong personal creative signature, broaden their artistic horizons and gain professional acumen.",
+"facts": {
+"duration": "including a 6-month internship",
+"funding": "Thanks to the generosity of the IFM Foundation, need-based scholarships are available for students from the European Economic Area (European Union, Norway, Liechtenstein, and Iceland) under 30 years of age on September 1 of the academic year."
+},
+"hash": "1d2f60ecb1908880",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "ff22bc0e8e9b",
+"url": "https://www.ifmparis.fr/en/programs/degree-certificate/msc-fashion-luxury",
+"title": "MSc Fashion & Luxury",
+"uni": "I4405260733",
+"uni_name": "Institut français de la mode",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"for academic year 2027/2028",
+"IFM – ESCP Business School Double Degree (2-year program): MSc1 2027/2028 Fees + MSc2 2028/2029 Fees",
+"Tuition fees for academic year 2027/2028*",
+"The Admissions Office will contact shortlisted candidates individually on 11 December 2026 to invite them to submit their application, which must be submitted by 18 December 2026 at the latest."
+],
+"summary": "The MSc Fashion & Luxury is a multi-disciplinary management programme, delivered in English and designed to provide a diverse group of internationally-minded students the tools and skills necessary to accelerate their careers within the fast-moving fashion, luxury and beauty sectors.",
+"facts": {
+"duration": "1 or 2 years depending upon the candidate's profile",
+"funding": "Thanks to the generosity of the IFM Foundation, need-based scholarships are available for students from the European Economic Area (European Union, Norway, Liechtenstein, and Iceland) under 30 years of age on September 1 of the academic year.",
+"tuition": "Non-refundable application fee: €120",
+"language": "Although the program is taught in English and applicants are not required to speak French, it is essential to understand and speak French to find an internship or a first job in Paris."
+},
+"hash": "41fb718e286ceabe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "90c98cbcc58f",
+"url": "https://www.uttop.fr/fr/formations/masters/master-ingenierie-des-systemes-complexes-isc/ai-driven-smart-industrial-systems-aid-sis.html",
+"title": "AI-driven Smart Industrial Systems (AID-SIS)",
+"uni": "I4405260803",
+"uni_name": "Université de Technologie Tarbes Occitanie Pyrénées",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Journées Portes Ouvertes 2027"
+],
+"summary": "Lieu de formation : UTTOP, campus de Tarbes, 47 avenue d’Azereix, BP 1629, 65016 Tarbes Cedex, France.",
+"facts": {
+"duration": "1 an — M2, 60 ECTS"
+},
+"hash": "9f0094d111a1fddc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "9be48ba67502",
+"url": "https://www.uttop.fr/fr/formations/masters/master-ingenierie-des-systemes-complexes-isc/flexible-robotics-and-related-mechatronics-from.html",
+"title": "Flexible Robotics and Related Mechatronics (FRoM)",
+"uni": "I4405260803",
+"uni_name": "Université de Technologie Tarbes Occitanie Pyrénées",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Journées Portes Ouvertes 2027"
+],
+"summary": "Le Master ‘Flexible robotics and related mechatronics’ (FROM) recouvre une offre de formation pluridisciplinaire avec un décloisonnement des disciplines, une approche intégrée de la conception des systèmes robotiques et mécatroniques, en prenant en compte les enjeux et défis actuels (socioéconomique",
+"facts": {},
+"hash": "b2be6c477db14439",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "e9561498093f",
+"url": "https://www.uttop.fr/fr/formations/masters/master-innovation-entreprise-et-societe-ies/management-strategie-et-innovation-des-organisations-msio.html",
+"title": "Management, Stratégie et Innovation des Organisations (MSIO)",
+"uni": "I4405260803",
+"uni_name": "Université de Technologie Tarbes Occitanie Pyrénées",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Journées Portes Ouvertes 2027"
+],
+"summary": "Lieu de formation : Université de Technologie Tarbes Occitanie Pyrénées (UTTOP), 47 avenue d’Azereix, 65000 Tarbes.",
+"facts": {},
+"hash": "f78747d7ca844920",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "a232c9d657b4",

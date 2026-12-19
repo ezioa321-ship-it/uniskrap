@@ -549,6 +549,65 @@
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
+"id": "e6d903d541be",
+"url": "https://gde.hu/admission",
+"title": "Gábor Dénes Egyetem",
+"uni": "I4210138717",
+"uni_name": "Dennis Gabor University",
+"country": "HU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [
+"In the latter case, the matriculation or school leaving certificate must be submitted before the final deadline.",
+"Fee Payment Policy: Tuition fees and any charges for additional services must be paid in full by the specified deadline."
+],
+"summary": "<h2 style=\"text-align: center;\"><strong>INFORMATION FOR INTERNATIONAL STUDENTS</strong><br /> <strong>Applying to&nbsp;Dennis Gabor University</strong></h2> ...",
+"facts": {
+"tuition": "Our Bachelor's Programmes (Tuition fee: EUR 2,500 / semester for non-EU members):",
+"duration": "Applicants must be at least 18 years old by the time they start their studies.",
+"funding": "Proof of financial means (scholarship, bank statement, or parental support)"
+},
+"hash": "da72ca983b4ff75f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "fec870039eda",
+"url": "https://gde.hu/stipendium-hungaricum",
+"title": "Stipendium Hungaricum (SH) – Gábor Dénes Egyetem",
+"uni": "I4210138717",
+"uni_name": "Dennis Gabor University",
+"country": "HU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "<p><img src=\"https://stipendiumhungaricum.hu/includes/images/SH_logo_sziv.png\" style=\"float: right; height: 105px; width: 300px;\" /></p> <p>&nbsp;</p> <p>&nb...",
+"facts": {
+"funding": "Stipendium Hungaricum (SH)",
+"duration": "non-degree, bachelor, master, and one-tier master level: monthly HUF 43 700 contributions to the living expenses, for 12 months a year, until the completion of studies,"
+},
+"hash": "45ffb5a233c08f69",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "9f56bb93b762",
 "url": "https://iask.hu/en/application-2021-2022-iask-scholarship-junior-senior-researcher-koszeg-hungary-individuals-fellowship",
 "title": "Call for Application for Individual Research Scholarships at iASK – 2023",

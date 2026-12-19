@@ -12381,7 +12381,7 @@
 "hash": "20d632ab7e38e367",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -13680,6 +13680,61 @@
 "first_seen": "2026-12-17T23:53:25+00:00",
 "last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "212481db6283",
+"url": "https://gnlu.ac.in/GNLU/Post-Graduate-Programme-One-year-LL-M",
+"title": "Post Graduate Programme – One year LL.M.",
+"uni": "I266678185",
+"uni_name": "Gujarat National Law University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "degree/equivalent degree in law from a recognized University, with not less than 50% marks (45% in case of SC/ST students)",
+"facts": {
+"duration": "Post Graduate Programme One year LL M"
+},
+"hash": "efcd76ab736e94c1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "ccd5a985a729",
+"url": "https://www.gnlu.ac.in/GNLU/Under-Graduate-Programme",
+"title": "Under Graduate Programme",
+"uni": "I266678185",
+"uni_name": "Gujarat National Law University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law",
+"business",
+"social-sciences",
+"humanitarian"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Successful clearance of HSC/lntermediate Examination (10+2) or its equivalent examination with not less than 45% marks in aggregate (40% in case of SC/ST)",
+"facts": {
+"duration": "FIVE YEARS BA/BCom/BBA/BSc/BSW LL.B."
+},
+"hash": "94a42a36d74745e4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "522e1d71ed1b",
@@ -18518,6 +18573,35 @@
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
+"id": "f19bfae01d80",
+"url": "https://jauharuniversity.edu.in/fee_and_funding.html",
+"title": "Rampur",
+"uni": "I3129486212",
+"uni_name": "Mohammad Ali Jauhar University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"physical-sciences",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "45% marks with Mathematics at Graduation or 10+2 level from any recognized University/Board.",
+"facts": {
+"duration": "Graduate in Law stream (3 Years/5 Years) with min."
+},
+"hash": "ce8b434ee7dcfdd1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "3b1002410852",
 "url": "https://www.bennett.edu.in/admission/admission-process",
 "title": "Contact us for Admission process",
@@ -20050,7 +20134,7 @@
 "hash": "eee45382945c2a7a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -22147,6 +22231,96 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-19T12:34:08+00:00"
+},
+{
+"id": "32cdaafe2c03",
+"url": "https://www.mlcuniv.in/%f0%9f%86%95-final-result-for-phd-secular-studies-admission-jan-2023",
+"title": "Final Result for PhD (Secular Studies) Admission Jan, 2023",
+"uni": "I3133174604",
+"uni_name": "Martin Luther Christian University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Feb 02,2023 Common Entrance Test Final Result for the admission to PhD (Secular Studies), January 2023 batch Download the list […]",
+"facts": {},
+"hash": "45d681f4d4190f2e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "3246d6418662",
+"url": "https://www.mlcuniv.in/%f0%9f%86%95-final-result-for-phd-theology-admission-jan-2023",
+"title": "Final Result for PhD (Theology) Admission Jan, 2023",
+"uni": "I3133174604",
+"uni_name": "Martin Luther Christian University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Jan 23,2023 Common Entrance Test Final Result for the admission to PhD (Theology), January 2023 batch Download the list All […]",
+"facts": {},
+"hash": "f7a040ca1beb667a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "efd166b2711f",
+"url": "https://www.mlcuniv.in/phd-in-ministry-for-those-who-have-completed-doctor-of-ministry",
+"title": "PhD in Ministry for those who have completed Doctor of Ministry",
+"uni": "I3133174604",
+"uni_name": "Martin Luther Christian University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "PhD in Ministry Home A candidate with a D. Min obtained from a recognised board or University may pursue a […]",
+"facts": {
+"duration": "Min obtained from a recognised board or University may pursue a PhD that will take a minimum of one year, provided the research study is based on, or a continuation of the D."
+},
+"hash": "e195a7613121950a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "0b9cf5141053",
+"url": "https://www.mlcuniv.in/result-for-admission-to-phd-programme-in-theology-dmin-2nd-batch-2023",
+"title": "Result for Admission to PhD programme in Theology/DMIN 2nd Batch 2023",
+"uni": "I3133174604",
+"uni_name": "Martin Luther Christian University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Commencement of Classes for Autumn/Odd Semester 2023 III/8(14)/Circular-EVD/736/2018-8616 Dated: Aug 11, 2023 The list of successful candidates for admission to […]",
+"facts": {},
+"hash": "fefee51a5b466b06",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "62f481e434a6",
@@ -24924,6 +25098,56 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "f42ad53c1e34",
+"url": "https://nadiadayurveda.org/admissions",
+"title": "Nadiad Ayurveda",
+"uni": "I4210109271",
+"uni_name": "J. S. Ayurveda Mahavidyalaya and P.D. Patel Ayurveda Hospital",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Degree course (Bachelor of Ayurveda Medicine & Surgery) is of 5 years and 6 months (including 1 year compulsory internship) duration and consists of the following duration year wise with their respective marks.",
+"facts": {
+"duration": "Degree course (Bachelor of Ayurveda Medicine & Surgery) is of 5 years and 6 months (including 1 year compulsory internship) duration and consists of the following duration year wise with their respective marks."
+},
+"hash": "c0c31fa132f97187",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "1c522abb3528",
+"url": "https://nadiadayurveda.org/under-graduate-old",
+"title": "Old Under Graduate (B.A.M.S Degree Course) – Nadiad Ayurveda",
+"uni": "I4210109271",
+"uni_name": "J. S. Ayurveda Mahavidyalaya and P.D. Patel Ayurveda Hospital",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Degree course (Bachelor of Ayurveda Medicine & Surgery) is of 5 years and 6 months (including 1 year compulsory internship) duration and consists of the following duration year wise with their respective marks.",
+"facts": {
+"duration": "Degree course (Bachelor of Ayurveda Medicine & Surgery) is of 5 years and 6 months (including 1 year compulsory internship) duration and consists of the following duration year wise with their respective marks."
+},
+"hash": "85f2257c33f5c9ad",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "a6c4fa0c5603",
@@ -31213,7 +31437,7 @@
 "hash": "a2dbc1163f99e41b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -31237,7 +31461,7 @@
 "hash": "fec8518b725d2e83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -31261,7 +31485,7 @@
 "hash": "9000cca576b9980e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -33577,7 +33801,7 @@
 "hash": "f979665e3f2d44c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -37134,6 +37358,97 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "8f9c2a442a02",
+"url": "https://www.atriauniversity.edu.in/admission/admission-process",
+"title": "Bangalore",
+"uni": "I4405253771",
+"uni_name": "Atria University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Applications open in the course where you tell us about your ambitions, motivations, and passions your interests, accomplishments, world views, how you tackle challenges, and anything else you think is relevant.",
+"Applications open only after receiving an offer of admission."
+],
+"summary": "Complete your Atria University Admission in Bangalore with a simple application process. Check important dates, eligibility and admission steps. Apply now.",
+"facts": {
+"duration": "Better be five years early than one year late.",
+"funding": "Students who have written any of the following exams are eligible to apply to AU and may also have opportunities to receive scholarships.",
+"tuition": "Tuition₹5,50,000"
+},
+"hash": "5a206419ab481781",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "8ce61a9338d6",
+"url": "https://www.atriauniversity.edu.in/programs/further-learning/doctoral",
+"title": "Phd Programme In Bangalore",
+"uni": "I4405253771",
+"uni_name": "Atria University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Join the PhD programme In Bangalore at Atria University and pursue impactful research with expert faculty, innovation labs and funding opportunities. Apply now.",
+"facts": {
+"funding": "Earn your PhD while conducting groundbreaking research with monthly stipend support of ₹38,000.",
+"duration": "A 3–4 year doctoral programme with full stipend support, designed for researchers who want to drive innovation and create societal impact."
+},
+"hash": "91a68266cb6ac6f7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "2e8ea962da5b",
+"url": "https://www.atriauniversity.edu.in/programs/further-learning/postgraduate",
+"title": "MS By Research – Bangalore",
+"uni": "I4405253771",
+"uni_name": "Atria University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Advance your career with MS By Research at Atria University, Bangalore. Explore interdisciplinary research, expert mentorship and admissions. Apply today.",
+"facts": {
+"duration": "A 2-year research-driven programme designed for those who aspire to tackle the biggest challenges in technology, energy, and environmental conservation.",
+"tuition": "First Year fee ₹75,000 (inclusive of admission and registration fees) | Second Year fee: ₹ 1,25,000 (inclusive of examination fee).",
+"funding": "If a candidate is assigned to any sprint delivery or engaged as a Project/Teaching Assistant, a stipend of ₹18,000 per month shall be paid."
+},
+"hash": "95a42f69417146a6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "db8b8c0e00a9",
 "url": "https://www.tkmce.ac.in/admissions",
 "title": "ADMISSION",
@@ -39894,6 +40209,94 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
+"id": "4c01ec4316d1",
+"url": "https://www.sgbit.edu.in/admissions/brochures",
+"title": "Brochures & Prospectus 2025-26 – Download",
+"uni": "I4405257022",
+"uni_name": "S. G. Balekundri Institute of Technology Belagavi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Download the official SGBIT Belagavi 2025-26 admission brochure. Programs: B.E. (CSE, AI&DS, CSBS, ECE, EEE, ME, CE), M.Tech Structural Engineering, MCA, BCA. CET E175 | COMEDK E110. NBA & NAAC Accredited. VTU affiliated.",
+"facts": {
+"duration": "— Bachelor of Engineering (4 Years)",
+"funding": "Scholarships for meritorious and financially deserving students"
+},
+"hash": "cbc0a21d401b6460",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "593506a16379",
+"url": "https://www.sgbit.edu.in/admissions/eligibility",
+"title": "Admissions 2025-26 – Eligibility, Courses & Seat Intake",
+"uni": "I4405257022",
+"uni_name": "S. G. Balekundri Institute of Technology Belagavi",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"physical-sciences",
+"computer-science",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "SGBIT Belagavi admissions 2025-26: Eligibility criteria for B.E., M.Tech, MCA & BCA. CET Code E175, COMEDK Code E110. 720 B.E. seats across 7 branches. Apply now.",
+"facts": {
+"duration": "4 Years — Undergraduate",
+"funding": "Copy for scholarship application"
+},
+"hash": "907d85b5c9da645b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "5f723ef50e79",
+"url": "https://www.sgbit.edu.in/admissions/fee-structure",
+"title": "Fee Structure & Scholarships 2025-26 – SGBIT Belagavi",
+"uni": "I4405257022",
+"uni_name": "S. G. Balekundri Institute of Technology Belagavi",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "SGBIT Belagavi 2025-26 fee structure for B.E. (CSE, AI&DS, CSBS, ECE, EEE, ME, CE), M.Tech Structural Engineering, MCA & BCA. 15 scholarships available — E-Pass Karnataka, AICTE Pragati Saksham, FFE, National Scholarship Portal & more. CET E175 | COMEDK E110.",
+"facts": {
+"funding": "Fee Structure & Scholarships 2025-26",
+"duration": "B.E./B.Tech and 5-year Dual-Degree M.Tech students"
+},
+"hash": "ee2daccd7571f650",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "9d778686c594",
 "url": "https://www.akgec.ac.in/admission-form-links",
 "title": "Registration Form for Admission",
@@ -41336,7 +41739,7 @@
 "hash": "ce7bcbe5025a67c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -41727,6 +42130,239 @@
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
+"id": "ec65c56bba4c",
+"url": "https://vivekuniversity.ac.in/academics/phd-programs",
+"title": "Ph.D. Programs",
+"uni": "I4405259076",
+"uni_name": "Vivek University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Registration-2027"
+],
+"summary": "",
+"facts": {
+"funding": "Reservation & Scholarship"
+},
+"hash": "c0f234369c626f16",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "3deeb6023e09",
+"url": "https://vivekuniversity.ac.in/admission-criteria",
+"title": "Admission Process",
+"uni": "I4405259076",
+"uni_name": "Vivek University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Registration-2027"
+],
+"summary": "The admission process at most universities typically begins with a comprehensive application that includes academic records, test scores, and other required documents.",
+"facts": {
+"funding": "Reservation & Scholarship"
+},
+"hash": "8417101cafec3529",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "1ac46d81ea1b",
+"url": "https://vivekuniversity.ac.in/admission-guidelines",
+"title": "Admission Guidelines",
+"uni": "I4405259076",
+"uni_name": "Vivek University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Registration-2027"
+],
+"summary": "We invites passionate and ambitious students to join our vibrant academic community, where quality education, experienced faculty, and modern facilities come together to shape successful careers.",
+"facts": {
+"funding": "Reservation & Scholarship"
+},
+"hash": "4b14e33d31eb4c44",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "a03180febfe8",
+"url": "https://vivekuniversity.ac.in/phd-fee-structure",
+"title": "SOP For Ph.D. Program",
+"uni": "I4405259076",
+"uni_name": "Vivek University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Registration-2027"
+],
+"summary": "40,000/- per semester shall be charged after the completion of the third year of registration.",
+"facts": {
+"funding": "Reservation & Scholarship"
+},
+"hash": "9ccf482cedf4a291",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "73253fbb11b7",
+"url": "https://vivekuniversity.ac.in/phd-ordinances-2024",
+"title": "Ph.D Ordinances 2024",
+"uni": "I4405259076",
+"uni_name": "Vivek University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Registration-2027"
+],
+"summary": "This Ordinance shall apply to the programme leading to the degree of Doctor of Philosophy (Ph.D.).",
+"facts": {
+"funding": "Reservation & Scholarship",
+"duration": "Minimum: 3 years (6 Semesters) including course work."
+},
+"hash": "14bdb6e8cd92e288",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "532702d6234c",
+"url": "https://vivekuniversity.ac.in/phd-programs-offered",
+"title": "Ph.D Programs Offered",
+"uni": "I4405259076",
+"uni_name": "Vivek University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"engineering",
+"physical-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Registration-2027"
+],
+"summary": "programs at Vivek University foster original research, guided by accomplished faculty and supported through research labs, grants, and global academic collaborations across disciplines.",
+"facts": {
+"funding": "Reservation & Scholarship",
+"duration": "Min 3 Years / Max 6 Years"
+},
+"hash": "154a9f2bf48edc63",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "4e7a58fa6613",
+"url": "https://vivekuniversity.ac.in/reservation-scholarship",
+"title": "Reservation & Scholarship",
+"uni": "I4405259076",
+"uni_name": "Vivek University",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Registration-2027"
+],
+"summary": "Vivek University has decided to offer merit scholarship for meritorious students as follows:",
+"facts": {
+"funding": "Reservation & Scholarship",
+"duration": "If the length of the service of the employee is below 05 years : 25%"
+},
+"hash": "eb57012992f011f4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "7de6af3b2270",
+"url": "https://vivekuniversity.ac.in/sop-for-phd-program",
+"title": "PH.D. PROGRAMS",
+"uni": "I4405259076",
+"uni_name": "Vivek University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Registration-2027"
+],
+"summary": "Scholars notified to attend 3rd, 4th, and 5th SRAC/DRAC meetings for ongoing research monitoring.",
+"facts": {
+"funding": "Reservation & Scholarship"
+},
+"hash": "1f38f1a646081f1e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "86716e7886d8",
 "url": "https://sbbsuniversity.ac.in/job-opportunities-research-funding.php",
 "title": "Job Opportunities & Research Funding – SBBS University",
@@ -41917,6 +42553,32 @@
 "first_seen": "2026-12-18T05:41:42+00:00",
 "last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "3b161c2bf222",
+"url": "https://spcputtur.ac.in/media_watch/admission-open-for-k-s-o-u",
+"title": "Admission Open for K.S.O.U – St Philomena College (Autonomous), Puttur",
+"uni": "I4405259634",
+"uni_name": "St. Philomena College, Puttur",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "ISO 9001: 2015 Certified | Re-Accredited by NAAC at ‘A’ Grade | Managed by the CBE",
+"facts": {},
+"hash": "75b3e32058e1c872",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "1ea6df9ec03f",
@@ -42538,6 +43200,289 @@
 "last_changed": "2026-12-19T12:34:08+00:00"
 },
 {
+"id": "862b5feb483a",
+"url": "https://www.providencecollegecalicut.ac.in/applications-are-invited-for-admission-to-the-four-year-under-graduate-programmes-fyugp-five-year-integrated-programme-fyip-and-post-graduate-programmes-pg-for-the-academic-year-2025-26",
+"title": "Applications are invited for admission to the Four Year Under Graduate Programmes (FYUGP), Five-Year Integrated Programme (FYIP) and Post Graduate Programmes (PG) for the academic year 2025-26. – Prov",
+"uni": "I4405260272",
+"uni_name": "Providence Women's College (Autonomous)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Applications are invited for admission to the Four Year Under Graduate Programmes (FYUGP), Five-Year Integrated Programme (FYIP) and Post Graduate Programmes (PG) for the academic year 2025-26. Previous Next",
+"facts": {
+"duration": "Applications are invited for admission to the Four Year Under Graduate Programmes (FYUGP), Five-Year Integrated Programme (FYIP) and Post Graduate Programmes (PG) for the academic year 2025-26. Previous Next"
+},
+"hash": "93aa2ec8281badaf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "8773d0f5e99e",
+"url": "https://www.providencecollegecalicut.ac.in/phd-admission",
+"title": "PhD admission – Providence Women's College Calicut",
+"uni": "I4405260272",
+"uni_name": "Providence Women's College (Autonomous)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "© Copyright 2021 - 2026 | Providence Women's College, Calicut | All Rights Reserved | Designed and Managed by ZedQ",
+"facts": {},
+"hash": "69fcf25c1050b9e9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "4a1b3cc32931",
+"url": "https://www.providencecollegecalicut.ac.in/the-last-date-for-submission-of-applications-for-admission-to-the-post-graduate-programmes-pg-for-the-academic-year-2025-26-extended-to-12-06-2025",
+"title": "The last date for submission of applications for admission to the Post Graduate Programmes (PG) for the academic year 2025-26 extended to 12.06.2025. – Providence Women's College Calicut",
+"uni": "I4405260272",
+"uni_name": "Providence Women's College (Autonomous)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "The last date for submission of applications for admission to the Post Graduate Programmes (PG) for the academic year 2025-26 extended to 12.06.2025.",
+"facts": {},
+"hash": "4dc465eb7998d035",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "09f673f515f0",
+"url": "https://www.providencecollegecalicut.ac.in/the-last-date-for-submission-of-applications-for-admission-to-the-post-graduate-programmes-pg-for-the-academic-year-2025-26-extended-to-12-06-2025-2",
+"title": "The last date for submission of applications for admission to the Post Graduate Programmes (PG) for the academic year 2025-26 extended to 20.06.2025. – Providence Women's College Calicut",
+"uni": "I4405260272",
+"uni_name": "Providence Women's College (Autonomous)",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "The last date for submission of applications for admission to the Post Graduate Programmes (PG) for the academic year 2025-26 extended to 20.06.2025.",
+"facts": {},
+"hash": "a41ab6e4ed41bdb7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "183267d820be",
+"url": "https://www.dsims.org.in/blogs/master-in-management-studies-vs-mba",
+"title": "Master in Management Studies vs MBA: What’s The Difference?",
+"uni": "I4405260332",
+"uni_name": "Durgadevi Saraf Institute of Management Studies",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "When considering higher education in business, two programs frequently stand out: the MBA and the Master in Management Studies (MMS).",
+"facts": {
+"duration": "MBA programs, especially those offered by prestigious universities, tend to be more expensive, both in terms of tuition and opportunity cost, as students may need to take a break from work for up to two years."
+},
+"hash": "b80c4db1174164c6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "391b94cfae01",
+"url": "https://www.dsims.org.in/blogs/mms-phd-management-colleges-offering-scholarships-for-students-in-mumbai",
+"title": "Master of Management Studies (MMS)/ Ph.D. in Management Scholarships in Mumbai",
+"uni": "I4405260332",
+"uni_name": "Durgadevi Saraf Institute of Management Studies",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Submit your application before the deadline."
+],
+"summary": "A quick guide to institutes in Mumbai that offer scholarships for MMS and Ph.D. in Management programs and the criteria involved.",
+"facts": {
+"funding": "in Management Colleges Offering Scholarships for Students in Mumbai"
+},
+"hash": "afdb9fc06e37f405",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "80815d96745d",
+"url": "https://www.dsims.org.in/blogs/phd-admission-in-management-2025",
+"title": "PhD Admission in Management 2025: Everything You Need to Know Before Applying",
+"uni": "I4405260332",
+"uni_name": "Durgadevi Saraf Institute of Management Studies",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Document Submission: Ensure that your form and documents along with application fees reach the institute before the submission deadline.",
+"Attach required documents and submit before the last date."
+],
+"summary": "Pursuing a PhD in Management is the dream of many students who aspire to build careers in research, academics, consulting, and leadership.",
+"facts": {
+"duration": "Duration: Minimum 3 years and maximum 6 years from admission, including coursework."
+},
+"hash": "2afc4ece89d921e5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "952ffcf8062a",
+"url": "https://www.dsims.org.in/blogs/phd-in-management-program",
+"title": "What is a PhD in Management? Eligibility, Admission, Fees & Specialisations at DSIMS",
+"uni": "I4405260332",
+"uni_name": "Durgadevi Saraf Institute of Management Studies",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"The completed form along with the documents should reach DSIMS before the deadline mentioned for submission."
+],
+"summary": "A PhD in Management program is a research-focused doctoral degree designed for individuals who want to contribute to management knowledge through in-depth study and original research.",
+"facts": {
+"duration": "degree shall be a minimum of three years and a maximum of six years from the date of admission, including the mandatory coursework."
+},
+"hash": "1fb978f7f9769dc3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "0b8c6af800e3",
+"url": "https://www.dsims.org.in/blogs/phd-in-management-vs-mba",
+"title": "PhD in Management vs MBA: Which Is the Best Choice for Your Career?",
+"uni": "I4405260332",
+"uni_name": "Durgadevi Saraf Institute of Management Studies",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Choosing between a PhD in Management and an MBA is more than just picking your next degree, it’s a decision that can define the direction, pace, and purpose of your entire career.",
+"facts": {
+"duration": "Typically completed in 1-2 years, MBA programs emphasize experiential learning, case studies, and networking.",
+"funding": "Choose a PhD if you are passionate about research, want to lead academic scholarship, aspire to policy-making influence, or are interested in highly specialized management knowledge."
+},
+"hash": "198eb687ba2ec100",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "898c5749480d",
+"url": "https://www.dsims.org.in/master-of-management-studies-mms",
+"title": "MMS Colleges in Mumbai – mms colleges in mumbai with fees",
+"uni": "I4405260332",
+"uni_name": "Durgadevi Saraf Institute of Management Studies",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Looking for top MMS colleges in Mumbai? Join DSIMS for a future-focused MMS course in Mumbai with specializations in Finance, Marketing, HR, and Operations. Become an industry-ready leader with a University of Mumbai degree and strong placement support. Apply now!",
+"facts": {
+"duration": "MMS is a two year program affiliated to the University of Mumbai.",
+"funding": "Freeship / Scholarship:"
+},
+"hash": "b77d3ce4e52fe937",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "244399106d87",
+"url": "https://www.dsims.org.in/phd-in-management",
+"title": "phd in Management Programs – phd in Management Colleges in Mumbai",
+"uni": "I4405260332",
+"uni_name": "Durgadevi Saraf Institute of Management Studies",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Join DSIMS, a leading Ph.D in Management college in Mumbai. Specialize in Finance, Marketing, HR, or Operations. 3-6 year University of Mumbai-affiliated phd in Management Programs. For Ph.D in Management fees, career scope, and research focus, Call now!",
+"facts": {
+"duration": "Duration: Duration of the Ph.D., Degree shall be a minimum duration of three years and a maximum of six years from the date of admission including course work."
+},
+"hash": "7701b2c941cb6aeb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "d08e2a826801",
 "url": "https://www.iimtindia.net/admission-criteria.php",
 "title": "Admission Criteria – Admission Criteria at IIMT",
@@ -42677,6 +43622,28 @@
 "first_seen": "2026-12-18T19:08:32+00:00",
 "last_checked": "2026-12-18T19:08:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "a25621d37639",
+"url": "https://www.mmcmodinagar.ac.in/mmc/admission-2026-27.html",
+"title": "Welcome To Multanimal Modi College",
+"uni": "I4405260752",
+"uni_name": "Multanimal Modi College, Modinagar",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Multanimal Modi College, college of Modinager",
+"facts": {},
+"hash": "98ad76898b2cdc68",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "218467699fbd",
@@ -44789,6 +45756,30 @@
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
+"id": "3f783c46a5f1",
+"url": "https://jbu.ac.in/index.php/general-notification/925-renewal-admission-notice-for-the-odd-semester-ph-d-programme",
+"title": "Renewal admission notice for the odd semester Ph.D. programme",
+"uni": "I4405262295",
+"uni_name": "Jagannath Barooah University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Discover Jagannath Barooah University, Jorhat. Fostering educational excellence since 1930 with top-tier UG, PG, and research courses in Assam.",
+"facts": {
+"funding": "Submission of Hard Copies for National Scholarship Portal (NSP) Verification"
+},
+"hash": "84e16e3ad95905a0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "6049b4376272",
 "url": "https://jagsom.edu.in/admissions/admission-process",
 "title": "PGDM General, Marketing, Finance, DS & BA, IB & MBA Admission Process & Eligibility 2025 – B-School",
@@ -45706,6 +46697,121 @@
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
+"id": "14d2c70ee3d7",
+"url": "https://ifim.edu.in/admissions-ifim",
+"title": "Admissions Process and Requirements at IFIM College",
+"uni": "I4405263315",
+"uni_name": "IFIM Institutions",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"SCHOLARSHIPS AND FINANCIAL AID: 2027-28",
+"Admission Open 2027"
+],
+"summary": "Experience a seamless admissions process at IFIM. Explore our programs, eligibility criteria, and guidelines. Apply now!",
+"facts": {
+"funding": "This page outlines the step-by-step application process, eligibility criteria, important timelines, fee structure, scholarships, and other applicable charges, helping applicants and parents make informed decisions at every stage of admission.",
+"duration": "3+ 1 Years (3-Year BBA Degree + Extended Internship With Professional Certification From KPMG)",
+"tuition": "INR 1,75,000 (INR 1,25,000- Base Fees+ INR 50,000- For ACCA)"
+},
+"hash": "3d6ae137344504ca",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "429a3c29b3a6",
+"url": "https://ifim.edu.in/admissions-ifim/ifim-school-of-law",
+"title": "Admissions at IFIM School of Law: Apply Now for Legal Studies",
+"uni": "I4405263315",
+"uni_name": "IFIM Institutions",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law",
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Established in 2015 & based out of the Silicon Valley of India, today IFIM Law School is recognized as the 2nd most outstanding Law School of Excellence by the GHRDC.",
+"facts": {
+"duration": "(Full time: Three years: Affiliated to KSLU and approved by BCI)",
+"language": "He is currently an Professor of Practice (HR) at IFIM School of Management and also has taught in other leading Business Schools in Bangalore."
+},
+"hash": "7b94c2ab7d26b05d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "8b0526cfe517",
+"url": "https://ifim.edu.in/national-conference-by-education-promotion-society-for-india",
+"title": "National Conference by Education Promotion Society at IFIM",
+"uni": "I4405263315",
+"uni_name": "IFIM Institutions",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Join the National Conference by the Education Promotion Society for India at IFIM, focusing on advancements and strategies in the education sector.",
+"facts": {},
+"hash": "a729f71b190396c8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "f698635840b5",
+"url": "https://ifim.edu.in/scholarship-policy",
+"title": "Admissions Process and Requirements at IFIM College",
+"uni": "I4405263315",
+"uni_name": "IFIM Institutions",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Com., BCA, BCA AI, MBA programs for the academic year 2027-28. Scholarships will be offered to students who meet the requirements and criteria as stated in the guidelines for the scholarship.",
+"The policy owner needs to insure that at any time the total scholarship amount should not exceed 10% of the revenue of the total fees of admitted students of the academic year 2027.",
+"Scholarship will only be considered if applied within the stipulated deadline."
+],
+"summary": "Experience a seamless admissions process at IFIM. Explore our programs, eligibility criteria, and guidelines. Apply now!",
+"facts": {
+"funding": "Scholarship Policy"
+},
+"hash": "7dd735e2c55c2044",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "75445c39b928",
 "url": "https://jnnce.ac.in/jnndemo/admission.html",
 "title": "Jawaharlal Nehru National College of Engineering, Shivamogga",
@@ -46201,6 +47307,52 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "4400504b329c",
+"url": "https://www.monarkuni.ac.in/admission",
+"title": "Admissions Open Now",
+"uni": "I4405263756",
+"uni_name": "Monark University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Apply now for admissions at Monark University, Ahmedabad — a top university offering global career opportunities. Enquire today.",
+"facts": {
+"funding": "Scholarship Support"
+},
+"hash": "2d0ca76fa199ac2e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "a7d64f4c1578",
+"url": "https://www.monarkuni.ac.in/masters",
+"title": "Best Masters Programs",
+"uni": "I4405263756",
+"uni_name": "Monark University",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore top postgraduate Masters programs at Monark University, Ahmedabad with industry-focused, career-oriented curriculum. Apply now.",
+"facts": {},
+"hash": "7a05d4c1827e22b3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "7366efc4e695",
@@ -47671,25 +48823,27 @@
 "doctoral"
 ],
 "subjects": [
-"medicine",
 "engineering",
 "business",
-"computer-science"
+"law",
+"medicine"
 ],
 "intake_2027": true,
 "snippets": [
-"Ph.D Courses, Eligibility and Admission 2026-2027"
+"March 2027 session",
+"Ph.D Courses, Eligibility and Admission 2026-2027",
+"Batch II - March 2027 intake",
+"Programmes Offered/ Proposed Intake : Batch II March 2027 Intake"
 ],
 "summary": "The Ph.D. programme at Brainware University is designed to create research interest among the young minds who are dynamic and capable of addressing complex problems with the help of in-house research supervisors and senior professors from NIT, Calcutta University, Jadavpur University and other promi",
 "facts": {
-"duration": "A candidate seeking admission after a 4-year/8-semester bachelor’s degree programme should have a minimum of 75% marks in aggregate or its equivalent grade on a point scale wherever the grading system is followed.",
-"funding": "(1) Brainware University may admit students who qualify for fellowship/scholarship in UGC-NET/UGC- CSIR-NET/GATE and similar National and State level tests as well as students with National/Internationally recognised Graduate scholarships (Eg."
+"duration": "A candidate seeking admission after a 4-year/8-semester bachelor’s degree programme with research should have a minimum of 75% marks in aggregate or its equivalent grade on a point scale wherever the grading system is followed."
 },
-"hash": "2128ed8f9d537b5d",
+"hash": "b4e78a593773e6b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-19T18:44:58+00:00",
+"last_changed": "2026-12-19T18:44:58+00:00"
 },
 {
 "id": "31454a44ff4d",
@@ -49587,11 +50741,11 @@
 "snippets": [],
 "summary": "DEBUG MASTER 2026 – Inter-Class Programming Debugging Championship was organized to enhance students’ programming, analytical thinking, and problem-solving skills through a competitive debugging platform.",
 "facts": {},
-"hash": "c46b9437ccf7e707",
+"hash": "9d3e273cb2259460",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-19T18:44:58+00:00",
+"last_changed": "2026-12-19T18:44:58+00:00"
 },
 {
 "id": "d4973ddbd228",
@@ -50005,6 +51159,33 @@
 "first_seen": "2026-12-18T13:05:09+00:00",
 "last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "ba5c78a68bbf",
+"url": "https://www.basantidevicollege.edu.in/admission_notice.php",
+"title": "Admission Notice",
+"uni": "I4405274977",
+"uni_name": "Basanti Devi College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"CU Registration 2026-2027",
+"CU Registration Link 2026-2027",
+"UG Admission 2026-2027",
+"25.06.2026: Offline document verification schedule for the newly admitted candidates under WBCAP 2026-2027."
+],
+"summary": "Admission (2026) in Basanti Devi College through a Centralised Admission Portal for Undergraduate (UG) Level Courses/Programmes.",
+"facts": {},
+"hash": "39bca32fdad3c54e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "e3ff1add9193",
@@ -50764,6 +51945,79 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
+"id": "9aaaad077c8d",
+"url": "https://vsit.edu.in/admission",
+"title": "admissions",
+"uni": "I4405276725",
+"uni_name": "Vidyalankar School of Information Technology",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"computer-science",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "admissions Vidyalankar School of Information Technology offers various Undergraduate, Postgraduate and Doctoral programmes in Information Technology, Commerce, Management and Mass Media, the syllabus is prescribed by University of Mumbai. The courses are approved by University Grants Commission (UGC",
+"facts": {
+"duration": "Bachelor of Arts in Digital Marketing Communication program is a three year undergraduate degree course with each year having two semesters"
+},
+"hash": "f494a549eea4f963",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "2bc2d69a5c0c",
+"url": "https://vsit.edu.in/doctoral-program-ph-d-admissions",
+"title": "Doctoral Program (Ph.D.) Admissions",
+"uni": "I4405276725",
+"uni_name": "Vidyalankar School of Information Technology",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "c887f134c26ea831",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "b4ec3d2f074b",
+"url": "https://vsit.edu.in/first-year-postgraduate-admission",
+"title": "First Year Postgraduate Admission",
+"uni": "I4405276725",
+"uni_name": "Vidyalankar School of Information Technology",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "First Year Postgraduate Admission Admissions 2026-27 Greetings Postgraduate Admission Aspirants!Kindly keep yourself updated with the latest information about Admissions 2026-27 to Postgraduate Programs at Vidyalankar School of Information Technology. We will post the admission circulars and related",
+"facts": {},
+"hash": "1de52b20a8901045",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "e258de318961",
 "url": "https://www.imibh.edu.in/programmes/post-graduate-diploma-in-management-pgdm",
 "title": "IMI Bhubaneswar – Post Graduate Diploma in Management",
@@ -50891,6 +52145,82 @@
 "first_seen": "2026-12-18T13:05:09+00:00",
 "last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "4cf11980ace4",
+"url": "https://www.sfscollege.edu.in/doctoral-courses",
+"title": "Doctoral Courses",
+"uni": "I4405277032",
+"uni_name": "St. Francis de Sales College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "RTM Nagpur University approved the College as a Place of Higher Learning and Research with effect from 3 December 2015. Research scholars can work towards a Ph.D.",
+"facts": {},
+"hash": "037878af84124e14",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "5486efd8e0e5",
+"url": "https://www.sfscollege.edu.in/pg-admissions",
+"title": "PG Admissions",
+"uni": "I4405277032",
+"uni_name": "St. Francis de Sales College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"biotechnology"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Check eligibility, follow the procedure and find the merit and waiting lists here.",
+"facts": {},
+"hash": "deb258fb0cddf931",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "efdb6f0b46ea",
+"url": "https://www.sfscollege.edu.in/scholarships",
+"title": "Scholarships, Freeship & Concessions",
+"uni": "I4405277032",
+"uni_name": "St. Francis de Sales College",
+"country": "IN",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"funding": "Scholarships, Freeship & Concessions",
+"duration": "the first three years, as stated in the"
+},
+"hash": "b0d7533291d46ccd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "30e9509eb9a1",
@@ -52375,6 +53705,28 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "3e6024a3596c",
+"url": "https://scscollege.nic.in/admission.html",
+"title": "SCS (A) College Puri",
+"uni": "I4405280434",
+"uni_name": "Samanta Chandra Sekhar Autonomous College, Puri",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "71a204bd2b66d3ef",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
 "id": "55e8e78f3161",
 "url": "https://www.pcc.ac.in/Academia/Scholarship",
 "title": "Academia",
@@ -52398,6 +53750,36 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "87fb1cadff75",
+"url": "https://kalyanpgcollege.org/admission-title/courses-2",
+"title": "Courses – Kalyan PG College",
+"uni": "I4405281848",
+"uni_name": "Kalyan Post Graduate College",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"social-sciences",
+"humanities",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "(Political Science or Home Science or Functional English or Principals & Practice of Insurance)",
+"facts": {
+"duration": "3 years, 6 Semester"
+},
+"hash": "0845d377f4f636e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "c9c543b65680",
@@ -52529,7 +53911,7 @@
 "hash": "568dbb04bcfc53c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -52761,6 +54143,52 @@
 "first_seen": "2026-12-18T19:08:32+00:00",
 "last_checked": "2026-12-18T19:08:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "bea8c8386b86",
+"url": "http://www.vmtw.in/ecephdsupscholars.php",
+"title": "VIGNAN'S INSTITUTE OF MANAGEMENT AND TECHNOLOGY FOR WOMEN",
+"uni": "I4405283258",
+"uni_name": "Vignan's Institute of Management and Technology for Women",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "VIGNAN'S INSTITUTE OF MANAGEMENT AND TECHNOLOGY FOR WOMENAn Autonomous Institution, Approved by AICTE and Affiliated to JNTUH",
+"facts": {},
+"hash": "b19861e09fe1cbdb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "99a8edc63a36",
+"url": "https://pgcsatna.com/public.php/page/guidelines-of-phd-admission",
+"title": "404 Not Found",
+"uni": "I4405283719",
+"uni_name": "Shaheed Padamdhar Singh Government Post-Graduate College, Satna",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "7d04f7431bbfa41a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "c26a212c6a31",
@@ -53633,6 +55061,30 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-19T12:34:08+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "556abf4e823f",
+"url": "https://www.rrrmahavidyalaya.edu.in/admission_norms_pg.php",
+"title": "PG Admission",
+"uni": "I4405285329",
+"uni_name": "Raja Rammohun Roy Mahavidyalaya",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Notification and Instructions to the Candidates for Admission to Various Subjects/ Programmes in PG Courses (Allocation List - Phase 1) under the Faculty Council (Arts, Commerce, Law, Music etc.) For the Session 2025-2027\" - Click Here"
+],
+"summary": "Notification and Instructions to the Candidates for Admission to Various Subjects/ Programmes in PG Courses (Allocation List - Phase 1) under the Faculty Council (Arts, Commerce, Law, Music etc.) For the Session 2025-2027\" - Click Here",
+"facts": {},
+"hash": "c31ee4f701ebaf63",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "f52878def481",
@@ -54549,6 +56001,187 @@
 "first_seen": "2026-12-19T05:31:29+00:00",
 "last_checked": "2026-12-19T05:31:29+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "bef86f4c098a",
+"url": "https://meri.edu.in/direct-admission-in-btech-top-engineering-colleges-delhi-ncr/direct-b-tech-admission-2026-at-meri-college",
+"title": "Direct-B.tech-Admission-2026-at-MERI-College – Management Education and Research Institute",
+"uni": "I4405289364",
+"uni_name": "Management Education & Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "ADMISSIONS OPEN 2027PGDM, MBA, BBA, BCA, BA(JMC), B.COM(H), LLM, BA, LLB, BBA LLB, LLB, B.TECH, M.TECH",
+"facts": {},
+"hash": "7e4c7ee323091600",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "8a39e0cb8840",
+"url": "https://meri.edu.in/mba-admission-2026-best-management-college-in-delhi-ncr-meri/mba-admission-2026-at-meri-college-janakpuri",
+"title": "MBA-Admission-2026-at-MERI-College-Janakpuri – Management Education and Research Institute",
+"uni": "I4405289364",
+"uni_name": "Management Education & Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "ADMISSIONS OPEN 2027PGDM, MBA, BBA, BCA, BA(JMC), B.COM(H), LLM, BA, LLB, BBA LLB, LLB, B.TECH, M.TECH",
+"facts": {},
+"hash": "7e4c7ee323091600",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "5df4635c315d",
+"url": "https://meri.edu.in/mba-admission-2027-choose-the-best-college-for-a-successful-career",
+"title": "MBA Admission 2027: Choose the Best MBA College for a Successful Career",
+"uni": "I4405289364",
+"uni_name": "Management Education & Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"If you are planning for MBA Admission 2027, Management Education & Research Institute (MERI), located in Janakpuri, New Delhi, is an institution worth exploring.",
+"Why Pursue an MBA in 2027?",
+"MBA Admission 2027: Eligibility and Application Planning",
+"Students interested in pursuing an MBA at MERI should start preparing for the 2027 admission cycle early."
+],
+"summary": "Looking for MBA Admission 2027? Explore MERI, Janakpuri, Delhi, offering a GGSIPU-affiliated MBA, industry exposure, specialisations and placement support.",
+"facts": {
+"duration": "Located in Janakpuri, New Delhi, MERI offers a two-year full-time MBA programme affiliated with Guru Gobind Singh Indraprastha University (GGSIPU) and approved by AICTE."
+},
+"hash": "3dbc6e4aa3cbb54b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "915625e5b688",
+"url": "https://meri.edu.in/mba-admission-2027-choose-the-best-college-for-a-successful-career/image-3",
+"title": "MBA Admission 2027 – Management Education and Research Institute",
+"uni": "I4405289364",
+"uni_name": "Management Education & Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "ADMISSIONS OPEN 2027PGDM, MBA, BBA, BCA, BA(JMC), B.COM(H), LLM, BA, LLB, BBA LLB, LLB, B.TECH, M.TECH",
+"facts": {},
+"hash": "7e4c7ee323091600",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "05a850b88ac3",
+"url": "https://meri.edu.in/new-admissions",
+"title": "Notice for New Academic Session – Management Education and Research Institute",
+"uni": "I4405289364",
+"uni_name": "Management Education & Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "All the students are hereby informed that the new academic session is commencing from 1st August , 2016. All the students who have taken admission in MBA (Batch 2016-18) , PGDM (Batch 2016-18) ,MCA (Batch 2016-2019) and MCA (LE) (Batch 2016-18), are required to report at college reception on Monday,",
+"facts": {},
+"hash": "00788d9bd274436b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "4614588a6f08",
+"url": "https://meri.edu.in/pgdm-admission-2027-29-delhi-ncr",
+"title": "PGDM Admission 2027 in Delhi NCR – MERI Group",
+"uni": "I4405289364",
+"uni_name": "Management Education & Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"PGDM Admission 2027: Choosing the right management programme is an important step towards building a successful professional career.",
+"For graduates planning to enter the business and corporate world, the 2027–29 academic session offers an opportunity to explore postgraduate management education and develop the skills required in today’s competitive business environment.",
+"PGDM Admission 2027–29: Eligibility and Application Preparation",
+"Apply for the 2027–29 Academic Session at MERI Group of Institutions"
+],
+"summary": "Explore PGDM admission opportunities for 2027–29 at MERI Group of Institutions, Janakpuri, West Delhi. Check eligibility and enquire today.",
+"facts": {},
+"hash": "c74befcc6fdc0a66",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "9dad9b895a4e",
+"url": "https://meri.edu.in/pgdm-admission-2027-29-delhi-ncr/image-2",
+"title": "PGDM Admission 2027–29 in Delhi NCR – Management Education and Research Institute",
+"uni": "I4405289364",
+"uni_name": "Management Education & Research Institute",
+"country": "IN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "ADMISSIONS OPEN 2027PGDM, MBA, BBA, BCA, BA(JMC), B.COM(H), LLM, BA, LLB, BBA LLB, LLB, B.TECH, M.TECH",
+"facts": {},
+"hash": "7e4c7ee323091600",
+"status": "unverified_discovery",
+"first_seen": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-19T18:41:35+00:00",
+"last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
 "id": "7f0a5a18d3bf",
@@ -60502,7 +62135,7 @@
 "hash": "fb34e058f9a3d8ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -60533,7 +62166,7 @@
 "hash": "06dd378eddb09257",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -60557,7 +62190,7 @@
 "hash": "ff45f069f9a5a918",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -60588,7 +62221,7 @@
 "hash": "074e1ac0050e6b7d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -60616,7 +62249,7 @@
 "hash": "9232d47cfdf75d09",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -60644,7 +62277,7 @@
 "hash": "9232d47cfdf75d09",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -60672,7 +62305,7 @@
 "hash": "9232d47cfdf75d09",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -60699,7 +62332,7 @@
 "hash": "374b8ec6112bcccf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -60726,7 +62359,7 @@
 "hash": "e960d099dc284c9e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -60752,7 +62385,7 @@
 "hash": "1ff525d82bed0402",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -60779,7 +62412,7 @@
 "hash": "3b172dad7bd8688a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -60809,7 +62442,7 @@
 "hash": "94ab9f60daa2ffa4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -60831,7 +62464,7 @@
 "hash": "ee58d27a9ca0b27d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -60891,7 +62524,7 @@
 "hash": "f3eb74d279cb40a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -60922,7 +62555,7 @@
 "hash": "751da6478b4125d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -60954,7 +62587,7 @@
 "hash": "a19c80afd75bbdac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -60986,7 +62619,7 @@
 "hash": "21c315d5d539e4a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -61018,7 +62651,7 @@
 "hash": "51b2433ec8466184",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -61050,7 +62683,7 @@
 "hash": "cb039dfdc1f91001",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -61083,7 +62716,7 @@
 "hash": "3d669f2c72bebad0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -61114,7 +62747,7 @@
 "hash": "2892e17e16d1f4c0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -61146,7 +62779,7 @@
 "hash": "286bf577688e5318",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -61180,7 +62813,7 @@
 "hash": "b0007881876e0246",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -61205,7 +62838,7 @@
 "hash": "bf18dd4e3e1cb674",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -61235,7 +62868,7 @@
 "hash": "7350367c05b17e06",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -61261,7 +62894,7 @@
 "hash": "74fd5adf1039917a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -61283,7 +62916,7 @@
 "hash": "4c93e2d0dad19864",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -61309,7 +62942,7 @@
 "hash": "09e979344c099dee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -61334,7 +62967,7 @@
 "hash": "a6c7bd2cee50954d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -61358,7 +62991,7 @@
 "hash": "262dabd48c96fb9d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -61385,7 +63018,7 @@
 "hash": "9fa7c32ee667dc61",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -61413,7 +63046,7 @@
 "hash": "0570e81af7bc7d9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -61435,7 +63068,7 @@
 "hash": "ac9303edc35c88b7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -61489,7 +63122,7 @@
 "hash": "43bacd98fce86b2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -61525,7 +63158,7 @@
 "hash": "07636bea9fee2cba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -61560,7 +63193,7 @@
 "hash": "4219a6a53d9219eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -61593,7 +63226,7 @@
 "hash": "2b7f8211e05bdd6f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -61610,6 +63243,7 @@
 ],
 "subjects": [
 "business",
+"physical-sciences",
 "computer-science"
 ],
 "intake_2027": true,
@@ -61624,11 +63258,11 @@
 "duration": "(5 Year) 2027 Programmes Online Application Live- Apply Now",
 "funding": "Institute and Government Scholarship"
 },
-"hash": "35a44f70e9f12d1a",
+"hash": "9e5501f6a58afca7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-19T18:44:58+00:00",
+"last_changed": "2026-12-19T18:44:58+00:00"
 },
 {
 "id": "f835beffae2b",
@@ -61662,7 +63296,7 @@
 "hash": "2621c19c4d260827",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -61696,7 +63330,7 @@
 "hash": "1450c9ddf4b0dd7b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -61731,7 +63365,7 @@
 "hash": "94ca21a819eab449",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -61764,7 +63398,7 @@
 "hash": "13a7a58a6b410355",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -61799,7 +63433,7 @@
 "hash": "bac4fa1f880fea91",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -61824,7 +63458,7 @@
 "hash": "3913b950faf847d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -61849,7 +63483,7 @@
 "hash": "41105b6292a175ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -61871,7 +63505,7 @@
 "hash": "7887da6dc12f5c73",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -61901,7 +63535,7 @@
 "hash": "ea795326391172a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -61918,19 +63552,19 @@
 ],
 "subjects": [
 "engineering",
+"physical-sciences",
 "computer-science",
-"medicine",
-"physical-sciences"
+"medicine"
 ],
 "intake_2027": false,
 "snippets": [],
 "summary": "Explore GITAM’s 2026 fee structure with course-wise and semester tuition fees for all programmes. Check detailed costs and plan your admissions easily.",
 "facts": {},
-"hash": "035103675cc5d061",
+"hash": "058fcccb45dabd2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-19T18:44:58+00:00",
+"last_changed": "2026-12-19T18:44:58+00:00"
 },
 {
 "id": "910caf9452d3",
@@ -61963,7 +63597,7 @@
 "hash": "77907b4ea6b3313f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -61995,7 +63629,7 @@
 "hash": "d0bf61d39eeb3d92",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -62024,7 +63658,7 @@
 "hash": "f89f0bf048bce17e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -62054,11 +63688,11 @@
 ],
 "summary": "Information about admissions process, eligibility criteria, application forms, and important dates for Central University of Gujarat programs.",
 "facts": {},
-"hash": "cf46789cd17b9f7d",
+"hash": "f7cd40cd0804e167",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-18T18:28:51+00:00"
+"last_checked": "2026-12-19T18:44:58+00:00",
+"last_changed": "2026-12-19T18:44:58+00:00"
 },
 {
 "id": "8fabc4840295",
@@ -62086,7 +63720,7 @@
 "hash": "dbeb7be555b85ca8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62108,7 +63742,7 @@
 "hash": "4f0241640b3a6b7a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -62132,7 +63766,7 @@
 "hash": "5c0747a5b906832d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -62154,7 +63788,7 @@
 "hash": "e27026ffd952ff65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -62183,7 +63817,7 @@
 "hash": "0a76beb6d9311fcf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62212,7 +63846,7 @@
 "hash": "d36cab9251b0a387",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62241,7 +63875,7 @@
 "hash": "c7ede6cb407da714",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62270,7 +63904,7 @@
 "hash": "7c8ad9624545a78f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62299,7 +63933,7 @@
 "hash": "06be74d1d0dee9d6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62328,7 +63962,7 @@
 "hash": "a283d7e9e1de0af4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62358,7 +63992,7 @@
 "hash": "d1ce1819a39689bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62383,7 +64017,7 @@
 "hash": "95d6c351b342fd7a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -62413,7 +64047,7 @@
 "hash": "78412e9897f501ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -62446,7 +64080,7 @@
 "hash": "938d12decfd5d866",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -62476,7 +64110,7 @@
 "hash": "f62c9ed9fb833837",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -62508,7 +64142,7 @@
 "hash": "494b5b26259974dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -62538,7 +64172,7 @@
 "hash": "a6797bebb5dd2165",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -62572,7 +64206,7 @@
 "hash": "47c6867a8b856107",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -62604,7 +64238,7 @@
 "hash": "827cb9ab874e9bd4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -62637,7 +64271,7 @@
 "hash": "54f2cd0b83335143",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -62773,7 +64407,7 @@
 "hash": "ed7a347522a83968",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
@@ -62803,7 +64437,7 @@
 "hash": "e65ddf0d3a17efba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -62828,7 +64462,7 @@
 "hash": "7737cbeed344b614",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -62853,7 +64487,7 @@
 "hash": "4719e2ac17f40e42",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -62888,7 +64522,7 @@
 "hash": "3420f410f4252d57",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -62915,7 +64549,7 @@
 "hash": "385911b7d728591b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -62942,7 +64576,7 @@
 "hash": "9f53336df163cdc5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -62969,7 +64603,7 @@
 "hash": "61d923ebe6d957a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -62993,7 +64627,7 @@
 "hash": "ccc9f19b3e6c9fa7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -63019,7 +64653,7 @@
 "hash": "985ced64fcf134dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -63043,7 +64677,7 @@
 "hash": "d2237b8504977a2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -63069,7 +64703,7 @@
 "hash": "c0e8d4f3d7ab14c8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -63095,7 +64729,7 @@
 "hash": "fdf8b8674d7fc301",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -63122,7 +64756,7 @@
 "hash": "a7443b7f5fefbd37",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -63149,7 +64783,7 @@
 "hash": "076bf4074de39ee4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -63175,7 +64809,7 @@
 "hash": "67c2348c5ef02475",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -63210,7 +64844,7 @@
 "hash": "1444f7bffaec0f4a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -63245,7 +64879,7 @@
 "hash": "1444f7bffaec0f4a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -63269,7 +64903,7 @@
 "hash": "e96a841fa37e46ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -63301,7 +64935,7 @@
 "hash": "8eaf9be51d060217",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -63333,7 +64967,7 @@
 "hash": "49882956680a85ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -63365,7 +64999,7 @@
 "hash": "49882956680a85ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -63387,7 +65021,7 @@
 "hash": "3e980708597794a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -63418,7 +65052,7 @@
 "hash": "f7a9f992aaecae8c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -63440,7 +65074,7 @@
 "hash": "632b0ae6d27d23b7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -63462,7 +65096,7 @@
 "hash": "ec85903bc44b14ba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -63484,7 +65118,7 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -63510,7 +65144,7 @@
 "hash": "208edf9440276d30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -63532,7 +65166,7 @@
 "hash": "cc0bc4c7549dcc2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -63559,7 +65193,7 @@
 "hash": "8730a2c145ace6d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -63592,7 +65226,7 @@
 "hash": "92296491a75a33a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -63622,7 +65256,7 @@
 "hash": "58da269d17a94583",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -63646,7 +65280,7 @@
 "hash": "e3256581dda2b308",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -63679,7 +65313,7 @@
 "hash": "92296491a75a33a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -63711,7 +65345,7 @@
 "hash": "89263b2443014960",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -63745,7 +65379,7 @@
 "hash": "e6829490000d4d28",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -63777,7 +65411,7 @@
 "hash": "6628ffb3022e1ea3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -63810,11 +65444,11 @@
 "funding": "Scholarships at PU",
 "duration": "Polytechnic branches, 3-year foundational professional diplomas"
 },
-"hash": "a462d4b19e2c9bfd",
+"hash": "0c2d69867d71d404",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-19T18:44:58+00:00",
+"last_changed": "2026-12-19T18:44:58+00:00"
 },
 {
 "id": "dd4b56f4542e",
@@ -63843,7 +65477,7 @@
 "hash": "5328d528d27406d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -63867,7 +65501,7 @@
 "hash": "46212e2c43c387a7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -63891,7 +65525,7 @@
 "hash": "570096230868dc60",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -63921,7 +65555,7 @@
 "hash": "6e101b93f829b3ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -63946,7 +65580,7 @@
 "hash": "d46cc94d81d22f91",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -63974,7 +65608,7 @@
 "hash": "0591de536c423187",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -64004,7 +65638,7 @@
 "hash": "1afb2f5cb0d94a0a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -64032,7 +65666,7 @@
 "hash": "151989641c074c01",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -64064,7 +65698,7 @@
 "hash": "ed340604a2f716ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -64095,7 +65729,7 @@
 "hash": "886a9a30c88145f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -64124,7 +65758,7 @@
 "hash": "f33770638374880c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -64152,109 +65786,8 @@
 "hash": "9de0cd38e9a13107",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "c6bb00cec267",
-"url": "https://kalasalingam.ac.in/admissions",
-"title": "Admissions · Top 10 Best Private Universities in India 2022 Overview",
-"uni": "I98499257",
-"uni_name": "Kalasalingam Academy of Research and Education",
-"country": "IN",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business",
-"engineering",
-"physical-sciences",
-"agriculture"
-],
-"intake_2027": true,
-"snippets": [
-"Resident Indian Fee Structure (Fees Structure 2026-2027)",
-"APPLICATION FEE (2026-2027)",
-"NRI (Non Resident Indians) /Foreign Student Fees Structure 2026-2027",
-"HOSTEL TARIFF 2026 – 2027"
-],
-"summary": "Admissions Top 10 Best Private Universities in India 2022 · Overview, Programmed Offered, ELIGIBILITY AND SELECTION, Scholarships, FEES",
-"facts": {
-"duration": "pre-final and final semester put together in a three-year Diploma",
-"funding": "Scholarships-[2026-27]"
-},
-"hash": "4f018ef0990885ca",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "376d3bf4c8f3",
-"url": "https://www.kalasalingam.ac.in/admissions",
-"title": "Admissions · Top 10 Best Private Universities in India 2022 Overview",
-"uni": "I98499257",
-"uni_name": "Kalasalingam Academy of Research and Education",
-"country": "IN",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business",
-"engineering",
-"physical-sciences",
-"agriculture"
-],
-"intake_2027": true,
-"snippets": [
-"Resident Indian Fee Structure (Fees Structure 2026-2027)",
-"APPLICATION FEE (2026-2027)",
-"NRI (Non Resident Indians) /Foreign Student Fees Structure 2026-2027",
-"HOSTEL TARIFF 2026 – 2027"
-],
-"summary": "Admissions Top 10 Best Private Universities in India 2022 · Overview, Programmed Offered, ELIGIBILITY AND SELECTION, Scholarships, FEES",
-"facts": {
-"duration": "pre-final and final semester put together in a three-year Diploma",
-"funding": "Scholarships-[2026-27]"
-},
-"hash": "4f018ef0990885ca",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "50fa3a04294f",
-"url": "https://www.kalasalingam.ac.in/international-relations",
-"title": "International Relations · Top 10 Best Private Universities in India 2022",
-"uni": "I98499257",
-"uni_name": "Kalasalingam Academy of Research and Education",
-"country": "IN",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"social-sciences",
-"engineering"
-],
-"intake_2027": true,
-"snippets": [],
-"summary": "International Relations Top 10 Best Private Universities in India 2022 international-relations Kalasalingam Academy of Research and Education",
-"facts": {
-"duration": "Under these MoUs Kalasalingam Academy of Research and Education students can spend one or two semesters (Semester Abroad Programme) in the selected partner Universities to get the international exposure.",
-"funding": "There are chances to avail the exchange student scholarships given by the respective countries."
-},
-"hash": "938baa5580aec0c1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "c46574e8d9cf",
@@ -64311,7 +65844,7 @@
 "hash": "01eddb251e65d981",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -64339,7 +65872,7 @@
 "hash": "c0b608cbe399209c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 }
 ]
