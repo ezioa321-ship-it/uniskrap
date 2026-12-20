@@ -5198,7 +5198,7 @@
 "hash": "21d1533862291a19",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5224,7 +5224,7 @@
 "hash": "122d92123aae1fca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5248,7 +5248,7 @@
 "hash": "7575b0acc1bc3710",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5274,7 +5274,7 @@
 "hash": "9bed32a5ab8274d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5300,7 +5300,7 @@
 "hash": "49ba45eb188f84d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5327,7 +5327,7 @@
 "hash": "e3d0f6f7ea1df398",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5351,7 +5351,7 @@
 "hash": "8e40f780f477f9cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5385,7 +5385,7 @@
 "hash": "0c60c91e4ece5fd7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -13753,7 +13753,7 @@
 "hash": "912cf8d64096e321",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -13779,7 +13779,7 @@
 "hash": "d241f1f713ea4b3a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -13801,7 +13801,7 @@
 "hash": "f2ec762838622693",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -15964,7 +15964,7 @@
 "hash": "7d543c4d7f76efee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -19540,6 +19540,34 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-20T05:25:42+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "4ebe58f9c342",
+"url": "https://www.avemarialaw.edu/admissions",
+"title": "Apply to Law School in Naples, FL",
+"uni": "I157658804",
+"uni_name": "Ave Maria School of Law",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Considering applying to Ave Maria School of Law in Naples, FL? Learn more about our admissions process and why we're the right Catholic law school for you.",
+"facts": {
+"funding": "Granted in merit-based scholarships",
+"duration": "Roxanna Cruz is an accomplished, results-driven enrollment professional with over 20 years of working in higher education."
+},
+"hash": "837e5040adeffe8e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "137de039d39c",
@@ -25095,6 +25123,170 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-20T05:25:42+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "cdce4de929ba",
+"url": "https://ambs.edu/scholarship/anabaptist-scholarship",
+"title": "Anabaptist Scholarship",
+"uni": "I17312218",
+"uni_name": "Anabaptist Mennonite Biblical Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application deadline: Priority will be given to applications received by March 15"
+],
+"summary": "The Anabaptist Scholarship was created to increase access to graduate-level Anabaptist theological and leadership education. Recipient: Awarded to a student beginning their first year of study in a master’s program who identifies with the Anabaptist tradition and is an active participant in a congre",
+"facts": {
+"funding": "Home » Scholarships » Anabaptist Scholarship",
+"duration": "Duration: Full-time students: up to four years for a Master of Divinity and up to three years for a Master of Arts (provided they meet certain conditions each year);"
+},
+"hash": "9608874774666e5e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "0a9b0343b7ef",
+"url": "https://ambs.edu/scholarship/connect-student-scholarship",
+"title": "Connect Student Scholarship",
+"uni": "I17312218",
+"uni_name": "Anabaptist Mennonite Biblical Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application deadline: Priority will be given to applications received by March 15"
+],
+"summary": "The Connect Student Scholarship was created to increase access to graduate-level Anabaptist theological and leadership education for students at a distance from AMBS. Recipient: Awarded annually to a limited number of students beginning their first year of study in the Master of Divinity Connect pro",
+"facts": {
+"funding": "Home » Scholarships » Connect Student Scholarship",
+"duration": "Recipient’s enrollment status: At pace (11 credits the first year; 12 credits in subsequent years)"
+},
+"hash": "fe510f6dd9e0ca86",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "c1c40ed178a0",
+"url": "https://ambs.edu/scholarship/ecumenical-student-scholarship",
+"title": "Ecumenical Student Scholarship",
+"uni": "I17312218",
+"uni_name": "Anabaptist Mennonite Biblical Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application deadline: Priority will be given to applications received by March 15"
+],
+"summary": "The Ecumenical Student Scholarship was created to support and encourage students from Christian faith traditions who want to enter into dialogue with and engage with others from the Anabaptist tradition while sharing the theological perspectives of and growing in their own tradition. Recipient: Awar",
+"facts": {
+"funding": "Home » Scholarships » Ecumenical Student Scholarship",
+"duration": "Duration: Full-time students: up to four years for a Master of Divinity and up to three years for a Master of Arts (provided they meet certain conditions each year);"
+},
+"hash": "84155b7107949c5b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "cf2d3c27febe",
+"url": "https://ambs.edu/scholarship/explore-scholarship",
+"title": "!Explore Scholarship",
+"uni": "I17312218",
+"uni_name": "Anabaptist Mennonite Biblical Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application deadline: None"
+],
+"summary": "Purpose: To support and encourage former participants in !Explore: Theological Program for High School Youth in pursuing graduate studies Recipient: Awarded to former participants in the !Explore program Amount: Up to $3,000 total; the funds must be applied towards graduate-level tuition at AMBS App",
+"facts": {
+"funding": "Home » Scholarships » !Explore Scholarship",
+"duration": "Is available up to 20 years after the student’s participation in the program."
+},
+"hash": "64c1c93caf3be037",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "d1ee3efad177",
+"url": "https://ambs.edu/scholarship/next-generation-scholarship",
+"title": "Fransen and Liechty Smucker Next Generation Scholarship",
+"uni": "I17312218",
+"uni_name": "Anabaptist Mennonite Biblical Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application deadline: Priority will be given to applications received by March 15"
+],
+"summary": "Werner K. Fransen and Mary Irene Liechty Smucker Next Generation Scholarship The Next Generation Scholarship was created to support and encourage outstanding Mennonite students with gifts in church leadership. Recipients: Awarded annually to a student beginning their first year of study in the Maste",
+"facts": {
+"funding": "Home » Scholarships » Fransen and Liechty Smucker Next Generation Scholarship",
+"tuition": "Amount: Full tuition and $4,000 for living expenses",
+"duration": "Duration: Three years (provided the recipient meets certain conditions each year)"
+},
+"hash": "d5aaba0998f9385c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "864e7f8a0080",
+"url": "https://ambs.edu/scholarship/voluntary-service-scholarships",
+"title": "Voluntary Service Scholarship",
+"uni": "I17312218",
+"uni_name": "Anabaptist Mennonite Biblical Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application deadline: None, but recipients must enroll at AMBS within five years of completing their VS assignment",
+"There is no application deadline."
+],
+"summary": "Looking for a Voluntary Service Scholarship? AMBS offers a 75% tuition discount to active participants in select voluntary service programs.",
+"facts": {
+"funding": "Home » Scholarships » Voluntary Service Scholarship",
+"duration": "Application deadline: None, but recipients must enroll at AMBS within five years of completing their VS assignment"
+},
+"hash": "5f29473f8ba5e557",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "aa1354f83e68",
@@ -33023,6 +33215,57 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "83234b5f5498",
+"url": "https://cdsp.edu/2020/05/cdsp-announces-new-faculty-appointments-promotions",
+"title": "CDSP Announces New Faculty Appointments, Promotions",
+"uni": "I190746918",
+"uni_name": "Church Divinity School of the Pacific",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "CDSP has made two new faculty appointments (Lee, Lutz) and approved the promotion of two other professors (González Holguín, MacDougall).",
+"facts": {
+"funding": "She is a trained spiritual director and winner of multiple fellowships and preaching and ministry awards, including from The Forum for Theological Exploration, Korean American Scholarship Foundation, and Princeton Seminary.",
+"duration": "“During their five years at CDSP, both have made strong contributions to CDSP and to the church and the academy,” said the Rev."
+},
+"hash": "05df2745e9966510",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "d269f6d23d73",
+"url": "https://cdsp.edu/2023/05/robertson-to-23-graduates-commencement",
+"title": "Robertson to Class of 2023 Graduates: 'Your words and your actions will save lives'",
+"uni": "I190746918",
+"uni_name": "Church Divinity School of the Pacific",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "On Saturday, May 20, Church Divinity School of the Pacific held its 128th Annual Commencement Exercises in St. Margaret’s Courtyard on campus. The Rt. Rev. Kirk Smith, Ph.D., interim president and dean, presided at the ceremony, welcomed participants and guests, and congratulated the Class of 2023. ",
+"facts": {
+"funding": "Lawrence Kristin Mikkelsen Preaching Scholarship: Emily Hyberg (Class of 2024)",
+"duration": "6 months after last activity"
+},
+"hash": "87a014184aad9472",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "91048b2dd08b",
 "url": "https://www.uwsp.edu/admissions-aid/how-to-apply/graduate-students",
 "title": "Graduate Students – Admissions & Aid",
@@ -38866,7 +39109,7 @@
 "hash": "764cdde3cf75b02d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -38892,7 +39135,7 @@
 "hash": "2141f10839593140",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -44034,6 +44277,256 @@
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
+"id": "49cbaa8d2ed8",
+"url": "https://www.lbc.edu/admissions/doctoral-admissions/financial-aid",
+"title": "Doctoral Degree Financial Aid",
+"uni": "I2800476863",
+"uni_name": "Lancaster Bible College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Funds from the church must be submitted by August 1 (for fall term) and December 15 (for spring term) in order to be matched.",
+"The interest rate for Federal Direct Unsubsidized Loans disbursed on or after July 1, 2026 until June 30, 2027 is fixed at 8.07%.",
+"9.07% fixed interest rate on loans disbursed on or after July 1, 2026 until June 30, 2027"
+],
+"summary": "See what scholarships and financial aid options are available to help fund your doctoral studies at Lancaster Bible College, Lancaster, PA.",
+"facts": {
+"funding": "Students will need to rely on scholarships, employer tuition assistance, and private and student loans to pay for their education.",
+"duration": "It covers the entire four years of the program."
+},
+"hash": "9b4fe13383e2e912",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "2ec9be63fc3a",
+"url": "https://www.lbc.edu/admissions/doctoral-admissions/tuition-costs",
+"title": "Doctoral Tuition Costs",
+"uni": "I2800476863",
+"uni_name": "Lancaster Bible College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Find the details on tuition costs of each doctoral program and the scholarships available to help fund your doctoral degree at LBC.",
+"facts": {
+"tuition": "Student Service Fee – $150 per semester",
+"funding": "For the PhD programs (Biblical Studies and Leadership), scholarships cannot be applied towards travel to and from residency."
+},
+"hash": "7283f71dc8a7a82f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "0df2a935360c",
+"url": "https://www.lbc.edu/admissions/masters-admissions/financial-aid",
+"title": "Financial Aid for Masters Programs",
+"uni": "I2800476863",
+"uni_name": "Lancaster Bible College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Deadline is August 1. Note: Students receiving this scholarship are not eligible for the Church Matching Scholarship.",
+"Funds from the church must be submitted by August 1 (for fall term) and December 15 (for spring term) in order to be matched.",
+"Deadline is August 1. Students receiving this scholarship are not eligible for the Church Matching Scholarship.",
+"The interest rate for Federal Direct Unsubsidized Loans disbursed on or after July 1, 2026 until June 30, 2027 is fixed at 8.07%."
+],
+"summary": "Explore the financial aid options available for online masters degree programs through Lancaster Bible College.",
+"facts": {
+"funding": "While the cost of higher education—whether or not scholarships or financial aid are involved—can feel overwhelming, most graduates find their degree delivers long-term value that outweighs the initial investment.",
+"duration": "*IMPORTANT*The Direct PLUS Loan for Graduate students is being phased out beginning with the 2026-27 year."
+},
+"hash": "08bad1b18e6855e8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "0ad2fc2d6704",
+"url": "https://www.lbc.edu/admissions/masters-admissions/financial-aid/masters-doctoral-federal-student-aid-changes",
+"title": "Master's/Doctoral Federal Student Aid Changes",
+"uni": "I2800476863",
+"uni_name": "Lancaster Bible College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"New borrowers are subject to all applicable changes for their respective academic level and federal loan program(s) starting in 2026-27. Current Borrowers: A current borrower is defined as one who has taken out direct loans made before July 1, 2026, for their current program.",
+"New Borrowers: Direct Grad PLUS Loans will no longer be available to new borrowers beginning in 2026-2027."
+],
+"summary": "An overview of 2026–27 federal student loan regulation changes (master's/doctoral) and what new and current borrowers need to know for the academic year starting Fall 2026.",
+"facts": {
+"duration": "9-11 credits in a semester"
+},
+"hash": "aa7cf9a921089630",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "5b735d7ca311",
+"url": "https://www.lbc.edu/admissions/masters-admissions/tuition-costs",
+"title": "Tuition Costs for Masters Programs",
+"uni": "I2800476863",
+"uni_name": "Lancaster Bible College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Below is provided the total tuition cost of each master’s program for the Fall 2026 – Spring 2027 academic year.",
+"The Cost of Attendance (COA) is our best estimate of what it will cost you to attend full time LBC for academic year 2026-2027 (typically includes fall and spring terms, 9 months)."
+],
+"summary": "This is a list of the tuition costs of each online master's program at Lancaster Bible College, Lancaster, PA.",
+"facts": {
+"duration": "Social Work (MSW) – Regular Standing Part-time [8 semesters]",
+"tuition": "Tuition – $8,604 Seminary | $9,072 Graduate"
+},
+"hash": "cc2321ab241fcd30",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "ab598968b707",
+"url": "https://sunysullivan.edu/2024/12/wolf-lake-neighbors-foundation-transfer-scholarship-awarded-to-suny-sullivan-graduate-alexander-poitras-24",
+"title": "Wolf Lake Neighbors Foundation Transfer Scholarship Awarded to SUNY Sullivan Graduate Alexander Poitras ‘24",
+"uni": "I2800487101",
+"uni_name": "SUNY Sullivan",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "SUNY Sullivan graduate Alexander Poitras ‘24 has been awarded the Wolf Lake Neighbors Foundation (WLNF) Transfer Scholarship. Aftergraduating with honors from SUNY Sullivan’s Liberal Arts and Humanities program, Poitras is now pursuing a bachelor’s degree in sociology at Stony Brook University with ",
+"facts": {
+"funding": "Wolf Lake Neighbors Foundation Transfer Scholarship Awarded to SUNY Sullivan Graduate Alexander Poitras ‘24"
+},
+"hash": "20c865c7565203b1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "4063eb011e36",
+"url": "https://sunysullivan.edu/tuition-fees",
+"title": "Tuition & Fees",
+"uni": "I2800487101",
+"uni_name": "SUNY Sullivan",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"humanities",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"2026-2027 Tuition",
+"Academic Year 2026–2027 Course Fees"
+],
+"summary": "PAYING FOR COLLEGE Tuition & Fees 2026-2027 Tuition In-State* Out-Of-State* CIHS Students 24 Credit HR CF Students Veterans Deferral In-State* Scroll >> Credit Hours Tuition Tech Fee Gen Act Fee Total 1 $236.00 $27.00 $13.50 $276.50 2 $472.00 $54.00 $27.00 $553.00 3 $708.00 $81.00 $40.50 $829.50 4 $",
+"facts": {
+"tuition": "Returned Check Fee: $50"
+},
+"hash": "fbce20092d1c4c11",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "d90b219d8251",
+"url": "https://utsouthern.edu/academics/graduate-studies",
+"title": "Graduate Studies – UT Southern",
+"uni": "I2800615230",
+"uni_name": "University of Tennessee Southern",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The University of Tennessee Southern is home to two graduate programs of study—the Masters of Business Administration and the Master of Science in Homeland Security. We are in the process […]",
+"facts": {},
+"hash": "1b31716271629cb1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "75f3f355fb35",
+"url": "https://utsouthern.edu/cost-and-aid/financial-aid",
+"title": "UT Southern",
+"uni": "I2800615230",
+"uni_name": "University of Tennessee Southern",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Forms (2026-2027)"
+],
+"summary": "Merit Scholarships Based on both your GPA and ACT (SAT) scores together, you may automatically qualify for renewable merit scholarships—no separate application required. Provost’s Scholar – $6,000 annually Awarded to […]",
+"facts": {
+"funding": "Merit Scholarships",
+"duration": "All merit scholarships are renewable for up to four years (eight semesters) of full-time undergraduate enrollment, provided academic standards for renewal are maintained."
+},
+"hash": "d7339f6616edf25e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "250691478e2a",
 "url": "https://www.methodistcollege.edu/admissions/get-started/contact-admissions",
 "title": "Contact Admissions",
@@ -44426,6 +44919,90 @@
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
+"id": "36c22d3fb651",
+"url": "https://meca.edu/admissions/admissions-team",
+"title": "Admissions Team",
+"uni": "I2800854703",
+"uni_name": "Maine College of Art",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "At MECA&D you will develop a rigorous studio practice, use your head, heart, & hands, and become a working artist for life. Unlock Your Full Potential.",
+"facts": {},
+"hash": "cecb3eb0a4c051e6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "7ad8e2664631",
+"url": "https://meca.edu/admissions/how-to-apply-to-mat",
+"title": "How To Apply: Master of Arts in Teaching Program",
+"uni": "I2800854703",
+"uni_name": "Maine College of Art",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Consider completing your application by the earliest deadline.",
+"We begin reviewing completed applications starting in December and aim to provide an admission decision within a month of completing your virtual interview.",
+"Priority Application Deadline: January 17, 2027",
+"We encourage international applicants and those studying abroad from their home institution to apply by this deadline."
+],
+"summary": "Learn how to apply to the Maine College of Art & Design Master of Arts in Teaching program. Review deadlines, application requirements, scholarships, and guidance for all applicants.",
+"facts": {
+"funding": "Find application deadlines, scholarship details, and important dates."
+},
+"hash": "417b954f903addb1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "0513b60f3489",
+"url": "https://meca.edu/admissions/how-to-apply-to-mfa",
+"title": "How To Apply: Master of Fine Arts Program",
+"uni": "I2800854703",
+"uni_name": "Maine College of Art",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Consider completing your application by the earliest deadline.",
+"We cannot guarantee decision extensions, deferral requests, or graduate housing if you apply in the rolling admissions period.Full Tuition Scholarship Deadline: January 17, 2027",
+"For applications received before the Full Tuition Scholarship deadline, we aim to provide an admission decision starting late February.",
+"We encourage international applicants and those seeking scholarships to apply by this deadline."
+],
+"summary": "Learn how to apply to the Maine College of Art & Design Master of Fine Arts program. Review deadlines, application requirements, scholarships, and guidance for all applicants.",
+"facts": {
+"funding": "Find application deadlines, scholarship details, and important dates."
+},
+"hash": "dbc122987f892f1b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "f67718d4206e",
 "url": "https://www.azwestern.edu/financial-aid",
 "title": "Financial Aid",
@@ -44756,6 +45333,118 @@
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
+"id": "897562d9c9a6",
+"url": "https://corcoran.gwu.edu/admissions-aid",
+"title": "Corcoran School of the Arts & Design – Columbian College of Arts & Sciences",
+"uni": "I2800969880",
+"uni_name": "Corcoran College of Art and Design",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "At the Corcoran School of the Arts and Design, our students develop into artists and scholars who address critical social issues in creative & provocative ways",
+"facts": {},
+"hash": "2e0916fa33acf5cd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "956d4f76a64d",
+"url": "https://corcoran.gwu.edu/funding-art-history-graduate-program",
+"title": "Funding for the Art History Graduate Program – Corcoran School of the Arts & Design",
+"uni": "I2800969880",
+"uni_name": "Corcoran College of Art and Design",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Application Deadline: Thursday, May 10, 2018"
+],
+"summary": "There are many resources you can use to help fund your education.",
+"facts": {
+"funding": "Each year, MA and MFA students receive a total of over $200,000 in support through scholarships and fellowships.",
+"duration": "Supports up to two years of graduate study for students who are New Americans, immigrants or the children of immigrants."
+},
+"hash": "d7302f6c49ce566b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "81102d3d0849",
+"url": "https://corcoran.gwu.edu/graduate-admissions",
+"title": "Graduate Admissions – Corcoran School of the Arts & Design",
+"uni": "I2800969880",
+"uni_name": "Corcoran College of Art and Design",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Application requirements and deadlines vary by program, and while all programs accept fall applications (deadlines vary by program), not all programs accept spring applications (October 1 deadline)."
+],
+"summary": "Located in the heart of Washington, D.C., George Washington University's Corcoran School offers the extraordinary advantage of a rich urban tapestry.",
+"facts": {
+"funding": "From potential assistantships to federal loans and scholarships, we have dedicated offices and people here to help you find options."
+},
+"hash": "d6c61ad8ab4bba2f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "861c732a3cb5",
+"url": "https://corcoran.gwu.edu/upcoming-admissions-events-graduate-programs",
+"title": "Upcoming Admissions Events for Graduate Programs – Corcoran School of the Arts & Design",
+"uni": "I2800969880",
+"uni_name": "Corcoran College of Art and Design",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Learn more about our programs and how to apply by attending one of our virtual information sessions or portfolio days.",
+"Wednesday, January 13, 2027 at 7:00pm ET",
+"Wednesday, January 20, 2027 at 4:00pm ET",
+"Wednesday, February 3, 2027 at 4:00pm ET"
+],
+"summary": "Upcoming Admissions Events for Graduate Programs",
+"facts": {
+"duration": "The one-year intensive graduate curriculum focuses on the craft of acting Shakespeare and other classical texts culminating with the performance of full-length classical plays."
+},
+"hash": "b1a9f40ec0d9bb5a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "ff9af4076951",
 "url": "https://www.fgcu.edu/admissionsandaid/graduateadmissions/graduateadmissionfaq",
 "title": "Graduate Admissions FAQ",
@@ -44927,6 +45616,40 @@
 "first_seen": "2026-12-20T12:40:24+00:00",
 "last_checked": "2026-12-20T12:40:24+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "8a10994708ff",
+"url": "https://www.gmc.edu/financial-aid",
+"title": "Financial Aid",
+"uni": "I2801023995",
+"uni_name": "Georgia Military College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"2026-2027 Award Year Deadlines",
+"FAFSA Deadline June 30, 2027",
+"GMC Deadline for 2026-2027 verification paperwork August 13, 2027",
+"GMC Deadline to process corrections August 27, 2027"
+],
+"summary": "GMC makes every effort to ensure that no qualified student will be denied the opportunity to attend school due to lack of funds. Learn more here.",
+"facts": {
+"funding": "Students may receive aid in the form of scholarships, grants, loans, or work opportunities.",
+"tuition": "Total Charges for Tuition and Fees = $2,010",
+"duration": "A full academic year = 48 credits (12 credits × 4 quarters)"
+},
+"hash": "aa786b82b35aba60",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "a3397180884c",
@@ -45318,6 +46041,57 @@
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
+"id": "49b7e41c10bd",
+"url": "https://swcu.edu/admissions/apply/graduate",
+"title": "Graduate",
+"uni": "I2801448925",
+"uni_name": "Southwestern Christian University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Fall 2026 FA-26Spring 2027 SP-27FA 2027 FA-27",
+"I certify that, to the best of my knowledge, all statements submitted by me are correct, complete, and my own."
+],
+"summary": "Admission to all degree programs of the University requires the submission of the following documents:",
+"facts": {
+"duration": "[If applicable] List the churches or ministry-related organizations with which you have been involved in the past 5 years."
+},
+"hash": "8bf172f19278e602",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "7499893652f6",
+"url": "https://swcu.edu/admissions/financial-assistance/graduate-studies-financial-assistance/tuition-and-fees-graduate-studies",
+"title": "Tuition and Fees",
+"uni": "I2801448925",
+"uni_name": "Southwestern Christian University",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "These amounts are subject to change and do not necessarily represent a student's actual bill.",
+"facts": {
+"funding": "Please be aware that dropping class(es) may affect your financial aid eligibility such as scholarships, loans and grants, resulting in an amount due to the University."
+},
+"hash": "fa31bb15596e2a3b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "d182c06072f2",
 "url": "https://www.richland.edu/paying-for-college/financial-aid/applying-for-financial-aid",
 "title": "Applying for Financial Aid",
@@ -45481,6 +46255,60 @@
 "first_seen": "2026-12-18T23:56:24+00:00",
 "last_checked": "2026-12-18T23:56:24+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "78aae75bc78e",
+"url": "https://www.dspt.edu/educational-funding",
+"title": "Educational Funding",
+"uni": "I2801522493",
+"uni_name": "Dominican School of Philosophy and Theology",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Department of Education by our priority deadline of March 1. Our Federal School Code is: 016673."
+],
+"summary": "Explore tailored solutions that make your academic journey affordable. Our Financial Aid office will ensure you receive all the aid you're eligible for.",
+"facts": {
+"funding": "Full-tuition scholarships, assistantships, and living stipends"
+},
+"hash": "955ea85126ff532b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "7c2944cd14de",
+"url": "https://www.dspt.edu/scholarships",
+"title": "Scholarships",
+"uni": "I2801522493",
+"uni_name": "Dominican School of Philosophy and Theology",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Deadline for Scholarship Applications",
+"Department of Education by our priority deadline of March 1. Our Federal School Code is: 016673."
+],
+"summary": "Benefit from generous scholarships, dedicated to advancing the Catholic tradition, rigorous exploration of philosophy and theology, and preparing leaders for the academy and the Church.",
+"facts": {
+"funding": "Each year, DSPT offers generous scholarships to qualified candidates enrolling full-time in DSPT degree programs.",
+"tuition": "Exceptional applicants may be awarded a full-tuition scholarship and a generous living stipend of $12,000 per year."
+},
+"hash": "14435d4eaf8343f9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "1a3a0a0106b5",
@@ -45839,6 +46667,33 @@
 "first_seen": "2026-12-19T18:41:35+00:00",
 "last_checked": "2026-12-19T18:41:35+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "043769b63f87",
+"url": "https://www.nwtc.edu/academics-and-training/wellness-health-promotion",
+"title": "Wellness and Health Promotion – Associate Degree",
+"uni": "I2801943916",
+"uni_name": "Northeast Wisconsin Technical College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Learn to motivate others to make healthy choices and improve their well-being as a wellness coach, exercise trainer, or health promotion specialist.",
+"facts": {
+"duration": "Finish at a four-year."
+},
+"hash": "f883e6e91103c0ff",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "51f8894402ad",
@@ -46376,6 +47231,36 @@
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
+"id": "a65db11fbc5a",
+"url": "https://www.mccd.edu/pay-for-college/financial-aid/apply-for-aid",
+"title": "Apply for Aid",
+"uni": "I2802911879",
+"uni_name": "Merced College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The application period for the next academic year will begin February and end on March 31st.",
+"2026-2027 and 2027-2028 Maximum Award",
+"2026-2027 Academic Year",
+"You will need to complete the 2026-2027 FAFSA or Dream Act Application and use your 2024 taxes/income."
+],
+"summary": "Citizens and Permanent Residents to apply for and receive federal, state and institutional financial aid at colleges and universities nationwide.",
+"facts": {
+"duration": "College students who enroll in at least 12 units free tuition for two years.",
+"funding": "About Scholarships"
+},
+"hash": "40443decaa29031b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "ff614b906f6a",
 "url": "https://www.midlandu.edu/admissions/graduate-admissions-cgps",
 "title": "Graduate & Professional Studies Admissions Information",
@@ -46478,6 +47363,39 @@
 "first_seen": "2026-12-19T12:31:17+00:00",
 "last_checked": "2026-12-19T12:31:17+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "002af5bc6df3",
+"url": "https://cccneb.edu/admissions-aid/financial-aid/scholarships/nebraska-career",
+"title": "Nebraska Career Scholarship – Nebraska",
+"uni": "I2802930943",
+"uni_name": "Central Community College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"To be eligible for funding for the 2027-2028 academic year, you must complete the Central Community College Scholarship application and have a current application on file with the admission office.",
+"Application priority date is March 1, 2027. Final application deadline is January 15, 2028."
+],
+"summary": "Explore the Nebraska Career Scholarship at Central Community College. Discover programs, resources, events, and support services designed to help students succeed.",
+"facts": {
+"funding": "Nebraska Career Scholarship",
+"duration": "The scholarship is renewable for up to three years for students who remain eligible."
+},
+"hash": "a402aff02f94eb64",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "7fdf365e156e",
@@ -47161,6 +48079,41 @@
 "first_seen": "2026-12-18T17:41:00+00:00",
 "last_checked": "2026-12-20T05:25:42+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
+},
+{
+"id": "49ced7304f3b",
+"url": "https://www.cptc.edu/tuition",
+"title": "Tuition and Fees",
+"uni": "I2993430891",
+"uni_name": "Clover Park Technical College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"engineering",
+"business",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"2026-2027 tuition",
+"Full-time quarter (15 credits), 2026-2027",
+"Courses numbered 090 to 299, 2026-2027",
+"Tuition per quarter, 2026-2027: courses numbered 090 to 299"
+],
+"summary": "Technical training from Clover Park Technical College prepares you for a rewarding career. Offering certificates and bachelor & associate degrees.",
+"facts": {
+"duration": "Full-time quarter (15 credits), 2026-2027",
+"funding": "Students under age 21 who enroll under Running Start or Elective High School (EHS) do not pay an admission fee and are eligible for tuition waivers subject to the provisions of each program."
+},
+"hash": "372fa04add6d8851",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "8d61787a4c2d",
@@ -48518,6 +49471,186 @@
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
+"id": "0f6273879edd",
+"url": "https://www.csl.edu/admissions/financial-aid",
+"title": "Financial Aid & Awards",
+"uni": "I31955170",
+"uni_name": "Concordia Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Regent Awards – Our most prestigious awards covering full tuition, with some offering an annual cash stipend – deadline: Oct.",
+"Provost Awards – $1,000 annual cash stipend for Regent Award finalists – deadline: Oct.",
+"Concordia University System Scholarship – Up to $2,000 for students graduating from a Concordia University System school – deadline: Oct.",
+"$500 for passing the ELCEs – deadline: Feb."
+],
+"summary": "Concordia Seminary, St. Louis offers a variety of financial aid, grants, awards and scholarships for incoming students. Learn more and apply.",
+"facts": {
+"funding": "Regent Awards – Our most prestigious awards covering full tuition, with some offering an annual cash stipend – deadline: Oct."
+},
+"hash": "a6ee83cee5fa0b99",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "b20823237ca2",
+"url": "https://www.csl.edu/admissions/financial-aid/concordia-university-system-scholarship",
+"title": "Presidential Awards",
+"uni": "I31955170",
+"uni_name": "Concordia Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Atherton Scholarship application deadline",
+"Dora Maclellan Brown Ministry Scholarship application deadline",
+"Mark Schubert Memorial Seminary Scholarship application deadline",
+"Marguerite Young Endowment Fund Scholarship application deadline"
+],
+"summary": "Concordia Seminary's Presidential Awards provide financial aid opportunity for incoming students. Learn more about eligibility and the process.",
+"facts": {
+"funding": "Concordia University System Scholarship",
+"duration": "The applicant will have studied at a CUS school for a minimum of four semesters before graduating."
+},
+"hash": "c1f38929f01d2ddc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "cec964f6705f",
+"url": "https://www.csl.edu/admissions/financial-aid/scholarships",
+"title": "Financial Scholarships",
+"uni": "I31955170",
+"uni_name": "Concordia Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"View 2027-28 Scholarships",
+"Atherton Scholarship application deadline",
+"Dora Maclellan Brown Ministry Scholarship application deadline",
+"Mark Schubert Memorial Seminary Scholarship application deadline"
+],
+"summary": "Concordia Seminary encourages students to apply to independent foundations that support theological education through grants and scholarships.",
+"facts": {
+"funding": "Admissions > Financial Aid > Scholarships"
+},
+"hash": "853e11e808721031",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "4ba0c1d5df4f",
+"url": "https://www.csl.edu/admissions/financial-aid/scholarships/all-scholarships",
+"title": "All Scholarships",
+"uni": "I31955170",
+"uni_name": "Concordia Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027-28 Scholarships",
+"Deadline: Multiple deadlines (see website)",
+"Deadline: February 1",
+"Deadline: February 15"
+],
+"summary": "Multiple Deadlines Champions for Christ Scholarship Amount: To be determined Deadline: Multiple deadlines (see website) Summer term is the end of the Seminary’s academic year Must be studying to enter […]",
+"facts": {
+"funding": "2027-28 Scholarships",
+"duration": "Amount: Up to $16,000 over four years"
+},
+"hash": "85a9df6554f79233",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "f82b0c3aa10d",
+"url": "https://www.csl.edu/admissions/financial-aid/student-loans",
+"title": "Student Loans",
+"uni": "I31955170",
+"uni_name": "Concordia Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The interest rate on a Direct Unsubsidized Stafford Loan is currently 8.08 percent with an origination fee of 1.057 percent (for loans first disbursed between July 1, 2026 and June 30, 2027).",
+"The One Big Beautiful Bill Act (OB3) took effect on July 1, 2026, bringing significant changes to federal student financial aid for the 2026–2027 academic year.",
+"Application deadline for Fall 2027 (All Programs)",
+"Deadline for Greek and Hebrew ELCEs for Fall 2027 matriculation"
+],
+"summary": "Incoming Concordia Seminary students can explore student loan options, including Stafford Loans and Direct Grad PLUS Loans.",
+"facts": {
+"duration": "If you have completed a Master Promissory Note within the last 10 years, please contact the Financial Aid Office to determine if you will need to complete an updated note.",
+"funding": "We encourage students to apply to independent foundations that support ministerial and theological education through the distribution of grants and scholarships."
+},
+"hash": "5f63888b34ac0d50",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "e9dc42428824",
+"url": "https://www.csl.edu/admissions/tuition-and-fees",
+"title": "Tuition & Fees",
+"uni": "I31955170",
+"uni_name": "Concordia Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Estimated Cost of Attendance 2027-28",
+"Atherton Scholarship application deadline",
+"Dora Maclellan Brown Ministry Scholarship application deadline",
+"Mark Schubert Memorial Seminary Scholarship application deadline"
+],
+"summary": "Review Concordia Seminary’s estimated cost of attendance, use our tuition calculator to anticipate your needs, and explore financial aid.",
+"facts": {
+"funding": "Atherton Scholarship application deadline"
+},
+"hash": "38734f0d3959546e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "72715d89d165",
 "url": "https://www.judsonu.edu/admissions-aid/undergraduate-admissions/admissions-team",
 "title": "Admissions Team at Judson University | Judson University Enrollment",
@@ -49747,6 +50880,131 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "263aeaef8129",
+"url": "https://www.nobts.edu/admissions/default.html",
+"title": "NOBTS - Admissions",
+"uni": "I343211696",
+"uni_name": "New Orleans Baptist Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Entrance Exam: The academic division will schedule the entrance exam for all applicants after the application deadline."
+],
+"summary": "New Orleans Baptist Theological Seminary & Leavell College prepare students to answer God's call.",
+"facts": {
+"duration": "Been a Christian for a minimum of one year.",
+"tuition": "Application and application fee: $40",
+"funding": "Our Caskey Center not only provides resources for smaller membership churches, but also offers scholarships for students serving in those contexts."
+},
+"hash": "0a91af5dbf2050e0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "cbb8710d750c",
+"url": "https://www.nobts.edu/apply/default.html",
+"title": "NOBTS - Apply Now",
+"uni": "I343211696",
+"uni_name": "New Orleans Baptist Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"duration": "NOBTS receives new 10-year academic accreditation"
+},
+"hash": "c8ff2675d05e9d2d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "77b67ab876bb",
+"url": "https://www.nobts.edu/phd/default.html",
+"title": "PhD Studies",
+"uni": "I343211696",
+"uni_name": "New Orleans Baptist Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Through monthly meetings and supervised mentorship courses, you'll discuss your current seminars, research interests, and dissertation ideas.",
+"facts": {},
+"hash": "8148a253be0ff3e8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "6974e8649560",
+"url": "https://www.nobts.edu/phd/fellowships.html",
+"title": "PhD Fellowships",
+"uni": "I343211696",
+"uni_name": "New Orleans Baptist Theological Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "NOBTS offers a limited number of PhD Fellowships to fund the tuition of excellent applicants and current students.",
+"facts": {
+"duration": "This only lasts two semesters and involves receiving the award during the annual Celebration of Excellence."
+},
+"hash": "27d46e4fdab50e9c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "8a1d9ec54e15",
+"url": "https://www.nobts.edu/phd/thm.html",
+"title": "Stand-Alone ThM",
+"uni": "I343211696",
+"uni_name": "New Orleans Baptist Theological Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Custom regalia (Deadline 8 weeks before graduation)"
+],
+"summary": "If a future PhD applicant has nine or more hours of masters-level prerequisite courses to complete, it would be beneficial to apply to the stand-alone ThM program to complete his or her leveling work.",
+"facts": {},
+"hash": "e782d314ffc5d70b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "9e6eb3f6371a",
 "url": "https://cottey.edu/admission-team",
 "title": "Meet Your Admissions Team",
@@ -50193,7 +51451,7 @@
 "hash": "fb12d344f57d2aac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -53193,7 +54451,7 @@
 "hash": "af2b86140e141570",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -54648,7 +55906,7 @@
 "hash": "beb1b8e78a418e0a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -54673,7 +55931,7 @@
 "hash": "db81f94463b38a73",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -54701,8 +55959,34 @@
 "hash": "679ee3766accdeb6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "652237ba8f87",
+"url": "https://nhsc.edu/zizobet-casino-australia-how-to-read-promotion-terms",
+"title": "ZizoBet Casino Australia: How to Read Promotion Terms – NHS College",
+"uni": "I4210119435",
+"uni_name": "Nueta Hidatsa Sahnish College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"I also look for the minimum deposit, maximum bonus, wagering requirement, and the deadline for completing playthrough.",
+"My approach is to estimate the qualifying turnover using the actual contribution rates and then decide whether the deadline and play pattern are realistic.",
+"A bonus can be worthwhile for some players, but only when its turnover, deadline, and restrictions suit their budget and playing habits."
+],
+"summary": "ZizoBet Casino Australia: How to Read Promotion Terms is a practical review of how Australian readers can assess ZizoBet’s offers before depositing.",
+"facts": {},
+"hash": "2d551713cfc0e444",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "7cc5e4ca9176",
@@ -55474,6 +56758,85 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "709377be447a",
+"url": "https://www.svots.edu/admissions",
+"title": "St Vladimir's Orthodox Theological Seminary",
+"uni": "I4210134791",
+"uni_name": "Saint Vladimir's Orthodox Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Applications for admission to St Vladimir’s Seminary are reviewed on a rolling basis, beginning February 1 and ending May 1, with a late application deadline of June 1. Prospective students who apply after May 1 will be charged a late application fee and have lower priority for housing."
+],
+"summary": "Thank you for your interest in St Vladimir's Orthodox Theological Seminary, a higher education institution, a spiritual center, and a community where faculty, staff, seminarians, and their families study, pray, and live side-by-side as they prepare to serve our Lord and Savior Jesus Christ.",
+"facts": {},
+"hash": "2e6afa49a6b9f436",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "42625868c317",
+"url": "https://www.svots.edu/admissions/apply",
+"title": "Applying to St Vladimir's – St Vladimir's Orthodox Theological Seminary",
+"uni": "I4210134791",
+"uni_name": "Saint Vladimir's Orthodox Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Vladimir’s Seminary are reviewed on a rolling basis from February 1 through May 1, with a late application deadline of June 1. Prospective students who apply after May 1 will have lower priority for housing and financial aid.",
+"Application Deadline: May 1",
+"Late Application Deadline: June 1"
+],
+"summary": "Vladimir’s Seminary are reviewed on a rolling basis from February 1 through May 1, with a late application deadline of June 1. Prospective students who apply after May 1 will have lower priority for housing and financial aid.",
+"facts": {},
+"hash": "e1ddd6546d6e4bb3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "254ec917718b",
+"url": "https://www.svots.edu/admissions/financials",
+"title": "St Vladimir's Orthodox Theological Seminary",
+"uni": "I4210134791",
+"uni_name": "Saint Vladimir's Orthodox Theological Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Financial Aid Application Deadline - May 1",
+"The deadline for all financial aid applications—both new applications and renewal applications—is May 1. Applications received after May 1, or incomplete applications received prior to the deadline but completed after May 1, will be considered for financial aid only if funds remain available and/or ",
+"Funds received after the deadline will not be eligible for a match unless arrangements for a payment plan have been made with the Student Billing Office."
+],
+"summary": "Saint Vladimir’s Seminary is committed to giving aid as generously as possible, and distributes its financial resources with a view toward Christian charity and stewardship.",
+"facts": {
+"funding": "The Seminary administers need-based tuition grants (outright and matching), need-based scholarships, merit scholarships (Th.M.",
+"duration": "Awards are made annually but are distributed one semester or term at a time to eligible students, as defined below."
+},
+"hash": "db6550216eac0aed",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "75e1f3ea236d",
 "url": "https://educationnorthwest.org/nelson-scholarship",
 "title": "Steven R. Nelson Native Educator Scholarship",
@@ -55815,6 +57178,50 @@
 "first_seen": "2026-12-20T12:40:24+00:00",
 "last_checked": "2026-12-20T12:40:24+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "a5ff726c3990",
+"url": "https://www.olagrimsby.com/newsletter-chicago-st-loius/fellowship-residency-phd-st-louis-1",
+"title": "Fellowship-Residency-PHD-St-Louis-1",
+"uni": "I4210141185",
+"uni_name": "Ola Grimsby Institute",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Ola Grimsby Institute—an international leader in training physical therapists in orthopedic manual therapy and exercise.",
+"facts": {},
+"hash": "56258abcb20509a5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "7637897ff287",
+"url": "https://www.olagrimsby.com/newsletter-st-louis-2/fellowship-residency-phd-st-louis",
+"title": "Fellowship-Residency-PHD-St-Louis",
+"uni": "I4210141185",
+"uni_name": "Ola Grimsby Institute",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Ola Grimsby Institute—an international leader in training physical therapists in orthopedic manual therapy and exercise.",
+"facts": {},
+"hash": "0e34bb197147418a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "691924e6898a",
@@ -56643,6 +58050,55 @@
 "first_seen": "2026-12-18T05:41:42+00:00",
 "last_checked": "2026-12-20T05:25:42+00:00",
 "last_changed": "2026-12-20T05:25:42+00:00"
+},
+{
+"id": "da83e1f7ca7c",
+"url": "https://www.aquinascollege.edu/academics/admissions/graduate-admissions",
+"title": "Graduate Admissions – Nashville, Tennessee",
+"uni": "I4210154514",
+"uni_name": "Aquinas College - Tennessee",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Apply for graduate studies at Aquinas. Pursue a Master of Education in Teaching and Learning, a Master of Arts in Teaching, or a Certificate in Catholic Social Emotional Learning.",
+"facts": {
+"language": "at which English is the official language of instruction.",
+"funding": "Please be sure to visit our scholarship page."
+},
+"hash": "e4ecf06682c9c0cc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "6f5ace7a14a1",
+"url": "https://www.aquinascollege.edu/academics/admissions/graduate-admissions/information-graduate",
+"title": "More Information – Nashville, Tennessee",
+"uni": "I4210154514",
+"uni_name": "Aquinas College - Tennessee",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Master of Arts in Teaching (Elementary)Master of Arts in Teaching (Secondary)Master of Education (M.Ed.)",
+"facts": {
+"funding": "Endowed Scholarship"
+},
+"hash": "5263991fae25b4da",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "b6852ce0d652",
@@ -58030,6 +59486,120 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-20T05:25:42+00:00",
 "last_changed": "2026-12-20T05:25:42+00:00"
+},
+{
+"id": "d69e52fbe354",
+"url": "https://kesmonds-edu.ac/doctorate-requirements",
+"title": "Doctorate Requirements – Entrepreneurial & Skilled Education for the Future",
+"uni": "I4387154853",
+"uni_name": "Kesmonds International University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Doctorate admission requirements at Kesmonds International University. Learn about the academic qualifications, application procedures, and necessary documents",
+"facts": {
+"tuition": "Doctorate registration fees of $200 (USD).",
+"funding": "NB: Applications should be sent to admissions@kesmonds.edu.cm, for scholarships email scholarships@kesmonds.edu.cm"
+},
+"hash": "0b071f3f560c4f28",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "3e04d3536ce0",
+"url": "https://kesmonds-edu.ac/masters-admission-requirements",
+"title": "Masters Admission Requirements – Entrepreneurial & Skilled Education for the Future",
+"uni": "I4387154853",
+"uni_name": "Kesmonds International University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Masters admission requirements at Kesmonds International University. Learn about the academic qualifications, application procedures, and necessary documents .",
+"facts": {
+"tuition": "Postgraduate & Master’s Registration fees of $100 (USD).",
+"funding": "NB: Applications should be sent to admissions@kesmonds.edu.cm, for scholarships email scholarships@kesmonds.edu.cm"
+},
+"hash": "75bf08a63182ced4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "3b4c5011da2c",
+"url": "https://kesmonds-edu.ac/post-doctorate-program",
+"title": "Post Doctorate Program – Entrepreneurial & Skilled Education for the Future",
+"uni": "I4387154853",
+"uni_name": "Kesmonds International University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Post Doctorate Program at Kesmonds International University. Learn about the admission requirements, research opportunities, and the resources available .",
+"facts": {
+"funding": "Postdoctoral research may be funded through an appointment with a salary or an appointment with a stipend or sponsorship award.",
+"duration": "For example, in Canada and Sweden, it is only possible to be a postdoc for five years total, while there is no limit on postdoc years in the US.",
+"tuition": "Application fees of $500 are to be paid directly to the university’s account."
+},
+"hash": "0575c091fa939441",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "56ecd4107923",
+"url": "https://kesmonds-edu.ac/tuition",
+"title": "Tuition – Entrepreneurial & Skilled Education for the Future",
+"uni": "I4387154853",
+"uni_name": "Kesmonds International University",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"humanities",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Amounts displayed above reproduce the 2026/2027 tuition profile.",
+"TUITION PROFILE • ACADEMIC YEAR 2026/2027"
+],
+"summary": "View tuition fees, costs, and payment details to help you plan and manage your educational expenses.",
+"facts": {
+"tuition": "Registration Fee: XAF 40,000 ($65)",
+"funding": "SCHOLARSHIP OPPORTUNITIES"
+},
+"hash": "20d15cf1b80ab089",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "506c2754d51d",
@@ -63539,6 +65109,54 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "3a70466c9743",
+"url": "https://www.wartburgseminary.edu/academics/master-of-arts",
+"title": "Master of Arts – Wartburg Seminary",
+"uni": "I44957566",
+"uni_name": "Wartburg Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Arts (MA) is a flexible program designed for students seeking theological study for personal growth, professional enrichment, or preparation for further graduate work.",
+"facts": {
+"duration": "Our course catalog is published every two years, and includes requirements for all degree and certificate programs, along with information about admissions, tuition, fees, and housing, and a list of course descriptions."
+},
+"hash": "c8f892e11740997a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "d521967336dc",
+"url": "https://www.wartburgseminary.edu/academics/master-of-divinity",
+"title": "Master of Divinity – Wartburg Seminary",
+"uni": "I44957566",
+"uni_name": "Wartburg Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Divinity (MDiv) prepares students for ordained ministry and leadership through a blend of theological study, spiritual formation, and hands-on ministry experience.",
+"facts": {
+"duration": "Our course catalog is published every two years, and includes requirements for all degree and certificate programs, along with information about admissions, tuition, fees, and housing, and a list of course descriptions."
+},
+"hash": "f65e53a590473ee4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "6f86f2954ae8",
 "url": "https://www.conncoll.edu/academics/fellowships-scholarships/major-fellowships/index.html",
 "title": "Major Fellowships · Connecticut College",
@@ -67518,7 +69136,7 @@
 "hash": "1d76876d07cb0046",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -69306,7 +70924,7 @@
 "hash": "91ad40d6e0a50728",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -70389,7 +72007,7 @@
 "hash": "ec94e6b0a2c71454",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -70414,7 +72032,7 @@
 "hash": "ec94e6b0a2c71454",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -70438,7 +72056,7 @@
 "hash": "e072044377b0d179",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -70471,7 +72089,7 @@
 "hash": "ba6f605295a99582",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -70505,7 +72123,7 @@
 "hash": "6c2676544e36c4a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -70537,7 +72155,7 @@
 "hash": "6e7f971db9030b7b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -70565,7 +72183,7 @@
 "hash": "0898ab40b308dbb9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -70597,7 +72215,7 @@
 "hash": "6e7f971db9030b7b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -75191,7 +76809,7 @@
 "hash": "1c6fb53754b9fc5c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -80035,7 +81653,7 @@
 "hash": "a289a2b17ddaf85b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -80063,7 +81681,7 @@
 "hash": "1413739f482b711f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -81843,7 +83461,7 @@
 "hash": "da42c3ee51e628d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -81871,7 +83489,7 @@
 "hash": "5e017a8df3863848",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -81980,7 +83598,7 @@
 "hash": "5088cb3974f065ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -82011,7 +83629,7 @@
 "hash": "209504e09c5dbbb9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -82038,7 +83656,7 @@
 "hash": "9d1e305cd4fa7cc4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -82633,7 +84251,7 @@
 "hash": "517508f83086d31a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {

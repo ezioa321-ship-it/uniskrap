@@ -9694,7 +9694,7 @@
 "hash": "a72afcfa8fe76228",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9718,11 +9718,11 @@
 ],
 "summary": "La formation menant à l’habilitation à la maîtrise d’œuvre en son nom propre (HMONP) permet de s’orienter vers un parcours professionnel qui conduit à assumer les responsabilités de l’architecte en tant qu’auteur de son projet architectural.",
 "facts": {},
-"hash": "b943a5d107ed3699",
+"hash": "23c5fdb4b958d496",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"last_checked": "2026-12-20T18:44:18+00:00",
+"last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
 "id": "7865a7e61389",
@@ -9750,7 +9750,7 @@
 "hash": "3f3bf90f76cda162",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -10680,6 +10680,67 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "02776a28c8d7",
+"url": "https://www.clermont-fd.archi.fr/category/admissions",
+"title": "Admissions",
+"uni": "I4210153005",
+"uni_name": "École Nationale Supérieure d'Architecture de Clermont-Ferrand",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Admissions 2027 en première année",
+"Dès 2027, un seul vœu permettra de candidater à 19 ENSA quel que soit votre profil.",
+"→ Octobre 2026 > Janvier 2027",
+"Jeudi 17 décembre 2027_Ouverture de la carte des formations 2027 sur parcoursup.gouv.fr"
+],
+"summary": "La procédure d’admission sur Parcoursup évolue pour 19 Écoles nationales supérieures d’architecture.",
+"facts": {},
+"hash": "afbc4810bac9e26c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "885e07e4a676",
+"url": "https://www.clermont-fd.archi.fr/organisation-des-etudes",
+"title": "Organisation des études",
+"uni": "I4210153005",
+"uni_name": "École Nationale Supérieure d'Architecture de Clermont-Ferrand",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Télécharger le livret 2026-2027 ici",
+"Organisation pratique en 2026-2027",
+"Cours théoriques : entièrement en distanciel, les vendredis du 27 novembre 2026 au 28 mai 2027",
+"Mise en situation professionnelle de 6 mois à plein temps : devant se tenir entre le 1er août 2026 et le 31 juillet 2027"
+],
+"summary": "pédagogies La pédagogie de chaque semestre place au centre l’unité d’enseignement de projet et une thématique semestrielle. Elle associe et mobilise l’ensemble des modalités pédagogiques : ateliers de projet, cours magistraux, exercices de projet et d’analyse, travaux dirigés, voyages pédagogiques. ",
+"facts": {
+"duration": "Le premier cycle de licence, d’une durée de 6 semestres, est construit dans une logique de progressivité pour permettre d’acquérir les bases d’une culture architecturale élargie."
+},
+"hash": "1b137e34308ae472",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "0edf581980e5",
@@ -12332,6 +12393,57 @@
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
+"id": "7f7ae8056192",
+"url": "https://www.ens-louis-lumiere.fr/admissions/bourses-et-aides-etudiantes",
+"title": "Bourses et aides étudiantes – ENS Louis Lumiere",
+"uni": "I4387155347",
+"uni_name": "École nationale supérieure Louis-Lumière",
+"country": "FR",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Des bourses d’enseignement supérieur peuvent être attribuées aux étudiantes et étudiants admis à l’Ecole Louis-Lumière sur critères sociaux.",
+"facts": {
+"funding": "Bourses et aides étudiantes"
+},
+"hash": "086d14da3dc55cdb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "ab10424ee534",
+"url": "https://www.ens-louis-lumiere.fr/en/admissions",
+"title": "ENS Louis Lumiere",
+"uni": "I4387155347",
+"uni_name": "École nationale supérieure Louis-Lumière",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The school will return to its premises in January 2025. The next application period will be between January 31st and March 31st, 2025, for an exchange starting in September 2025."
+],
+"summary": "Admission as an international student to ENS Louis-Lumière can be gained in two ways:",
+"facts": {
+"language": "o Courses are taught in French.",
+"duration": "o All three courses are run at Masters level and last three years."
+},
+"hash": "68979b33cfc91294",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "fbd3b3843844",
 "url": "https://sciencespo-lille.eu/admissions/cycle-master",
 "title": "Admission en cycle master",
@@ -13380,6 +13492,102 @@
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
+"id": "fc32fb6b20d1",
+"url": "https://lecolededesign.com/index%2ephp/en/programs/masters-level-degree/postgraduate-studies-care-design",
+"title": "Care design cycle master L’École de design Nantes",
+"uni": "I4405259611",
+"uni_name": "École de design Nantes Atlantique",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Applications for the 2026-2027 academic year will open in November 2025.",
+"Closing date: August (Subject to availability)"
+],
+"summary": "The cycle master Care design at the design school allows you to master the tools while building specific expertise around taking care.",
+"facts": {
+"language": "Taught in French",
+"duration": "Prerequisites: 3 years of undergraduate studies in design",
+"tuition": "1. Online application and payment of the application fees (€50);",
+"funding": "The school itself does not offer any scholarship."
+},
+"hash": "d63856381e74abe7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "80995ac9a226",
+"url": "https://lecolededesign.com/index%2ephp/en/programs/masters-level-degree/postgraduate-studies-city-design",
+"title": "Postgraduate studies in City Design",
+"uni": "I4405259611",
+"uni_name": "École de design Nantes Atlantique",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The MDes City Design of L’École de design Nantes Atlantique makes it possible to approach the evolution of the built environment and the organization of our cities.",
+"facts": {
+"language": "Taught in French",
+"duration": "Prerequisites: 3 years of undergraduate studies in design",
+"tuition": "1. Online application and payment of the application fees (€50);",
+"funding": "The school itself does not offer any scholarship."
+},
+"hash": "790fb9116c8b071e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "8f9611f45af6",
+"url": "https://lecolededesign.com/index%2ephp/en/programs/masters-level-degree/postgraduate-studies-food-design",
+"title": "Postgraduate studies in Food Design",
+"uni": "I4405259611",
+"uni_name": "École de design Nantes Atlantique",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Applications for the 2026-2027 academic year will open in November 2025.",
+"Closing date: August (Subject to availability)"
+],
+"summary": "L’École de design Nantes Atlantique offer a MDes Food Design in order to explore the problems of the food system.",
+"facts": {
+"language": "Taught in French",
+"duration": "Prerequisites: 3 years of undergraduate studies in design",
+"tuition": "1. Online application and payment of the application fees (€50);",
+"funding": "The school itself does not offer any scholarship."
+},
+"hash": "f43c8b1064a6d077",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "72dafb3ccd6c",
 "url": "https://brest-bs.com/formation/master-of-science-international-business",
 "title": "Master of Science in International Business",
@@ -14052,6 +14260,76 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "6c31d6a0e16e",
+"url": "https://esci-paris.eu/le-salon-poursuite-detudes-et-masters-2023-de-letudiant",
+"title": "Le Salon poursuite d’études et Masters 2023 de l’Etudiant",
+"uni": "I4405260282",
+"uni_name": "École supérieure de commerce international",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Nous serons présents au Salon Poursuite d’études et Masters de l’Etudiant le 14 janvier 2023 à PARIS.",
+"facts": {},
+"hash": "677007a33e146b36",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "30495beeccf2",
+"url": "https://esci-paris.eu/master",
+"title": "Master, mastère de management spécialisé, MSc ou MBA ?",
+"uni": "I4405260282",
+"uni_name": "École supérieure de commerce international",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Vous visez un bac+5 et c’est ce qui, dans un premier temps, vous a guidé puisque vous détenez un diplôme ou un titre de niveau bac + 4 (pré requis pour candidater).",
+"facts": {},
+"hash": "1f2f2e55034a561b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "239f190ab86a",
+"url": "https://esci-paris.eu/salon-des-masters-masteres-et-mba",
+"title": "SALON EDUNIVERSAL DES MASTERS, MASTÈRES ET MBA",
+"uni": "I4405260282",
+"uni_name": "École supérieure de commerce international",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Notre équipe sera ravie de vous accueillir sur notre stand au Salon Eduniversal des Masters, Mastères et MBA.",
+"facts": {},
+"hash": "25642f14c08192f0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "be491b390cdc",

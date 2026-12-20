@@ -208,7 +208,7 @@
 "hash": "1b78d560b5838717",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -239,7 +239,7 @@
 "hash": "783dcd59012383fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -270,7 +270,7 @@
 "hash": "a87daee75ea9ad14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -302,7 +302,7 @@
 "hash": "2e111392357ac0e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -334,7 +334,7 @@
 "hash": "b1685c9e5558a968",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -365,7 +365,7 @@
 "hash": "4300a1a32f19b8b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -396,7 +396,7 @@
 "hash": "41920b5308db2d14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -427,7 +427,7 @@
 "hash": "46622f1d46f61e3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1341,6 +1341,31 @@
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
+"id": "666f20db5cce",
+"url": "https://ai.ueh.edu.vn/master-of-technology-management/admissions",
+"title": "3ITech",
+"uni": "I4405276908",
+"uni_name": "Viện Công nghệ Thông minh và Tương tác",
+"country": "VN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Applicants for the Master of Business Administration – Technology Management program must have a clear personal background, currently not under any criminal investigation, and meet the following conditions:",
+"facts": {},
+"hash": "799e1c0e2bd5f96d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "5d7846c84403",
 "url": "https://htu.edu.vn/tin-tức-sự-kiện/432-france-scholarships-tổng-quan-học-bổng-du-học-pháp",
 "title": "France scholarships: Tổng quan học bổng du học Pháp",
@@ -1422,6 +1447,73 @@
 "first_seen": "2026-12-18T05:41:42+00:00",
 "last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-20T12:45:32+00:00"
+},
+{
+"id": "02618089c563",
+"url": "http://law.vnu.edu.vn/en/announcement-of-the-jica-scholarship-program-2027",
+"title": "Announcement of the JICA Scholarship Program, 2027 – VNU-UL",
+"uni": "I4405278098",
+"uni_name": "VNU University of Law",
+"country": "VN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Announcement of the JICA Scholarship Program, 2027",
+"Vietnam National University, Hanoi (VNU) announces the notice from the Vietnam Office of the Japan International Cooperation Agency (JICA) on the SDGs Global Leader Scholarship Program for the autumn 2027 intake.",
+"1. Program name: JICA Scholarship Program 2027: SDGs Global Leader 2027, under JICA’s Knowledge Co-Creation Program (KCCP).",
+"Master’s program: 2 years (September 2027 to September 2029);"
+],
+"summary": "Vietnam National University, Hanoi (VNU) announces the notice from the Vietnam Office of the Japan International Cooperation Agency (JICA) on the SDGs Global Leader Scholarship Program for the autumn 2027 intake. VNU hereby notifies its units of the program information as follows: 1. Program name: J",
+"facts": {
+"funding": "Scholarship – Awards",
+"duration": "Master’s program: 2 years (September 2027 to September 2029);"
+},
+"hash": "4aac3279354a03d8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "4c413f9f711a",
+"url": "http://law.vnu.edu.vn/en/mitsubishi-scholarship-program-japan-academic-year-2026-2027",
+"title": "Mitsubishi Scholarship Program, Japan, Academic Year 2026–2027 – VNU-UL",
+"uni": "I4405278098",
+"uni_name": "VNU University of Law",
+"country": "VN",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Mitsubishi Scholarship Program, Japan, Academic Year 2026–2027",
+"In implementation of the official letter of Vietnam National University, Hanoi (VNU) on the Mitsubishi UFJ Scholarship Program for the 2026–2027 academic year, the University of Law announces the program as follows:",
+"The outside of the folder must state the following information in full: application for the Mitsubishi Scholarship for the 2026–2027 academic year; full name; date of birth; faculty and university; telephone number; email; and a list of the documents enclosed.",
+"5. Submission Procedure and Deadline"
+],
+"summary": "In implementation of the official letter of Vietnam National University, Hanoi (VNU) on the Mitsubishi UFJ Scholarship Program for the 2026–2027 academic year, the University of Law announces the program as follows: 1. Eligibility and Selection Criteria Full-time regular undergraduate students curre",
+"facts": {
+"funding": "Scholarship – Awards"
+},
+"hash": "79ac4100243a13af",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
 "id": "cd3520ad5cfa",

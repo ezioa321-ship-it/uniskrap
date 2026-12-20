@@ -807,6 +807,148 @@
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
+"id": "210ea93440c6",
+"url": "https://kaznuvhi.edu.kz/en/admission/master",
+"title": "Master's degree",
+"uni": "I4405263610",
+"uni_name": "Kazakh National University of Water Management and Irrigation",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A master's degree programme is the second level of postgraduate education and is designed to provide advanced professional and research-oriented training for specialists.",
+"facts": {
+"language": "Certain disciplines are taught in English."
+},
+"hash": "5474c5e2567e86fe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "7f3df2b36321",
+"url": "https://kaznuvhi.edu.kz/en/admission/phd",
+"title": "Doctoral studies",
+"uni": "I4405263610",
+"uni_name": "Kazakh National University of Water Management and Irrigation",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Doctoral Studies (PhD) represent the highest level of postgraduate education, aimed at training a new generation of scientific and academic personnel.",
+"facts": {
+"duration": "The duration of doctoral studies is 3 years."
+},
+"hash": "375118951ef810b2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "c552a06e3627",
+"url": "https://kaznuvhi.edu.kz/kk/admission/master",
+"title": "Магистратура",
+"uni": "I4405263610",
+"uni_name": "Kazakh National University of Water Management and Irrigation",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Магистратура – жоғары оқу орнынан кейінгі білім берудің екінші деңгейі және кәсіби әрі ғылыми құзыреттерді тереңдетуге бағытталған білім беру бағдарламасы.",
+"facts": {},
+"hash": "d8f32cf3fa07978d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "07eeaf642123",
+"url": "https://kaznuvhi.edu.kz/kk/admission/phd",
+"title": "Докторантура",
+"uni": "I4405263610",
+"uni_name": "Kazakh National University of Water Management and Irrigation",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Докторантура – жоғары оқу орнынан кейінгі білім берудің ең жоғары деңгейі, жаңа буын ғылыми және ғылыми-педагогикалық кадрларды даярлауға бағытталған.",
+"facts": {},
+"hash": "bbf2f6a811be117f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "7d71811f63c1",
+"url": "https://kaznuvhi.edu.kz/ru/admission/master",
+"title": "Магистратура",
+"uni": "I4405263610",
+"uni_name": "Kazakh National University of Water Management and Irrigation",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Магистратура – второй уровень послевузовского образования, направленный на углублённую профессиональную и научную подготовку специалистов.",
+"facts": {},
+"hash": "067099b061b17745",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "88e8bcf5ed71",
+"url": "https://kaznuvhi.edu.kz/ru/admission/phd",
+"title": "Докторантура",
+"uni": "I4405263610",
+"uni_name": "Kazakh National University of Water Management and Irrigation",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Докторантура – высший уровень послевузовского образования, направленный на подготовку научных и научно-педагогических кадров нового поколения.",
+"facts": {},
+"hash": "d0bff4af4ceb479a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-20T18:40:59+00:00",
+"last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
 "id": "993545eca87d",
 "url": "https://esil.edu.kz/en/mandatory-training-of-young-specialists-and-doctors-of-philosophy-phd",
 "title": "Mandatory Service Period for Young Specialists and Doctors of Philosophy (PhD)",
