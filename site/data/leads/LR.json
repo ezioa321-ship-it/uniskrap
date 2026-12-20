@@ -22,7 +22,7 @@
 "hash": "6699babed22acff5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -48,7 +48,7 @@
 "hash": "3fff162d4ff4ecda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -75,7 +75,89 @@
 "hash": "c99d2f2075274a7b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "dc9c1c80c6c3",
+"url": "https://www.ame.edu.lr/admission/index.php",
+"title": "https://www.ame.edu.lr/admission/index.php",
+"uni": "I4210113241",
+"uni_name": "African Methodist Episcopal University",
+"country": "LR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"For any drop after the deadline, “F” grade will be assigned by the instructor, depending upon the students’ standing in the class."
+],
+"summary": "4. Return official copy and photo copy of the bank deposit slip at the Finance Office",
+"facts": {
+"duration": "When the student remains out of the school for more than one semester, he/she shall apply for re-Admissions, keeping with the regular procedure for re-Admissions to the University."
+},
+"hash": "02b4d64c95b7e240",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "e12e70859d68",
+"url": "https://www.ame.edu.lr/pages/admission.php",
+"title": "Apply to AMEU",
+"uni": "I4210113241",
+"uni_name": "African Methodist Episcopal University",
+"country": "LR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Entrance Exams Applications Open: May 1"
+],
+"summary": "African Methodist Episcopal University - Transforming Lives Through Quality Education",
+"facts": {},
+"hash": "b306203bed15a964",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "21005015e586",
+"url": "https://www.ame.edu.lr/pages/graduate.php",
+"title": "Graduate School",
+"uni": "I4210113241",
+"uni_name": "African Methodist Episcopal University",
+"country": "LR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"social-sciences",
+"environment",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "African Methodist Episcopal University - Transforming Lives Through Quality Education",
+"facts": {
+"funding": "The AMEU Graduate School offers a dynamic environment for advanced scholarship, research, and professional growth.",
+"duration": "The Master of Social Work (MASW) program is a two-year course designed to prepare students"
+},
+"hash": "ed1823d69454e891",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
 }
 ]

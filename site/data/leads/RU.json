@@ -845,7 +845,7 @@
 "hash": "aae8b93f39bdd049",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T19:12:35+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1093,7 +1093,7 @@
 "hash": "2bac5d14a821bd2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1124,7 +1124,7 @@
 "hash": "2d39f1d9ecacd43c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1154,7 +1154,7 @@
 "hash": "76ff0f72a4dad981",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1633,7 +1633,7 @@
 "hash": "3ee2c3886142ff12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2078,7 +2078,7 @@
 "hash": "5b5549c986b8330e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2105,7 +2105,7 @@
 "hash": "5fa918356e5dfa0e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2127,7 +2127,7 @@
 "hash": "5a22bdd263f19698",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2151,8 +2151,84 @@
 "hash": "1dfb3ab11d40d08c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "814717d3f45a",
+"url": "https://gnesin-academy.ru/admission",
+"title": "Портал абитуриента РАМ имени Гнесиных",
+"uni": "I4210132496",
+"uni_name": "Gnessin Russian Academy of Music",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Опубликованы приемные требования (программы вступительных испытаний) для поступления в 2027 году"
+],
+"summary": "Если Вы студент любого вуза Российской Федерации, то Вы имеете возможность перевода в РАМ имени Гнесиных на вакантные места для приема/перевода.",
+"facts": {},
+"hash": "78f7c85fd141ab21",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "5b6b4e90243e",
+"url": "https://gnesin-academy.ru/admission/admission-news",
+"title": "Новости Отдела по работе с поступающими",
+"uni": "I4210132496",
+"uni_name": "Gnessin Russian Academy of Music",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Опубликованы приемные требования (программы вступительных испытаний) для поступления в 2027 году"
+],
+"summary": "Опубликованы приемные требования (программы вступительных испытаний) для поступления в 2027 году",
+"facts": {},
+"hash": "a4f7559fa0a3a83e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "21d38d6123e9",
+"url": "https://gnesin-academy.ru/admission/faq",
+"title": "Вопросы-ответы Приемной комиссии",
+"uni": "I4210132496",
+"uni_name": "Gnessin Russian Academy of Music",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Будут ли проводиться Дни Открытых Дверей в 2027 году?",
+"В 2027 году Дни открытых дверей 21 февраля и 16 мая."
+],
+"summary": "Пожалуйста, следите за обновлениями на сайте и подпишитесь на официальный телеграм-канал приемной комиссии или на официальный канал приемной комиссии в MAX.",
+"facts": {},
+"hash": "d6788a018c837900",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
 "id": "48e1ed0813f9",
@@ -2182,6 +2258,87 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "c223da03a176",
+"url": "https://www.ghpa.ru/academy/all/item/studenty-i-vypuskniki-akademii-shtiglitsa-stali-pobeditelyami-konkursov-grantov-i-stipendiatami-pravitelstva-sankt-peterburga",
+"title": "Студенты и выпускники Академии Штиглица стали победителями конкурсов грантов и стипендиатами Правительства Санкт-Петербурга",
+"uni": "I4210138795",
+"uni_name": "Saint Petersburg Stieglitz State Academy of Art and Design",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"НАШ ВЗГЛЯД — 2027» (20.04.2027-23.04.2027)"
+],
+"summary": "ГлавнаяАкадемияНовостиСтуденты и выпускники Академии Штиглица стали победителями конкурсов грантов и стипендиатами Правительства Санкт-Петербурга",
+"facts": {},
+"hash": "eccb9c414ac40094",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "42494821afb8",
+"url": "https://www.ghpa.ru/international/admission",
+"title": "Admission",
+"uni": "I4210138795",
+"uni_name": "Saint Petersburg Stieglitz State Academy of Art and Design",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Application period: 20th June - 07th July",
+"Application period: 20th June - 5th August",
+"Application period: 20th June - 20th August",
+"НАШ ВЗГЛЯД — 2027» (20.04.2027-23.04.2027)"
+],
+"summary": "Education of foreign students on bachelor, specialist, master degree programs and post-graduate degrees is maintained according to the same education directions and programs as the Russian students.",
+"facts": {
+"duration": "The academic year consists of two semesters which begin in September and February respectively."
+},
+"hash": "55349246d410d7ec",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "5eae97e044d2",
+"url": "https://www.ghpa.ru/international/granty-i-stipendii",
+"title": "Гранты и стипендии",
+"uni": "I4210138795",
+"uni_name": "Saint Petersburg Stieglitz State Academy of Art and Design",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"НАШ ВЗГЛЯД — 2027» (20.04.2027-23.04.2027)"
+],
+"summary": "http://mfa.gov.il/MFA/MFA-Archive/2003/Pages/Scholarships%20Offered%20by%20the%20Israeli%20Government%20to.aspx - Scholarships offered by the Israeli government to foreign students",
+"facts": {
+"funding": "http://a2ascholarships.iccr.gov.in/home/scheme - Indian Council for Cultural Relations Scholarship Schemes"
+},
+"hash": "0c143eb18dd7bf5d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
 "id": "84be5085f988",
 "url": "https://www.tsaa.ru/novosti/stipendiatyi-ao-rosselxozbank?cecutient=1",
 "title": "Стипендиаты АО \"Россельхозбанк\"",
@@ -2200,7 +2357,7 @@
 "hash": "4ae7b3a71d37d28b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2222,7 +2379,7 @@
 "hash": "5a99f194923f3cf9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2244,7 +2401,7 @@
 "hash": "3c810afd16cf3f2c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2383,7 +2540,7 @@
 "hash": "1b1e83147735b46c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2406,7 +2563,7 @@
 "hash": "52f61af8e58828a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {

@@ -537,7 +537,7 @@
 "hash": "d70c4a3fa2dbfe32",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -563,7 +563,7 @@
 "hash": "a772986735a9e604",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -590,7 +590,7 @@
 "hash": "a71b365371a04117",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -617,7 +617,7 @@
 "hash": "d67891788d0a707c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -644,7 +644,7 @@
 "hash": "baf103d6111c4d76",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1553,6 +1553,104 @@
 "first_seen": "2026-12-20T12:40:24+00:00",
 "last_checked": "2026-12-20T12:40:24+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "64ddb5982e74",
+"url": "https://www.eduvos.com/admissions/faq",
+"title": "Your Education. Your Future.",
+"uni": "I4405257722",
+"uni_name": "Eduvos",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"the initial start date."
+],
+"summary": "Answers on Eduvos admissions: DHET registration 2001/HE07/008, CHE/HEQC accreditation, BAC, fees, campuses, and how to apply.",
+"facts": {
+"duration": "Higher Certificates - approximately 2 years",
+"language": "What language are courses taught in?"
+},
+"hash": "bea81c4ffe70a512",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "fd72252f2e2e",
+"url": "https://www.eduvos.com/admissions/fees",
+"title": "Your Education. Your Future.",
+"uni": "I4405257722",
+"uni_name": "Eduvos",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science",
+"humanities",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"2027 Fee Schedule.",
+"2027 New Fee Schedule",
+"2027 International Fee Schedule",
+"2027 - 001 - Block 1 - Campus Full Time"
+],
+"summary": "In order to review the fees that is applicable to your specific programme navigate to the programme in the programmes tab above or click on the button below to download our fee schedule.",
+"facts": {
+"duration": "2022 - 001 - Block 1 - Self Paced Mastery Learning Methodology (MLM) 12 months"
+},
+"hash": "5ef0cc84f2649009",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "e7cf986e1052",
+"url": "https://www.eduvos.com/apply-now",
+"title": "Your Education. Your Future.",
+"uni": "I4405257722",
+"uni_name": "Eduvos",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"computer-science",
+"humanities",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"2027 - 001 - Block 1 - Campus Full Time",
+"2027 - 001 - Block 1 - Distance Full Time",
+"2027 - 001 - Block 1 - Distance Part Time",
+"2027 - 001 - Block 1 - Online Full Time (FTAH)"
+],
+"summary": "This will help our Higher Education Consultants in assisting you during your application process",
+"facts": {
+"duration": "2022 - 001 - Block 1 - Self Paced Mastery Learning Methodology (MLM) 12 months"
+},
+"hash": "9b0ca570c59b072a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
 "id": "04441407d6e1",

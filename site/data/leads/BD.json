@@ -461,7 +461,7 @@
 "hash": "5a2c2a435168f85d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-18T19:12:35+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1017,7 +1017,7 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1039,7 +1039,7 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1178,7 +1178,7 @@
 "hash": "f5b8014b6d67c8a4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T19:12:35+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -2292,7 +2292,7 @@
 "hash": "a2f68c0d61aed618",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-18T19:12:35+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -2319,7 +2319,7 @@
 "hash": "7c3633e25b6d77ef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-18T19:12:35+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -3058,7 +3058,7 @@
 {
 "id": "b488c72bd18f",
 "url": "https://rmu.edu.bd/admission/postgraduate-admission",
-"title": "One moment, please...",
+"title": "Postgraduate Admission",
 "uni": "I4402554045",
 "uni_name": "Rajshahi Medical University",
 "country": "BD",
@@ -3066,16 +3066,18 @@
 "degrees": [
 "masters"
 ],
-"subjects": [],
+"subjects": [
+"medicine"
+],
 "intake_2027": false,
 "snippets": [],
-"summary": "",
+"summary": "Content Under Construction….Content Under Construction….Content Under Construction….Content Under Construction….Content Under Construction….Content Under Construction….Content Under Construction….Content Under Construction….Content Under Construction….Content Under Construction….Content Under Constr",
 "facts": {},
-"hash": "c19a192dff1f2561",
+"hash": "a7220ff31663997a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
-"last_changed": "2026-12-19T00:00:19+00:00"
+"last_checked": "2026-12-20T23:52:46+00:00",
+"last_changed": "2026-12-20T23:52:46+00:00"
 },
 {
 "id": "2e43ee25da03",
@@ -3667,6 +3669,32 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
+"id": "e8fb50e0f768",
+"url": "https://scmst.ac.bd/admission",
+"title": "Admission | Saic College of Medical Science and Technology",
+"uni": "I4405258070",
+"uni_name": "Saic College of Medical Science and Technology",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "● Have passed the SSC and HSC examinations in the Science group with Biology, either in the current year or within the past two years.",
+"facts": {
+"duration": "● Have passed the SSC and HSC examinations in the Science group with Biology, either in the current year or within the past two years."
+},
+"hash": "b45d7b1bac2264cf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
 "id": "1c3ca4832acd",
 "url": "https://admission.isu.ac.bd/",
 "title": "Admission Events",
@@ -4079,6 +4107,62 @@
 "first_seen": "2026-12-20T18:40:59+00:00",
 "last_checked": "2026-12-20T18:40:59+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "9ead29d28f7d",
+"url": "https://www.cbiu.ac.bd/admission",
+"title": "Admission Overview",
+"uni": "I4405261106",
+"uni_name": "Cox's Bazar International University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Deadline"
+],
+"summary": "Learn about admission requirements, programs, tuition fees, scholarships, admission process and important dates at Cox's Bazar International University.",
+"facts": {
+"funding": "TUITION & SCHOLARSHIPS"
+},
+"hash": "9d1b11d776c9ac0c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "12952ae28e41",
+"url": "https://www.cbiu.ac.bd/masters",
+"title": "Master's Programs",
+"uni": "I4405261106",
+"uni_name": "Cox's Bazar International University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore Master's programs at Cox's Bazar International University including Professional MBA, Executive MBA, Regular MBA, MA in English, MA in Islamic Studies and PGDLIS.",
+"facts": {
+"tuition": "Admission Fee৳ 15,000",
+"duration": "MA in English (2 Years)",
+"funding": "Scholarship Support"
+},
+"hash": "acab977f4cffb23d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
 "id": "320c4b9b7214",

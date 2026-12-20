@@ -788,7 +788,7 @@
 "hash": "46815902c0a59ac6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -812,8 +812,199 @@
 "hash": "f91051db69fab778",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "8a1c402acbe6",
+"url": "https://www.saint-luc.be/rendez-vous-2027",
+"title": "Saint-Luc Liège",
+"uni": "I4210124918",
+"uni_name": "École Supérieure des Arts Saint-Luc de Liège",
+"country": "BE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Vos rendez-vous 2027",
+"La première session pour entrer à Saint-Luc à la rentrée du 13 septembre 2027.",
+"Aucune formation artistique préalable n’est exigée.QuandLundi 28 et mardi 29 juin 2027, accueil à 9 hOùCampus de l’ESA Saint-Luc Liège, boulevard de la Constitution 41, 4020 LiègeÀ prévoirUn dossier d’inscription complet avant la date limite.",
+"Tu peux présenter l’épreuve une seule fois par formation et par année.QuandMardi 7 et mercredi 8 septembre 2027, accueil à 9 hOùCampus de l’ESA Saint-Luc Liège, boulevard de la Constitution 41, 4020 LiègeÀ prévoirUn dossier d’inscription complet avant la date limite."
+],
+"summary": "Aller aux dates ESA Saint-Luc Liège DatesFormationsInfosS’inscrire Vos rendez-vous 2027 VOSRENDEZ–VOUS20278›12févPortes ouvertes virtuelles22›26févCours ouverts19›20marsSalon SIEP Liège9›10avrilSalon SIEP Namur14›22avrilHors-Bords17avrilPortes ouvertes28›29juinAdmission 1/27›8septAdmission 2/2 Les d",
+"facts": {},
+"hash": "f7b6a45b5a892d3e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "b2d9093cd7d9",
+"url": "http://www.timi.edu/Under-Graduate-Post-Graduate-Degree-in-Management.html",
+"title": "The International Managment Institute",
+"uni": "I4210126339",
+"uni_name": "International Management Institute",
+"country": "BE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The biggest highlight of this program is that anyone who is above 20 years of age can apply for this program.",
+"facts": {
+"funding": "Post Graduate Degree in Management, Fees, Scholarships",
+"duration": "This program is imparted online at your convenience and get an international degree in Management from \"The International Management Institute, Brussels\" from a 45-year-old European institute.",
+"tuition": "Fees: 1750 Euros"
+},
+"hash": "490c893686031a4f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "b92d94cbced7",
+"url": "http://www.timi.edu/admissions.html",
+"title": "The International Managment Institute",
+"uni": "I4210126339",
+"uni_name": "International Management Institute",
+"country": "BE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "• Possess a Senior Secondary Degree / Certificate from Colleges / University to pursue the Under Graduate Programme",
+"facts": {
+"duration": "The TOEFL should be taken within one year of the date of your application."
+},
+"hash": "e012daa6ad73cbaf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "4746e30cea16",
+"url": "http://www.timi.edu/apply.html",
+"title": "The International Managment Institute",
+"uni": "I4210126339",
+"uni_name": "International Management Institute",
+"country": "BE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "When applying for admission to The International Management Institute, applicants must submit a completed application form.",
+"facts": {
+"funding": "Post Graduate Degree in Management, Fees, Scholarships"
+},
+"hash": "a68abaded29e3b5d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "1abee01e17b4",
+"url": "http://www.timi.edu/post-graduate-degree-in-management.html",
+"title": "The International Managment Institute",
+"uni": "I4210126339",
+"uni_name": "International Management Institute",
+"country": "BE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "TIMI's Post Graduate Programme is a One Year Programme spread over 1512 hours and 504 compulsory student teacher interaction based contact hours.",
+"facts": {
+"funding": "Post Graduate Degree in Management, Fees, Scholarships",
+"duration": "TIMI's Post Graduate Programme is a One Year Programme spread over 1512 hours and 504 compulsory student teacher interaction based contact hours.",
+"tuition": "Option A - Fees: 8500 Euro."
+},
+"hash": "0754256417bffa80",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "247cfe93d30a",
+"url": "http://www.timi.edu/post-graduate-diploma-in-management.html",
+"title": "The International Managment Institute",
+"uni": "I4210126339",
+"uni_name": "International Management Institute",
+"country": "BE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "This programme is only for students who have already done a one year degree/diploma programme in management or equivalent.",
+"facts": {
+"funding": "Post Graduate Degree in Management, Fees, Scholarships",
+"duration": "This programme is only for students who have already done a one year degree/diploma programme in management or equivalent.",
+"tuition": "Option A - Fees: 8000 Euro."
+},
+"hash": "8c4a84d9259c0e33",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "86cf93e8c28f",
+"url": "http://www.timi.edu/under-graduate-degree-in-management.html",
+"title": "The International Managment Institute",
+"uni": "I4210126339",
+"uni_name": "International Management Institute",
+"country": "BE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "There is only one programme being offered by TIMI for the student community in general after school / senior secondary / 10+2:",
+"facts": {
+"funding": "Post Graduate Degree in Management, Fees, Scholarships",
+"duration": "Three Year Global Degree- flexi learning mode.",
+"tuition": "Option A - Fees: 8000 Euro."
+},
+"hash": "c78789313a4586cb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
 "id": "825089adc877",
@@ -860,7 +1051,7 @@
 "hash": "416661e458592354",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -886,7 +1077,7 @@
 "hash": "2ababf21ae09e953",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -914,7 +1105,7 @@
 "hash": "e0d75f34b41976d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -940,7 +1131,7 @@
 "hash": "e09e7a3d7ce58a3d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -969,7 +1160,7 @@
 "hash": "4b91cb41f11daca9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -997,7 +1188,7 @@
 "hash": "fdf4ce1c96bd1f24",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1023,7 +1214,7 @@
 "hash": "9bb9ebe535d0ada8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1049,7 +1240,7 @@
 "hash": "cbc89bf2b077d6fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {

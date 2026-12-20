@@ -497,7 +497,7 @@
 "hash": "8ff247a5c8e8d3ba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -850,7 +850,7 @@
 "hash": "91aa4045ef2fc863",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1109,6 +1109,60 @@
 "first_seen": "2026-12-19T23:17:40+00:00",
 "last_checked": "2026-12-19T23:17:40+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "51d31421760c",
+"url": "https://mu.od.ua/en/documents-for-admission",
+"title": "Міжнародний університет – Documents for admission",
+"uni": "I4405291953",
+"uni_name": "International University",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanitarian"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Documents for Admission to the International Humanitarian Universityon the Basis of Basic General Secondary Education",
+"facts": {},
+"hash": "c16ab36ae7e98483",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "ca5d908ee28f",
+"url": "https://www.setuniversity.edu.ua/landings/berkeley-haas-fulltime-mba-scholarship-set",
+"title": "Стипендія MBA Berkeley Haas 2026-2027",
+"uni": "I4405292533",
+"uni_name": "SET University",
+"country": "UA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Дедлайни циклу 2026-2027",
+"Раунд 2 — 7 січня 2027"
+],
+"summary": "SET University та Tokarev Foundation надають повну стипендію (100% tuition, понад $178 000) на Full-time MBA в UC Berkeley Haas. Відкрито для всіх українців. Дедлайни 2026-2027.",
+"facts": {
+"tuition": "100% вартості навчання (tuition) на Full-time MBA в Berkeley Haas — понад $178 000 за 2 роки"
+},
+"hash": "a9250f23ad47a64b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
 "id": "5412b96c45f2",

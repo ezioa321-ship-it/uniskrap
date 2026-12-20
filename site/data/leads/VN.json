@@ -1535,11 +1535,11 @@
 "facts": {
 "duration": "Training orientation and duration: research-oriented, within 2 years (4 semesters, 60 credits)"
 },
-"hash": "ba3fdee4ed586b6c",
+"hash": "d862c49b3f939f3f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-20T23:52:46+00:00",
+"last_changed": "2026-12-20T23:52:46+00:00"
 },
 {
 "id": "2e8090db788f",
@@ -1562,11 +1562,11 @@
 "facts": {
 "duration": "Bui Ngoc Vinh (Chairman of DSEC), and young representative Bui Xuan Thien (VKU alumnus and Full Stack Developer at ST United) who shared insights on essential skills, common mistakes in AI learning, and the outlook for global careers in the coming five years."
 },
-"hash": "f254999ece3aa16d",
+"hash": "19717b0b428e9d59",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-20T23:52:46+00:00",
+"last_changed": "2026-12-20T23:52:46+00:00"
 },
 {
 "id": "e8c8d6cedf24",
@@ -1590,11 +1590,11 @@
 "facts": {
 "funding": "Two Young Female Assistant Lecturers, Outstanding Alumni of VKU, Receive Master’s Scholarships at Top Universities in South Korea"
 },
-"hash": "21f4906465531784",
+"hash": "8e5130dd15b94d34",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-20T23:52:46+00:00",
+"last_changed": "2026-12-20T23:52:46+00:00"
 },
 {
 "id": "d9d3eee9fff0",
@@ -1618,11 +1618,11 @@
 "facts": {
 "funding": "Le Thanh Tan achieved the title of valedictorian with an entry scholarship score of 29.33 in Information Technology (Engineer), receiving a scholarship of 45 million VND."
 },
-"hash": "7fc4d8f1d9191517",
+"hash": "7d27f2f797744ca0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-20T23:52:46+00:00",
+"last_changed": "2026-12-20T23:52:46+00:00"
 },
 {
 "id": "a7e566203b65",
@@ -1709,6 +1709,66 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "7ac44b8adcbd",
+"url": "https://www.cfvg.org/programs-list/mscm",
+"title": "Master in Supply Chain Management",
+"uni": "I4405284929",
+"uni_name": "Centre Franco-Vietnamien de Formation à la Gestion",
+"country": "VN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Selection Interview: from May 2027",
+"Program Opening: October 2027",
+"CFVGHN TBTS 2027 MSCM"
+],
+"summary": "CFVG is a graduate education institution established in 1992 through a partnership between the French and Vietnamese governments. With campuses in Hanoi (hosted by NEU) and HCM City (hosted by UEH) CFVG provides Master's programs in MBA (EPAS accredited), Marketing, Finance, Supply Chain, Hospitalit",
+"facts": {
+"language": "* All CFVG programs are taught in English"
+},
+"hash": "df34be825c62fc07",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "d6476a36662b",
+"url": "https://www.cfvg.org/programs-list/phd",
+"title": "Doctoral Program",
+"uni": "I4405284929",
+"uni_name": "Centre Franco-Vietnamien de Formation à la Gestion",
+"country": "VN",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Application deadline: May 2022"
+],
+"summary": "CFVG is a graduate education institution established in 1992 through a partnership between the French and Vietnamese governments. With campuses in Hanoi (hosted by NEU) and HCM City (hosted by UEH) CFVG provides Master's programs in MBA (EPAS accredited), Marketing, Finance, Supply Chain, Hospitalit",
+"facts": {
+"duration": "The Doctoral program consists of 14 modules in two semesters"
+},
+"hash": "2645cea52b708425",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
 "id": "e9adea8396ce",

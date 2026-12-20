@@ -2003,7 +2003,7 @@
 "hash": "e1d95bd8b6fd23af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2030,7 +2030,7 @@
 "hash": "f38159356fcb627d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2435,7 +2435,7 @@
 "hash": "55ee48cf4f73e7ee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2463,7 +2463,7 @@
 "hash": "e21e6d9e06737247",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2489,7 +2489,7 @@
 "hash": "3a8605c629acd1ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2518,7 +2518,7 @@
 "hash": "651fba0e0b318974",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-18T23:56:24+00:00",
+"last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2647,6 +2647,34 @@
 "first_seen": "2026-12-20T05:22:17+00:00",
 "last_checked": "2026-12-20T05:22:17+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "3718ad235391",
+"url": "https://adacoe.edu.gh/admissions-postgraduate",
+"title": "AdaCoE",
+"uni": "I4399598366",
+"uni_name": "Ada College of Education",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Closing date for sale of E-Vouchers is 30th July, 2020."
+],
+"summary": "The School of Graduate Studies and the College of Distance Education of the University of Cape Coast, invite applications from qualified persons for admission into the College’s Graduate Education and Business Programmes by Distance Learning for the 2020/2021 Academic Year.",
+"facts": {
+"duration": "MA, PGDE and M.Ed programmes – 1yr (2 Semesters) and are by course work only."
+},
+"hash": "12b2d8bec81a82d1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
 "id": "d1956db1614a",
@@ -3075,6 +3103,104 @@
 "first_seen": "2026-12-19T05:31:29+00:00",
 "last_checked": "2026-12-19T05:31:29+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "2269ee2fa550",
+"url": "https://klintapscohas.edu.gh/admissions/apply",
+"title": "Apply to Klintaps",
+"uni": "I4403928223",
+"uni_name": "Klintaps University College of Health and Allied Sciences",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"public-health"
+],
+"intake_2027": true,
+"snippets": [
+"Applications Open for 2026/2027",
+"Admissions for all programmes for 2026/2027 Academic Year are now open!",
+"Free to Apply • Rolling Admissions • 2026/2027 Intake Open",
+"Opens in Google Forms • No application fee • 2026/2027 admissions"
+],
+"summary": "Apply to Klintaps University College of Health and Allied Sciences. Admissions for all programmes for 2026/2027 academic year are now open.",
+"facts": {
+"funding": "Explore our entry requirements, fees, and scholarship opportunities before applying."
+},
+"hash": "2189c965b17f0321",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "184a3252ade9",
+"url": "https://klintapscohas.edu.gh/admissions/fees",
+"title": "Fees & Financial Aid",
+"uni": "I4403928223",
+"uni_name": "Klintaps University College of Health and Allied Sciences",
+"country": "GH",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"public-health"
+],
+"intake_2027": false,
+"snippets": [
+"Pay your full tuition before the deadline and receive a 3% cash discount.",
+"Pay your full tuition by the deadline with no discount or surcharge."
+],
+"summary": "View tuition fees, payment plans, and financial aid options at Klintaps University College. Flexible payment options and scholarship opportunities available.",
+"facts": {
+"funding": "Founding Cohort Scholarship — Up to 50% off tuition",
+"duration": "The 6-year MBChB at the Klintaps School of Medical Sciences is billed per semester."
+},
+"hash": "c1221ca107e8654c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "da8c8eebf7f8",
+"url": "https://klintapscohas.edu.gh/admissions/scholarships",
+"title": "Scholarship Database – Every Funding Route for Ghanaian Students",
+"uni": "I4403928223",
+"uni_name": "Klintaps University College of Health and Allied Sciences",
+"country": "GH",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Apply: Opens 30 October 2026 (WAAW scholarship page); closing date not yet published",
+"The 2026 call published only a Kenya deadline; confirm with Zawadi whether a Ghana call is running.zawadiafrica.org",
+"Apply: Opens Aug, closes Oct (the 2027/28 call has closed)",
+"EPOS courses ask for relevant work experience and each course sets its own requirements and deadline."
+],
+"summary": "Ghana's verified scholarship database: government awards, women-focused foundations, disability support, study-abroad routes and student loans — each flagged for whether private-university students can apply.",
+"facts": {
+"funding": "Scholarship Database",
+"duration": "For 1st- and 2nd-year undergraduates (3rd year of a 5-year course).",
+"tuition": "Small tuition-support awards ($100 each, six per year) for medicine, nursing and allied health students in Africa."
+},
+"hash": "0b07f5ccc90cf267",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-20T23:49:36+00:00",
+"last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
 "id": "4eeeb67870cf",
