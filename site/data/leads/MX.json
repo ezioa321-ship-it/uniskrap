@@ -42,7 +42,7 @@
 "hash": "835f8429687000ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -64,7 +64,7 @@
 "hash": "6a37b0811de507cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -771,7 +771,7 @@
 "hash": "5772515f4d863382",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -796,7 +796,7 @@
 "hash": "7e5c369d3ad59e31",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -919,6 +919,124 @@
 "first_seen": "2026-12-19T12:31:17+00:00",
 "last_checked": "2026-12-19T12:31:17+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "18f73943130c",
+"url": "https://www.uane.edu.mx/oferta-educativa/doctorado",
+"title": "Doctorado en el Noreste de México",
+"uni": "I4210132293",
+"uni_name": "Universidad Autónoma del Noreste",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Obtén tu Doctorado en UANE, el nivel más alto de formación en el Noreste de México. Modalidad Flex disponible. ¡Solicita informes e inscríbete hoy!",
+"facts": {},
+"hash": "642d827c1ae95d43",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "2ce2d41a4314",
+"url": "https://www.uane.edu.mx/oferta-educativa/doctorado/doctorado-en-planeacion-y-liderazgo-educativo",
+"title": "Doctorado en Planeación y Liderazgo Educativo",
+"uni": "I4210132293",
+"uni_name": "Universidad Autónoma del Noreste",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Obtén el Doctorado en Planeación y Liderazgo Educativo en UANE. El nivel más alto de formación en el Noreste. ¡Solicita informes e inscríbete hoy!",
+"facts": {
+"funding": "Recuerda preguntar por nuestro programa de apoyo financiero; el 93% de nuestros alumnos ya cuenta con una beca que impulsa sus estudios.",
+"duration": "Experiencia promedio para roles estratégicos: 3–5 años en posiciones de liderazgo o investigación.*"
+},
+"hash": "4c79739d13062360",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "d61f8d1c22fb",
+"url": "https://udf.edu.mx/calcula-tu-beca",
+"title": "Calcula tu beca – UNIVERSIDAD UDF SANTA MARÍA",
+"uni": "I4210146028",
+"uni_name": "Universidad del Distrito Federal",
+"country": "MX",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Selecciona una licenciaturaLicenciatura en PsicologíaLicenciatura en AdministraciónLicenciatura en DerechoLicenciatura en Comercio Internacional y Gestión AduaneraLicenciatura en Contaduría PúblicaLicenciatura en Ciencias de la ComunicaciónLicenciatura en MercadotecniaIngeniería en Sistemas Computac",
+"facts": {},
+"hash": "822cdd10ed428637",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "cee5353e0fbd",
+"url": "https://udf.edu.mx/doctorados/doctorado-en-derecho-y-ciencias-juridicas",
+"title": "Doctorado en Derecho y Ciencias Jurídicas – UNIVERSIDAD UDF SANTA MARÍA",
+"uni": "I4210146028",
+"uni_name": "Universidad del Distrito Federal",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Formar Doctoras y Doctores con conocimientos sólidos que participen activamente en la docencia y la investigación de las Ciencias Jurídicas, generando conocimiento y explorando nuevos paradigmas jurídicos y del derecho.",
+"facts": {
+"funding": "Operado por: Universidad Grupo Becas UDFSM"
+},
+"hash": "269824062fda32b8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "dff2d446a07e",
+"url": "https://udf.edu.mx/doctorados/doctorado-en-direccion-de-organizaciones",
+"title": "Doctorado en Dirección de Organizaciones – UNIVERSIDAD UDF SANTA MARÍA",
+"uni": "I4210146028",
+"uni_name": "Universidad del Distrito Federal",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Formar Doctoras y Doctores con conocimientos solidos que participen activamente en la docencia y la investigación de las organizaciones, con capacidad para generar nuevos conocimientos en el contexto de la dirección de las organizaciones, con un alto desempeño ético y en favor de la sociedad.",
+"facts": {
+"funding": "Operado por: Universidad Grupo Becas UDFSM"
+},
+"hash": "c57d74a377fb212c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "c0d97987f0a7",

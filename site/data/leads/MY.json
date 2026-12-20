@@ -2300,89 +2300,6 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
-"id": "f83032c4f2b4",
-"url": "https://firstcity.edu.my/admissions",
-"title": "Admissions: How to Apply to Programmes – First City UC",
-"uni": "I4405276780",
-"uni_name": "First City University College",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering",
-"humanities",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Apply to First City UC admissions. Discover our programmes, multiple intakes, and study awards for Malaysian and international students. Apply online today!",
-"facts": {
-"funding": "Zchwantech Scholarship Programme"
-},
-"hash": "5349438ab5849db6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
-},
-{
-"id": "8dd7ed6de164",
-"url": "https://firstcity.edu.my/programmes/doctor-of-philosophy-phd-in-management-by-research",
-"title": "PhD in Management by Research Program – First City UC, Malaysia",
-"uni": "I4405276780",
-"uni_name": "First City University College",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"business",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Advance your career with the PhD in Management by Research at First City UC. Conduct expert business research in Malaysia with flexible study modes. Learn more!",
-"facts": {
-"duration": "Full Time: 3 years Part Time: 4 years"
-},
-"hash": "779cb18419fc3302",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
-},
-{
-"id": "c8bf3ee1d6c4",
-"url": "https://firstcity.edu.my/programmes/master-of-design-management",
-"title": "Master of Design Management – Creative Leadership",
-"uni": "I4405276780",
-"uni_name": "First City University College",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities",
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Earn a top Master of Design Management degree at First City UC. Study creative entrepreneurship and design thinking in 1 year (FT) or 2 years (PT). Apply today!",
-"facts": {
-"duration": "Full Time: 1 year Part Time: 2 years"
-},
-"hash": "76bc29078f35ad3f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
-},
-{
 "id": "6a5a975c640f",
 "url": "https://www.unitar.my/academic-programmes/postgraduate/doctorate",
 "title": "Research-Based Doctorate (PhD) Programmes in Malaysia",
@@ -2916,74 +2833,33 @@
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
-"id": "89edd5d2099b",
-"url": "https://unisiraj.edu.my/doctor-of-philosophy-phd",
-"title": "Doctor of Philosophy (PhD)",
-"uni": "I4405278027",
-"uni_name": "Universiti Islam Antarabangsa Tuanku Syed Sirajuddin",
+"id": "30a318fb5c2d",
+"url": "https://sunway.edu.my/eforms/special_scholarship",
+"title": "Special Scholarship – Sunway Education Group",
+"uni": "I4405277772",
+"uni_name": "Sunway College Johor Bahru",
 "country": "MY",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Doctor of Philosophy (PhD) The Doctor of Philosophy is a research-intensive doctoral degree aimed at making original contributions to specialized academic fields. Candidates conduct independent, supervised research culminating in a comprehensive doctoral dissertation.The program develops advanced re",
-"facts": {},
-"hash": "75db274c0c5a781a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
-},
-{
-"id": "9de985646fab",
-"url": "https://unisiraj.edu.my/master-of-islamic-muamalat-and-finance-v2",
-"title": "Master of Islamic Muamalat and Finance-v2",
-"uni": "I4405278027",
-"uni_name": "Universiti Islam Antarabangsa Tuanku Syed Sirajuddin",
-"country": "MY",
-"kind": "admission",
+"kind": "scholarship",
 "degrees": [
 "masters"
 ],
 "subjects": [
-"business"
+"business",
+"humanities",
+"medicine",
+"engineering"
 ],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [],
-"summary": "Master in Islamic Muamalat and Finance The Master's in Islamic Muamalat and Finance offers advanced training in Islamic financial product innovation, Sukuk structuring, corporate governance, and international Islamic banking standards. It connects theoretical legal jurisprudence with practical finan",
-"facts": {},
-"hash": "3575b473bb4c99db",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"summary": "Sunway Education Group is owned and governed by the Jeffrey Cheah Foundation (JCF), the largest education-focused social enterprise in Malaysia.",
+"facts": {
+"funding": "Special Scholarship"
 },
-{
-"id": "03c4ed1dab25",
-"url": "https://unisiraj.edu.my/master-of-islamic-studies-v2",
-"title": "Master of Islamic Studies-v2",
-"uni": "I4405278027",
-"uni_name": "Universiti Islam Antarabangsa Tuanku Syed Sirajuddin",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Master of Islamic Studies The Master of Islamic Studies is an advanced postgraduate degree designed for deeper research and scholarly inquiry into classical and modern Islamic thought. Students pursue specialized study in areas such as Islamic civilization, jurisprudence, philosophy, and social scie",
-"facts": {},
-"hash": "897d50698f5a3710",
+"hash": "a8cf0b0de3d4623a",
 "status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "ff8e19f88f55",

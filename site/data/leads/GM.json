@@ -22,7 +22,7 @@
 "hash": "466b22c28c9031f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -49,7 +49,7 @@
 "hash": "82fdb586c8cc57ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -73,7 +73,7 @@
 "hash": "56a3d3b61185791c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -97,7 +97,7 @@
 "hash": "91b48be8005517b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -123,7 +123,7 @@
 "hash": "ba1bc3e58be89558",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -150,7 +150,116 @@
 "hash": "4cdd6d82a18329d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "bf1e38ab6617",
+"url": "https://iou.edu.gm/postgraduate-graduation-requirement-old",
+"title": "Postgraduate Graduation Requirement Old",
+"uni": "I4400573266",
+"uni_name": "International Open University",
+"country": "GM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "A student will receive a degree or diploma from the International Open University upon meeting all university and academic requirements, as well as the prog ...",
+"facts": {
+"duration": "Complete the minimum 240 credits of the program within the minimum study period of 2 years.",
+"tuition": "Upon completion of the program, all students,whether registered full-time or part-time are required to pay a flat fee of $200 USD as degree/higher diploma processing fee."
+},
+"hash": "9e084503c075e2ae",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "62320d6d8842",
+"url": "https://iou.edu.gm/registrars-office/admissions-office",
+"title": "Admissions Office",
+"uni": "I4400573266",
+"uni_name": "International Open University",
+"country": "GM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"business",
+"social-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"All applications must be submitted by the specified deadlines, which can be found on the IOU Registration Dates page."
+],
+"summary": "The Registrar’s Office at the International Open University (IOU) manages all admissions-related processes for prospective students, ensuring a smooth and e ...",
+"facts": {
+"duration": "Full-time study permits the student to register for modules totalling a maximum of 60 credits (600 notional hours)per semester."
+},
+"hash": "1fc32cf49d2b5552",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "66964b0f8de9",
+"url": "https://iou.edu.gm/scholarships",
+"title": "Register now!",
+"uni": "I4400573266",
+"uni_name": "International Open University",
+"country": "GM",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Scholarships InformationThe International Open University (IOU) has spent more than a decade educating students who are motivated to seek an education to be ...",
+"facts": {
+"funding": "> Scholarships Information",
+"tuition": "(the application fee waiver of $10 shall be given to the eligible candidates)",
+"duration": "Alhamdulillaah, within 6 years we have reached 20 countries and have offered scholarships to almost 4,500 students."
+},
+"hash": "4e9d6135e12d511c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "67889f929d12",
+"url": "https://iou.edu.gm/tuition-fees",
+"title": "Tuition Fees",
+"uni": "I4400573266",
+"uni_name": "International Open University",
+"country": "GM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"New students may also avail the early bird discount if payment is made before the discount deadline.",
+"New students may also benefit from the early bird discount if the second installment is paid before the discount deadline."
+],
+"summary": "The International Open University (IOU) prioritizes affordability, making it the ideal choice for budget-conscious students seeking quality education. We ar ...",
+"facts": {
+"duration": "3.5/4 to 5.5/6 years"
+},
+"hash": "a74e4e49c9009249",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 }
 ]

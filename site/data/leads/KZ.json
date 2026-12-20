@@ -18,7 +18,7 @@
 "hash": "9f4208c4256a18ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -216,7 +216,7 @@
 "hash": "4993337c95e80320",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -246,7 +246,7 @@
 "hash": "a611cda466ac291c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -464,7 +464,7 @@
 "hash": "a3a1499a6ad67a35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -498,7 +498,7 @@
 "hash": "17d30a71fd192b3d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -531,7 +531,7 @@
 "hash": "e987d0ee1dd14c61",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -557,7 +557,7 @@
 "hash": "5824f7d281777066",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -581,7 +581,7 @@
 "hash": "1349b03aad04f18f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -607,7 +607,7 @@
 "hash": "f1967065adf4fed8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -631,8 +631,61 @@
 "hash": "0189124d5dd98470",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "0b63ec6eb870",
+"url": "https://tashenev.edu.kz/en/postgraduate-education",
+"title": "Department of of Postgraduate Education",
+"uni": "I4391012522",
+"uni_name": "Tashenev University",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"education",
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Winter Examination Schedule for 1st and 2nd Year Master's Students (2026-2027 Academic Year)",
+"Class Schedule for 1st Year Master's Students (2026-2027 Academic Year)",
+"Class Schedule for 2nd Year Master's Students (2026-2027 Academic Year)",
+"Academic Calendar for 2026-2027 Academic Year"
+],
+"summary": "The Center for Postgraduate Education is a structural unit of the university that organizes and coordinates educational and research processes within Master's degree programs.",
+"facts": {},
+"hash": "ae31dee4b6f4b2e1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "3a90f0ba8c52",
+"url": "https://ageu.edu.kz/admissions/master",
+"title": "АГЭУ – Алматы гуманитарлық-экономикалық университеті",
+"uni": "I4392021252",
+"uni_name": "Almaty Humanitarian-Economic University",
+"country": "KZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "АГЭУ ресми сайты: білім беру бағдарламалары, қабылдау, институт жаңалықтары, ғылым және студенттік өмір.",
+"facts": {},
+"hash": "e3b0c44298fc1c14",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "e608508359e1",

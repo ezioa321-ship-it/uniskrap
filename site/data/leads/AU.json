@@ -2143,6 +2143,30 @@
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
+"id": "e4348f16e5c8",
+"url": "https://aut.edu.au/admissions-institution",
+"title": "Institution information set",
+"uni": "I2800615496",
+"uni_name": "Australian University of Theology",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Australian University of Theology operates through a confessionally diverse, national network of Bible and theological colleges delivering the awards of the College on its behalf.",
+"facts": {
+"duration": "Recent Australian Year 12 students (within the past two years)"
+},
+"hash": "58efbd3bb82ffd30",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
 "id": "d99a57148bf4",
 "url": "https://www.aib.edu.au/courses/doctor-of-philosophy-phd",
 "title": "Online Doctor of Philosophy (PhD)",
@@ -2390,7 +2414,7 @@
 "hash": "957b50a7afe12f28",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -2415,7 +2439,7 @@
 "hash": "4b7232ded65b000c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -2883,6 +2907,61 @@
 "first_seen": "2026-12-18T17:41:00+00:00",
 "last_checked": "2026-12-18T19:12:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
+},
+{
+"id": "b32c38d04d14",
+"url": "https://www.ridley.edu.au/study-with-us/applying/overseas-students",
+"title": "International Students",
+"uni": "I4210120023",
+"uni_name": "Ridley College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ridley is an internationally recognised theological college which attracts and welcomes students from all over the world. Find out how to apply!",
+"facts": {},
+"hash": "754866b671c70923",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "dd5e19019a9e",
+"url": "https://www.ridley.edu.au/study-with-us/fees-and-scholarships",
+"title": "Fees and Scholarships",
+"uni": "I4210120023",
+"uni_name": "Ridley College",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"2027 Fees for Domestic and Off-shore Students",
+"2027 Fees for Overseas Students",
+"2027 standard census dates",
+"10 December 2027"
+],
+"summary": "Find out more about the Fees and FEE-HELP options that are available to you.",
+"facts": {
+"funding": "Fees and Scholarships",
+"duration": "The cost of individual units varies depending upon the credit points assigned for the unit; a standard unit is worth 12 credit points (cps).",
+"tuition": "Students auditing a unit/s (participating in learning but not submitting assessment or receiving academic credit) are invoiced a fee of $425 per 12cps unit."
+},
+"hash": "478725da68898715",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "88617e0bafdf",
@@ -3525,6 +3604,52 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "c39058d3ef33",
+"url": "https://ormond.unimelb.edu.au/news-and-events/masters-speech-at-the-2026-commencement-dinner",
+"title": "Master’s Speech at the 2026 Commencement Dinner",
+"uni": "I4405289051",
+"uni_name": "Ormond College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ormond College is a vibrant, inclusive residential community at the University of Melbourne. Since 1881, we’ve been a place where students from all…",
+"facts": {
+"funding": "Honestly, one of the worst things that can happen if you use AI too much is that you prevent yourself from truly wrestling with complex ideas and hard thinking that real scholarship requires."
+},
+"hash": "8c48f7ec471f3e9a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "86c73247bedf",
+"url": "https://ormond.unimelb.edu.au/news-and-events/masters-speech-at-the-2026-recommencement-dinner",
+"title": "Master’s Speech at the 2026 Recommencement Dinner",
+"uni": "I4405289051",
+"uni_name": "Ormond College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "AI is going to unlock extraordinary opportunities. But it also presents enormous risks, and I don’t think we yet fully understand either. That’s why it’s…",
+"facts": {},
+"hash": "b7fcea2010ee0067",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
 "id": "f5a94860bb7e",
 "url": "https://www.kbs.edu.au/admissions/scholarships",
 "title": "Scholarships",
@@ -3776,7 +3901,7 @@
 "hash": "972e21d37a92a318",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3802,7 +3927,7 @@
 "hash": "4a65fcbd8de0bd1f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3831,7 +3956,7 @@
 "hash": "439f7e381c3961de",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3857,7 +3982,7 @@
 "hash": "eed2039185c1f01b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3888,7 +4013,7 @@
 "hash": "8773e853bdf4c057",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {

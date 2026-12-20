@@ -1028,7 +1028,7 @@
 "hash": "d9477c6d2fe66381",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1057,7 +1057,7 @@
 "hash": "2c56dc64fc76d901",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1092,7 +1092,7 @@
 "hash": "1f85570e41ccab46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1121,7 +1121,7 @@
 "hash": "8336cda652f432c0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1153,7 +1153,7 @@
 "hash": "715cbf0c9331d9be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1185,7 +1185,7 @@
 "hash": "e2b38ef61dcc111e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1213,7 +1213,7 @@
 "hash": "d407e6fa84a7321c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1241,7 +1241,7 @@
 "hash": "aaedf0f257176cfc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3566,6 +3566,100 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "abff16900c42",
+"url": "https://www.domusacademy.com/es/tasas-becas",
+"title": "Tasas y Becas Moda & Diseño",
+"uni": "I62661697",
+"uni_name": "Domus Academy",
+"country": "IT",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Tasas totales año académico 2027-28:",
+"NUEVAS BECAS 2027"
+],
+"summary": "Descubre toda la información relativa a las tasas de matrícula para asistir a los programas de grado y posgrado de Domus Academy, los préstamos y las oportunidades de becas.",
+"facts": {
+"duration": "Solicita una beca para los programas de Grado de 3 años que empiezan en otoño ‘27: ¡participa en el concurso basado en portfolio!",
+"funding": "Solicita una beca para los programas de Grado de 3 años que empiezan en otoño ‘27: ¡participa en el concurso basado en portfolio!",
+"tuition": "El precio anual de la matrícula oscila desde los 12.800 hasta los 16.800 euros para los programas de Grado, desde 17.500 hasta los 22.500 euros para los programas de Master of Arts de dos años y desde 24.500 hasta los 33.500 euros para los programas de Máster."
+},
+"hash": "d3356f6be3049ef9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "28a19b24b2fb",
+"url": "https://www.domusacademy.com/fees-scholarships",
+"title": "Fees and Scholarships Fashion & Design",
+"uni": "I62661697",
+"uni_name": "Domus Academy",
+"country": "IT",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"DEADLINE: 15 JANUARY",
+"SCHOLARSHIPS 2027/28",
+"Join the portfolio-based competition: choose your Bachelor of Arts starting in Fall ’27!",
+"Total fees for the 2027-28 academic year amount to:"
+],
+"summary": "Discover all the information regarding the tuition fees to attend Domus Academy undergraduate and postgraduate courses, loans and scholarships opportunities.",
+"facts": {
+"funding": "SCHOLARSHIPS 2027/28",
+"duration": "The yearly Tuition Fees range from €12,800 to €16,800 for Bachelor of Arts programmes, from € 17,500 to € 22,500 for 2-year Master of Arts and from € 24,500 to € 33,500 for Master’s Programmes.",
+"tuition": "The yearly Tuition Fees range from €12,800 to €16,800 for Bachelor of Arts programmes, from € 17,500 to € 22,500 for 2-year Master of Arts and from € 24,500 to € 33,500 for Master’s Programmes."
+},
+"hash": "d3fa0512cfd072a2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "e3fccea61d01",
+"url": "https://www.domusacademy.com/how-to-apply",
+"title": "How to apply",
+"uni": "I62661697",
+"uni_name": "Domus Academy",
+"country": "IT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"DEADLINE: 15 JANUARY",
+"SCHOLARSHIPS 2027/28",
+"Join the portfolio-based competition: choose your Bachelor of Arts starting in Fall ’27!",
+"If you do not confirm your place by the deadline, this will imply the cancellation of your place in the class."
+],
+"summary": "Discover below the eligibility criteria, required documents and steps to apply and enrol in one of our programmes.",
+"facts": {
+"funding": "SCHOLARSHIPS 2027/28",
+"duration": "3-year Bachelor of Arts",
+"tuition": "• Application fee of €100"
+},
+"hash": "b4e056d41a383cbd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "008a143339c6",

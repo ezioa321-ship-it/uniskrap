@@ -788,7 +788,7 @@
 "hash": "9ed19b0174ae1c6b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -815,7 +815,7 @@
 "hash": "19ef1064700c9df5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -846,7 +846,7 @@
 "hash": "94787e89102a9fd4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -876,8 +876,30 @@
 "hash": "cea85a2f35679ed1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "853d1f1b1213",
+"url": "https://www.cevro.cz/en/admissions-process",
+"title": "Admissions Process",
+"uni": "I2799591525",
+"uni_name": "CEVRO University",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admission procedures for bachelor's degree programs at our institution are conducted through a motivational interview or based on the results of SCIO tests.",
+"facts": {},
+"hash": "afc6a4a11e7307e3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "f494855eaba2",
@@ -1704,7 +1726,7 @@
 {
 "id": "1d397ddd38a4",
 "url": "https://www.savs.cz/en/applicant/admissions/masters-czech",
-"title": "Master's programme in Czech – Škoda Auto Vysoká Škola",
+"title": "One moment, please...",
 "uni": "I44930506",
 "uni_name": "Škoda Auto University",
 "country": "CZ",
@@ -1713,25 +1735,20 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": true,
-"snippets": [
-"Admission procedure deadlines - Summer Semester 2026/2027",
-"1. by 31 Jan 2027",
-"18 Feb 2027 (in Mladá Boleslav)",
-"Admission procedure deadlines - Winter Semester 2027/2028"
-],
-"summary": "If you completed your bachelor's studies at Škoda Auto University, you do not need to submit a copy of your bachelor's diploma.",
+"intake_2027": false,
+"snippets": [],
+"summary": "",
 "facts": {},
-"hash": "a53cb97d564fbc8f",
+"hash": "c19a192dff1f2561",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"last_checked": "2026-12-20T12:45:32+00:00",
+"last_changed": "2026-12-20T12:45:32+00:00"
 },
 {
 "id": "fc765466eeca",
 "url": "https://www.savs.cz/en/applicant/admissions/masters-english",
-"title": "Master's programme in English – Škoda Auto Vysoká Škola",
+"title": "One moment, please...",
 "uni": "I44930506",
 "uni_name": "Škoda Auto University",
 "country": "CZ",
@@ -1739,25 +1756,16 @@
 "degrees": [
 "masters"
 ],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"1. 30 April 2027",
-"15 September 2027",
-"17 February 2027",
-"Electronic applications for the spring semester of the 2026/2027 academic year, which begins in February 2027, are open; the enrolment date is 17 Feb 2027."
-],
-"summary": "Electronic applications for the spring semester of the 2026/2027 academic year, which begins in February 2027, are open; the enrolment date is 17 Feb 2027.",
-"facts": {
-"tuition": "Pay the administrative fee for the admission procedure of EUR 100."
-},
-"hash": "b541cf62333a3457",
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "c19a192dff1f2561",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"last_checked": "2026-12-20T12:45:32+00:00",
+"last_changed": "2026-12-20T12:45:32+00:00"
 },
 {
 "id": "e19c36d1b6d0",

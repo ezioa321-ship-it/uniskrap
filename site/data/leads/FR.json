@@ -842,7 +842,7 @@
 "hash": "91f918e72fa6245b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5546,7 +5546,7 @@
 "hash": "ee49b22541c4d90c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5570,7 +5570,7 @@
 "hash": "8d71d814267fcfb7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5594,7 +5594,7 @@
 "hash": "db6160ad06e987ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5618,7 +5618,7 @@
 "hash": "ce60dd446e7c082d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5642,7 +5642,7 @@
 "hash": "cf8923230a0ba2da",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -5666,7 +5666,7 @@
 "hash": "48cd6c1dcd497b01",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -6632,6 +6632,104 @@
 "first_seen": "2026-12-17T23:53:25+00:00",
 "last_checked": "2026-12-19T00:00:19+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "353bed3ff421",
+"url": "https://www.st-etienne.archi.fr/2020/10/29/accueil-de-la-premiere-promotion-du-mastere-specialise-bim-manager",
+"title": "Accueil de la première promotion du Mastère Spécialisé BIM Manager",
+"uni": "I4210113175",
+"uni_name": "École Nationale Supérieure d'Architecture de Saint-Étienne",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "École Nationale Supérieure d’Architecture de Saint-Étienne, Université Jean Monnet",
+"facts": {},
+"hash": "18e3b43cf50415f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "ef5ea3aa1bca",
+"url": "https://www.st-etienne.archi.fr/2026/07/15/rentree-universitaire-2026-2027",
+"title": "Rentrée universitaire 2026-2027",
+"uni": "I4210113175",
+"uni_name": "École Nationale Supérieure d'Architecture de Saint-Étienne",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Guide pratique étudiant 2026-2027"
+],
+"summary": "École Nationale Supérieure d’Architecture de Saint-Étienne, Université Jean Monnet",
+"facts": {},
+"hash": "565ac733ed32927b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "b2eba610b789",
+"url": "https://www.st-etienne.archi.fr/2026/10/14/semaine-buissonniere-2027-appel-a-projet",
+"title": "Semaine Buissonnière 2027 Appel à projet",
+"uni": "I4210113175",
+"uni_name": "École Nationale Supérieure d'Architecture de Saint-Étienne",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Du lundi 1er au vendredi 5 février 2027 se tiendra à l’ENSA Saint-Étienne la Semaine Buissonnière.",
+"From Monday 1 to Friday 5 February 2027, ENSA Saint-Étienne will host the Semaine Buissonnière.",
+"Date limite de candidature / Application deadline"
+],
+"summary": "École Nationale Supérieure d’Architecture de Saint-Étienne, Université Jean Monnet",
+"facts": {
+"tuition": "Workshop leaders who do not teach at ENSASE : the fee for the week is €1,450 including VAT (on invoice) or €1,450 gross (as a sessional lecturer) per supervising team."
+},
+"hash": "689031636df19119",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "7081d15a09e9",
+"url": "https://www.st-etienne.archi.fr/2027/02/01/semaine-buissonniere-3",
+"title": "Semaine Buissonnière",
+"uni": "I4210113175",
+"uni_name": "École Nationale Supérieure d'Architecture de Saint-Étienne",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Du lundi 1er au vendredi 5 février 2027 se tiendra à l’ENSASE la Semaine Buissonnière."
+],
+"summary": "École Nationale Supérieure d’Architecture de Saint-Étienne, Université Jean Monnet",
+"facts": {},
+"hash": "198eba63eb4e3d83",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "7d8a6cfd8f16",
@@ -9956,7 +10054,7 @@
 "hash": "a975717b0ba7c66b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -10029,7 +10127,7 @@
 "hash": "4380b7bded0c9cf2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12117,7 +12215,7 @@
 "hash": "3957f293e8ac50da",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12447,7 +12545,7 @@
 "hash": "468e53c19806a89b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12474,7 +12572,7 @@
 "hash": "d39aebc27a781c4e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12853,6 +12951,32 @@
 "first_seen": "2026-12-18T23:56:24+00:00",
 "last_checked": "2026-12-18T23:56:24+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "1f209ffc246a",
+"url": "https://cde-montpellier.com/formations-master-droit/master-pro-droit-des-assurances",
+"title": "Master Droit des Assurances",
+"uni": "I4402553983",
+"uni_name": "Centre du Droit de l'Entreprise",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Télécharger le calendrier de l'apprentissage en alternance 2026-2027"
+],
+"summary": "Le Master Professionnel Droit des Assurances offre aux étudiants titulaires d’une Licence de Droit, deux années de spécialisation en Droit des Assurances.",
+"facts": {},
+"hash": "2a504834b704e4b6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "dd76a82a801e",
@@ -14042,6 +14166,56 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-19T05:34:39+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "32c830f41cc1",
+"url": "https://www.esa-paris.fr/la-pedagogie/admissions/equivalence",
+"title": "Équivalence",
+"uni": "I4405260465",
+"uni_name": "École spéciale d'architecture",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"PROCÉDURE D’ADMISSIONCalendrier des candidatures – semestre Printemps 2027"
+],
+"summary": "Le montant des frais de scolarité est fixé chaque année par le Conseil d’Administration.",
+"facts": {},
+"hash": "52c0eb5de85bf47e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "1c4501d3f3b1",
+"url": "https://www.esa-paris.fr/la-pedagogie/formations/cycle-master",
+"title": "Présentation",
+"uni": "I4405260465",
+"uni_name": "École spéciale d'architecture",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"De l’ESA au Transition Seeds 2027 — « De l’utopie à la réalité : un nouveau souffle » de Léa Lestrade"
+],
+"summary": "PRÉSENTATION Le Cycle Master d’études en architecture à l’École Spéciale, (…)",
+"facts": {
+"duration": "Le Cycle Master d’études en architecture à l’École Spéciale, sanctionné par un Diplôme d’État d’Architecte (DEA) conférant grade de Master, se déroule sur 2 ans et s’organise en 4 semestres."
+},
+"hash": "8ec4c70ced1b29ad",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "aea938e70d6b",

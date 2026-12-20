@@ -18,7 +18,7 @@
 "hash": "ecc2b15dfe4d53eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -53,35 +53,7 @@
 "hash": "5218f98c11382a2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "f694333991af",
-"url": "https://vut.ac.za/how-to-apply",
-"title": "How to apply",
-"uni": "I129615261",
-"uni_name": "Vaal University of Technology",
-"country": "ZA",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Online Applications for 2027 Now Closed",
-"Closing date for applications (1st Semester and Year Students) Academic: 30 September, Residences: 31 October",
-"Applications for admission for the 2027 academic year will open on 21 May 2026. The closing date for national applicants is 30 October 2026, while international applicants closing date is 30 September 2026. However, please note that applications for the following programmes will close on 31 July 202",
-"7.2. Applications for the 2027 academic year will follow a new process for the payment of the application fee."
-],
-"summary": "How to apply VUT offers a convenient online application portal, designed to assist prospective students in navigating a smooth application process.",
-"facts": {},
-"hash": "fa5f7b388bef6d2e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -109,7 +81,7 @@
 "hash": "014cae6330b8a8f2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -140,7 +112,7 @@
 "hash": "fd45642058b40e37",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -169,7 +141,7 @@
 "hash": "9a5e31abfb0132f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -199,7 +171,7 @@
 "hash": "d9824a92847489f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -222,7 +194,7 @@
 "hash": "9142d07dcbc365a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -241,11 +213,11 @@
 "snippets": [],
 "summary": "Unisa payment methods and banking details",
 "facts": {},
-"hash": "417b29b0e77485bb",
+"hash": "c57b7f1bb824a39b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-18T18:28:51+00:00"
+"last_checked": "2026-12-20T12:45:32+00:00",
+"last_changed": "2026-12-20T12:45:32+00:00"
 },
 {
 "id": "cc32ebaa607a",
@@ -271,8 +243,64 @@
 "hash": "80b4d6c286491d51",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "7725a68b9ce2",
+"url": "https://www.staugustine.ac.za/category/master-of-philosophy",
+"title": "Master of Philosophy",
+"uni": "I25613804",
+"uni_name": "St Augustine College of South Africa",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"environment"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "St Augustine College is Proud to Incorporate the Vision of the Laudato Si’ Action Plan as part of its 2023 Philosophy and Peace Studies Curriculum",
+"facts": {
+"duration": "Master of Philosophy is a postgraduate degree that typically takes two years to complete and includes a research proposal."
+},
+"hash": "bc2e00e57c7a97cd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "dd76f1aab847",
+"url": "https://www.staugustine.ac.za/category/master-of-theology",
+"title": "Master of Theology",
+"uni": "I25613804",
+"uni_name": "St Augustine College of South Africa",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"While there is no strictly defined word limit for a doctoral dissertation, most of the research papers submitted by candidates in Theology range from 300 to 500 pages."
+],
+"summary": "St Augustine is an accredited long distance South African university that offers its students a real-time education experience with its “blended” distance learning programme.",
+"facts": {
+"duration": "Here we look at how distance education has grown in popularity over the last three years and what high quality education courses are available to students choosing to work remotely."
+},
+"hash": "4f2775b6e85c1e62",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "b7a117938210",
@@ -319,7 +347,7 @@
 "hash": "3f26738e3995bec9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -596,7 +624,7 @@
 "hash": "8cb9c734f8a0ebfe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -895,7 +923,7 @@
 "hash": "e4eeb3e3a1b22251",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -949,6 +977,30 @@
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
+"id": "f0da4158f7cd",
+"url": "https://www.africanleadershipacademy.org/fr/2023/06/14/al-for-governance-lance-la-bourse-umholi-we-africa-public-leadership-fellowship",
+"title": "AL for Governance lance la bourse Umholi we Africa Public Leadership Fellowship – African Leadership Academy",
+"uni": "I4210121797",
+"uni_name": "African Leadership Institute",
+"country": "ZA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "À l’ALA, nous croyons au pouvoir des communautés organisées et déterminées à exploiter le pouvoir des connexions pour obtenir un plus grand impact dans leur travail. C’est pourquoi nous avons créé six communautés sectorielles qui pilotent cet agenda. Chaque communauté offre un écosystème qui permet ",
+"facts": {
+"funding": "Programme mondial de bourses d’études"
+},
+"hash": "f3c3edc92b8ce071",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
 "id": "c7f41cb5d5cd",
 "url": "https://plaas.org.za/apply-now-postgraduate-diploma-in-poverty-land-and-agrarian-studies",
 "title": "Apply now: Postgraduate Diploma in Poverty, Land and Agrarian Studies – Plaas",
@@ -976,7 +1028,7 @@
 "hash": "75811cf9af3d8bac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1005,7 +1057,7 @@
 "hash": "9d6d4cae9cf5062e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1035,7 +1087,7 @@
 "hash": "380c9d7191504e0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1062,7 +1114,7 @@
 "hash": "af0b180298b9ac06",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1089,7 +1141,7 @@
 "hash": "e1ef3ad0b1b9ccda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1115,7 +1167,7 @@
 "hash": "4f66f8d1b75a46d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1146,7 +1198,7 @@
 "hash": "c35be2c1a6436946",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1177,7 +1229,7 @@
 "hash": "3a8ec593af9de08e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1208,7 +1260,7 @@
 "hash": "5d6ec80cf1b2eeac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1239,7 +1291,7 @@
 "hash": "013bc1ca39c6dc28",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1270,7 +1322,7 @@
 "hash": "bab2a207e90c25b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1301,7 +1353,7 @@
 "hash": "dc8ac51cc74f8da2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1333,7 +1385,7 @@
 "hash": "08750137398940cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1364,8 +1416,41 @@
 "hash": "17b2e8d42f1d2804",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-18T19:08:32+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "7e33447b80b3",
+"url": "https://www.sacap.edu.za/course/master-of-social-science-in-community-mental-health-promotion",
+"title": "Master Of Social Science In Community Mental Health Promotion",
+"uni": "I4210144462",
+"uni_name": "South African College of Applied Psychology",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Applications Open",
+"Applications Close"
+],
+"summary": "SACAP's Master of Social Science Community Mental Health Promotion degree focuses on South African mental health needs at a community level.",
+"facts": {
+"duration": "2 years, part-time (Online)",
+"funding": "The degree will advance scholarship around a relevant community psychology, as well as build research capacity focused on social intervention."
+},
+"hash": "6ac85345b3a60d30",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-20T12:40:24+00:00",
+"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "04441407d6e1",
@@ -1397,7 +1482,7 @@
 "hash": "9ba33e35de80e267",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1422,7 +1507,7 @@
 "hash": "bb793566d16fc4b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1455,7 +1540,7 @@
 "hash": "6f1f21f91b796569",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1482,7 +1567,7 @@
 "hash": "2203c69050f8a3e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1515,7 +1600,7 @@
 "hash": "7068f3463b41f793",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1545,7 +1630,7 @@
 "hash": "5eeba3735da44256",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1575,7 +1660,7 @@
 "hash": "aa6caa6d5b739770",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1599,7 +1684,7 @@
 "hash": "9593b8aefe5c30b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1624,7 +1709,7 @@
 "hash": "f0cec3d68df3846e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1651,7 +1736,7 @@
 "hash": "a3107b46fc150409",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1679,7 +1764,7 @@
 "hash": "0992f94e6a8fcff9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1708,7 +1793,7 @@
 "hash": "6b0f0c6edf0fdb80",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1732,7 +1817,7 @@
 "hash": "e7c4796c093025fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
