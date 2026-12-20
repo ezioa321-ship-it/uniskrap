@@ -967,6 +967,175 @@
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
+"id": "0b1e310c2b24",
+"url": "https://www.zetech.ac.ke/admissions",
+"title": "Admissions",
+"uni": "I3130743347",
+"uni_name": "Zetech University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Check whether your selected programme accepts January applicants and confirm its application deadline with Admissions.",
+"Your application is processed for the next intake after your documents are complete.Is there an application deadline?"
+],
+"summary": "Find your programme, check the entry requirements and prepare to apply to Zetech University.",
+"facts": {
+"funding": "Competitive teams, sports scholarships, fitness facilities, health services and professional counselling support student wellbeing on and off the pitch.Student support"
+},
+"hash": "08cf973ce4e4f06b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "ddd013d8423d",
+"url": "https://www.zetech.ac.ke/programme/master-of-business-administration",
+"title": "Master Of Business Administration",
+"uni": "I3130743347",
+"uni_name": "Zetech University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Find University information, guidance and resources about master of business administration at Zetech University.",
+"facts": {
+"duration": "The Master of Business Administration takes two years (four semesters) to complete.",
+"funding": "Scholarships, financial aid and government funding guidance are published on the Scholarships & Financial Aid page — check eligibility criteria there before applying."
+},
+"hash": "c096f819e2a11256",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "f419f3ed5fb6",
+"url": "https://www.zetech.ac.ke/programmes/level/postgraduate",
+"title": "Postgraduate",
+"uni": "I3130743347",
+"uni_name": "Zetech University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"social-sciences",
+"engineering",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore Zetech University programmes in the postgraduate category and compare your next study pathway.",
+"facts": {},
+"hash": "0ec90d42a140f639",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "3510c4e22c7e",
+"url": "https://www.zetech.ac.ke/programmes/qualification/masters",
+"title": "Masters",
+"uni": "I3130743347",
+"uni_name": "Zetech University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"social-sciences",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore Zetech University programmes in the masters category and compare your next study pathway.",
+"facts": {},
+"hash": "696ab629549ec2c9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "ccfe5d09d2e3",
+"url": "https://www.zetech.ac.ke/programmes/qualification/phd",
+"title": "Phd",
+"uni": "I3130743347",
+"uni_name": "Zetech University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"social-sciences",
+"engineering",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore Zetech University programmes in the phd category and compare your next study pathway.",
+"facts": {},
+"hash": "a0cc738387c12de6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "8573de4c1626",
+"url": "https://www.zetech.ac.ke/tuition-fees",
+"title": "Tuition fees",
+"uni": "I3130743347",
+"uni_name": "Zetech University",
+"country": "KE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Review programme fee information and payment guidance before beginning your studies. Confirm the latest amounts with the University before making payment.",
+"facts": {
+"funding": "Explore tuition fees, programme costs, payment plans, scholarships, and financial support available at Zetech University.",
+"duration": "Duration: 6 Semesters"
+},
+"hash": "65c523028744c2e5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
 "id": "8e638ebf369c",
 "url": "https://laikipia.ac.ke/graduate-school",
 "title": "Graduate School",
@@ -2163,6 +2332,113 @@
 "first_seen": "2026-12-19T23:17:40+00:00",
 "last_checked": "2026-12-19T23:17:40+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "cfc0741fa2ed",
+"url": "https://au.ac.ke/admission-documents",
+"title": "Admission Documents – Busia Kenya",
+"uni": "I4405256813",
+"uni_name": "Alupe University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "School of Education and Social Sciences Holds Maiden Postgraduate Research Defense",
+"facts": {},
+"hash": "619d7c37effae03a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "6d2c1432f845",
+"url": "https://au.ac.ke/admissions-office",
+"title": "Admissions Office – Busia Kenya",
+"uni": "I4405256813",
+"uni_name": "Alupe University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Apply to Alupe University through the Admissions Portal, with guidance from the Admissions Office at every step.",
+"facts": {
+"funding": "Scholarships & HELB"
+},
+"hash": "0226ec1c3cf1e0da",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "4fa019d6f494",
+"url": "https://au.ac.ke/post-graduate",
+"title": "Post-Graduate – Busia Kenya",
+"uni": "I4405256813",
+"uni_name": "Alupe University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"public-health",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Postgraduate studies at Alupe University: master's and PG Diploma programmes, the Board of Postgraduate Studies, entry requirements and how to apply.",
+"facts": {
+"funding": "Scholarships, HELB & Bursaries",
+"duration": "Master’s programmes are usually planned for two years: coursework, then research and a thesis or project."
+},
+"hash": "12b2c52782c56784",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "9c892472e8cf",
+"url": "https://au.ac.ke/scholarships",
+"title": "HELB, UF – Busia Kenya",
+"uni": "I4405256813",
+"uni_name": "Alupe University",
+"country": "KE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Submit the application before the deadline and save your confirmation or reference number.",
+"Submit before the deadline",
+"Attach the supporting documents requested and submit to the office named in the notice before the deadline."
+],
+"summary": "Government scholarships, HELB loans, NG-CDF and county bursaries, disability support and University aid — who qualifies and how to apply.",
+"facts": {
+"funding": "Scholarships – HELB, UF"
+},
+"hash": "623c0bcd01938150",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
 "id": "b67c3379eab0",

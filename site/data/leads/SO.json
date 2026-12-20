@@ -128,5 +128,193 @@
 "first_seen": "2026-12-19T18:41:35+00:00",
 "last_checked": "2026-12-19T18:41:35+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "d8124702543d",
+"url": "https://salaam.edu.so/graduate-school/apply",
+"title": "Mogadishu, Somalia",
+"uni": "I4387154936",
+"uni_name": "Salaam University",
+"country": "SO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Salaam University is a leading private university in Mogadishu, Somalia. Founded in 2009, offering undergraduate and postgraduate programs across 8 faculties including Health Sciences, Medicine, Engineering, Economics, and more.",
+"facts": {},
+"hash": "373fac85ef16b5c7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "2c318bc7af60",
+"url": "https://salaam.edu.so/graduate-school/programs/unisza-master-law",
+"title": "Master of Law (LLM)",
+"uni": "I4387154936",
+"uni_name": "Salaam University",
+"country": "SO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A research-based Master of Law from UniSZA Faculty of Law and International Relations.",
+"facts": {
+"duration": "Law · 2-4 years · Online"
+},
+"hash": "8dca95eed5f266bb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "e5c6ede8f248",
+"url": "https://salaam.edu.so/graduate-school/programs/unisza-phd-arabic",
+"title": "Doctor of Philosophy in Arabic Language Studies",
+"uni": "I4387154936",
+"uni_name": "Salaam University",
+"country": "SO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A research PhD in Arabic Language Studies from UniSZA.",
+"facts": {
+"duration": "Languages · 3-5 years · Online"
+},
+"hash": "5c7d6f7e0bf1ca0d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "99ea3bc78af8",
+"url": "https://salaam.edu.so/graduate-school/programs/unisza-phd-economics",
+"title": "Doctor of Philosophy in Economics",
+"uni": "I4387154936",
+"uni_name": "Salaam University",
+"country": "SO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A research PhD in Economics covering development economics, macroeconomics, and econometrics from UniSZA.",
+"facts": {
+"duration": "Business · 3-5 years · Online"
+},
+"hash": "c2ae263da8d107d4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "8d6096f0f6c4",
+"url": "https://salaam.edu.so/graduate-school/programs/unisza-phd-english",
+"title": "Doctor of Philosophy in English Language Studies",
+"uni": "I4387154936",
+"uni_name": "Salaam University",
+"country": "SO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A research PhD in English Language Studies from UniSZA.",
+"facts": {
+"duration": "Languages · 3-5 years · Online"
+},
+"hash": "c1dfb2545c048991",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "935e874a1a6d",
+"url": "https://salaam.edu.so/graduate-school/programs/unisza-phd-law",
+"title": "Doctor of Philosophy in Law",
+"uni": "I4387154936",
+"uni_name": "Salaam University",
+"country": "SO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A research PhD in Law from UniSZA Faculty of Law and International Relations.",
+"facts": {
+"duration": "Law · 3-5 years · Online"
+},
+"hash": "e32e1bf9aae0585c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "ff3283c95950",
+"url": "https://uohs.edu.so/postgraduate-programs",
+"title": "Postgraduate Programs",
+"uni": "I4392021132",
+"uni_name": "University of Health Sciences",
+"country": "SO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"public-health",
+"nutrition",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"DEADLINE::01 August, 2025"
+],
+"summary": "The program trains professionals to assess community nutritional needs, design and manage large-scale nutrition programs, advocate for health-promoting food policies, and conduct research on population-level dietary patterns.",
+"facts": {
+"duration": "Duration: 2 years"
+},
+"hash": "a81aed8856012661",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-20T05:22:17+00:00",
+"last_changed": "2026-12-20T05:22:17+00:00"
 }
 ]
