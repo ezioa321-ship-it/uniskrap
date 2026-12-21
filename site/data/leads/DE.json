@@ -504,7 +504,7 @@
 "hash": "d6faf2cab550d0be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -529,7 +529,7 @@
 "hash": "138c26c07e0208b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2094,7 +2094,7 @@
 "hash": "5adc14c43e64f93e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -5697,7 +5697,7 @@
 "hash": "8c9ac1b4ffa2ce3a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -8936,6 +8936,35 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
+"id": "8721963db230",
+"url": "https://muthesius-kunsthochschule.de/2026/04/20/jetzt_bewerben",
+"title": "Jetzt bewerben für das Kunst- und Designstudium – Muthesius Kunsthochschule : Muthesius Kunsthochschule",
+"uni": "I4210086993",
+"uni_name": "Muthesius University of Fine Arts and Design",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Wer ab dem Sommersemester 2027 an der Muthesius Kunsthochschule in Kiel studieren möchte, kann sich vom 1. bis 15. November dafür bewerben.",
+"Zum Wintersemester können alle diese Studiengänge belegt werden; zum Sommersemester, das im April 2027 beginnt, können ausschließlich Design-Studiengänge belegt werden.",
+"Wintersemester 2026/2027",
+"Semesterzeitraum: 01.10.2026- 31.03.2027"
+],
+"summary": "Wer ab dem Sommersemester 2027 an der Muthesius Kunsthochschule in Kiel studieren möchte, kann sich vom 1. bis 15. November dafür bewerben.",
+"facts": {},
+"hash": "5e576dcfb74ef415",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
 "id": "52e3b69f0088",
 "url": "https://www.hshl.de/en/studying/en-study-programs/en-masters-programs/sustainable-materials-engineering",
 "title": "Sustainable Materials Engineering",
@@ -9753,6 +9782,84 @@
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
+"id": "4d10d5052f86",
+"url": "https://www.hks-ottersberg.de/EN/study/funding_financial_support.php",
+"title": "Funding and Financial Support",
+"uni": "I4210097589",
+"uni_name": "Hochschule für Künste im Sozialen",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "International students can apply to numerous organisations for grants or scholarships, such as DAAD, political foundations, religious organisations, or business and industry organisations in your country or internationally.",
+"facts": {
+"funding": "International students can apply to numerous organisations for grants or scholarships, such as DAAD, political foundations, religious organisations, or business and industry organisations in your country or internationally."
+},
+"hash": "6748dde229b9a19c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "77cf4538c4ce",
+"url": "https://www.hks-ottersberg.de/EN/study/master",
+"title": "Fine Arts and Performing Arts in Society",
+"uni": "I4210097589",
+"uni_name": "Hochschule für Künste im Sozialen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"education"
+],
+"intake_2027": false,
+"snippets": [
+"Application deadline WiSe 26/27"
+],
+"summary": "The Master's programme in Arts and Community (M.A./M.F.A.) at HKS Ottersberg has a profile that is unique in Germany.",
+"facts": {
+"duration": "The programme can be completed in one year of full-time studies or in two years of part-time studies and is organised in block weeks."
+},
+"hash": "e90ec058d9b2bcd9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "428e3f7f315f",
+"url": "https://www.hks-ottersberg.de/EN/study/master/applikation",
+"title": "Applikation – Arts and Community",
+"uni": "I4210097589",
+"uni_name": "Hochschule für Künste im Sozialen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application deadline: 20 June 2025 (winter semester 2025/2026).",
+"Application deadline WiSe 26/27"
+],
+"summary": "The Master's programme in Arts and Community at HKS Ottersberg is unique in Germany and offers an interdisciplinary education with two specialisations:",
+"facts": {},
+"hash": "02f7325fad953b31",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
 "id": "61ff5ecf7f05",
 "url": "https://www.allensbach-hochschule.de/master/MBA-engineering-management",
 "title": "Fernstudium zum Master of Business Adminstration (MBA) mit Vertiefung Engineering Management – Allensbach Hochschule",
@@ -10261,6 +10368,68 @@
 "first_seen": "2026-12-18T23:56:24+00:00",
 "last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "ae7cee37ba34",
+"url": "https://www.hff-muc.de/de_DE/bewerbung",
+"title": "Bewerbung – HFF München",
+"uni": "I4210103811",
+"uni_name": "University of Television and Film Munich",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Das Bewerbungsverfahren für das Wintersemester 2027/2028 beginnt am 01.12.2026 und endet am 01.03.2027.",
+"Der Bewerbungszeitraum für das jährliche Aufnahmeverfahren der HFF München beginnt am 01.12.2026 und endet am 01.03. 2027 (Ausschlussfrist).",
+"Der nächste Tag der offenen Tür findet am 16. Januar 2027 statt.",
+"Das nächste Bewerbungsverfahren beginnt ab 01.12.2026 und endet am 01.03.2027(Ausschlussfrist)."
+],
+"summary": "Mehr zu diesem Thema, weiteren News und Infos zum Studium an der HFF München gibt es hier.",
+"facts": {
+"duration": "Die Regelstudienzeit beträgt 8 Semester.",
+"funding": "Informationen zu Stipendien erhalten Sie beim Studierendenwerk München: https://www.studentenwerk-muenchen.de/beratungsnetzwerk/stipendienberatung/"
+},
+"hash": "725d27387972633a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "35d24d896d87",
+"url": "https://www.hff-muc.de/de_DE/presse-landingpage",
+"title": "Aktuelle Pressemitteilungen – HFF München",
+"uni": "I4210103811",
+"uni_name": "University of Television and Film Munich",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Vor Ort und online: Tag der offenen Tür an der HFF München am 16. Januar 2027 von 9.30 Uhr bis 16.00 Uhr",
+"Vor Ort und online Tag der offenen Tür an der HFF München am 16. Januar 2027 von 9.30 Uhr bis 16.00 Uhr",
+"Tag der offenen Tür 2027 an der HFF München erneut hybrid / Einen ganzen Tag lang gibt es Vorstellungen aller Bachelor- und Master-Studienrichtungen an der Münchner Filmhochschule / Regie (dokumentarisch und fiktional), Produktion, Drehbuch, Kamera, VFX, Montage und Serial Storytelling / Zusätzlich ",
+"München, 16.12.2026 – Am 16. Januar 2027 ist wieder Tag der offenen Tür an der Hochschule für Fernsehen und Film (HFF) München, an der u.a."
+],
+"summary": "Mehr zu diesem Thema, weiteren News und Infos zum Studium an der HFF München gibt es hier.",
+"facts": {
+"duration": "50 Jahre HFF München",
+"funding": "NOT LIKE OTHER DRONES ist eine Ausstellung im Rahmen des „Stipendium Medienkunst der HFF München ermöglicht durch die Kirch Stiftung mit Unterstützung von Frau Regina Hesselberger“ erarbeitet von HFF-Drehbuch-Studentin Inés Peyser-Kreis."
+},
+"hash": "9aa4c680ee46414f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "311f5731c90f",
@@ -12544,6 +12713,142 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "da3ead14046f",
+"url": "https://www.hmt-rostock.de/studium/bewerbung",
+"title": "Bewerbung – hmt Hochschule für Musik und Theater Rostock",
+"uni": "I4210127219",
+"uni_name": "Rostock University of Music and Theatre",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Ausnahme Schauspiel für das Sommersemester 2027: 1. Mai bis 25. September 2026",
+"Studienbeginn Sommersemester 2027:",
+"Institut für Musik: 11. - 13. Januar 2027",
+"Institut für Schauspiel: 04.-08. Januar 2027 (Runde 2)/29. und 30. Januar (Runde 3)"
+],
+"summary": "Musik, Schauspiel, Lehramt Musik und Lehramt Theater sowie Musikwissenschaft studieren. Mit ihrem vielfältigen Veranstaltungsprogramm bereichert die hmt Rostock maßgeblich das kulturelle Leben der Stadt und Region.",
+"facts": {
+"duration": "Ich bin unter 18 Jahre alt."
+},
+"hash": "41b202cd4aa2e9ea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "5d7e8f8e47de",
+"url": "https://www.hmt-rostock.de/studium/stipendien",
+"title": "Stipendien – hmt Hochschule für Musik und Theater Rostock",
+"uni": "I4210127219",
+"uni_name": "Rostock University of Music and Theatre",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Die Bewerbungsphase für Projekte im Jahr 2027 läuft bis zum 19.Juli 2026 23:59 Uhr."
+],
+"summary": "Für Studierende der hmt Rostock gibt es spezielle Stipendienangebote. Dies sind das Deutschlandstipendium, das Caspar-David-Friedrich-Stipendium sowie die Förderungen durch die Horst-Rahe-Stiftung, die Ad-Infinitum-Foundation und die Studienstiftung des deutschen Volkes.",
+"facts": {
+"funding": "Stipendien für Studierende der hmt",
+"duration": "Von der Bewerbung ausgeschlossen sind in der Regel Bewerber/Bewerberinnen, die für ein Zweitstudium immatrikuliert oder älter als 32 Jahre sind."
+},
+"hash": "af1aba0331bb7d6a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "c4f21d11cdb6",
+"url": "https://www.hmt-rostock.de/studium/studiengaenge/master/master-of-arts/musikwissenschaft-1",
+"title": "Musikwissenschaft – hmt Hochschule für Musik und Theater Rostock",
+"uni": "I4210127219",
+"uni_name": "Rostock University of Music and Theatre",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Musik, Schauspiel, Lehramt Musik und Lehramt Theater sowie Musikwissenschaft studieren. Mit ihrem vielfältigen Veranstaltungsprogramm bereichert die hmt Rostock maßgeblich das kulturelle Leben der Stadt und Region.",
+"facts": {
+"duration": "Regelstudienzeit: 4 Semester in Vollzeit"
+},
+"hash": "29506868120445cb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "b502bb615dbe",
+"url": "https://www.hmt-rostock.de/studium/studiengaenge/master/master-of-music/studierende-im-master-opernstudio-1",
+"title": "Studierende im Master Opernstudio – hmt Hochschule für Musik und Theater Rostock",
+"uni": "I4210127219",
+"uni_name": "Rostock University of Music and Theatre",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Musik, Schauspiel, Lehramt Musik und Lehramt Theater sowie Musikwissenschaft studieren. Mit ihrem vielfältigen Veranstaltungsprogramm bereichert die hmt Rostock maßgeblich das kulturelle Leben der Stadt und Region.",
+"facts": {
+"funding": "Yehudi Menuhin Live Music Now Rostock, Giovanni-Omodeo-Stipendium"
+},
+"hash": "dc43fcb8ccbbaeaa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "0a0b93df5c4e",
+"url": "https://www.hmt-rostock.de/studium/wettbewerbe/die-jury",
+"title": "Die Jury – hmt Hochschule für Musik und Theater Rostock",
+"uni": "I4210127219",
+"uni_name": "Rostock University of Music and Theatre",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die hmt Rostock vergibt jedes Jahr Preise an seine Studierenden im Rahmen zweier Wettbewerbe.",
+"facts": {
+"funding": "Ausgezeichnet mit internationalen Preisen und Stipendien, u.",
+"duration": "Über 20 Jahre lehrte sie als Honorarprofessorin in Berlin und leitet eine Liedklasse in Rostock."
+},
+"hash": "b8303b008bde024b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
 "id": "18f9e2c31012",
 "url": "https://www.hfg-offenbach.de/en/pages/doctorate",
 "title": "HfG Offenbach – Doctorate",
@@ -14236,7 +14541,7 @@
 "hash": "bdd479b91ead758d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-19T05:34:39+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -14261,7 +14566,7 @@
 "hash": "31a82f2549fb3252",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-19T05:34:39+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -14772,6 +15077,80 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "c14d5691814c",
+"url": "https://www.hsf.sachsen.de/studium/masterstudiengaenge/public-governance-berufsbegleitend/bewerbung-und-zulassung",
+"title": "Bewerbung und Zulassung",
+"uni": "I4210141393",
+"uni_name": "Hochschule Meißen (FH) und Fortbildungszentrum",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "e93b4121aa101a2a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "068cd0160c54",
+"url": "https://www.hsf.sachsen.de/studium/masterstudiengaenge/public-law-berufsbegleitend/bewerbung-und-zulassung",
+"title": "Bewerbung und Zulassung",
+"uni": "I4210141393",
+"uni_name": "Hochschule Meißen (FH) und Fortbildungszentrum",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Die Ausschreibung für das Immatrikulationsjahr 2027 erfolgt im Februar 2027."
+],
+"summary": "an einer deutschen Hochschule oder Fachhochschule ein mindestens dreijähriges Studium mit mindestens 45 ECTS für fachtheoretische Module in den Rechtswissenschaften bzw.",
+"facts": {
+"duration": "an einer deutschen Hochschule oder Fachhochschule ein mindestens dreijähriges Studium mit mindestens 45 ECTS für fachtheoretische Module in den Rechtswissenschaften bzw."
+},
+"hash": "6e97d0e78c82d0b9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "3c3a13becc33",
+"url": "https://www.hsf.sachsen.de/studium/masterstudiengaenge/public-service-innovation-berufsbegleitend/bewerbung-und-zulassung",
+"title": "Bewerbung und Zulassung",
+"uni": "I4210141393",
+"uni_name": "Hochschule Meißen (FH) und Fortbildungszentrum",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Die Ausschreibung für das Immatrikulationsjahr 2027 erfolgt im Februar 2027."
+],
+"summary": "an einer deutschen Hochschule oder Fachhochschule ein mindestens dreijähriges Studium in den Bereichen Verwaltungswissenschaften, Wirtschaftswissenschaften oder Informatik einschließlich Verwaltungs- und Wirtschaftsinformatik, mit mindestens der Note „befriedigend“ abgeschlossen hat oder im Ranglist",
+"facts": {},
+"hash": "5a521db0ebe2be0a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "b9ee08603458",
@@ -16865,7 +17244,7 @@
 "hash": "99275c4870983877",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -17609,6 +17988,148 @@
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
+"id": "c8dc1953b113",
+"url": "https://gesundheitscampus.hochschule-bochum.de/studium/bewerbung/master-studiengaenge-mit-nc",
+"title": "Master-Studiengänge mit NC – Hochschule Bochum",
+"uni": "I4405253344",
+"uni_name": "Bochum University of Applied Sciences Health Campus",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die Hochschule bietet außerdem weitere Masterstudiengänge ohne NC an - informieren Sie sich gerne hier über zulassungsfreie Master.",
+"facts": {},
+"hash": "2991ecdb5b783b24",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "ee9b15a23b23",
+"url": "https://gesundheitscampus.hochschule-bochum.de/studium/bewerbung/master-studiengaenge-zulassungsfrei-ohne-nc",
+"title": "Master-Studiengänge zulassungsfrei (ohne NC) – Hochschule Bochum",
+"uni": "I4405253344",
+"uni_name": "Bochum University of Applied Sciences Health Campus",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"für die freie Einschreibung zum SoSe 2027"
+],
+"summary": "Derzeit stehen die folgenden, zulassungsfreien Master-Studiengänge (ohne NC) bereit, in die Studieninteressierte sich ohne die Teilnahme an einem Auswahlverfahren einschreiben können:",
+"facts": {},
+"hash": "16361ca9d0615ad1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "54ff5f75851e",
+"url": "https://gesundheitscampus.hochschule-bochum.de/studium/bewerbung/uebersicht-bewerbung",
+"title": "Übersicht Bewerbung – Hochschule Bochum",
+"uni": "I4405253344",
+"uni_name": "Bochum University of Applied Sciences Health Campus",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Bewerbungsstart für das SoSe 2027: Anfang Dezember 2026"
+],
+"summary": "Hier finden Sie ausführliche Informationen zu verschiedensten Themen rund um die Bewerbung um einen Studienplatz.",
+"facts": {},
+"hash": "3659a6186d057f67",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "50306242b95a",
+"url": "https://gesundheitscampus.hochschule-bochum.de/studium/promotion/einschreibung-in-promotion",
+"title": "Einschreibung in Promotion – Hochschule Bochum",
+"uni": "I4405253344",
+"uni_name": "Bochum University of Applied Sciences Health Campus",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Während Ihres Promotionsvorhabens müssen Sie sowohl an unserer Hochschule, als auch am Promotionskolleg NRW immatrikuliert sein.",
+"facts": {},
+"hash": "1ca68f9861217776",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "f3f65ca2ab18",
+"url": "https://gesundheitscampus.hochschule-bochum.de/studium/unser-studienangebot/msc-hebammenwissenschaft/studienvoraussetzungen-hebammenwissenschaft-master",
+"title": "Studienvoraussetzungen Hebammenwissenschaft Master – Hochschule Bochum",
+"uni": "I4405253344",
+"uni_name": "Bochum University of Applied Sciences Health Campus",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Im Folgenden werden Ihnen die für den Studiengang genannten Voraussetzungen einzeln ausführlich beschrieben, die allesamt zu erfüllen sind.",
+"facts": {
+"duration": "ein Hochschulabschluss auf Bachelorniveau mit mindestens 210 ECTS-Punkten in Hebammenwissenschaft, Hebammenkunde oder einem gleichwertigen hebammenwissenschaftlichen oder bezugswissenschaftlichen Studiengang (Möglichkeiten mit 180 ECTS siehe unten)"
+},
+"hash": "862bb53f8df7f18c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "3d7844509e41",
+"url": "https://gesundheitscampus.hochschule-bochum.de/studium/unser-studienangebot/msc-hebammenwissenschaft/uebersicht-master-hebammenwissenschaft",
+"title": "Übersicht Master Hebammenwissenschaft – Hochschule Bochum",
+"uni": "I4405253344",
+"uni_name": "Bochum University of Applied Sciences Health Campus",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Übersicht für das Sommersemester 2027 – 3. Fachsemester",
+"Studienstart Sommersemester 2027",
+"Übersicht für das Sommersemester 2027 – 1. Fachsemester"
+],
+"summary": "Zum Sommersemester 2026 erweitern wir unser Studienangebot um den konsekutiven Masterstudiengang „Hebammenwissenschaft“ an der Hochschule Bochum.",
+"facts": {},
+"hash": "2d5770be60a5f400",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
 "id": "8fb3a9afda90",
 "url": "https://www.carl-remigius.de/studium/medizin-und-pflegepaedagogik-90-master",
 "title": "Medizin- und Pflegepädagogik, M.A. Berufsbegleitend",
@@ -18172,6 +18693,123 @@
 "first_seen": "2026-12-18T23:56:24+00:00",
 "last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "27979fd83556",
+"url": "https://www.ihl.eu/online-bewerbung",
+"title": "Online-Bewerbung",
+"uni": "I4405259449",
+"uni_name": "Internationale Hochschule Liebenzell",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Bewerbungen für das Wintersemester 2026/2027 sind ab dem 01.11.2025 möglich."
+],
+"summary": "(Bewerbungen für den Studiengang Theologie/Deutsch (mit Anteilen von Deutsch als Zweitsprache) vorbehaltlich der Akkreditierung und staatlichen Anerkennung des Studiengangs.)",
+"facts": {},
+"hash": "b4009479fd9c1252",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "d103c49b16d9",
+"url": "https://www.ihl.eu/studium/bewerbung",
+"title": "Bewerbung & Voraussetzungen – Studium an der IHL",
+"uni": "I4405259449",
+"uni_name": "Internationale Hochschule Liebenzell",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Unser Bewerbungsportal öffnet am 15. Januar 2027. Ab diesem Tag kannst du deine Unterlagen ganz einfach online einreichen.",
+"Im September 2027 geht es los – wir freuen uns auf dich!"
+],
+"summary": "Alle Infos zu Voraussetzungen, Fristen und dem Ablauf deiner Online-Bewerbung für unsere Bachelor- und Masterstudiengänge.",
+"facts": {},
+"hash": "15a6b5c77c8a4b65",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "30bc78d66f7b",
+"url": "https://www.ihl.eu/studium/bewerbung-2",
+"title": "Online-Bewerbung",
+"uni": "I4405259449",
+"uni_name": "Internationale Hochschule Liebenzell",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Bewerbungen für das Wintersemester 2026/2027 sind ab dem 01.11.2025 möglich."
+],
+"summary": "(Bewerbungen für den Studiengang Theologie/Deutsch (mit Anteilen von Deutsch als Zweitsprache) vorbehaltlich der Akkreditierung und staatlichen Anerkennung des Studiengangs.)",
+"facts": {},
+"hash": "cd512fbf45dddb69",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "c426c15e5341",
+"url": "https://www.ihl.eu/studium/bewerbung/bewerbungsverfahren",
+"title": "Bewerbungsverfahren",
+"uni": "I4405259449",
+"uni_name": "Internationale Hochschule Liebenzell",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Wir freuen uns, dass Sie sich für ein Studium an der Internationalen Hochschule Liebenzell interessieren.",
+"facts": {},
+"hash": "c842bf67ec60c41c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "a2849de3f26b",
+"url": "https://www.ihl.eu/studium/bewerbung/voraussetzungen",
+"title": "Voraussetzungen für das Studium an der IHL",
+"uni": "I4405259449",
+"uni_name": "Internationale Hochschule Liebenzell",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Als staatlich anerkannte Hochschule in Baden-Württemberg gelten für die IHL die offiziellen Zulassungsvoraussetzungen des Landes.",
+"facts": {},
+"hash": "a8f8a732b8e31253",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "6a5e2b2e376a",
@@ -19013,7 +19651,7 @@
 "hash": "b9ea985b307fcf7a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -21769,7 +22407,7 @@
 "hash": "c6dc8de8409f6298",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {

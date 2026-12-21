@@ -732,7 +732,7 @@
 "hash": "5252783d79711449",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -759,7 +759,7 @@
 "hash": "6a1ae783ee0d83c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -787,7 +787,7 @@
 "hash": "040890f8e5e0cd96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -813,7 +813,7 @@
 "hash": "9f62c37c27d09ef7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -842,7 +842,7 @@
 "hash": "8ec22d20d51519f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -870,7 +870,7 @@
 "hash": "0682c180ac26820c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1013,7 +1013,7 @@
 "hash": "b7828745e47560cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1890,6 +1890,28 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "8f17b5c095cb",
+"url": "https://www.nnak.or.ke/i-am-not-a-doctor-i-am-a-nurse",
+"title": "I AM NOT A DOCTOR, I AM A NURSE",
+"uni": "I4210119357",
+"uni_name": "National Nurses Association of Kenya",
+"country": "KE",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "– when you provide life-saving actions and the patient’s relatives say “thank you DOCTOR”, tell them “I AM A NURSE”",
+"facts": {},
+"hash": "f659aab9fddc84ef",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
 "id": "86ffaaaeb7ce",
 "url": "https://teau.ac.ke/admissions",
 "title": "Admissions | Apply to The East African University (TEAU)",
@@ -2249,6 +2271,181 @@
 "first_seen": "2026-12-20T18:40:59+00:00",
 "last_checked": "2026-12-20T18:40:59+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "b3697883c74b",
+"url": "https://mnu.ac.ke/masters-programmes/master-of-business-administration-marketing",
+"title": "Master of Business Administration (Marketing)",
+"uni": "I4405252454",
+"uni_name": "Mama Ngina University College",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"ACADEMIC DATES: 2026-2027",
+"ALMANAC: 2026-2027",
+"MNUC Strategic Plan (2023-2027) Audio",
+"https://mnu.ac.ke/wp-content/uploads/2025/01/Mama-Ngina-University-College-Strategic-Plan-2022-2027.mp3"
+],
+"summary": "A holder of a bachelor’s degree with at least upper second class honors degree of any recognized university.",
+"facts": {},
+"hash": "034217dcf166b3db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "ff20477378d4",
+"url": "https://mnu.ac.ke/masters-programmes/master-of-business-administration-project-management",
+"title": "Master of Business Administration (Project Management)",
+"uni": "I4405252454",
+"uni_name": "Mama Ngina University College",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"ACADEMIC DATES: 2026-2027",
+"ALMANAC: 2026-2027",
+"MNUC Strategic Plan (2023-2027) Audio",
+"https://mnu.ac.ke/wp-content/uploads/2025/01/Mama-Ngina-University-College-Strategic-Plan-2022-2027.mp3"
+],
+"summary": "A holder of a bachelor’s degree with at least upper second class honors degree of any recognized university.",
+"facts": {},
+"hash": "c9113de90c861519",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "86cf1331af0e",
+"url": "https://mnu.ac.ke/masters-programmes/master-of-business-administration-project-management-2",
+"title": "Master of Business Administration (Project Management)",
+"uni": "I4405252454",
+"uni_name": "Mama Ngina University College",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"ACADEMIC DATES: 2026-2027",
+"ALMANAC: 2026-2027",
+"MNUC Strategic Plan (2023-2027) Audio",
+"https://mnu.ac.ke/wp-content/uploads/2025/01/Mama-Ngina-University-College-Strategic-Plan-2022-2027.mp3"
+],
+"summary": "A holder of a bachelor’s degree with at least upper second class honors degree of any recognized university.",
+"facts": {},
+"hash": "1b71f13d67b98cc9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "52deca9b8964",
+"url": "https://mnu.ac.ke/masters-programmes/master-of-environmental-science",
+"title": "Master of Environmental Science",
+"uni": "I4405252454",
+"uni_name": "Mama Ngina University College",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"ACADEMIC DATES: 2026-2027",
+"ALMANAC: 2026-2027",
+"MNUC Strategic Plan (2023-2027) Audio",
+"https://mnu.ac.ke/wp-content/uploads/2025/01/Mama-Ngina-University-College-Strategic-Plan-2022-2027.mp3"
+],
+"summary": "Bachelor of Environmental Studies and Community Development",
+"facts": {},
+"hash": "ee35129508a26538",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "d5e9d19a9894",
+"url": "https://mnu.ac.ke/masters-programmes/master-of-environmental-studies-climate-change-and-sustainability",
+"title": "Master of (Climate Change and Environmental Sustainability)",
+"uni": "I4405252454",
+"uni_name": "Mama Ngina University College",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"environment",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"ACADEMIC DATES: 2026-2027",
+"ALMANAC: 2026-2027",
+"MNUC Strategic Plan (2023-2027) Audio",
+"https://mnu.ac.ke/wp-content/uploads/2025/01/Mama-Ngina-University-College-Strategic-Plan-2022-2027.mp3"
+],
+"summary": "Bachelor of Environmental Studies and Community Development",
+"facts": {},
+"hash": "bd2f0c4ece71ea3d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "91e2f60cabfc",
+"url": "https://mnu.ac.ke/masters-programmes/masters-of-economics",
+"title": "Masters of Economics(Finance)",
+"uni": "I4405252454",
+"uni_name": "Mama Ngina University College",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"ACADEMIC DATES: 2026-2027",
+"ALMANAC: 2026-2027",
+"MNUC Strategic Plan (2023-2027) Audio",
+"https://mnu.ac.ke/wp-content/uploads/2025/01/Mama-Ngina-University-College-Strategic-Plan-2022-2027.mp3"
+],
+"summary": "Mama Ngina University College is a Constituent College of Kenyatta University",
+"facts": {},
+"hash": "ea48c91bd4c71a06",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "069f5211111e",

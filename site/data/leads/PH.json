@@ -52,7 +52,7 @@
 "hash": "1f88149135e6c2be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -80,7 +80,7 @@
 "hash": "a87a2494305f6d72",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -104,7 +104,7 @@
 "hash": "cec223b1d62f02ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -130,7 +130,7 @@
 "hash": "730e48557d378dca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -154,7 +154,7 @@
 "hash": "3f65e715e03b96d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -307,7 +307,7 @@
 "hash": "9d69b70cc639567a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2335,6 +2335,30 @@
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
+"id": "936d5cf1d8b7",
+"url": "https://www.cmc.edu.ph/admissions/enrollment-process",
+"title": "Enrollment Process",
+"uni": "I4210123358",
+"uni_name": "Central Mindanao Colleges",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"ACADEMIC YEAR 2026–2027"
+],
+"summary": "View CMC enrollment procedures for incoming college freshmen, transferees, continuing students, and Graduate School applicants.",
+"facts": {},
+"hash": "945556e7e11835ad",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
 "id": "972cf8b23465",
 "url": "https://lyceum.edu.ph/graduate-school",
 "title": "Graduate School",
@@ -3493,7 +3517,7 @@
 "hash": "ee2f205fcdd2258e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -3521,7 +3545,7 @@
 "hash": "ee2f205fcdd2258e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -3600,6 +3624,32 @@
 "first_seen": "2026-12-20T12:40:24+00:00",
 "last_checked": "2026-12-20T12:40:24+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "86a0bc173670",
+"url": "https://www.lipacitycolleges.edu.ph/family/admission.php",
+"title": "Admission, Enrollment & Scholarship – LCC Silvercrest",
+"uni": "I4405279415",
+"uni_name": "Lipa City Colleges",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "FOR INCOMING NEW STUDENTS & TRANSFEREES - PRE-SCHOOL & GRADE SCHOOL | JUNIOR HIGH SCHOOL",
+"facts": {
+"funding": "01 — Academic Scholarship Program"
+},
+"hash": "c65508d6fe079a43",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "9550c2b81ab0",
@@ -3790,7 +3840,7 @@
 "hash": "3b08d70d6b0ca7b7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -4359,6 +4409,28 @@
 "first_seen": "2026-12-20T23:49:36+00:00",
 "last_checked": "2026-12-20T23:49:36+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "68ff336c8509",
+"url": "https://www.panpacificu.edu.ph/admission-enrollment",
+"title": "Admission & Enrollment",
+"uni": "I4405280891",
+"uni_name": "Panpacific University",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "01b9bd74b41fcc80",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "92dc52dfaf99",

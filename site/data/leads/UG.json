@@ -22,7 +22,7 @@
 "hash": "2ab864b661c477a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -49,11 +49,11 @@
 "facts": {
 "duration": "A certificate obtained after 2 years of post UCE study;"
 },
-"hash": "c4cc480e9062e7e6",
+"hash": "07910a8ba0942bfe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
-"last_changed": "2026-12-19T05:31:29+00:00"
+"last_checked": "2026-12-21T06:01:27+00:00",
+"last_changed": "2026-12-21T06:01:27+00:00"
 },
 {
 "id": "c8ff2724f148",
@@ -658,7 +658,7 @@
 "hash": "d2cf78d9071d6c92",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -893,7 +893,7 @@
 "hash": "6923a49628a81b25",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -946,6 +946,229 @@
 "first_seen": "2026-12-18T05:41:42+00:00",
 "last_checked": "2026-12-19T23:20:54+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "8713734f4d40",
+"url": "https://slau.ac.ug/?pagename=programmes",
+"title": "(SLAU)",
+"uni": "I4210118928",
+"uni_name": "St. Lawrence University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"social-sciences",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "SLAU academic programmes 2025/2026 — 45+ programmes across 4 faculties. Filter by level, search by name, apply directly from each programme.",
+"facts": {},
+"hash": "7104e3a34d9248c4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "f12aa2ad72bd",
+"url": "https://teamuniversity.ac.ug/apply",
+"title": "Online Application",
+"uni": "I4210145961",
+"uni_name": "Team University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"public-health",
+"computer-science",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Apply online to TEAM University Kampala - one form for all programmes, all study modes. Takes about 15 minutes.",
+"facts": {},
+"hash": "5adb76fbd345cec3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "960142e1266a",
+"url": "https://teamuniversity.ac.ug/programmes/master-arts-economics",
+"title": "Master of Arts in Economics",
+"uni": "I4210145961",
+"uni_name": "Team University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Course objectives At the end of the course students will be able to; Provide a formal (mathematical) introduction to some of the main principles and ideas of...",
+"facts": {
+"funding": "Bursaries, scholarships and staggered payment plans are available.",
+"tuition": "Application fee UGX 60,000 or USD 20. Get the full fee structure",
+"duration": "MADSMaster of Arts in Development Studies2 academic years / 4 semesters"
+},
+"hash": "8d43b1ca5673700c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "620157947ed4",
+"url": "https://teamuniversity.ac.ug/programmes/master-business-administration",
+"title": "Master of Business Administration",
+"uni": "I4210145961",
+"uni_name": "Team University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Edmonds, T. P., Edmonds, C. T., Edmonds, M. A., Edmonds, J. E., & Olds, P. R. (2021). Fundamental financial accounting concepts. McGraw-Hill. Kimmel, P. D...",
+"facts": {
+"funding": "Bursaries, scholarships and staggered payment plans are available.",
+"tuition": "Application fee UGX 60,000 or USD 20. Get the full fee structure",
+"duration": "MADSMaster of Arts in Development Studies2 academic years / 4 semesters"
+},
+"hash": "ed0dfdc9367681b0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "ecb00b69e74e",
+"url": "https://teamuniversity.ac.ug/programmes/master-information-systems",
+"title": "Master of Information Systems",
+"uni": "I4210145961",
+"uni_name": "Team University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Getting to know your data Collecting & cleaning data Data warehousing & online analytical processing (OLAP) 7hrs Association rule mining 7 Predictive...",
+"facts": {
+"funding": "Bursaries, scholarships and staggered payment plans are available.",
+"tuition": "Application fee UGX 60,000 or USD 20. Get the full fee structure",
+"duration": "MADSMaster of Arts in Development Studies2 academic years / 4 semesters"
+},
+"hash": "e1368717d6c20611",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "87a6b5c3e474",
+"url": "https://teamuniversity.ac.ug/programmes/master-science-finance",
+"title": "Master of Science in Finance",
+"uni": "I4210145961",
+"uni_name": "Team University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "The Masters of Science in Finance (MSCF) offers high level graduates, whose background may not necessarily be in finance, a unique opportunity to gain...",
+"facts": {
+"funding": "Bursaries, scholarships and staggered payment plans are available.",
+"tuition": "Application fee UGX 60,000 or USD 20. Get the full fee structure",
+"duration": "MADSMaster of Arts in Development Studies2 academic years / 4 semesters"
+},
+"hash": "bb72d3eaffa9ac0d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "22586fb3c558",
+"url": "https://teamuniversity.ac.ug/programmes/master-science-public-health",
+"title": "Master of Science in Public Health",
+"uni": "I4210145961",
+"uni_name": "Team University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"public-health"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "The Msc.PH course of Team University is designed for the graduates to be responsive to the public health concerns and needs of individuals and communities...",
+"facts": {
+"funding": "Bursaries, scholarships and staggered payment plans are available.",
+"tuition": "Application fee UGX 60,000 or USD 20. Get the full fee structure",
+"duration": "MADSMaster of Arts in Development Studies2 academic years / 4 semesters"
+},
+"hash": "54c47f46eb20a2f5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "c0318bd4675f",
+"url": "https://teamuniversity.ac.ug/programmes/postgraduate-diploma-finance",
+"title": "Postgraduate Diploma in Finance",
+"uni": "I4210145961",
+"uni_name": "Team University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "The Post Graduate Diploma in Finance (PGDF) offers high level graduates, whose background may not necessarily be in finance, a unique opportunity to gain...",
+"facts": {
+"funding": "Bursaries, scholarships and staggered payment plans are available.",
+"tuition": "Application fee UGX 60,000 or USD 20. Get the full fee structure",
+"duration": "PGDBAPostgraduate Diploma in Business Administration9 months / two semesters"
+},
+"hash": "089c9b228449cbb3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "2e21e60a3f96",
@@ -1025,6 +1248,28 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-19T23:20:54+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "766577c3a11e",
+"url": "https://afru.ac.ug/postgraduate-admission",
+"title": "Postgraduate Admission Requirements",
+"uni": "I4394709184",
+"uni_name": "Africa Renewal University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Graduate studies at Africa Renewal University are about deepening your expertise, sharpening your thinking, and preparing to lead with purpose in your field and your community.",
+"facts": {},
+"hash": "cdcf1661c7d3ec6d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "ea1e01536865",

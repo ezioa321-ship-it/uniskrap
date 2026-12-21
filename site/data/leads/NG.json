@@ -1849,7 +1849,7 @@
 "hash": "02fb8474bb8b19e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1872,7 +1872,7 @@
 "hash": "6146013dc5126c9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1901,7 +1901,7 @@
 "hash": "33a46e7700e42f4e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1923,7 +1923,7 @@
 "hash": "55e24893ef4903d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2321,7 +2321,7 @@
 "hash": "c706f5ccc2eb80a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2347,7 +2347,7 @@
 "hash": "18c3947ea64f5d66",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2709,7 +2709,7 @@
 "hash": "ab55b0b8c6d624c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2735,7 +2735,7 @@
 "hash": "e8f8c0febf476118",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2761,7 +2761,7 @@
 "hash": "f30d365553d69c83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2787,7 +2787,7 @@
 "hash": "6c462eb48d730e5b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2813,7 +2813,7 @@
 "hash": "6e988a774d6719e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2841,7 +2841,7 @@
 "hash": "a7afb6a470380616",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4506,6 +4506,59 @@
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
+"id": "51e0866b87e2",
+"url": "https://www.kespodak.edu.ng/",
+"title": "Welcome to Kebbi State Polytechnic, Dakingari",
+"uni": "I4405264877",
+"uni_name": "Kebbi State Polytechnic",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"engineering",
+"business",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"2026/2027 Application form for admission into National Diploma & NCE Programme is open",
+"We are pleased to announce that applications are now open for admission into our Diploma, National Diploma (ND), and National Certificate in Education (NCE) programmes for the 2026/2027 Academic Session."
+],
+"summary": "2026/2027 Application form for admission into National Diploma & NCE Programme is open",
+"facts": {},
+"hash": "6ae20d0621004349",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "d6b26d72ddc0",
+"url": "https://www.futes.edu.ng/admissions/regular-programs",
+"title": "Regular Programmes",
+"uni": "I4405270855",
+"uni_name": "Federal University of Technology and Environmental Sciences",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Federal University of Technology and Environmental Sciences is attracting brilliant innovators,",
+"facts": {},
+"hash": "2cf24320c5890afb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
 "id": "280faa74f50b",
 "url": "https://coewarri.edu.ng/admission-admission-admission",
 "title": "ADMISSION! ADMISSION!! ADMISSION!!!",
@@ -4901,7 +4954,7 @@
 "hash": "c274560824920302",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {

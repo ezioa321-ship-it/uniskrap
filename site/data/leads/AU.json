@@ -1300,7 +1300,7 @@
 "hash": "fec7c0a13417109d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1323,11 +1323,11 @@
 "facts": {
 "funding": "Scholarship for Domestic Students"
 },
-"hash": "8b4724b17f213188",
+"hash": "a1bdf1e0d180b202",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
-"last_changed": "2026-12-19T05:31:29+00:00"
+"last_checked": "2026-12-21T06:01:27+00:00",
+"last_changed": "2026-12-21T06:01:27+00:00"
 },
 {
 "id": "4252eef51394",
@@ -1834,7 +1834,7 @@
 "hash": "22f53934764d49b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1862,7 +1862,7 @@
 "hash": "ef9569d26ea2dc1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1891,7 +1891,7 @@
 "hash": "cf32d9d13f54cb04",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2524,6 +2524,157 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "a972f813101e",
+"url": "https://www.mst.edu.au/course/doctor-of-ministry-dmin20",
+"title": "Doctor of Ministry",
+"uni": "I2802584246",
+"uni_name": "Melbourne School of Theology",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Doctor of Ministry is a research doctoral award whose graduates make a significant and original contribution to knowledge as applied in the context of professional Christian ministry practice.",
+"facts": {
+"duration": "If you are 18–24 years old, an Australian Citizen and planning to study full-time, you may be eligible for Youth Allowance for your course."
+},
+"hash": "27436fde6d83db66",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "cdc576bf5dcf",
+"url": "https://www.mst.edu.au/course/doctor-of-philosophy-phd20",
+"title": "Doctor of Philosophy",
+"uni": "I2802584246",
+"uni_name": "Melbourne School of Theology",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Enter the cutting edge of theological research/ Join us pursuing relevant research that seeks to transform our churches and communities",
+"facts": {
+"duration": "The minimum time for candidature in the Doctor of Philosophy is three years and the maximum time is six years.",
+"funding": "The thesis must embody the results of independent scholarship and research."
+},
+"hash": "1a207ac7e774506f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "185e3281bc99",
+"url": "https://www.mst.edu.au/course/master-of-theology-mth20",
+"title": "Master of Theology (Research)",
+"uni": "I2802584246",
+"uni_name": "Melbourne School of Theology",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Discover the possibilities of theological research that serves and equips the church",
+"facts": {
+"duration": "The minimum time for candidature in the Master of Theology (Research) is one year."
+},
+"hash": "a8788ceca3e8ffa4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "3711ccb9a37f",
+"url": "https://ttc.wa.edu.au/course/graduate-diploma-of-divinity-aqf-level-8",
+"title": "Graduate Diploma of Divinity (AQF Level 8)",
+"uni": "I2802852925",
+"uni_name": "Trinity Theological College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Graduate Diploma of Divinity (GradDipDiv) aims to better equip Christians to know and understand the Bible on a deeper level, and share the gospel effectively.",
+"facts": {
+"duration": "1 year full-time or up to 4 years part-time"
+},
+"hash": "04d204e8b7971e0f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "fe56dbefd853",
+"url": "https://ttc.wa.edu.au/course/master-of-divinity-aqf-level-9",
+"title": "Master of Divinity (AQF Level 9)",
+"uni": "I2802852925",
+"uni_name": "Trinity Theological College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Divinity (MDiv) provides a high level biblical and theological framework for communicating the gospel faithfully.",
+"facts": {
+"duration": "3 years full-time or up to 9 years part-time"
+},
+"hash": "2ded71bcf2caafa7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "1faf38860949",
+"url": "https://ttc.wa.edu.au/course/master-of-theology-research-aqf-level-9",
+"title": "Master of Theology (Research) (AQF Level 9)",
+"uni": "I2802852925",
+"uni_name": "Trinity Theological College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Theology (Research) is designed to further equip Theology graduates and ministry workers to teach ministries through research in one area of specialisation.",
+"facts": {
+"duration": "1 year full-time or up to 2.5 years part-time"
+},
+"hash": "8fe05b4e1fa236b6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "ab49b89fdc9d",
@@ -3392,6 +3543,36 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "fc82c8d0c2fb",
+"url": "https://nas.edu.au/study-art/scholarships",
+"title": "Scholarships & Awards",
+"uni": "I4405252932",
+"uni_name": "National Art School",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Scholarships and Awards currently accepting applications for 2027.",
+"Applications Open: Wednesday 9 December 2027",
+"Applications Close: Tuesday 5 January 2027",
+"Recipients Notified: Mid-January 2027"
+],
+"summary": "The National Art School is on Gadigal land in Darlinghurst, Sydney, with its inner-city campus on the heritage-listed site of the former Darlinghurst Gaol.",
+"facts": {
+"funding": "Scholarships & Awards",
+"duration": "Awarded annually, the scholarship supports one student across the two-year duration of the MFA(Res), with payments made throughout Year 1 and Year 2. The recipient is intended to use the scholarship as a stipend to support living and study expenses."
+},
+"hash": "85bfe7f57ea84295",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
 "id": "bfd9766feff8",
 "url": "https://www.acknowledgeeducation.edu.au/courses/master-of-counselling",
 "title": "Master of Counselling Degree – Counselling Course, Perth",
@@ -3504,6 +3685,122 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "63d143d40284",
+"url": "https://ikon.edu.au/course/graduate-certificate-in-counselling",
+"title": "Graduate Certificate in Counselling – Blended",
+"uni": "I4405263795",
+"uni_name": "Ikon Institute of Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Advance your career with a Graduate Certificate in Counselling at Ikon. Build core skills and knowledge for a rewarding mental health career.",
+"facts": {
+"duration": "6 Months Full Time",
+"language": "Undergraduate degree or postgraduate award where English was the language of instruction; or"
+},
+"hash": "a81d7d40ace4c5d5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "1b6654e630e6",
+"url": "https://ikon.edu.au/course/master-of-social-work",
+"title": "Master of Social Work (Qualifying) – Blended",
+"uni": "I4405263795",
+"uni_name": "Ikon Institute of Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences",
+"humanities",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Earn a Master of Social Work (Qualifying) at Ikon. Gain advanced skills, real-world placements, and prepare for ethical practice across diverse professional settings.",
+"facts": {
+"duration": "This two-year postgraduate course prepares you for practice through immersive learning and a strong foundation in social justice, inclusion, and ethical practice."
+},
+"hash": "5de3e8b16eaf0989",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "9f854c89b338",
+"url": "https://ikon.edu.au/course/master-of-teaching-early-childhood",
+"title": "Master of Teaching (Early Childhood) – Online Option",
+"uni": "I4405263795",
+"uni_name": "Ikon Institute of Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"humanities",
+"education",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Advance your career with a Master of Teaching in Early Childhood at Ikon. Learn modern teaching methods and technologies to engage young learners.",
+"facts": {
+"duration": "You will develop specialised knowledge and professional skills to become an early childhood teacher for children from birth to five years."
+},
+"hash": "b4f87fdf7736754c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "f10f864dd5ec",
+"url": "https://ikon.edu.au/scholarships",
+"title": "Scholarships Opportunities",
+"uni": "I4405263795",
+"uni_name": "Ikon Institute of Australia",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Ikon is offering a financial scholarship to domestic students that commence a Postgraduate Counselling and Psychotherapy course, the Master of Social Work (Qualifying) or the Master of Teaching (Early Childhood) in 2027.",
+"Students must be accepted into and commence the program in 2027.",
+"Ikon is offering a financial scholarship to domestic students that commence a Community Services, Early Childhood Education or Social Work course in 2027.",
+"Student must be accepted into and commence an applicable course in 2027."
+],
+"summary": "Explore Scholarship Opportunities At Ikon Institute of Australia. Financial Support To Help You Achieve Your Educational Goals. Apply Now!",
+"facts": {
+"funding": "At Ikon we offer scholarships for both domestic and international students.",
+"duration": "Student must have previously completed a course with Ikon Institute of Australia or Australian Learning Group (course must be at least 12 months of study duration)"
+},
+"hash": "daf7d37cce5ff99c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "6acad7eb759f",
@@ -3687,6 +3984,32 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
+"id": "d536ef225698",
+"url": "https://www.jmcacademy.edu.au/study-at-jmc/scholarships/international-merit-scholarship-scheme/international-merit-scholarship-scheme-terms-conditions",
+"title": "International Merit Scholarship Scheme Terms &amp; Conditions",
+"uni": "I4405287824",
+"uni_name": "JMC Academy",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The selection method is eligibility/entitlement based therefore subject to caps and administrative deadline mentioned."
+],
+"summary": "International Merit Scholarship Scheme – Terms and Conditions&nbsp; 1. Background&nb",
+"facts": {
+"funding": "International Merit Scholarship Scheme Terms & Conditions"
+},
+"hash": "cf484bc56ea75bb0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
 "id": "5cdf516cfb5c",
 "url": "https://www.sitcm.edu.au/international-apply",
 "title": "Applications (International)",
@@ -3758,7 +4081,7 @@
 "hash": "28cbff88f626c8a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -3788,6 +4111,33 @@
 "first_seen": "2026-12-15T07:55:36+00:00",
 "last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "e7b7009dad6f",
+"url": "https://utscollege.edu.au/how-to-apply/scholarships/pre-masters-scholarship",
+"title": "Pre-Master's Scholarship",
+"uni": "I4405288849",
+"uni_name": "UTS College",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The Pre-Master's Scholarship is open to international students commencing a graduate certificate at UTS College in 2027 or 2028, to help them achieve academic success by offering up to A$8,000 in tuition fee waivers.",
+"be enrolled in the relevant course before the enrolment deadline; and"
+],
+"summary": "Learn more about the requirements and process involved in applying to UTS College. For more information, call 1800 896 994 or +61 2 9218 8700 (outside Australia) today.",
+"facts": {
+"funding": "Pre-Master's Scholarship"
+},
+"hash": "2b9cd06e1c61e9e9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "c39058d3ef33",
@@ -4091,6 +4441,28 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
+"id": "3a7addd3ee70",
+"url": "http://uqcollege.uq.edu.au/apply/package-offers",
+"title": "Package offers – The University of Queensland",
+"uni": "I4405289801",
+"uni_name": "UQ College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "To receive an offer from UQ, you need to meet both the academic entry requirements and the English Language Proficiency (ELP) requirements.",
+"facts": {},
+"hash": "3f687465d594dc11",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
 "id": "ed70895df0e6",
 "url": "https://vit.edu.au/resources/blogs/master-of-business-administration-in-adelaide-a-complete-guide-for-2026",
 "title": "MBA in Adelaide: Courses, Fees & Entry Requirements",
@@ -4367,6 +4739,177 @@
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
+"id": "b5f77cd45f50",
+"url": "https://aapoly.edu.au/higher-education/master-of-information-technology",
+"title": "Master of Information Technology – AAPoly",
+"uni": "I4405290537",
+"uni_name": "Academies Australasia Polytechnic",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Information Technology will equip students with the essential knowledge and skills that are relevant to any business to develop, implement and manage software products for commercial companies, software development companies, and government.",
+"facts": {
+"duration": "Duration: 4 Semesters"
+},
+"hash": "cee8d8a084eb6f71",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "d7c99bb0172f",
+"url": "https://www.unswcollege.edu.au/apply/apply-now",
+"title": "Apply now",
+"uni": "I4405290634",
+"uni_name": "UNSW College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027 intake – Term 1",
+"2027 intakes – March and October",
+"Domestic Diplomas: Term 1 2027 applications",
+"Direct applications for Term 1 2027 Diplomas from domestic students* are now open at UNSW College."
+],
+"summary": "Information on different ways to apply now to study at UNSW College, based on whether you’re studying a Diploma or Foundation Studies course.",
+"facts": {},
+"hash": "6a34372a6aa1d908",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "7d208805b591",
+"url": "https://www.unswcollege.edu.au/apply/scholarships/regional-merit-scholarship",
+"title": "Regional Merit Scholarship",
+"uni": "I4405290634",
+"uni_name": "UNSW College",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The Scholarship is available to new students commencing an eligible program at UNSW College in 2027.",
+"The Scholarship is available to eligible international students commencing an eligible program as a new student at UNSW College in 2027.",
+"Applicants may be eligible if they have an offer for a 2027 UNSW College Foundation Studies, Transition, Diploma, Pre-Masters or Applied Degree program and hold a valid passport from one of the countries or regions listed above.",
+"hold a conditional or unconditional offer of admission to an eligible program as a new student commencing in 2027;"
+],
+"summary": "The Regional Merit Scholarships are designed to award outstanding students from specific regions.",
+"facts": {
+"funding": "Regional Merit Scholarship",
+"tuition": "a tuition fee remission of AUD $5,000 for students enrolled in a Transition Program, Pre-Masters Program or Diploma Program; or"
+},
+"hash": "8e07d9d074358600",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "0d5c3dd058f2",
+"url": "https://mscp.org.au/about/about-the-mscp-affiliates",
+"title": "About the MSCP Affiliates",
+"uni": "I4405290919",
+"uni_name": "Melbourne School of Continental Philosophy",
+"country": "AU",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Summer School 2027",
+"Evening School Sem1 2027"
+],
+"summary": "Emma Black finished an MPHIL in 2017 at University of Queensland with the thesis \"After Misology: Speculations on Kant, Heidegger, and Deleuze.\" She is co-founder of the Queensland School of…",
+"facts": {
+"duration": "Sean Ryan has lectured and tutored French and German philosophy at the University of Melbourne for the past 10 years."
+},
+"hash": "0041c8be427177ec",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "6ff2c5727112",
+"url": "https://mscp.org.au/about/about-the-mscp-members",
+"title": "About the MSCP Members",
+"uni": "I4405290919",
+"uni_name": "Melbourne School of Continental Philosophy",
+"country": "AU",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Summer School 2027",
+"Evening School Sem1 2027"
+],
+"summary": "The MSCP Admin Team Jasper Lear (co-administrator) is a PhD candidate at Deakin University. His research is primarily focused on the doctrine of the subject in Alain Badiou's mature philosophy…",
+"facts": {},
+"hash": "d2b06044af5a0d87",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "1e21074f5a67",
+"url": "https://mscp.org.au/courses/summer-school-2027",
+"title": "Summer School 2027",
+"uni": "I4405290919",
+"uni_name": "Melbourne School of Continental Philosophy",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Summer School 2027",
+"The Melbourne School of Continental Philosophy is proud to present the Summer School 2027 curriculum.",
+"This course is the first in a scheduled three-part series, to be followed by Search for the Free Spirit: Nietzsche’s Middle Writings in Semester 1 and Revaluation of All Values: Nietzsche’s Late Writings in Semester 2, 2027. Each course offers a standalone introduction to the texts and ideas of the ",
+"Evening School Sem1 2027"
+],
+"summary": "Seven courses taught Jan - Feb · 4 Jan – 12 Feb · Brunswick and online via Zoom",
+"facts": {},
+"hash": "7397c501e23f5209",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
 "id": "8b5766938e66",
 "url": "https://www.ecacollege.edu.au/courses/graduate-diploma-of-engineering",
 "title": "Graduate Diploma of Engineering",
@@ -4544,6 +5087,164 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "463a610ac167",
+"url": "https://www.eastern.edu.au/admissions-information",
+"title": "Admissions Information",
+"uni": "I4405292263",
+"uni_name": "Eastern College Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Eastern College Australia currently delivers courses at its Wantirna Campus and online, with the Applied Linguistics programs delivered at Kangaroo Ground.",
+"facts": {
+"duration": "Applicants with recent secondary education (within the past two years)"
+},
+"hash": "1a60aa2e4237c630",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "8f412bb608e5",
+"url": "https://www.eastern.edu.au/course/graduate-certificate-in-arts",
+"title": "Graduate Certificate in Arts",
+"uni": "I4405292263",
+"uni_name": "Eastern College Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Expression of Interest Enrolments for this course closed in Semester 2 2025. We are developing a proposed new postgraduate award in Linguistics. Please register your Expression of Interest for enrolment in 2026 and future intakes. Show information for Domestic Overseas Duration – 0.5 Years full-time",
+"facts": {
+"duration": "Duration - 0.5 Years full-time or part-time equivalent"
+},
+"hash": "e830b25dcc384e89",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "743e1597149b",
+"url": "https://www.eastern.edu.au/course/master-of-counselling",
+"title": "Master of Counselling",
+"uni": "I4405292263",
+"uni_name": "Eastern College Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Enquire now Book a discovery call If you are an overseas student you can fill out an expression of interest here→ Accredited by the ACA Endorsed by CCAA Proud Partners of Tov Academy Masters Duration – 2 years full-time (or part-time equivalent) Location – Wantirna, or online with regional intensive",
+"facts": {
+"duration": "Duration - 2 years full-time (or part-time equivalent)"
+},
+"hash": "2fc7c77acde20d7a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "695d6b2c9fe4",
+"url": "https://www.eastern.edu.au/course/master-of-language-development",
+"title": "Master of Language Development",
+"uni": "I4405292263",
+"uni_name": "Eastern College Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Enquire now Book a discovery call Masters Duration: 2 years full-time (or part-time equivalent) Location: Kangaroo Ground, or online Delivery Mode: On campus with some units taught as weeklong or 2-week intensives, or online Availability: Open to domestic students (and overseas students studying rem",
+"facts": {
+"duration": "Duration: 2 years full-time (or part-time equivalent)"
+},
+"hash": "5a59f5a126fb092a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "de8375174fff",
+"url": "https://www.eastern.edu.au/course/master-of-teaching-primary",
+"title": "Master of Teaching (Primary)",
+"uni": "I4405292263",
+"uni_name": "Eastern College Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "How to Apply Show information for Domestic Overseas Duration – 2 Years full-time or part-time equivalent Location – Wantirna Delivery Mode – On campus and flexible options Available to domestic students and overseas students – CRICOS CODE: 102325H Primary teachers have the opportunity to make a sign",
+"facts": {
+"duration": "Duration - 2 Years full-time or part-time equivalent"
+},
+"hash": "2449a1d783e6e3f4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "bd943ea052fa",
+"url": "https://www.eastern.edu.au/course/master-of-teaching-secondary",
+"title": "Master of Teaching (Secondary)",
+"uni": "I4405292263",
+"uni_name": "Eastern College Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"social-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Teaching (Secondary) aims to develop graduates who will contribute to schools and other settings as teachers.",
+"facts": {
+"duration": "Duration - 2 Years full-time or part time equivalent"
+},
+"hash": "b71ca5b05a4c8465",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "eb44fd7099b0",

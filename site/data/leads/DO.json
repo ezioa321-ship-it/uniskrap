@@ -21,7 +21,7 @@
 "hash": "13a11534c48b61bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -93,7 +93,7 @@
 "hash": "f159ba3d7495429a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -117,7 +117,7 @@
 "hash": "b4c9ff995e3a4fc5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -177,6 +177,113 @@
 "first_seen": "2026-12-18T19:08:32+00:00",
 "last_checked": "2026-12-20T12:45:32+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "e5bbaeea13fd",
+"url": "https://utesur.edu.do/admission-requirements",
+"title": "Admission Requirements",
+"uni": "I4210099507",
+"uni_name": "Universidad Tecnológica del Sur",
+"country": "DO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Appellation Deadline"
+],
+"summary": "We believe in empowering students to explore their passions challenge conventions.",
+"facts": {},
+"hash": "67b765c24ff689d8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "62fb38e4817e",
+"url": "https://utesur.edu.do/la-rectora-de-utesur-culmina-con-excelencia-la-defensa-de-su-tesis-doctoral",
+"title": "La rectora de Utesur culmina con excelencia la defensa de su tesis doctoral.",
+"uni": "I4210099507",
+"uni_name": "Universidad Tecnológica del Sur",
+"country": "DO",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "AZUA.– En un significativo acto académico, la rectora de la Universidad Tecnológica del Sur, Utesur, Dra.C.",
+"facts": {},
+"hash": "90a13d7328e03c51",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "54d687ed432e",
+"url": "https://utesur.edu.do/scholarships",
+"title": "Scholarships",
+"uni": "I4210099507",
+"uni_name": "Universidad Tecnológica del Sur",
+"country": "DO",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"physical-sciences",
+"medicine",
+"law"
+],
+"intake_2027": false,
+"snippets": [
+"Appellation Deadline"
+],
+"summary": "We believe in empowering students to explore their passions challenge conventions.",
+"facts": {
+"funding": "Scholarship Opportunities at Univet University",
+"tuition": "Academic fee (per year $300-$500)"
+},
+"hash": "aebcc855be2a0599",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "655b44743a12",
+"url": "https://utesur.edu.do/tuition-fee",
+"title": "Tuition & Fee",
+"uni": "I4210099507",
+"uni_name": "Universidad Tecnológica del Sur",
+"country": "DO",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "We believe in empowering students to explore their passions challenge conventions.",
+"facts": {},
+"hash": "0e2a994ea2bc2778",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "ecccc3b3d74b",
@@ -289,6 +396,72 @@
 "first_seen": "2026-12-20T23:49:36+00:00",
 "last_checked": "2026-12-20T23:49:36+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "70d9e9b3ac6a",
+"url": "https://www.unad.edu.do/doctorado-en-educacion",
+"title": "Doctorado en Educación",
+"uni": "I4210137490",
+"uni_name": "Universidad Adventista Dominicana",
+"country": "DO",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Durante este programa, los estudiantes suelen llevar a cabo investigaciones originales en temas relacionados con la pedagogía, la enseñanza, el aprendizaje, la política educativa y otros aspectos de la educación",
+"facts": {},
+"hash": "4ef0e5b89e3d687e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "d589602364f7",
+"url": "https://www.unad.edu.do/noticias/inauguracion-del-programa-doctoral-y-salon-inteligente",
+"title": "Inauguración del Programa Doctoral y Salón Inteligente",
+"uni": "I4210137490",
+"uni_name": "Universidad Adventista Dominicana",
+"country": "DO",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "[vc_row][vc_column][vc_gallery interval=»3″ images=»5988,5989,5992,5990,5991″ img_size=»1200×800″][vc_column_text]Este jueves 7 de julio a las 3:00 pm, la Universidad Adventista Dominicana (UNAD), inauguró el Programa Doctoral en el Auditorio UNAD en su recinto central, ubicado en la Provincia Monse",
+"facts": {},
+"hash": "d7a84f26af833247",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "a4ed2f8369b5",
+"url": "https://www.unad.edu.do/requisitos-de-ingreso-doctorado",
+"title": "Requisitos de ingreso doctorado",
+"uni": "I4210137490",
+"uni_name": "Universidad Adventista Dominicana",
+"country": "DO",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Para ingresar al Programa de Doctorado los aspirantes deberán depositar los siguientes documentos, según el Reglamento del MESCYT y las normativas de la UNAD.",
+"facts": {},
+"hash": "ea344e1ec17e5fa6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "4354d142b8fc",

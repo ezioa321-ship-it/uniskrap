@@ -77,7 +77,7 @@
 "hash": "69d38bcf30315242",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -106,7 +106,7 @@
 "hash": "d615d48daec84403",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -135,7 +135,7 @@
 "hash": "a3b7befd33474bf3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -166,7 +166,7 @@
 "hash": "7f3aaec0bf3615ba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -197,7 +197,7 @@
 "hash": "b0ff36fbbcfbc494",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -228,7 +228,7 @@
 "hash": "db20a90fe56b3aee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -257,7 +257,7 @@
 "hash": "7f3bf035eebc36a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -287,6 +287,76 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-19T18:44:58+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "fbd3c95ec13c",
+"url": "https://www.norton-u.com/admission",
+"title": "Under Graduate",
+"uni": "I3130738407",
+"uni_name": "Norton University",
+"country": "KH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "REGULATION ON ENROLMENTAdmission Enrolment of year I (Foundation Studies) shall be made only when students have High School Certificate (GCE) or equivalent",
+"facts": {
+"tuition": "4. Complete application form and admission fee (USD 15.00)"
+},
+"hash": "51e41f349989af37",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "63b4b53a7367",
+"url": "https://www.norton-u.com/admission/admission-graduate",
+"title": "Graduate school",
+"uni": "I3130738407",
+"uni_name": "Norton University",
+"country": "KH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "General Admission Requirements The applicant should: 1. Hold a Bachelor's degree in a related field of study from an institution recognized by the governme",
+"facts": {},
+"hash": "ba09a4f1fdcb348b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "d0d241ffea73",
+"url": "https://www.norton-u.com/admission/under-graduate",
+"title": "Under Graduate",
+"uni": "I3130738407",
+"uni_name": "Norton University",
+"country": "KH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "REGULATION ON ENROLMENTAdmission Enrolment of year I (Foundation Studies) shall be made only when students have High School Certificate (GCE) or equivalent",
+"facts": {
+"tuition": "4. Complete application form and admission fee (USD 15.00)"
+},
+"hash": "51e41f349989af37",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-21T05:57:41+00:00",
+"last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
 "id": "9197be71f8d2",
