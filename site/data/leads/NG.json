@@ -1531,7 +1531,7 @@
 "hash": "d4ea52a314d0cda6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -3422,11 +3422,11 @@
 ],
 "summary": "North-Eastern University (NEU), Gombe, has announced the commencement of admission into its postgraduate programmes for the 2026/2027 Academic Session. The School of Postgraduate Studies invites suitably qualified candidates to apply for admission into its various postgraduate programmes, designed t",
 "facts": {},
-"hash": "b716e8a7bfd4e96c",
+"hash": "28a64ee000cfe8d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-21T23:19:08+00:00",
+"last_changed": "2026-12-21T23:19:08+00:00"
 },
 {
 "id": "6914f41a3289",
@@ -3454,7 +3454,7 @@
 "hash": "56b8514a741cd199",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -3477,11 +3477,11 @@
 "facts": {
 "duration": "3 Semesters / 1.5 years"
 },
-"hash": "691002901ada6575",
+"hash": "2e68085c4644199b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-21T23:19:08+00:00",
+"last_changed": "2026-12-21T23:19:08+00:00"
 },
 {
 "id": "87a93174f980",
@@ -4740,6 +4740,98 @@
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
+"id": "3afe1e31ffa3",
+"url": "https://www.iconicuniversity.edu.ng/admissions",
+"title": "Simple, transparent, and digital-first admissions",
+"uni": "I4405278256",
+"uni_name": "Iconic Open University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Learn about Iconic Open University admission requirements, application process, study modes, and how to apply for undergraduate and postgraduate programmes.",
+"facts": {},
+"hash": "23ff07bcce56ca29",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "82448c39288d",
+"url": "https://www.iconicuniversity.edu.ng/admissions/requirements",
+"title": "Admission Requirements",
+"uni": "I4405278256",
+"uni_name": "Iconic Open University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Review admission requirements, programme tracks, and tiered entry conditions for Iconic Open University.",
+"facts": {},
+"hash": "9dee9fa6025d4b75",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "22600e4b0be9",
+"url": "https://www.iconicuniversity.edu.ng/faculties/postgraduate-school",
+"title": "Postgraduate School",
+"uni": "I4405278256",
+"uni_name": "Iconic Open University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Postgraduate School at Iconic Open University is a prestigious academic unit dedicated to advancing knowledge, research excellence, and professional development through flexible, technology-driven learning. As one of Nigeria’s first private open university, the Postgraduate School offers a wide ",
+"facts": {},
+"hash": "feb21840afd09f15",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "a67b4353ade0",
+"url": "https://www.iconicuniversity.edu.ng/programmes/doctoral-programmes",
+"title": "Doctoral Programmes",
+"uni": "I4405278256",
+"uni_name": "Iconic Open University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore Doctoral Programmes offered by Iconic Open University.",
+"facts": {},
+"hash": "5080088102c957ac",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
 "id": "bf59d5011796",
 "url": "https://kscoetechkabba.edu.ng/kogi-state-college-of-education-technical-kabba-begins-2022-2023-admissions",
 "title": "KOGI STATE COLLEGE OF EDUCATION TECHNICAL KABBA BEGINS 2022/2023 ADMISSIONS",
@@ -4767,6 +4859,54 @@
 "first_seen": "2026-12-20T05:22:17+00:00",
 "last_checked": "2026-12-20T05:22:17+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "dd81ec3b4a11",
+"url": "https://funato.edu.ng/graduate.php",
+"title": "Premier Education in Oyo State, Nigeria",
+"uni": "I4405284910",
+"uni_name": "Federal University of Agriculture and Technology, Okeho",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Federal University of Agriculture and Technology, Okeho (FUNATO) is more than just a place of learning; it's a place where dreams take flight, where ideas flourish, and where you'll find the support and resources to achieve your academic and career goals in Nigeria and beyond.",
+"facts": {},
+"hash": "2b8afbec88fa573d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "f9537d521540",
+"url": "https://funato.edu.ng/undergraduate.php",
+"title": "Premier Education in Oyo State, Nigeria",
+"uni": "I4405284910",
+"uni_name": "Federal University of Agriculture and Technology, Okeho",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Federal University of Agriculture and Technology, Okeho (FUNATO) is more than just a place of learning; it's a place where dreams take flight, where ideas flourish, and where you'll find the support and resources to achieve your academic and career goals in Nigeria and beyond.",
+"facts": {},
+"hash": "fae05458008d0ce9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
 "id": "775c98d479ae",

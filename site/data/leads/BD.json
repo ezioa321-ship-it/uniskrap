@@ -294,7 +294,7 @@
 "hash": "77c9878b1f196c30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-19T12:34:08+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -316,7 +316,7 @@
 "hash": "c7a4a8cb4d42e075",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-19T12:34:08+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -338,7 +338,7 @@
 "hash": "e1d0ea62575596a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-19T12:34:08+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -362,7 +362,7 @@
 "hash": "51f9a5c63e714a92",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-19T12:34:08+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4080,6 +4080,61 @@
 "first_seen": "2026-12-19T18:41:35+00:00",
 "last_checked": "2026-12-19T18:41:35+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "e5dee7a01207",
+"url": "https://amust.ac.bd/admission.html",
+"title": "Admission — Spring 2027",
+"uni": "I4405260694",
+"uni_name": "Ahsania Mission University of Science and Technology",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Admission — Spring 2027",
+"Spring 2027 intake closes soon."
+],
+"summary": "",
+"facts": {
+"funding": "programs with generous scholarships and waivers available.",
+"duration": "There are two semesters in every year namely Fall Semester and"
+},
+"hash": "b2371549fc82a7d4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "36785fd41825",
+"url": "https://www.kkbau.ac.bd/islm_admission",
+"title": "islm_Admission",
+"uni": "I4405260698",
+"uni_name": "Khulna Khan Bahadur Ahsanullah University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Join an academic community dedicated to the art of information management and digital preservation.",
+"facts": {
+"duration": "A four-year program integrating traditional library science with modern IT solutions."
+},
+"hash": "f5882b0ea5663fc3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
 "id": "c3244924fe33",

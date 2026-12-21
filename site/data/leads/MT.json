@@ -540,5 +540,89 @@
 "first_seen": "2026-12-20T23:49:36+00:00",
 "last_checked": "2026-12-20T23:49:36+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "9187a0e33f01",
+"url": "https://its.edu.mt/application-and-admission",
+"title": "Applications and Admissions",
+"uni": "I4405289044",
+"uni_name": "Institute of Tourism Studies",
+"country": "MT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Interested in applying at ITS? Learn more about the Application Process and the necessary documentation required.",
+"facts": {
+"funding": "Scholarship and Financial Aid"
+},
+"hash": "154aaeb565052975",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "47b6f2f20f28",
+"url": "https://its.edu.mt/scholarship-and-financial-aid",
+"title": "Scholarship and Financial Aid",
+"uni": "I4405289044",
+"uni_name": "Institute of Tourism Studies",
+"country": "MT",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore financial aid options at ITS: scholarships, a referral scheme for current students and alumni, plus a special discount for Master's graduates.",
+"facts": {
+"funding": "Scholarship and Financial Aid",
+"duration": "This internationally recognised Master’s Degree is delivered online on a part-time over 3 semester and 1"
+},
+"hash": "63bd49324c6e42da",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "9d4bec301ea1",
+"url": "https://its.edu.mt/stipends-and-grants",
+"title": "Stipends and Grants",
+"uni": "I4405289044",
+"uni_name": "Institute of Tourism Studies",
+"country": "MT",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Your pay dates during 2026/2027",
+"25 February 2027",
+"Deadline for applications is 3rd of November 2026. Late applications will not be"
+],
+"summary": "Are you eligible for a student maintenance grant and stipend? Learn more about the stipend and grants and on how to apply.",
+"facts": {
+"funding": "Scholarship and Financial Aid",
+"duration": "have resided in Malta for a period of not less than five years from the"
+},
+"hash": "bb950687fb199ff7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
 }
 ]

@@ -607,7 +607,7 @@
 "hash": "889449e5a63d907b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -706,7 +706,7 @@
 "hash": "5fbea149701ed292",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -739,7 +739,7 @@
 "hash": "b9a9913de370e915",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -767,7 +767,7 @@
 "hash": "89fb4069eecf5cda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -795,7 +795,7 @@
 "hash": "89fb4069eecf5cda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -821,7 +821,7 @@
 "hash": "edc71e69685ea80c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -1227,7 +1227,7 @@
 "hash": "251ad2c1cccc6594",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -1256,7 +1256,7 @@
 "hash": "98d90b679e967a09",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -1302,11 +1302,11 @@
 "snippets": [],
 "summary": "IF ALTERNATIVE LEARNING SYSTEM (ALS) PASSER – Submit the Original Certificate of completion and/or ALS Accreditation and Equivalency Test Report",
 "facts": {},
-"hash": "fc1e020cab9f3322",
+"hash": "aebaab42634af99a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-21T23:19:08+00:00",
+"last_changed": "2026-12-21T23:19:08+00:00"
 },
 {
 "id": "ba5a8dcbf5ba",
@@ -1988,6 +1988,87 @@
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
+"id": "4496cf02eb99",
+"url": "https://riverside.edu.ph/admissions",
+"title": "Admissions",
+"uni": "I4210098729",
+"uni_name": "Riverside College",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Start your application to Riverside College in Bacolod City. Review admission steps, requirements, and enrollment guidance for new and continuing students.",
+"facts": {},
+"hash": "7b380ef8bd358c5f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "d7f57afe9be8",
+"url": "https://www.riverside.edu.ph/admissions",
+"title": "Admissions",
+"uni": "I4210098729",
+"uni_name": "Riverside College",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Start your application to Riverside College in Bacolod City. Review admission steps, requirements, and enrollment guidance for new and continuing students.",
+"facts": {},
+"hash": "7b380ef8bd358c5f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "2169354ec4b1",
+"url": "https://www.riverside.edu.ph/scholarships",
+"title": "Scholarships",
+"uni": "I4210098729",
+"uni_name": "Riverside College",
+"country": "PH",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore scholarships at Riverside College in Bacolod City. Learn about financial aid opportunities that help qualified students pursue their programs.",
+"facts": {
+"funding": "College Funded Scholarship",
+"duration": "Free tuition and miscellaneous fees for four years"
+},
+"hash": "038aea44abca20f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
 "id": "8e962d62d924",
 "url": "https://spumanila.edu.ph/apply-to-st-paul-university-manila",
 "title": "Apply to St. Paul University Manila",
@@ -2008,7 +2089,7 @@
 "hash": "c8a343f07d4266c8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -2042,7 +2123,7 @@
 "hash": "36e1898be300072d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -2066,7 +2147,7 @@
 "hash": "307fa0f19a103efe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -2093,7 +2174,7 @@
 "hash": "d2b1485478004ecc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -2117,7 +2198,7 @@
 "hash": "a877668d9a41a18d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -2144,7 +2225,7 @@
 "hash": "132bc455e5fc99af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -2170,7 +2251,7 @@
 "hash": "6fa7a8212abeadc9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -2705,6 +2786,30 @@
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
+"id": "56f525de6803",
+"url": "https://shc.edu.ph/festivity-of-friendship-nurturing-fellowship-through-competition-and-delight",
+"title": "Festivity of Friendship: Nurturing Fellowship Through Competition and Delight",
+"uni": "I4400009035",
+"uni_name": "Sacred Heart College of Lucena City, Inc.",
+"country": "PH",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "NEWS UPDATE Festivity of Friendship: Nurturing Fellowship Through Competition and Delight July 8th, 2026 Hundreds of students from the Senior High School Department (SHS) fill row upon row of seats inside the gymnasium during the festivity of Sacred Heart College’s annual Friendship Day, July 7, 202",
+"facts": {
+"duration": "393 Years of Being Called to Love!"
+},
+"hash": "b3b4b2f312105a2d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
 "id": "b8e570ea4b78",
 "url": "https://www.cjc.edu.ph/academics/graduate-school",
 "title": "Graduate School",
@@ -3012,6 +3117,32 @@
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
+"id": "84ae5dc896d0",
+"url": "https://sanbeda-alabang.edu.ph/admissions/graduate-education",
+"title": "Graduate Education",
+"uni": "I4405262117",
+"uni_name": "San Beda College Alabang",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Apply Now For SY 2026-2027"
+],
+"summary": "Review the general admission requirements for applying to San Beda College Alabang.",
+"facts": {},
+"hash": "e9874b74f54bded2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
 "id": "51e158ee9231",
 "url": "https://www.feu-nrmf.edu.ph/academic-programs/graduate",
 "title": "Academic Programs",
@@ -3315,11 +3446,11 @@
 "duration": "SEARCA 12th Five-Year Development Plan FY 2025/2026–2029/2030",
 "funding": "Graduate Scholarships"
 },
-"hash": "88785a78a6702629",
+"hash": "6c431cfa51f39704",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-21T23:19:08+00:00",
+"last_changed": "2026-12-21T23:19:08+00:00"
 },
 {
 "id": "fefa2d967222",
@@ -3346,7 +3477,7 @@
 "hash": "867802c5261a24f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -3377,11 +3508,11 @@
 "duration": "SEARCA 12th Five-Year Development Plan FY 2025/2026–2029/2030",
 "funding": "Graduate Scholarships"
 },
-"hash": "88785a78a6702629",
+"hash": "6c431cfa51f39704",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-21T23:19:08+00:00",
+"last_changed": "2026-12-21T23:19:08+00:00"
 },
 {
 "id": "3b7fb4349d3c",
@@ -3407,11 +3538,11 @@
 "facts": {
 "funding": "Laguna, Pilipinas-Tumatanggap na ng mga aplikasyon para sa MS at PhD scholarship ngayong academic year 2026-2027 ang South East Asian Center for Graduate Studies and Research in Agriculture (SEARCA)."
 },
-"hash": "ed88ac18ccced0ac",
+"hash": "aafd62de491e9c73",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-21T23:19:08+00:00",
+"last_changed": "2026-12-21T23:19:08+00:00"
 },
 {
 "id": "1ac6af949ef5",
@@ -3437,11 +3568,11 @@
 "facts": {
 "funding": "Home › News & Events › SEARCA in the News › SEARCA opens 2026–2027 MS, PhD scholarship applications"
 },
-"hash": "296ecdef685c8c56",
+"hash": "d894ec134e1183f7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-21T23:19:08+00:00",
+"last_changed": "2026-12-21T23:19:08+00:00"
 },
 {
 "id": "8f86d9b83eb3",
@@ -3467,11 +3598,11 @@
 "facts": {
 "funding": "Home › News & Events › SEARCA in the News › SEARCA Opens Applications for MS and PhD Scholarships for Academic Year 2026-2027"
 },
-"hash": "a833a33f97be3842",
+"hash": "f7c0696d7cf82114",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-21T23:19:08+00:00",
+"last_changed": "2026-12-21T23:19:08+00:00"
 },
 {
 "id": "102fc4357996",
@@ -3570,6 +3701,52 @@
 "first_seen": "2026-12-20T05:22:17+00:00",
 "last_checked": "2026-12-20T05:22:17+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "31c8eaf715f6",
+"url": "https://msumcest.edu.ph/pages/Admission/Admissions.php",
+"title": "MSU-Maigo College of Science and Technology",
+"uni": "I4405275956",
+"uni_name": "Mindanao State University - Maigo College of Education, Science and Technology",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Our undergraduate programs are designed to equip students with industry-ready skills.",
+"facts": {
+"funding": "We offer various scholarship programs to deserving students."
+},
+"hash": "85cf7d51376d102f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "6d2308d07d23",
+"url": "https://msumcest.edu.ph/pages/Admission/Graduate.php",
+"title": "MSU-Maigo College of Science and Technology",
+"uni": "I4405275956",
+"uni_name": "Mindanao State University - Maigo College of Education, Science and Technology",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Prospective students must submit the following documents to the Registrar's Office:",
+"facts": {},
+"hash": "60d08e6bcc4c4559",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
 "id": "6efac2b11f2e",
@@ -3871,6 +4048,28 @@
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
+"id": "b7f4642f3dc9",
+"url": "https://nvc.edu.ph/admissions",
+"title": "Admissions - Northwestern Visayan Colleges",
+"uni": "I4405279410",
+"uni_name": "Northwestern Visayan Colleges",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "ADMISSION REQUIREMENTS Basic Education Department PSA Birth Certificate (1 Original Copy and 2 clear photocopy) Form 138 / Report Card (Original Copy and 1 clear photocopy) Form 137 / SF 10 Student’s Permanent Record – (Original Copy) Certificate of Good Moral (Good Moral) 2 pcs 2×2 recent ID pictur",
+"facts": {},
+"hash": "d02f07896c10e886",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
 "id": "86a0bc173670",
 "url": "https://www.lipacitycolleges.edu.ph/family/admission.php",
 "title": "Admission, Enrollment & Scholarship – LCC Silvercrest",
@@ -3940,7 +4139,7 @@
 "hash": "c4556b0299dbf871",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -3962,7 +4161,7 @@
 "hash": "d0821fc228471d4b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -4588,6 +4787,210 @@
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
+"id": "c9206e8bae24",
+"url": "https://www.apts.edu/academics/programs/graduate/master-of-divinity",
+"title": "Quality Graduate Programs At An Affordable Rate!",
+"uni": "I4405280428",
+"uni_name": "Asia Pacific Theological Seminary",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "APTS degree programs are built to challenge you both academically and spiritually — preparing you to lead with influence. Come & Study with Us!",
+"facts": {
+"duration": "The faculty will review first year Master of Divinity students after completion of approximately 21 credits to determine their continuance in the degree program."
+},
+"hash": "99dc404f6d4643d7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "1fd00b78d538",
+"url": "https://www.apts.edu/academics/programs/postgraduate/doctor-of-ministry",
+"title": "Quality Graduate Programs At An Affordable Rate!",
+"uni": "I4405280428",
+"uni_name": "Asia Pacific Theological Seminary",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "APTS degree programs are built to challenge you both academically and spiritually — preparing you to lead with influence. Come & Study with Us!",
+"facts": {
+"duration": "Its four- to five-year program consists of two years of course work (in modules) and a two- to three-year research writing project while continuing with one’s full-time ministry."
+},
+"hash": "f6499e6f70dbc6f2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "260f04bf8563",
+"url": "https://www.apts.edu/academics/programs/postgraduate/master-in-theology",
+"title": "Quality Graduate Programs At An Affordable Rate!",
+"uni": "I4405280428",
+"uni_name": "Asia Pacific Theological Seminary",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "APTS degree programs are built to challenge you both academically and spiritually — preparing you to lead with influence. Come & Study with Us!",
+"facts": {
+"duration": "The requirements of the MTh include six independent, tutorial-type courses (six credits each), and the writing of a thesis (12 credits)."
+},
+"hash": "60ab34ff0ab74887",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "b003d415c051",
+"url": "https://www.apts.edu/admissions/admission-requirements",
+"title": "Quality Graduate Programs At An Affordable Rate!",
+"uni": "I4405280428",
+"uni_name": "Asia Pacific Theological Seminary",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "APTS degree programs are built to challenge you both academically and spiritually — preparing you to lead with influence. Come & Study with Us!",
+"facts": {},
+"hash": "a64e73f407da6de5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "08c30e50f8f3",
+"url": "https://www.apts.edu/admissions/apply",
+"title": "Quality Graduate Programs At An Affordable Rate!",
+"uni": "I4405280428",
+"uni_name": "Asia Pacific Theological Seminary",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "APTS degree programs are built to challenge you both academically and spiritually — preparing you to lead with influence. Come & Study with Us!",
+"facts": {
+"duration": "For applicants who wish to register 12 credits or less."
+},
+"hash": "0ab7af615640ca9c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "6e03c9e77922",
+"url": "https://www.apts.edu/admissions/apply/matriculated-student",
+"title": "Quality Graduate Programs At An Affordable Rate!",
+"uni": "I4405280428",
+"uni_name": "Asia Pacific Theological Seminary",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "APTS degree programs are built to challenge you both academically and spiritually — preparing you to lead with influence. Come & Study with Us!",
+"facts": {},
+"hash": "0f14c8a7f3036537",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "83fa06e67de8",
+"url": "https://www.apts.edu/admissions/apply/non-matriculated-student",
+"title": "Quality Graduate Programs At An Affordable Rate!",
+"uni": "I4405280428",
+"uni_name": "Asia Pacific Theological Seminary",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "APTS degree programs are built to challenge you both academically and spiritually — preparing you to lead with influence. Come & Study with Us!",
+"facts": {},
+"hash": "f29fcbc29c2fc38d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "33480d60a80c",
+"url": "https://www.apts.edu/finance/tuition-fees-phd",
+"title": "Quality Graduate Programs At An Affordable Rate!",
+"uni": "I4405280428",
+"uni_name": "Asia Pacific Theological Seminary",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "APTS degree programs are built to challenge you both academically and spiritually — preparing you to lead with influence. Come & Study with Us!",
+"facts": {
+"duration": "Immigration fees (1 year estimated fees for student visa)"
+},
+"hash": "81f3a075c0749840",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
 "id": "07501b58669f",
 "url": "https://www.spc.edu.ph/admission",
 "title": "ADMISSION",
@@ -4635,6 +5038,30 @@
 "first_seen": "2026-12-19T23:17:40+00:00",
 "last_checked": "2026-12-19T23:17:40+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "4f1821917963",
+"url": "https://cm.edu.ph/academics/graduate/mpa",
+"title": "Master in Public Administration",
+"uni": "I4405280689",
+"uni_name": "The College of Maasin",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Prepares managers, executives and policy analysts for national and local government, non-government organizations and the non-profit sector.",
+"facts": {
+"funding": "Scholarships and discounts"
+},
+"hash": "190de5af0bc818e9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
 "id": "d8c36144b1d8",
@@ -4725,6 +5152,79 @@
 "first_seen": "2026-12-21T05:57:41+00:00",
 "last_checked": "2026-12-21T05:57:41+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "50dfd86fa231",
+"url": "https://iau.com.ph/admissions",
+"title": "ADMISSIONS",
+"uni": "I4405281189",
+"uni_name": "Indiana Aerospace University",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Senior High School Admission Requirements Application Guidelines Enrollment Procedure SHS Voucher Program College Admission Requirements Application Guidelines Enrollment Procedure APPLICATION AND ADMISSION ADMISSION REQUIREMENTS FRESHMEN PSA authenticated Birth Certificate. Certificate of Good Mora",
+"facts": {},
+"hash": "9b767ff94b08572d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "13177a379cda",
+"url": "https://iau.com.ph/home/enrollment-now-open-for-ay-2026-2027-your-seat-is-reserved",
+"title": "ENROLLMENT NOW OPEN FOR AY 2026–2027! YOUR SEAT IS RESERVED!",
+"uni": "I4405281189",
+"uni_name": "Indiana Aerospace University",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"ENROLLMENT NOW OPEN FOR AY 2026–2027! YOUR SEAT IS RESERVED!",
+"Home » Home » ENROLLMENT NOW OPEN FOR AY 2026–2027! YOUR SEAT IS RESERVED!"
+],
+"summary": "Step into the future of aviation at Indiana Aerospace University. Our student-crafted A320 Cabin Trainer is a testament to the imagination and heart you’ll find here at IAU. From the moment you step inside, you are already an industry professional in the making. Why wait for your career to start whe",
+"facts": {},
+"hash": "061f01d26aee01c8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "6e7714047d33",
+"url": "https://iau.com.ph/updates/free-tuition-for-public-school-graduates",
+"title": "FREE TUITION for public school graduates.",
+"uni": "I4405281189",
+"uni_name": "Indiana Aerospace University",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "FREE TUITION for public school graduates. ESC grantees from private schools receive tuition subsidy. IAU SHS students learn through a Strengthened Curriculum designed to prepare them for college and beyond. Reserve your slot today, http://portal.iau.com.ph/login.php For admission requirements, https",
+"facts": {},
+"hash": "5db459313e8e12c9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-21T23:15:57+00:00",
+"last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
 "id": "92dc52dfaf99",
@@ -5010,7 +5510,7 @@
 "hash": "3771526b1b407e6f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -5037,7 +5537,7 @@
 "hash": "1c2631fce7c39bb5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
