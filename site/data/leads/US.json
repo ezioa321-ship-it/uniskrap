@@ -3620,7 +3620,7 @@
 "hash": "d5c611bbd6ccc5fb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -3651,7 +3651,7 @@
 "hash": "a2665363674399ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -3675,11 +3675,11 @@
 "funding": "LaBrae senior’s college plans take shape with $166,000 academic scholarship from Thiel College",
 "duration": "LaBrae High School senior Angel Scruggs received life-changing news Wednesday morning when representatives from Thiel College visited her high school to surprise her with a four-year academic scholarship valued at $166,000."
 },
-"hash": "ece90f6955faa885",
+"hash": "60f2d49642920ef3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
-"last_changed": "2026-12-19T05:31:29+00:00"
+"last_checked": "2026-12-21T15:47:23+00:00",
+"last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
 "id": "35c5fe776070",
@@ -14318,6 +14318,214 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "90f2b2773bb9",
+"url": "https://nbts.edu/academics/dual-degree-master-of-divinity-master-of-arts-in-pastoral-care-and-counseling",
+"title": "Dual Degree: Master of Divinity & Master of Arts in Pastoral Care and Counseling",
+"uni": "I141481638",
+"uni_name": "New Brunswick Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Please click here for detailed deadline information.",
+"Applications received after the deadline will be considered for admission in the following semester."
+],
+"summary": "Designed for students who desire to be experts in helping others heal and become emotionally healthy. Students combine deep biblical and theological knowledge with extensive pastoral care and counseling training. Students with this degree are persons wishing to work in church, non-profit, or institu",
+"facts": {
+"funding": "Institutional Aid & Scholarships",
+"duration": "Students can finish this program in four years or less of full-time study."
+},
+"hash": "5d8a415691e07821",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "e990de16ae01",
+"url": "https://nbts.edu/admissions-financial-aid",
+"title": "Discerning Your Vocational Call",
+"uni": "I141481638",
+"uni_name": "New Brunswick Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Application deadline for preferred fall admission & scholarship consideration: March 1",
+"Application deadline for early action fall admission: March 15",
+"Regular application deadline for fall admission & scholarship consideration: May 31",
+"Regular application deadline for fall admission: June 15"
+],
+"summary": "Click here to Apply online! Please let us know you were here; request more information or a call back; or schedule a visit!! Discerning Your Vocational Call At the intersection of God’s call on your life and your passion for ministry lies a theological education that is enriching, accessible, practi",
+"facts": {
+"funding": "Institutional Aid & Scholarships",
+"duration": "This is a 2-year, entirely online program with most classes taking place on Saturday mornings.",
+"tuition": "Tuition and Fees 2026-2027 GRADUATE: All Masters programs (includes: non-degree, non-traditional & limited enrollment) Tuition $700.00 per credit hour Auditing"
+},
+"hash": "a196eddb4d022395",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "9c825d6eb2af",
+"url": "https://nbts.edu/admissions-financial-aid/financial-aid",
+"title": "Financial Aid",
+"uni": "I141481638",
+"uni_name": "New Brunswick Theological Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Message from the Financial Aid Department Greetings from the Financial Aid Office! The mission of the Financial Aid Office is to provide current and prospective students with the best possible assistance to facilitate their education goals at New Brunswick Theological Seminary. New Brunswick Theolog",
+"facts": {
+"funding": "Institutional Aid & Scholarships"
+},
+"hash": "692cac4b11525d8c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "d3e8f48c6a17",
+"url": "https://nbts.edu/admissions-financial-aid/international-students",
+"title": "International Students",
+"uni": "I141481638",
+"uni_name": "New Brunswick Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "International Students You are able to fully complete any of our degree and certificate programs on-line while remaining in your country. Beginning with the 2023-24 academic year, we are not able to process F-1 visa requests as we undergo an evaluation of our programs for F-1 visa compliance. If you",
+"facts": {
+"funding": "Institutional Aid & Scholarships",
+"duration": "This policy does not apply to students who have graduated from a four-year college or university where the instruction was in English."
+},
+"hash": "5c6200f30b669b50",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "07455ed14a12",
+"url": "https://nbts.edu/admissions-financial-aid/message-from-the-dean",
+"title": "Message from the Dean",
+"uni": "I141481638",
+"uni_name": "New Brunswick Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Welcome to New Brunswick Theological Seminary, your partner for theological education. Whether your purpose is preparing for ministry and service within the church, acquiring graduate education for a professional or teaching position, exploring biblical and theological topics for personal enrichment",
+"facts": {
+"funding": "Institutional Aid & Scholarships"
+},
+"hash": "dd1ecfbf9b951c9d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "c457e04ac052",
+"url": "https://nbts.edu/admissions-financial-aid/request-information",
+"title": "Request Information",
+"uni": "I141481638",
+"uni_name": "New Brunswick Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "First Name This field is required Last Name This field is required Telephone Number Please enter a valid telephone number Email Please enter a valid email address Best Way to Contact You Phone E-Mail Best Time to Contact You Morning Afternoon Program Interested In Master of Arts (M.A.) with a concen",
+"facts": {
+"funding": "Institutional Aid & Scholarships"
+},
+"hash": "1640e30443aeb21e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "454b2197fa20",
+"url": "https://nbts.edu/admissions-financial-aid/scholarships",
+"title": "Institutional Aid & Scholarships",
+"uni": "I141481638",
+"uni_name": "New Brunswick Theological Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "As part of New Brunswick Theological Seminary’s continued mission to educate persons and strengthen communities for transformational, public ministries in church and society, we are proud to offer institutional aid and scholarships. Increasing institutional aid and scholarships remains one of the hi",
+"facts": {
+"funding": "Institutional Aid & Scholarships"
+},
+"hash": "64cfb038f728ae3b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "c85774c291d0",
+"url": "https://nbts.edu/admissions-financial-aid/tuition-form",
+"title": "Tuition & Fees Information",
+"uni": "I141481638",
+"uni_name": "New Brunswick Theological Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Tuition and Fees 2026-2027"
+],
+"summary": "Tuition and Fees 2026-2027 GRADUATE: All Masters programs (includes: non-degree, non-traditional & limited enrollment) Tuition $700.00 per credit hour Auditing Tuition $500.00 per class Student Support Services Fee (Fall/Spring) $350.00 per semester Summer Student Support Services Fee $200 per summe",
+"facts": {
+"funding": "Institutional Aid & Scholarships"
+},
+"hash": "a6234c1faeab0014",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "8d47887052f1",
 "url": "https://willamette.edu/admissions/apply/grad/law",
 "title": "Law Application Requirements",
@@ -16017,7 +16225,7 @@
 "hash": "e25e723ee9cb0f22",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-19T00:00:19+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -18703,6 +18911,67 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-20T05:25:42+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "c34433ff7d3f",
+"url": "https://mscok.edu/admissions/admissions-resources.html",
+"title": "Admissions Resources",
+"uni": "I155954240",
+"uni_name": "Murray State College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"humanities",
+"social-sciences",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "We’re here to welcome you into Aggie Nation. Below you will find resources to help you along the admissions process.",
+"facts": {
+"duration": "non-high school graduates who took ACT/SAT in last 3 years after high school.",
+"funding": "Book stipends may also take at least a month."
+},
+"hash": "a095487e45f50e32",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "b7346b516d86",
+"url": "https://mscok.edu/admissions/financial-aid/types-of-aid.html",
+"title": "Types of Financial Aid",
+"uni": "I155954240",
+"uni_name": "Murray State College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Deadline for submitting these documents is 9-6-26",
+"Deadline for submitting these documents is 9-12-25",
+"PRIORITY DEADLINE FEBRUARY 1, 2025.",
+"The first priority deadline will be February 1. At this time, we will review applicants and begin awarding some of the scholarships."
+],
+"summary": "Overview of Financial Aid, disbursement dates, policies, and key staff",
+"facts": {
+"funding": "SCHOLARSHIPS AND GRANTS",
+"duration": "in one semester and will graduate in the same academic year.",
+"tuition": "the non-resident portion of their tuition costs ($161 per credit hour)."
+},
+"hash": "cf0047fb40323b25",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "73699f40b5d8",
@@ -38953,6 +39222,32 @@
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
+"id": "6ff60b215cb8",
+"url": "https://www.pcj.edu/admissions/tuition-and-fees",
+"title": "Tuition & Fees – Seminary Cost",
+"uni": "I205992003",
+"uni_name": "Pontifical College Josephinum",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Tuition Rates & Expenses 2026-2027"
+],
+"summary": "Learn more information about the tuition and fee structure at the Pontifical College Josephinum, at all stages of formation.",
+"facts": {
+"tuition": "Tuition: $29,636"
+},
+"hash": "5b920594464719e5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "8ddb2b2e5d99",
 "url": "https://www.umtweb.edu/admissions",
 "title": "Online Admissions for Working Professionals",
@@ -40583,6 +40878,32 @@
 "first_seen": "2026-12-19T18:41:35+00:00",
 "last_checked": "2026-12-19T18:41:35+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "e8a774248d31",
+"url": "https://www.kcai.edu/admissions-aid/forms",
+"title": "Forms",
+"uni": "I22751591",
+"uni_name": "Kansas City Art Institute",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2026-2027 Verification Worksheet - V1",
+"2026-2027 Verification Worksheet - V5",
+"2026-2027 Unusual Circumstances Form"
+],
+"summary": "",
+"facts": {},
+"hash": "d957d765dbc4cf07",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "340898b990a5",
@@ -43269,6 +43590,67 @@
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
+"id": "228d781bb116",
+"url": "https://www.curtis.edu/apply/applying",
+"title": "How to Apply",
+"uni": "I2799387388",
+"uni_name": "Curtis Institute of Music",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Mid-September: Applications open.",
+"December 3: Application fee waiver request form is due one week before the application deadline.",
+"December 10: Deadline to apply.",
+"Applications submitted after the deadline are normally considered on a case-by-case basis and will incur an additional $75 late fee."
+],
+"summary": "Admission is a two-step process: applying and auditioning.",
+"facts": {
+"funding": "A list of scholarships, awards, etc., received and their amounts.",
+"duration": "3.) Where do you see your artistic life 10 years after graduation, and how will Curtis prepare you to achieve that vision?",
+"tuition": "Online application fee: $250",
+"language": "Non-native English speakers who have graduated from an accredited secondary, undergraduate, or graduate school, where the language of instruction is English, may be exempt from the rule requiring English proficiency test scores."
+},
+"hash": "a69042c6bd527845",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "fa249936703e",
+"url": "https://www.curtis.edu/curtis-performances/touring-and-artist-management/on-tour/2027-dohnanyi-sextet",
+"title": "Dohnányi Sextet",
+"uni": "I2799387388",
+"uni_name": "Curtis Institute of Music",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Cellist Nicholas Canellakis leads a program centered around the Dohnányi Sextet for the unique combination of piano, violin, viola, cello,…",
+"facts": {
+"funding": "She attended the Heifetz International Music Institute on a full scholarship, where she worked closely with the Borromeo Quartet."
+},
+"hash": "7d3394da649a331f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "4b5db9d463e3",
 "url": "https://www.acvs.org/certification/fellowship-programs/acvs-fellowship-in-joint-replacement-surgery/list",
 "title": "ACVS Founding Fellows and Fellows, Joint Replacement Surgery",
@@ -43339,6 +43721,145 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-20T05:25:42+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ca92ca420ebf",
+"url": "https://tas.edu/alumni/the-ripley-scholarship",
+"title": "The Ripley Scholarship",
+"uni": "I2799443808",
+"uni_name": "Trinity Anglican Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Applications must be submitted by June 30 for the next academic year."
+],
+"summary": "Apply for the Henry Ripley Memorial Alumni Scholarship for Trinity graduates pursuing doctoral studies. Financial aid for Ph.D. and Th.D. programs.",
+"facts": {
+"funding": "Ripley Scholarship"
+},
+"hash": "de69d33cfd5b8c2f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "472b57b853c7",
+"url": "https://tas.edu/apply-now",
+"title": "Apply Now",
+"uni": "I2799443808",
+"uni_name": "Trinity Anglican Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"The Admissions Office normally reviews all applications to the Stanway Scholars program together after the January 1st deadline."
+],
+"summary": "Apply to Trinity Anglican Seminary. Explore Master's, Doctoral, and Diploma programs. Begin your pathway to confident Anglican ministry leadership today.",
+"facts": {
+"tuition": "Application Fee of $50.00",
+"funding": "Deposit & Scholarship Deadlines"
+},
+"hash": "36098b2be3962003",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "d95ca90669b2",
+"url": "https://tas.edu/doctorate/liturgy",
+"title": "Liturgy, Culture, and Spiritual Formation Cohort",
+"uni": "I2799443808",
+"uni_name": "Trinity Anglican Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The first two-week residency meets June 7-18, 2027.",
+"Year 1 / March 2027 to January 2028",
+"Start your application for the cohort that begins in June 2027, or read more about the Doctor of Ministry."
+],
+"summary": "A Doctor of Ministry cohort on how worship and gospel proclamation engage culture and form disciples. Led by Brian Hughes and Greg Peters; begins June 2027.",
+"facts": {
+"duration": "Three years of residencies, then a thesis"
+},
+"hash": "887b09beb80415d6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "9f3ebfd7f0eb",
+"url": "https://tas.edu/program/doctorate",
+"title": "Doctor of Ministry Program",
+"uni": "I2799443808",
+"uni_name": "Trinity Anglican Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Begins June 2027"
+],
+"summary": "Earn your DMin through cohort-based doctoral study. Integrate theology and practice with expert faculty mentors. 30 credits, 4-5 years. Apply now.",
+"facts": {
+"duration": "Each cohort meets in person for two weeks a year for three years, usually on the Ambridge campus in early June.",
+"tuition": "Tuition is $695 per credit hour.",
+"funding": "Accepted students who meet the minimum GPA may qualify for a DMin Scholarship."
+},
+"hash": "7ca4e7b637a5389f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "e19c05b55519",
+"url": "https://tas.edu/tuition-aid",
+"title": "Tuition & Aid",
+"uni": "I2799443808",
+"uni_name": "Trinity Anglican Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Explore tuition rates, fees, and scholarships at Trinity Anglican Seminary. Invest in your calling with financial aid options that support your formation.",
+"facts": {
+"funding": "Scholarships & Aid",
+"duration": "Church-Based Pathway (Distance) master’s and diploma students, with a 3.0 GPA or higher, actively enrolled and in good standing, and who have completed at least 2 distance courses within the last two terms."
+},
+"hash": "efcd1f0234290591",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "cf90af8dbbf5",
@@ -43739,6 +44260,34 @@
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
+"id": "f953462de1b9",
+"url": "https://manor.edu/admissions/admissions-faq",
+"title": "Admissions FAQ",
+"uni": "I2799780989",
+"uni_name": "Manor College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"When is the deadline to apply?",
+"*Dental Hygiene applications have a deadline of February 1st."
+],
+"summary": "Learn more about the admissions process at Manor College by reviewing our admissions FAQ page. Schedule a campus visit today!",
+"facts": {
+"funding": "Scholarships & Grants",
+"duration": "The government pays the interest on this loan for you while you are enrolled at least half time in school and during your 6-month grace period before loan repayment starts once you graduate or drop below half time status."
+},
+"hash": "0cc37aa2208ae771",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "08f36ad6e2d9",
 "url": "https://cvcc.edu/videos/msc",
 "title": "Why Choose Catawba Valley?",
@@ -43790,6 +44339,54 @@
 "first_seen": "2026-12-20T12:40:24+00:00",
 "last_checked": "2026-12-20T12:40:24+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "75e9e36841c2",
+"url": "https://www.nmmi.edu/admissions/financial-aid-scholarships/financing",
+"title": "Financing",
+"uni": "I2799853392",
+"uni_name": "New Mexico Military Institute",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Financial Aid Office at New Mexico Military Institute is committed to providing educational funding options as appropriate to students",
+"facts": {
+"funding": "Global Enrollment / Financial Aid & Scholarships / Financing"
+},
+"hash": "75fdd134c05782b5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "cf235958bc3a",
+"url": "https://www.nmmi.edu/admissions/financial-aid-scholarships/scholarships",
+"title": "Financial Aid & Discount Opportunities",
+"uni": "I2799853392",
+"uni_name": "New Mexico Military Institute",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The NMMI Financial Aid team works with prospective cadets to explore opportunities to make your dreams become a reality.",
+"facts": {
+"funding": "Global Enrollment / Financial Aid & Scholarships / Scholarships"
+},
+"hash": "acbb75c3e8ecc0a5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "9bc5f1437ddd",
@@ -44007,6 +44604,62 @@
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
+"id": "2b44fb8c87d2",
+"url": "https://www.sjvc.edu/financial-aid",
+"title": "Student Financial Aid Options & Eligibility",
+"uni": "I2799948774",
+"uni_name": "San Joaquin Valley College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore financial aid at SJVC and learn about eligibility, federal grants and loans, student financial aid options, and how to apply for financial support.",
+"facts": {
+"funding": "You have many options for financial aid assistance, including scholarships, loans, and grants."
+},
+"hash": "a5e01a28e84ba570",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "0efb0ad90640",
+"url": "https://www.sjvc.edu/guides/financial-aid",
+"title": "Financial Aid Guide: Understanding Federal Loans",
+"uni": "I2799948774",
+"uni_name": "San Joaquin Valley College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Financial Aid Guide provides crucial information on federal and private loans, helping you make informed choices for education.",
+"facts": {
+"duration": "For example, a program that requires two years of study resulting in an Associate Degree will cost more than a one-year program resulting in a certificate.",
+"funding": "Scholarships: Monetary awards that do not need to be paid back, but may have different requirements outside of financial need"
+},
+"hash": "a2f7616b89c2a7b1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "ceae51843179",
 "url": "https://sdcc.edu/tuition.html",
 "title": "Tuition and Financial Aid",
@@ -44088,6 +44741,57 @@
 "first_seen": "2026-12-19T23:17:40+00:00",
 "last_checked": "2026-12-19T23:17:40+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "fad2c1d93639",
+"url": "https://www.ost.edu/apply/doctoral-programs",
+"title": "Doctoral Programs",
+"uni": "I2800054363",
+"uni_name": "Oblate School of Theology",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Application requirements, forms and details for all doctoral programs, including Doctor of Ministry and Doctor of Philosophy in Spirituality",
+"facts": {
+"funding": "The Doctor of Philosophy degree was established in response to an expressed interest for academically rigorous graduate formation and scholarship in Spirituality.",
+"duration": "The program is taken on an intensive basis requiring two-week residencies in January and June for 3 years of course work."
+},
+"hash": "c3729241456b1dc8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "0fc6e64cbd8a",
+"url": "https://www.ost.edu/apply/masters-programs",
+"title": "Master's Programs",
+"uni": "I2800054363",
+"uni_name": "Oblate School of Theology",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Application requirements, forms and details for all master’s programs, including Master of Divinity, Master of Arts in Pastoral Ministry, Master of Arts in Theology, Master of Arts in Spirituality, and Master of Arts in Sacred Scripture",
+"facts": {},
+"hash": "1eb82a35c67c16c1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "0bcedca18980",
@@ -44431,6 +45135,61 @@
 "first_seen": "2026-12-20T05:22:17+00:00",
 "last_checked": "2026-12-20T05:22:17+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "f7c551143817",
+"url": "https://www.vandercook.edu/graduate-admissions/admission-requirements",
+"title": "Admission Requirements",
+"uni": "I2800167068",
+"uni_name": "VanderCook College of Music",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"VanderCook has a rolling deadline for the graduate program; however, students accepted into the college should submit a tuition deposit of $100 by April 1 as an indication of their intent to enroll."
+],
+"summary": "VanderCook College of Music Admission Requirements GRADUATE ADMISSION REQUIREMENTS VanderCook offers the Master of Music Education degree to candidates who are experienced and certified music teachers. Entrance requirements for the master’s degree program are as follows: Graduation from an accredite",
+"facts": {
+"duration": "Graduation from an accredited college or university with a bachelor’s degree in music education or a minimum of 60 credits in undergraduate music and music education coursework.",
+"tuition": "VanderCook has a rolling deadline for the graduate program; however, students accepted into the college should submit a tuition deposit of $100 by April 1 as an indication of their intent to enroll."
+},
+"hash": "2c1bf78b5f0e5f9f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "ba9dc4536923",
+"url": "https://www.vandercook.edu/graduate-admissions/how-to-apply",
+"title": "How to Apply (Graduate Admissions)",
+"uni": "I2800167068",
+"uni_name": "VanderCook College of Music",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"VanderCook has a rolling deadline for the graduate program; however, students accepted into the college should submit a tuition deposit of $100 as an indication of their intent to enroll at VanderCook."
+],
+"summary": "VanderCook College of Music How to Apply Graduate Application Procedure Candidates considering enrolling in VanderCook College of Music should contact the Admissions Office. Our admissions personnel are trained to assist you in completing your application, and to answer your questions about the coll",
+"facts": {
+"tuition": "VanderCook has a rolling deadline for the graduate program; however, students accepted into the college should submit a tuition deposit of $100 as an indication of their intent to enroll at VanderCook."
+},
+"hash": "eac3a7b638496b35",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "dc55a36ddb44",
@@ -45972,6 +46731,67 @@
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
+"id": "d059fe95b893",
+"url": "https://bluecc.edu/bmcc-launches-master-butcher-certificate-program",
+"title": "BMCC Launches Master Butcher Certificate Program",
+"uni": "I2800635283",
+"uni_name": "Blue Mountain Community College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Must be 18 years old by the program start date",
+"Applications are now open, with a deadline of February 10, 2025. Applications will be reviewed during the week of February 17, 2025, and invitations to participate will be sent out by February 24, 2025. All payments must be received by March 7, 2025, in order to enroll."
+],
+"summary": "This class is currently fully, please check back for updates. Thank you for all the applications. We are excited to announce the launch of its new Master Butcher Certificate Program, designed for individuals looking to start or enhance their careers in the meat processing industry. The program, deve",
+"facts": {
+"duration": "Must be 18 years old by the program start date",
+"funding": "Scholarships Available",
+"tuition": "The total registration fee is $1,500. Please consider travel costs to Pendleton, OR, for the in-person workshops when planning."
+},
+"hash": "fd58b7a654a2f652",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "48c19cc060f7",
+"url": "https://bluecc.edu/master-butcher",
+"title": "Master Butcher Certificate Program",
+"uni": "I2800635283",
+"uni_name": "Blue Mountain Community College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"food-safety",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Deadline to apply was June 12, 2026. Applications will be reviewed the week of June 15-19 and invitation to participate will be sent out by June 22nd."
+],
+"summary": "Level 3 Application CLOSED.Class runs July 6 – Sept 25. Want to start a rewarding new career in the meat industry? Already working in a butcher shop but want to expand your skills? Dream of starting your own meat processing business? The new Master Butcher Certificate Program at BMCC will help you a",
+"facts": {
+"duration": "Must be 18 years old at the start of the program",
+"tuition": "Tuition: $1,000 (partial scholarships available to all who apply)",
+"funding": "Tuition: $1,000 (partial scholarships available to all who apply)"
+},
+"hash": "c2bed6ef8628721a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "250691478e2a",
 "url": "https://www.methodistcollege.edu/admissions/get-started/contact-admissions",
 "title": "Contact Admissions",
@@ -46263,6 +47083,30 @@
 "first_seen": "2026-12-20T23:49:36+00:00",
 "last_checked": "2026-12-20T23:49:36+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "f32be6fa2ae0",
+"url": "https://www.svdp.edu/academics-admissions",
+"title": "Degrees & Certifications – SVDP Regional Seminary",
+"uni": "I2800710239",
+"uni_name": "St. Vincent de Paul Regional Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore master's-level degrees and certifications in Catholic theology and priestly formation at SVDP Seminary in Boynton Beach, FL near West Palm Beach.",
+"facts": {
+"duration": "Most seminarians spend five years in the MDiv program."
+},
+"hash": "2dcff7ca7e8b9062",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "ec735ff8d563",
@@ -47523,6 +48367,35 @@
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
+"id": "c4c06212eede",
+"url": "https://www.cw.edu/masters-tuition-and-financial-assistance",
+"title": "Master Tuition and Financial Assistance",
+"uni": "I2801304177",
+"uni_name": "College of Westchester",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"2026-2027 Average Annual Student Cost of Attendance Budget"
+],
+"summary": "The College of Westchester is committed to helping you explore the many ways to make college affordable.",
+"facts": {
+"funding": "MBA Scholarship Programs",
+"duration": "The Graduate MBA degree is 30 credits, below represents one academic year/24 credits."
+},
+"hash": "95177de906ac6257",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "55c041c532e5",
 "url": "https://ncstatecollege.edu/admissions-and-aid/financial-aid",
 "title": "Financial Aid",
@@ -48257,6 +49130,54 @@
 "first_seen": "2026-12-21T05:57:41+00:00",
 "last_checked": "2026-12-21T05:57:41+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "426362b0c79f",
+"url": "https://www.lcad.edu/apply-now",
+"title": "Apply Now",
+"uni": "I2801741489",
+"uni_name": "Laguna College of Art and Design",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "One of our primary goals at LCAD is to help you make your transition to college a smooth one.",
+"facts": {},
+"hash": "619990a4d124153b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "e222946456a7",
+"url": "https://www.lcad.edu/mfa-tuition",
+"title": "MFA Tuition",
+"uni": "I2801741489",
+"uni_name": "Laguna College of Art and Design",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027/28: $44,250/year based on 30 units or $1,475 per unit."
+],
+"summary": "Tuition for LCAD’s MFA programs Art of Game Design, Drawing, and Painting are calculated per unit.",
+"facts": {
+"funding": "LCAD Merit Scholarships"
+},
+"hash": "79b6f027f437cdc9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "7eb2a4dc3ec2",
@@ -49771,6 +50692,32 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "3fe4dfd56b4c",
+"url": "https://okhighered.org/econ-dev/rbpea/msc",
+"title": "Murray State College and The Preserve at Ardmore – Regents Business Partnership Excellence Award",
+"uni": "I2802566362",
+"uni_name": "Oklahoma State Regents for Higher Education",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "In fall 2024, Murray State moved its nationally ranked men’s and women’s golf program to Ardmore to enhance the athletes’ training experience and provide new opportunities to excel. This move…",
+"facts": {
+"funding": "State Regents Workforce Ready Scholarship"
+},
+"hash": "0e471add965dd754",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "fb669f4053d1",
 "url": "https://acchs.edu/programs/daom/daom-admissions/daom-admissions-process/applying-to-acchs-daom-program",
 "title": "Applying to ACCHS DAOM Program – Academy of Chinese Culture & Health Sciences",
@@ -49817,6 +50764,112 @@
 "first_seen": "2026-12-18T05:41:42+00:00",
 "last_checked": "2026-12-20T05:25:42+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "5dc8605cd259",
+"url": "https://www.vcc.edu/doctoral-degree-program",
+"title": "Doctoral Degree in Ministry Leadership – Virginia Christian College",
+"uni": "I2802795425",
+"uni_name": "Vermilion Community College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Join the Doctoral Degree in Ministry Leadership Clinical Pastoral Education program at Virginia Christian College | 3-year cohort with two tracks | Contact us for more info",
+"facts": {
+"duration": "New cohorts are launched each year in June and complete their educational journeys in three years."
+},
+"hash": "9528837a2e5b5ccb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "5db14b58ffea",
+"url": "https://www.vcc.edu/graduate-certificate",
+"title": "Graduate Certificate in Ministry – Virginia Christian College",
+"uni": "I2802795425",
+"uni_name": "Vermilion Community College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore the Graduate Certificate in Ministry program at Virginia Christian College | 1-year program | Prepare for careers in church ministry",
+"facts": {
+"duration": "The Graduate Certificate in Ministry program is a 1-year program that offers a holistic and advanced understanding of biblical concepts, principles, history, and methods of the theological disciplines for use in a variety of ministries and/or vocations.﻿"
+},
+"hash": "acb1f1bed69a65a2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "ce2845dfbc63",
+"url": "https://www.vcc.edu/masters-degree-program",
+"title": "Ministry Master's Degree – Virginia Christian College",
+"uni": "I2802795425",
+"uni_name": "Vermilion Community College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Earn your Master of Ministry degree at Virginia Christian College, tracks in General Biblical Studies, Leadership, & Care & Counseling. Prepare for church ministry or marketplace in 2.5 years. Contact us for info.",
+"facts": {
+"duration": "The Master of Ministry (M.Min) degree program is a 2 1/2-year program that offers a holistic and advanced understanding of biblical concepts, principles, history, and methods of the theological disciplines for use in a variety of ministries and/or vocations."
+},
+"hash": "d03144bbd575150b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "2e197d6eb808",
+"url": "https://www.lenoircc.edu/future/additionalscholarships",
+"title": "Financial Aid Additional Scholarships",
+"uni": "I2802815837",
+"uni_name": "Lenoir Community College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [
+"The application deadline is July 12. Websites: www.ncsecufoundation.org and www.ncsecu.org."
+],
+"summary": "Lenoir Community College has numerous additional scholarships including Funds for Education Abroad, NC National Guard Tuition Assistance, and more.",
+"facts": {
+"funding": "Additional Scholarships Available",
+"duration": "The Next Step Scholarship is awarded to North Carolina community college students who will be transferring to an accredited four-year college or university in the coming fall."
+},
+"hash": "9d49fbf97ede0ae6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "3df28ee708f8",
@@ -49912,6 +50965,71 @@
 "first_seen": "2026-12-19T23:17:40+00:00",
 "last_checked": "2026-12-19T23:17:40+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "ca1403de5318",
+"url": "https://www.anokatech.edu/financial-aid-fafsa/scholarships-grants-loans",
+"title": "Scholarships, Grants & Loans",
+"uni": "I2802884745",
+"uni_name": "Anoka Technical College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"humanities",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Deadline to Apply",
+"How to apply for the 2026-2027 Workforce Development Scholarship:",
+"The application period for Fall semester begins April 1. Awards for Fall and Spring semesters will be announced after the Add/Drop date of each semester, following the confirmation of registration for each semester.",
+"June 1, 2026 is the deadline for the 2026-27 FAFSA to be considered for the North Star Promise Scholarship for the 2026-2027 school year (Fall 2026, Spring 2027)."
+],
+"summary": "Learn more about how to pay for college through scholarships, grants and loans.",
+"facts": {
+"funding": "Scholarships, Grants & Loans",
+"duration": "Wallin Education Partners Scholarship (Up to $6,000 over 3 years)"
+},
+"hash": "1485bc249061db8e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "9de5d294eedb",
+"url": "https://www.anokatech.edu/tuition-fees/pay-tuition-fees",
+"title": "Pay Tuition & Fees",
+"uni": "I2802884745",
+"uni_name": "Anoka Technical College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Be sure to pay all tuition due by the tuition payment deadline.",
+"Spring 2027: Dec.",
+"Fall 2027 Registration Opens"
+],
+"summary": "Choose the payment option that works best for you. To guarantee enrollment, it is important to pay your tuition at the time of registration or by the payment due date.",
+"facts": {
+"funding": "More than 90 percent of students receive financial support through scholarships, grants, loans and more."
+},
+"hash": "a2ec4b57dd06dbfa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "a65db11fbc5a",
@@ -50129,6 +51247,149 @@
 "first_seen": "2026-12-20T12:40:24+00:00",
 "last_checked": "2026-12-20T12:40:24+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
+},
+{
+"id": "c0dee2eb2410",
+"url": "https://holyapostles.edu/admissions",
+"title": "Holy Apostles College & Seminary",
+"uni": "I2803007087",
+"uni_name": "Holy Apostles College and Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Spring 2027 Application Deadline",
+"2027 Spring Semester",
+"December 4 - Admissions Application Deadline",
+"December 4 - Recommended FAFSA Deadline"
+],
+"summary": "At Holy Apostles College & Seminary, we make faithful Catholic higher education accessible to all.",
+"facts": {},
+"hash": "e245935d1a0853cc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "7ecb7c65b613",
+"url": "https://holyapostles.edu/admissions/doctoral-admissions",
+"title": "Doctoral Admissions – Holy Apostles College & Seminary",
+"uni": "I2803007087",
+"uni_name": "Holy Apostles College and Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Complete our inquiry form, and we'll notify you as soon as the Fall 2027 application season is announced this Spring 2027.",
+"Spring 2027 Application Deadline",
+"2027 Spring Semester",
+"December 4 - Admissions Application Deadline"
+],
+"summary": "Doctoral Admissions at Holy Apostles College and Seminary",
+"facts": {},
+"hash": "dfcb401b8e18a7b8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "9627d843d3d8",
+"url": "https://holyapostles.edu/admissions/graduate",
+"title": "Holy Apostles College & Seminary",
+"uni": "I2803007087",
+"uni_name": "Holy Apostles College and Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Spring 2027 Application Deadline",
+"2027 Spring Semester",
+"December 4 - Admissions Application Deadline",
+"December 4 - Recommended FAFSA Deadline"
+],
+"summary": "Graduate Admissions at Holy Apostles College and Seminary",
+"facts": {},
+"hash": "86d95ffae7c8710c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "176b0dca86e2",
+"url": "https://holyapostles.edu/graduate",
+"title": "Graduate Programs – Holy Apostles College & Seminary",
+"uni": "I2803007087",
+"uni_name": "Holy Apostles College and Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027 Spring Semester",
+"December 4 - Admissions Application Deadline",
+"December 4 - Recommended FAFSA Deadline",
+"2027 Summer Semester"
+],
+"summary": "Graduate programs are faithful, affordable and flexible. Holy Apostles College & Seminary undergrad programs are offered 100% Online",
+"facts": {
+"funding": "Whether you are pursuing academic scholarship, preparing for ministry or seeking personal and spiritual growth, our graduate programs offer an education rooted in the Catholic intellectual tradition.",
+"tuition": "Graduate Tuition: $449/credit hour"
+},
+"hash": "bc8e4d7373e0813c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "8c9d57d2ebfa",
+"url": "https://holyapostles.edu/tuition-and-financial-aid",
+"title": "Tuition and Financial Aid – Holy Apostles College & Seminary",
+"uni": "I2803007087",
+"uni_name": "Holy Apostles College and Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Fall FAFSA 2026 Application Deadline",
+"Fall 2026 FAFSA Application Deadline",
+"For a complete breakdown of tuition rates, please refer to this 2026-2027 Tuition and Fees Guide",
+"The notification/authorization states a deadline by which the student (or parent) must respond, or the College is not obligated to make the disbursement."
+],
+"summary": "Our Financial Aid team is ready to walk with you through the application and award process.",
+"facts": {
+"duration": "For Holy Apostles, the 8-month (fall and spring semester) Cost of Attendance is as follows:"
+},
+"hash": "1ef87b465a924850",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "d36eb108f7d8",
@@ -50791,6 +52052,28 @@
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
+"id": "16f2fa3a949c",
+"url": "https://www.midwifery.edu/apply-now",
+"title": "Apply Now",
+"uni": "I2915433752",
+"uni_name": "Midwives College of Utah",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Earn your Bachelor or Master of Science degree today and put midwifery on the map in your community.",
+"facts": {},
+"hash": "8e39d6a3298672bb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "f5792276d940",
 "url": "https://www.sfcollege.edu/admissions/discounted-tuition.html",
 "title": "Florida Residency for Discounted Tuition",
@@ -51128,6 +52411,36 @@
 "first_seen": "2026-12-19T05:31:29+00:00",
 "last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "4c2d755939f3",
+"url": "https://www.alextech.edu/college-services/financial-aid",
+"title": "Financial Aid",
+"uni": "I3039783501",
+"uni_name": "Alexandria Technical and Community College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027-2028 Financial Aid Updates",
+"North Star Promise: To be considered for the North Star Promise Scholarship for the 2027–2028 academic year, you must submit your 2027–2028 FAFSA to the Department of Education by February 1, 2027. If your FAFSA is submitted after this date, you will not be eligible for the scholarship for that year",
+"2026-2027 Financial Aid Updates",
+"North Star Promise: To be considered for the North Star Promise Scholarship for the 2026–2027 academic year, you must submit your 2026–2027 FAFSA to the Department of Education by June 1, 2026. If your FAFSA is submitted after this date, you will not be eligible for the scholarship for that year."
+],
+"summary": "Financial Aid at Alexandria Technical and Community College consists of scholarships, grants, loans, and work-study.",
+"facts": {
+"funding": "Financial Aid at Alexandria Technical and Community College consists of scholarships, grants, loans, and work-study.",
+"duration": "21/24 credits is 87.5%"
+},
+"hash": "f2c62be3f6d39d41",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "40005574ae51",
@@ -59244,6 +60557,127 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "6d3c1e17ca4d",
+"url": "https://uewm.edu/admissions/admissions",
+"title": "UEWM Programs",
+"uni": "I4210113762",
+"uni_name": "University of East-West Medicine",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "At the University of East-West Medicine, we offer a range of accredited programs designed to prepare students for meaningful careers in Traditional Chinese",
+"facts": {},
+"hash": "6c3846d296ce351d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "2334fa0a0d9c",
+"url": "https://uewm.edu/admissions/financial-aid",
+"title": "Financial Aid",
+"uni": "I4210113762",
+"uni_name": "University of East-West Medicine",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "UEWM is committed to helping eligible students understand available federal student aid options, application requirements, loan responsibilities, and financial aid resources.",
+"facts": {},
+"hash": "d04601efdb7a228a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "c571751b635d",
+"url": "https://uewm.edu/admissions/forms",
+"title": "Application Forms",
+"uni": "I4210113762",
+"uni_name": "University of East-West Medicine",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Master of Acupuncture with a Chinese Herbal Medicine Specialization (MAcCHM) Application Document Checklist",
+"facts": {},
+"hash": "c985348f26520897",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "a0930661b095",
+"url": "https://uewm.edu/admissions/macchm",
+"title": "MAcCHM Admissions",
+"uni": "I4210113762",
+"uni_name": "University of East-West Medicine",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Build a rewarding career in integrative healthcare through accredited education, hands-on clinical training, and evidence-informed Traditional Chinese Medicine.",
+"facts": {
+"duration": "Applicants must have completed at least two years of college-level education, consisting of a minimum of 60 semester units or 90 quarter units."
+},
+"hash": "c2a8e5c9e3e1ecb9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "843e93f375c5",
+"url": "https://uewm.edu/admissions/pd-admissions-requirement",
+"title": "PD Admissions Requirement",
+"uni": "I4210113762",
+"uni_name": "University of East-West Medicine",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Professional Doctorate (PD) Program at the University of East-West Medicine is designed for graduates who have completed a Master of Acupuncture with Chinese Herbal Medicine (MAcCHM) and are ready to continue toward the Doctor of Acupuncture with Chinese Herbal Medicine (DAcCHM) degree.",
+"facts": {
+"duration": "This advanced 1–2 year doctoral pathway expands your clinical expertise through advanced patient care, classical Traditional Chinese Medicine, evidence-informed practice, and integrative healthcare."
+},
+"hash": "4e6f274b74c91b1e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "6f00c160db54",
 "url": "https://beckinstitute.org/wendy-davis-phd",
 "title": "Wendy Davis, PhD, PMH-C",
@@ -60964,6 +62398,34 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "167caf1730e7",
+"url": "https://www.vision.edu/web/tuition",
+"title": "Tuition and Finance",
+"uni": "I4210132068",
+"uni_name": "Vision International University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "At VIU, you can Save Time and Money On Your Online College Degree! Earn an affordable Christian ministry or business degree... on your time!",
+"facts": {
+"duration": "There is also an application fee of $50.00 and a graduation fee of $125.00. A Bachelor’s degree generally requires a total of 120 credits to complete.",
+"tuition": "There is also an application fee of $50.00 and a graduation fee of $125.00. A Bachelor’s degree generally requires a total of 120 credits to complete."
+},
+"hash": "7d965be1d76f93e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "709377be447a",
 "url": "https://www.svots.edu/admissions",
 "title": "St Vladimir's Orthodox Theological Seminary",
@@ -61096,6 +62558,167 @@
 "first_seen": "2026-12-20T23:49:36+00:00",
 "last_checked": "2026-12-20T23:49:36+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "de2f1e9fb2a9",
+"url": "https://www.universitynaturalmedicine.org/college-natural-integrated-medicine/doctor-naturopathy/admissions",
+"title": "Doctor of Naturopathy",
+"uni": "I4210135691",
+"uni_name": "University of Natural Medicine",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"physical-sciences",
+"nutrition",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admissions information to the Doctor of Naturopathy degree program. Top naturopathic medicine school at the College of Natural Medicine.",
+"facts": {},
+"hash": "3af0d95d5449d66c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "eb32cd6825da",
+"url": "https://www.universitynaturalmedicine.org/college-natural-medicine/doctor-md/admissions",
+"title": "Doctor of Natural Medicine Degree",
+"uni": "I4210135691",
+"uni_name": "University of Natural Medicine",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"nutrition"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admissions information to the doctorate program in natural health sciences at the College of Natural Medicine.",
+"facts": {},
+"hash": "c0f169e712b50b5f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "7b0e906358d0",
+"url": "https://www.universitynaturalmedicine.org/college-natural-medicine/doctor-naturopathy/admissions",
+"title": "Doctor of Naturopathy",
+"uni": "I4210135691",
+"uni_name": "University of Natural Medicine",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"physical-sciences",
+"nutrition"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admissions information to the Doctor of Naturopathy degree program. Top naturopathic medicine school at the College of Natural Medicine.",
+"facts": {},
+"hash": "66259d413a16922f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "42634f3eb4c7",
+"url": "https://www.universitynaturalmedicine.org/college-natural-medicine/master-health-sciences-degree/admissions",
+"title": "Master of Natural Health Sciences Degree",
+"uni": "I4210135691",
+"uni_name": "University of Natural Medicine",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"nutrition"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admissions information to the masters program in natural health sciences at the College of Natural Medicine.",
+"facts": {},
+"hash": "5c022ae13d8c6786",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "874dfdcc56b6",
+"url": "https://www.universitynaturalmedicine.org/college-natural-medicine/phd-health-sciences/admissions",
+"title": "Doctor of Philosophy in Natural Health Sciences",
+"uni": "I4210135691",
+"uni_name": "University of Natural Medicine",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"humanities",
+"nutrition"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admissions information to the Natural Health Sciences Doctor of Philosophy (PhD) program at the College of Natural Medicine.",
+"facts": {},
+"hash": "9e66ca3e5d8bb3e6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "b0e8e1d7b0d4",
+"url": "https://www.universitynaturalmedicine.org/college-psychophysiology/doctor-clinical-degree/admissions",
+"title": "Doctor of Clinical Psychophysiology",
+"uni": "I4210135691",
+"uni_name": "University of Natural Medicine",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"nutrition"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admissions to the Doctor of Clinical Psychophysiology degree program at the College of Psychophysiology.",
+"facts": {
+"duration": "Applicants are admitted to the program provisionally until they pay for and start both one lecture course and one seminar course – which must be done within two months of admission."
+},
+"hash": "69dcf4b0f0d8695d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "2c82020b99eb",
@@ -62387,6 +64010,78 @@
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
+"id": "315cbe61b98a",
+"url": "https://coxcollege.edu/college-programs/master-science-nursing-old/financial-aid-2",
+"title": "Financial Aid",
+"uni": "I4210148588",
+"uni_name": "Cox College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Learn more about your financial aid options. Graduate and professional students are not eligible for federal grant aid, but may be eligible for Federal Direct Unsubsidized Graduate Students Loans. Loan amounts for Graduate Loans are $20,500.00 unsubsidized per academic year. Aggregate Limits for Gra",
+"facts": {},
+"hash": "28493264f8d59f74",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "83b14c39ed26",
+"url": "https://coxcollege.edu/financial-aid",
+"title": "Financial Aid and Bursar Info",
+"uni": "I4210148588",
+"uni_name": "Cox College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Financial Aid and Bursar offices at Cox College are available to help students with a variety of financial needs and services.",
+"facts": {
+"funding": "Scholarship Info"
+},
+"hash": "ef952e4215216ef0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "313dcb1251d7",
+"url": "https://www.fusionacademy.com/admissions/tuition",
+"title": "Middle and High School Pricing",
+"uni": "I4210149442",
+"uni_name": "Fusion Academy",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Learn about the customized tuition approach of Fusion Academy, a private school that focuses on personalized learning to help middle and high school students reach their full potential.",
+"facts": {
+"funding": "State-Funded Scholarships Accepted at Fusion"
+},
+"hash": "7e9e0d06ac6c5216",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "c6c6a9d13870",
 "url": "https://tacoma.uw.edu/graduate-admissions/graduate-admission-faq",
 "title": "Graduate Admission FAQ – Graduate Admissions",
@@ -62623,6 +64318,72 @@
 "first_seen": "2026-12-18T05:41:42+00:00",
 "last_checked": "2026-12-20T05:25:42+00:00",
 "last_changed": "2026-12-20T05:25:42+00:00"
+},
+{
+"id": "8ca64bb7ffc5",
+"url": "https://aspirepublicschools.org/discover_aspire/high-school-scholarships/2022_aspire-master-pitch-deck",
+"title": "2022_Aspire Master Pitch Deck",
+"uni": "I4210154317",
+"uni_name": "Aspire Public Schools",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "a4db9cedba1b2634",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "327965664249",
+"url": "https://aspirepublicschools.org/discover_aspire/high-school-scholarships/2022_aspire-master-pitch-deck-1",
+"title": "2022_Aspire Master Pitch Deck (1)",
+"uni": "I4210154317",
+"uni_name": "Aspire Public Schools",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "a4db9cedba1b2634",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "bb5ad7f73a87",
+"url": "https://aspirepublicschools.org/discover_aspire/high-school-scholarships/2022_aspire-master-pitch-deck-2",
+"title": "2022_Aspire Master Pitch Deck (2)",
+"uni": "I4210154317",
+"uni_name": "Aspire Public Schools",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "a4db9cedba1b2634",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "da83e1f7ca7c",
@@ -62963,6 +64724,30 @@
 "first_seen": "2026-12-20T23:49:36+00:00",
 "last_checked": "2026-12-20T23:49:36+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "2b07c78d069d",
+"url": "https://www.witcc.edu/financial-aid/applying-for-financial-aid",
+"title": "Applying for Financial Aid",
+"uni": "I4210158950",
+"uni_name": "Western Iowa Tech Community College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Applying for Financial Aid Cost of College FAFSA Guide Financial Aid Essentials Financial Aid Information Packet Financial Aid Types GAP Tuition Assistance Payment Options Scholarships",
+"facts": {
+"funding": "Applying for Financial Aid Cost of College FAFSA Guide Financial Aid Essentials Financial Aid Information Packet Financial Aid Types GAP Tuition Assistance Payment Options Scholarships"
+},
+"hash": "2cab8ec7ab379127",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "28eb10c9dc6c",
@@ -64691,6 +66476,187 @@
 "first_seen": "2026-12-20T23:49:36+00:00",
 "last_checked": "2026-12-20T23:49:36+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "6246b8eec0fb",
+"url": "https://unad.us/apply-now",
+"title": "Apply now – UNAD",
+"uni": "I4394709216",
+"uni_name": "UNAD Florida",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Process your payment of enrollment, certification of grades and continuing education.",
+"facts": {},
+"hash": "6c2e7885c26e10e6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "759ffe07a9e9",
+"url": "https://unad.us/english-admissions",
+"title": "english admissions",
+"uni": "I4394709216",
+"uni_name": "UNAD Florida",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Process your admission process, attaching the documentation for the English program.",
+"facts": {},
+"hash": "328291f8b668eb87",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "f46acf5aaadb",
+"url": "https://unad.us/graduate-programs",
+"title": "GRADUATE PROGRAMS",
+"uni": "I4394709216",
+"uni_name": "UNAD Florida",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "UNAD Florida gives all students who already have an undergraduate degree the opportunity to continue studies to achieve a Master’s degree, and students who already have a Master’s degree the opportunity to achieve a Doctoral degree.",
+"facts": {
+"duration": "Master degrees at UNAD Florida require successfully completing between 39 and 42 semester credit hours, depending on the specialization."
+},
+"hash": "17cdfd7d55fd5cd9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "1a5ec84f353e",
+"url": "https://unad.us/personnel/john-hagensy-phd",
+"title": "John Hagensy",
+"uni": "I4394709216",
+"uni_name": "UNAD Florida",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "If you’re an educational professional who are looking to progress into management and consultancy, or an educational planning or development role, this is the best degree for you.",
+"facts": {},
+"hash": "0833d5d43a520a6b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "fe0ca8c3589d",
+"url": "https://unad.us/process-of-admission",
+"title": "PROCESS OF ADMISSION",
+"uni": "I4394709216",
+"uni_name": "UNAD Florida",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "As required by the Commission for Independent Education, students pursuing a BACHELORS of Science Degree Program at UNAD must successfully complete a minimum of 120 semester credit hours.",
+"facts": {
+"duration": "As required by the Commission for Independent Education, students pursuing a BACHELORS of Science Degree Program at UNAD must successfully complete a minimum of 120 semester credit hours."
+},
+"hash": "ee35890f79a31859",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "75fa699ce251",
+"url": "https://unad.us/scholarships",
+"title": "SCHOLARSHIP – UNAD",
+"uni": "I4394709216",
+"uni_name": "UNAD Florida",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "UNAD Florida offers a variety of institutional scholarships designed to support students in pursuing their university studies.",
+"facts": {
+"funding": "UNAD Florida offers a variety of institutional scholarships designed to support students in pursuing their university studies.",
+"duration": "UNAD Florida will allow one term to help the student meet the scholarship requirements and maintain its benefits."
+},
+"hash": "0e79bdf30d09ee2b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "f8a804a88abe",
+"url": "https://unad.us/tuition-and-fees",
+"title": "TUITION AND FEES",
+"uni": "I4394709216",
+"uni_name": "UNAD Florida",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Applicable fees are due on or before the start date of each course."
+],
+"summary": "Students must be prepared to pay in full or a portion of their tuition at the time of registration.",
+"facts": {
+"duration": "UNAD Florida will defer payment until one month after grades are posted for students that work for a company that will pay UNAD Florida directly after the student submits grades."
+},
+"hash": "9d7bf6a2b0da97f5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "41ea22ea4509",
@@ -66544,6 +68510,67 @@
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
+"id": "29ff84d86ce1",
+"url": "https://www.unitedlutheranseminary.edu/admissions/apply",
+"title": "Apply",
+"uni": "I4405257109",
+"uni_name": "United Lutheran Seminary",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"At least one month prior to the application deadline.",
+"The Admissions Office must have the following documents on file by the application deadline:",
+"Application deadline:",
+"Commit deadline:"
+],
+"summary": "AdmissionsApplyFinancial Aid & Cost of AttendanceInternational StudentsRequest Information / Schedule a VisitStudent HousingStudent Life at ULSAdmissions StaffFAQ",
+"facts": {
+"duration": "At least one month prior to the application deadline.",
+"tuition": "--Application Fee: $50 non-refundable"
+},
+"hash": "592b9e6f909d2f04",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "61294e91f3ab",
+"url": "https://www.unitedlutheranseminary.edu/admissions/financial-aid",
+"title": "Financial Aid & Cost of Attendance",
+"uni": "I4405257109",
+"uni_name": "United Lutheran Seminary",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"View the 2026-2027 Financial Aid Policy in its entirety",
+"Enrollment Census occurs immediately following the add/drop deadline each semester."
+],
+"summary": "AdmissionsApplyFinancial Aid & Cost of AttendanceInternational StudentsRequest Information / Schedule a VisitStudent HousingStudent Life at ULSAdmissions StaffFAQ",
+"facts": {
+"funding": "These may include internal scholarships, federal aid, and external funding sources.",
+"duration": "MDIV/MA students – up to 15 credits/5 courses per semester"
+},
+"hash": "0adae871598ab6bc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "68b530fb6930",
 "url": "https://clintonschool.uasys.edu/admissions/apply",
 "title": "Apply - Clinton School of Public Service",
@@ -66742,7 +68769,7 @@
 "hash": "ce1537dd453fd328",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -66770,7 +68797,7 @@
 "hash": "0d3a6564e35dbe8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -66797,7 +68824,7 @@
 "hash": "0c2ceb666d38b153",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -66827,7 +68854,7 @@
 "hash": "b628102fadd3ea7b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -66855,7 +68882,7 @@
 "hash": "48e948eb786ca50d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-19T05:31:29+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -69506,6 +71533,86 @@
 "first_seen": "2026-12-18T13:05:09+00:00",
 "last_checked": "2026-12-20T05:25:42+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "d38e7bc76c25",
+"url": "https://continentaluniversity.us/en/graduate",
+"title": "Graduate Programs – Continental University of Florida",
+"uni": "I4405276336",
+"uni_name": "Continental Florida University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Continental University of Florida has designed 6 high demand graduate programs for you. Enroll now and increase your growth.",
+"facts": {},
+"hash": "d41e85623954ea41",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "d32f794f612f",
+"url": "https://continentaluniversity.us/en/graduate-admission",
+"title": "Graduate Admission – Continental University of Florida",
+"uni": "I4405276336",
+"uni_name": "Continental Florida University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Our goal at CUF is to deliver excellent Spanish online education. We provide the top professional programs. For more information, click here.",
+"facts": {
+"funding": "Admission and Scholarship Application: Submit the official form, duly completed."
+},
+"hash": "30e37bef6f89b06a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "f37e5a5eeba4",
+"url": "https://continentaluniversity.us/en/master-cyber-security",
+"title": "Master of Cyber Security – Continental University of Florida",
+"uni": "I4405276336",
+"uni_name": "Continental Florida University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"computer-science",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Next start date: May 8"
+],
+"summary": "Master's in Cybersecurity at CUF: 100% online, taught in Spanish. Expand your knowledge and specialize in this growing field. Click here.",
+"facts": {
+"duration": "Program length: 42 credits",
+"funding": "Fees and scholarships"
+},
+"hash": "b3073577bbde3e3b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "ad988e928423",
@@ -78659,6 +80766,147 @@
 "first_seen": "2026-12-19T12:31:17+00:00",
 "last_checked": "2026-12-19T12:31:17+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "bbed7360d6f1",
+"url": "https://www.pillar.edu/admission-aid/scholarship-and-grants",
+"title": "Scholarships and Grants",
+"uni": "I66951643",
+"uni_name": "Pillar College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore scholarships, Federal Pell Grant, and New Jersey TAG aid options at Pillar College for adult learners in Newark & Paterson.",
+"facts": {
+"funding": "Scholarships and Grants",
+"tuition": "Offsetting the loss of New York State Financial Aid (NYTAP / New York Tuition Assistance Program), Pillar College offers the NY TAP Remediation Grant up to $5665 per fiscal year 2024-2025 for full time undergraduate students who are NY residents."
+},
+"hash": "122cdefac99e857a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "4de34465294d",
+"url": "https://www.pillar.edu/admission-aid/tuition-fees-financial-aid",
+"title": "Tuition, Fees & Financial Aid",
+"uni": "I66951643",
+"uni_name": "Pillar College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Undergraduate (Spring 2027 and after)",
+"For the LEAD program, tuition is set at the cohort start date and stays frozen for LEAD courses for the duration of that program.",
+"Graduate (Spring 2027 and after)",
+"For current students: rates prior to Spring 2027"
+],
+"summary": "Your Pillar College education is a transformative investment, and we're here to help.",
+"facts": {
+"duration": "Would you be willing to invest $30,000 per year over a four-year period on a return of $2.6 million?",
+"tuition": "Annual Full Time Student Tuition (Domestic, 24 credits) - $22,032"
+},
+"hash": "3f3c9306dccc7a32",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "3b0fc066db40",
+"url": "https://www.pillar.edu/admission-aid/tuition-fees-financial-aid/apply-for-financial-aid",
+"title": "Apply for Financial Aid",
+"uni": "I66951643",
+"uni_name": "Pillar College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Pillar College does not disburse any Federal Student Aid until the verification process is complete and any corrections required have been made before the deadline."
+],
+"summary": "Apply for Federal Pell Grant, NJ TAG, and other aid at Pillar College. Start with the FAFSA—we're here for adult learners in New Jersey.",
+"facts": {
+"funding": "Pillar College operates a full student Financial Aid program, including Federal Pell Grant, New Jersey TAG (Tuition Aid Grant), scholarships, loans, and employment."
+},
+"hash": "7a046efc1f4a6849",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "ede5df76a94c",
+"url": "https://www.pillar.edu/admission-aid/tuition-fees-financial-aid/financial-aid-policies",
+"title": "Financial Aid Policies",
+"uni": "I66951643",
+"uni_name": "Pillar College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"*Note: For the LEAD program, tuition is determined at the cohort start date and remains the same (frozen) for the duration of that program for LEAD courses.",
+"Online Course Transfer Fee $50.00 For deferring the start date of an online course already in session",
+"Verification is the process of checking the accuracy of information submitted by applicants when they apply for financial aid.",
+"To submit completed, signed and dated applications for Financial Aid by the priority deadline date each year (realizing that filing late will delay or prevent the processing of all aid.)"
+],
+"summary": "Your Pillar College education is a transformative investment, and we’re here to help.",
+"facts": {
+"tuition": "Annual Full Time Student Tuition (Domestic) - $22,968",
+"duration": "Block Rate (12-17 credits per semester) - $11,484",
+"funding": "Duplicate Stipend/Stop Fee $35.00 Per occurrence (if address changed without notifying school)"
+},
+"hash": "6d1fa40854e71cff",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "2fee08a23fe6",
+"url": "https://www.pillar.edu/admission-aid/tuition-fees-financial-aid/military",
+"title": "Military",
+"uni": "I66951643",
+"uni_name": "Pillar College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Your Pillar College education is a transformative investment, and as a recognized resource for veterans, we're here to help.",
+"facts": {
+"funding": "Veteran and Military Scholarship for eligible students",
+"duration": "Generally, Service members or eligible Veterans may receive up to 36 months of entitlement under the Post-9/11 GI Bill®."
+},
+"hash": "b2ad99c2bbe761f2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "1eaf117ee5f0",

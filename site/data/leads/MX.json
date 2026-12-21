@@ -1030,7 +1030,7 @@
 "hash": "0da8bc66adb27360",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -1054,7 +1054,7 @@
 "hash": "986d70de062eab57",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -1078,7 +1078,7 @@
 "hash": "339f48a1a4607ca6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -1102,7 +1102,7 @@
 "hash": "dc1e0260d3d7fc35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -1126,7 +1126,7 @@
 "hash": "0732fc0ffff77680",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -1321,6 +1321,190 @@
 "first_seen": "2026-12-20T18:40:59+00:00",
 "last_checked": "2026-12-20T18:40:59+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "08f0aebf3deb",
+"url": "https://olmeca.edu.mx/beca-alto-rendimiento",
+"title": "Proceso de admisión 2026. Inscripciones abiertas.",
+"uni": "I4210144131",
+"uni_name": "Universidad Olmeca",
+"country": "MX",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Edición 19 Sección: Seré Olmeca Autor: Redacción La UO otorgó becas de 100, 75 y 50 % de descuento, que se aplicarán durante toda la carrera elegida por el…",
+"facts": {
+"funding": "La UO otorgó becas de 100, 75 y 50 % de descuento, que se aplicarán durante toda la carrera elegida por el beneficiario."
+},
+"hash": "32597c076d72a02b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "656d81fb4356",
+"url": "https://olmeca.edu.mx/beca-arauo",
+"title": "Proceso de admisión 2026. Inscripciones abiertas.",
+"uni": "I4210144131",
+"uni_name": "Universidad Olmeca",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "[tdc_zone type=»tdc_content»][vc_row full_width=»stretch_row_content td-stretch-content»][vc_column][tdm_block_hero title_tag=»h3″ title_size=»tdm-title-bg»…",
+"facts": {},
+"hash": "b13a9f9d25ebc725",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "ce96b29f7e34",
+"url": "https://olmeca.edu.mx/becas-deportivas-uo-2024",
+"title": "Becas Deportivas UO 2024",
+"uni": "I4210144131",
+"uni_name": "Universidad Olmeca",
+"country": "MX",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explora nuestro campus con instalaciones de vanguardia, rodeados de un paisaje de áreas verdes para un entorno de aprendizaje único:",
+"facts": {},
+"hash": "8c9f5957e8648a45",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "f754fc253420",
+"url": "https://olmeca.edu.mx/doctor-en-derecho-con-mencion-honorifica",
+"title": "Doctor en Derecho con mención honorífica",
+"uni": "I4210144131",
+"uni_name": "Universidad Olmeca",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Se realizó la entrega oficial de documentos a José Alberto del Rivero del Rivero, destacado litigante en la entidad Hoy, José Alberto del Rivero del Rivero…",
+"facts": {},
+"hash": "bd7ae00a58e659db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "f1f277270a3f",
+"url": "https://olmeca.edu.mx/doctorado-en-derecho",
+"title": "Doctorado en Derecho",
+"uni": "I4210144131",
+"uni_name": "Universidad Olmeca",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Desarrolla habilidades avanzadas en análisis y argumentación en derecho. ¡Inscríbete ahora y asegura tu futuro en el sector jurídico! Estudiar el Doctorado en…",
+"facts": {
+"duration": "Sistema mixto, 5 semestres."
+},
+"hash": "01ce437ec2fabe87",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "1cb77e067528",
+"url": "https://olmeca.edu.mx/mesa-directiva-de-egresados-uo-presenta-su-plan-de-trabajo-2025-2027",
+"title": "Mesa Directiva de Egresados UO presenta su Plan de Trabajo 2025-2027",
+"uni": "I4210144131",
+"uni_name": "Universidad Olmeca",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Como parte de la segunda reunión oficial de la Mesa Directiva de Egresados de la Universidad Olmeca (UO), se realizó la presentación del Plan de Trabajo 2025-2027, un proyecto estratégico que busca fortalecer la relación con los más de 7,500 egresados Olmecas a nivel local, nacional e internacional."
+],
+"summary": "Redacción Como parte de la segunda reunión oficial de la Mesa Directiva de Egresados de la Universidad Olmeca (UO), se realizó la presentación del Plan de…",
+"facts": {},
+"hash": "a8b65245fd59595d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "3772f34eb6be",
+"url": "https://olmeca.edu.mx/primeros-titulados-doctorado",
+"title": "Primeros titulados del Doctorado en Derecho",
+"uni": "I4210144131",
+"uni_name": "Universidad Olmeca",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Se realizó la entrega oficial de los documentos a dos egresados de posgrado, que los acreditan como Doctores en Derecho, los primeros en obtener su título y…",
+"facts": {},
+"hash": "cb677b3c01674d1e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "7e0ddac7bf15",
+"url": "https://olmeca.edu.mx/uo-beca-al-esfuerzo-y-al-talento",
+"title": "UO beca al esfuerzo y al talento",
+"uni": "I4210144131",
+"uni_name": "Universidad Olmeca",
+"country": "MX",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "La Universidad Olmeca siempre se ha caracterizado por ser una institución comprometida con la educación de los jóvenes, siendo un referente educativo por…",
+"facts": {
+"funding": "Edición de «ExpoCiencias Tabasco 2023» y en «ExpoCiencias Nacional 2023 Sonora» otorgándole una beca del 100 % para que continúe con su formación académica."
+},
+"hash": "e967bfc2e5ac7367",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "d61f8d1c22fb",
@@ -1600,6 +1784,32 @@
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
+"id": "7caf6b8e17b8",
+"url": "https://www.utan.edu.mx/posgrados/doctorados/educacion",
+"title": "Doctorado en Educación en San Luis Potosí",
+"uni": "I4210162752",
+"uni_name": "Universidad Tangamanga",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Examen de ingreso a prepa EXANI-I 2027"
+],
+"summary": "Eleva tu nivel de conocimiento y competitividad con nuestro Doctorado en Educación. Sé parte de UTAN y continúa tu desarrollo académico. ¡Conócenos!",
+"facts": {
+"funding": "Becas y financiamiento"
+},
+"hash": "57c866843abae664",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "ded270b1c770",
 "url": "https://www.unaq.edu.mx/oferta-educativa/posgrado/doctorado-en-ingenieria-aeroespacial",
 "title": "Doctorado en Ingeniería Aeroespacial",
@@ -1620,7 +1830,7 @@
 "hash": "0b12d562464aad68",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -1646,7 +1856,7 @@
 "hash": "9db214bfded2cea3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -2533,6 +2743,170 @@
 "first_seen": "2026-12-19T23:17:40+00:00",
 "last_checked": "2026-12-19T23:17:40+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "da192ca6622d",
+"url": "https://universitam.edu.mx/doctorado-en-filosofia-phd",
+"title": "Doctorado en Filosofía (PhD) – UNIVERSITAM UNIVERSIDAD",
+"uni": "I4405257972",
+"uni_name": "Universitario Tecnológico Universitam",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Centro de Asesoría, Consultoría, Investigación y Desarrollo Profesional – CACIDEP S.A.C",
+"facts": {},
+"hash": "b88a6f6232bcbeea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "e473d9c26275",
+"url": "https://universitam.edu.mx/doctorado-en-filosofia-phd-con-especialidad-doctoral-en-investigacion-en-ingenieria",
+"title": "Doctorado en Filosofía (PhD) con Especialidad Doctoral en Investigación en INGENIERÍA – UNIVERSITAM UNIVERSIDAD",
+"uni": "I4405257972",
+"uni_name": "Universitario Tecnológico Universitam",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Centro de Asesoría, Consultoría, Investigación y Desarrollo Profesional – CACIDEP S.A.C",
+"facts": {},
+"hash": "dd9e71c867aeee7d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "4b5237db3dd4",
+"url": "https://universitam.edu.mx/producto/colegiaturas-de-doctoradoyposdoctorado-con-beca-2023",
+"title": "COLEGIATURAS DE DOCTORADO Y POSDOCTORADO (CON BECA) 2024 -Pesos Mexicanos- – UNIVERSITAM UNIVERSIDAD",
+"uni": "I4405257972",
+"uni_name": "Universitario Tecnológico Universitam",
+"country": "MX",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Centro de Asesoría, Consultoría, Investigación y Desarrollo Profesional – CACIDEP S.A.C",
+"facts": {
+"funding": "COLEGIATURAS DE DOCTORADO Y POSDOCTORADO (CON BECA) 2024 -Pesos Mexicanos-"
+},
+"hash": "fd12be469e02e8be",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "48ca8f12aca7",
+"url": "https://universitam.edu.mx/producto/pago-cuatrimestral-de-colegiaturas-doctorado-y-posdoctorado-2022-con-beca",
+"title": "PAGO CUATRIMESTRAL DE COLEGIATURAS DOCTORADO Y POSDOCTORADO 2024 (CON BECA Y DESCUENTO) -Pesos Mexicanos- – UNIVERSITAM UNIVERSIDAD",
+"uni": "I4405257972",
+"uni_name": "Universitario Tecnológico Universitam",
+"country": "MX",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Centro de Asesoría, Consultoría, Investigación y Desarrollo Profesional – CACIDEP S.A.C",
+"facts": {
+"funding": "PAGO CUATRIMESTRAL DE COLEGIATURAS DOCTORADO Y POSDOCTORADO 2024 (CON BECA Y DESCUENTO) -Pesos Mexicanos-"
+},
+"hash": "fd997d7fd986aafb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "f4af05d0ae5c",
+"url": "https://universitam.edu.mx/producto/pago-de-colegiaturas-doctorado-y-posdoctorado-con-beca-2020",
+"title": "PAGO DE COLEGIATURAS DOCTORADO Y POSDOCTORADO (CON BECA) (2020 – 2022) -Pesos Mexicanos-",
+"uni": "I4405257972",
+"uni_name": "Universitario Tecnológico Universitam",
+"country": "MX",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Centro de Asesoría, Consultoría, Investigación y Desarrollo Profesional – CACIDEP S.A.C",
+"facts": {
+"funding": "PAGO DE COLEGIATURAS DOCTORADO Y POSDOCTORADO (CON BECA) (2020 – 2022) -Pesos Mexicanos-"
+},
+"hash": "dea70beccffb56c5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "424940b4a2c1",
+"url": "https://universitam.edu.mx/producto/pago-de-colegiaturas-doctorado-y-posdoctorado-con-beca-2022-23",
+"title": "PAGO DE COLEGIATURAS DOCTORADO Y POSDOCTORADO (CON BECA) (2022-2023) -Pesos Mexicanos- – UNIVERSITAM UNIVERSIDAD",
+"uni": "I4405257972",
+"uni_name": "Universitario Tecnológico Universitam",
+"country": "MX",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Centro de Asesoría, Consultoría, Investigación y Desarrollo Profesional – CACIDEP S.A.C",
+"facts": {
+"funding": "PAGO DE COLEGIATURAS DOCTORADO Y POSDOCTORADO (CON BECA) (2022-2023) -Pesos Mexicanos-"
+},
+"hash": "c06e95e4e3a7dd90",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "a5c297fd4b81",
+"url": "https://universitam.edu.mx/producto/pagototalposdoctoradoconbeca",
+"title": "PAGO TOTAL DOCTORADO 2024 (CON BECA Y DESCUENTO) -Pesos Mexicanos- – UNIVERSITAM UNIVERSIDAD",
+"uni": "I4405257972",
+"uni_name": "Universitario Tecnológico Universitam",
+"country": "MX",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Centro de Asesoría, Consultoría, Investigación y Desarrollo Profesional – CACIDEP S.A.C",
+"facts": {
+"funding": "PAGO TOTAL DOCTORADO 2024 (CON BECA Y DESCUENTO) -Pesos Mexicanos-"
+},
+"hash": "094b7b115a3c7363",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "f5e0b4e7858e",

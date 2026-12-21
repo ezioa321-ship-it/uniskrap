@@ -573,7 +573,7 @@
 "hash": "16202ad054212e00",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1134,6 +1134,79 @@
 "first_seen": "2026-12-19T23:17:40+00:00",
 "last_checked": "2026-12-19T23:17:40+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "fb6156864abd",
+"url": "https://krm.maup.com.ua/rules-for-admission-to-doctoral-studies-for-obtaining-the-scientific-degree-of-doctor-of-sciences",
+"title": "ПРАВИЛА ПРИЙОМУ до докторантури для здобуття наукового ступеня доктора наук – Придніпровський Інститут",
+"uni": "I4405289172",
+"uni_name": "Prydniprovskyi Institute of the Interregional Academy of Personnel Management",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "1. Правила прийому встановлені відповідно до Закону України «Про вищу освіту», Порядку підготовки здобувачів вищої освіти ступеня доктора філософії та доктора наук у закладах вищої освіти (наукових установах), затвердженого постановою Кабінету Міністрів України від 23 березня 2016 р.",
+"facts": {},
+"hash": "87b0854301ed1e4b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "0debb2685ed6",
+"url": "https://krm.maup.com.ua/rules-for-admission-to-postgraduate-studies-for-obtaining-the-scientific-degree-of-doctor-of-philosophy",
+"title": "ПРАВИЛА ПРИЙОМУ до аспірантури для здобуття наукового ступеня доктора філософії – Придніпровський Інститут",
+"uni": "I4405289172",
+"uni_name": "Prydniprovskyi Institute of the Interregional Academy of Personnel Management",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Правила прийому встановлені відповідно до Закону України «Про вищу освіту», Порядку підготовки здобувачів вищої освіти ступеня доктора філософії та доктора наук у закладах вищої освіти (наукових установах), затвердженого постановою Кабінету Міністрів України від 23 березня 2016 р.",
+"facts": {},
+"hash": "3be9e934c0e39a5e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "88906bd1499e",
+"url": "https://hs.gov.ua/en/launch-of-a-new-scholarship-program-natolin-fellowship-programme",
+"title": "launch of a new scholarship program -Natolin Fellowship Programme! – Вища школа публічного управління",
+"uni": "I4405291275",
+"uni_name": "High School of Public Governance",
+"country": "UA",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The application deadline is May 10. For more information on the terms of participation in the program, please follow the link:"
+],
+"summary": "The 8-month scholarship program includes two stages: thematic training modules and an internship. The target group of the program participants is Ukrainian PhD students or recent graduates of PhD programmes who are interested in the issues of Ukraine’s European integration and wish to contribute int",
+"facts": {
+"funding": "launch of a new scholarship program -Natolin Fellowship Programme!",
+"duration": "The 8-month scholarship program includes two stages: thematic training modules and an internship."
+},
+"hash": "70e56caad577c22c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "51d31421760c",

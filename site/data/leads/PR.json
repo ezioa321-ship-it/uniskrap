@@ -190,6 +190,51 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "1956b9a914d2",
+"url": "https://caribbean.edu/doctorado",
+"title": "Doctorado",
+"uni": "I4210129702",
+"uni_name": "Caribbean University",
+"country": "PR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Te desarrolla en el más alto nivel académico, científico y humanístico, donde serás capaz de investigar y transformar los problemas de la educación en nuestro País a través de un currículo alineado a todas las áreas del saber",
+"facts": {},
+"hash": "85ad734fc6c2d76d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "c200302a5687",
+"url": "https://caribbean.edu/maestria-y-doctorado",
+"title": "Maestría y Doctorado",
+"uni": "I4210129702",
+"uni_name": "Caribbean University",
+"country": "PR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Nuestra oficina le brinda la oportunidad de elegir una carrera profesional acorde con sus intereses profesionales.",
+"facts": {},
+"hash": "e94ca6dfdbe5c75a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "a502e9c66096",
 "url": "https://www.sagrado.edu/msche-team",
 "title": "Meet the team – Universidad del Sagrado Corazón",
@@ -215,6 +260,242 @@
 "first_seen": "2026-12-19T05:31:29+00:00",
 "last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "fae07cab813d",
+"url": "https://www.uaa.edu/en/admissions/graduate-admission-application",
+"title": "Graduate Admission Application",
+"uni": "I4210157246",
+"uni_name": "Antillean Adventist University",
+"country": "PR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Un mundo de oportunidades para crecer y servir. Desde su fundación, hace 60 años, Antillean Adventist University promueve la formación integral de profesionales competentes, comprometidos con el servicio a Dios y a la humanidad.",
+"facts": {
+"funding": "Scholarships and Grants",
+"duration": "If the student does not enroll at UAA, the admission application and other documents expire and are destroyed two years after filing."
+},
+"hash": "bcc98aa99ce5c091",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "55ac8cbeb38b",
+"url": "https://aguadilla.inter.edu/academia/divulgacion/msche-asistencia-economica",
+"title": "Asistencia Economica – Inter American University of Puerto Rico Inc.",
+"uni": "I4405285636",
+"uni_name": "Universidad Interamericana de Puerto Rico, Recinto de Aguadilla",
+"country": "PR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"food-safety"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "English La Universidad Interamericana de Puerto Rico concede asistencia económica, dentro de los límites fijados por las fuentes de fondos, a estudiantes que satisfagan los requisitos establecidos para la obtención […]",
+"facts": {
+"funding": "Los estudiantes que completen los requisitos académicos de un primer bachillerato no son elegibles para la Beca Federal Pell, Beca Federal SEOG y algunos programas estatales, aunque no hayan solicitado graduación."
+},
+"hash": "d99e5cfb7b587871",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "9b2202bb9f56",
+"url": "https://aguadilla.inter.edu/academia/divulgacion/msche-asistencia-economica-2",
+"title": "Inter American University of Puerto Rico Inc.",
+"uni": "I4405285636",
+"uni_name": "Universidad Interamericana de Puerto Rico, Recinto de Aguadilla",
+"country": "PR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"food-safety"
+],
+"intake_2027": false,
+"snippets": [
+"Starting in 2022-2023, the Federal Student Loan Application is established; every student who wishes to apply for a federal loan must fill out the application and agree to the terms and conditions."
+],
+"summary": "Español The Inter American University of Puerto Rico grants financial assistance, within limits set by the funding sources, to students who meet the requirements established to obtain such assistance. The […]",
+"facts": {
+"funding": "Scholarships and Requirements"
+},
+"hash": "5a9f80516e207c03",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "40b1d8f5cb05",
+"url": "https://aguadilla.inter.edu/matricula/asistenciaeconomica/becas",
+"title": "Becas – Inter American University of Puerto Rico Inc.",
+"uni": "I4405285636",
+"uni_name": "Universidad Interamericana de Puerto Rico, Recinto de Aguadilla",
+"country": "PR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"food-safety"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Restituto Pérez Avilés es estudiante del programa de Maestría en en Administración de Empresas con especialización en Finanzas en la Universidad Interamericana de Puerto Rico, Recinto de Aguadilla.",
+"facts": {
+"funding": "Home / Gerencia de Matrícula / Asistencia Económica / Becas"
+},
+"hash": "f0cf010a19d1a8e8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "25c6979c43d1",
+"url": "https://aguadilla.inter.edu/matricula/becas-estatales",
+"title": "Becas Estatales – Inter American University of Puerto Rico Inc.",
+"uni": "I4405285636",
+"uni_name": "Universidad Interamericana de Puerto Rico, Recinto de Aguadilla",
+"country": "PR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"food-safety"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Restituto Pérez Avilés es estudiante del programa de Maestría en en Administración de Empresas con especialización en Finanzas en la Universidad Interamericana de Puerto Rico, Recinto de Aguadilla.",
+"facts": {
+"funding": "Home / Gerencia de Matrícula / Becas Estatales"
+},
+"hash": "718493827b41aa3b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "553691a7ccfe",
+"url": "https://aguadilla.inter.edu/page-section/info-master-footer",
+"title": "info-master-footer – Inter American University of Puerto Rico Inc.",
+"uni": "I4405285636",
+"uni_name": "Universidad Interamericana de Puerto Rico, Recinto de Aguadilla",
+"country": "PR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"food-safety"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "La Universidad Interamericana de Puerto Rico, Recinto de Aguadilla respeta y entiende la importancia de la privacidad y seguridad de sus actuales o futuros estudiantes.",
+"facts": {},
+"hash": "7c8f4cfc3196bef5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "4b30c4a71a03",
+"url": "https://aguadilla.inter.edu/page-section/msche-cuadros",
+"title": "msche-cuadros – Inter American University of Puerto Rico Inc.",
+"uni": "I4405285636",
+"uni_name": "Universidad Interamericana de Puerto Rico, Recinto de Aguadilla",
+"country": "PR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"food-safety"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Restituto Pérez Avilés es estudiante del programa de Maestría en en Administración de Empresas con especialización en Finanzas en la Universidad Interamericana de Puerto Rico, Recinto de Aguadilla.",
+"facts": {},
+"hash": "72792a47abbf9d54",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "7283ad9b9b59",
+"url": "https://aguadilla.inter.edu/page-section/msche-cuadros2",
+"title": "msche-cuadros2 – Inter American University of Puerto Rico Inc.",
+"uni": "I4405285636",
+"uni_name": "Universidad Interamericana de Puerto Rico, Recinto de Aguadilla",
+"country": "PR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"food-safety"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Restituto Pérez Avilés es estudiante del programa de Maestría en en Administración de Empresas con especialización en Finanzas en la Universidad Interamericana de Puerto Rico, Recinto de Aguadilla.",
+"facts": {},
+"hash": "224f1dd6428d6500",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "a442a649dfca",
+"url": "https://aguadilla.inter.edu/page-section/msche_logo",
+"title": "msche_logo – Inter American University of Puerto Rico Inc.",
+"uni": "I4405285636",
+"uni_name": "Universidad Interamericana de Puerto Rico, Recinto de Aguadilla",
+"country": "PR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"food-safety"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Restituto Pérez Avilés es estudiante del programa de Maestría en en Administración de Empresas con especialización en Finanzas en la Universidad Interamericana de Puerto Rico, Recinto de Aguadilla.",
+"facts": {},
+"hash": "943ec21384569d88",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "63dd785b1a7f",

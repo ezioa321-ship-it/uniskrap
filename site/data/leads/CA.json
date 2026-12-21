@@ -969,7 +969,7 @@
 "hash": "2e144447717b38c9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -999,7 +999,7 @@
 "hash": "d01a3f87e62105d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-19T12:31:17+00:00",
+"last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -3303,6 +3303,54 @@
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
+"id": "63d2f7287b4b",
+"url": "https://www.cegepst.qc.ca/admission",
+"title": "Admission et inscription – Cégep Sorel-Tracy",
+"uni": "I3129997300",
+"uni_name": "Cégep de Sorel-Tracy",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "3 étapes d'admission pour le DEC! Ton choix de programme est fait et c’est au Cégep Sorel-Tracy que tu désires poursuivre tes études?On en est très contents! Laisse-toi maintenant guider dans les prochaines étapes vers ton inscription.",
+"facts": {
+"funding": "Le ministère de l’Enseignement supérieur du Québec (MES) finance des programmes de bourses et d’exemptions de droits de scolarité supplémentaires exigibles des étudiants internationaux."
+},
+"hash": "32ac0518e52ee584",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "c777914ad8e3",
+"url": "https://www.cegepst.qc.ca/admission/admission-et-inscription",
+"title": "Admission et inscription – Cégep Sorel-Tracy",
+"uni": "I3129997300",
+"uni_name": "Cégep de Sorel-Tracy",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "3 étapes d'admission pour le DEC! Ton choix de programme est fait et c’est au Cégep Sorel-Tracy que tu désires poursuivre tes études?On en est très contents! Laisse-toi maintenant guider dans les prochaines étapes vers ton inscription.",
+"facts": {
+"funding": "Le ministère de l’Enseignement supérieur du Québec (MES) finance des programmes de bourses et d’exemptions de droits de scolarité supplémentaires exigibles des étudiants internationaux."
+},
+"hash": "32ac0518e52ee584",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
 "id": "3cf89fffb007",
 "url": "https://coastmountaincollege.ca/student-services/student-support/financial-aid/external-awards-funding",
 "title": "External awards & funding",
@@ -4180,6 +4228,28 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-20T18:44:18+00:00"
+},
+{
+"id": "ad37106cf21e",
+"url": "https://www.ssu.ca/single-post/chief-hugh-akagi-doctor-of-humanity",
+"title": "Chief Hugh Akagi: Doctor of HUMANITY",
+"uni": "I4210139076",
+"uni_name": "St. Stephen's University",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "On October 1, St. Stephen’s University hosted an event to honour and celebrate Chief Hugh Akagi of the Peskotomuhkati Nation at Skutik and his community, in which the Chief received an honorary Doctorate of Humanities. In the words of SSU’s principal, Dr. Bradley Jersak, “‘Doctorate of Humanities’ i",
+"facts": {},
+"hash": "adc60f6f50b6410e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "6655bef42de9",
@@ -5809,6 +5879,30 @@
 "first_seen": "2026-12-17T23:53:25+00:00",
 "last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "aede40484e21",
+"url": "https://www.girba.crad.ulaval.ca/non-classifiee/michel-despres-obtient-une-bourse-pour-son-projet-de-doctorat",
+"title": "Michel Després obtient une bourse pour son projet de doctorat – Université Laval",
+"uni": "I4405288020",
+"uni_name": "Groupe interdisciplinaire de recherche sur les banlieues",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Michel Després a obtenu une bourse du FQRSC, pour son projet de doctorat à l’Université de Montréal qui porte sur la mobilité quotidienne des personnes âgées. Comment l’expérience vécue des personnes âgées dans l’environnement bâti de différents quartiers influence-t-elle leur mobilité quotidienne ?",
+"facts": {
+"funding": "Michel Després obtient une bourse pour son projet de doctorat - Groupe interdisciplinaire de recherche sur les banlieues (GIRBa) | Université Laval"
+},
+"hash": "ca07bb79bc5ff71a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "35281d6e04e1",
@@ -7904,6 +7998,39 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "b46a3849e7cc",
+"url": "https://collegeboreal.ca/en/current-students-and-graduates/admission-and-registration-process",
+"title": "Admission and Registration Process",
+"uni": "I84117484",
+"uni_name": "Collège Boréal",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [
+"October: The admission cycle for the next school year opens for programs starting in fall and winter.",
+"Once this date has passed, candidates for restricted programs whose files remain incomplete will no longer be considered equally with those who have respected the deadline.",
+"For applications received before February 1st (and whose files have been completed), decisions will be sent from February 15. For applications received after February 1st, decisions will be sent once the applications that have met the deadline have been processed.",
+"May 1st: Deadline to confirm a program for which you have received an offer."
+],
+"summary": "Consult the admission and registration process, submit your application for admission or obtain dates and important information.",
+"facts": {
+"tuition": "A fee of $150 is required per candidate, per college year.",
+"funding": "Have you checked the scholarship information?",
+"duration": "University studies last at least 3 years while college studies last between a few months and 3 years."
+},
+"hash": "70d40bc427024a91",
+"status": "unverified_discovery",
+"first_seen": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-21T15:44:25+00:00",
+"last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
 "id": "94cec2ea4ce9",
