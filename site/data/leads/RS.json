@@ -26,7 +26,7 @@
 "hash": "756bb4c0e6648edd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-19T23:20:54+00:00",
+"last_checked": "2026-12-22T21:42:43+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -49,11 +49,11 @@
 "facts": {
 "funding": "Da li stipendije važe sve 4 godine ili samo prvu godinu studija?"
 },
-"hash": "0e59bb25f6923bde",
+"hash": "56e204aa6e357f6c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-19T23:20:54+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-22T21:42:43+00:00",
+"last_changed": "2026-12-22T21:42:43+00:00"
 },
 {
 "id": "4e27f23ef90d",
@@ -73,11 +73,11 @@
 "facts": {
 "funding": "Poziv za učešće na konkursu za dodelu stipendija za master i doktorske studije u Narodnoj Republici Kini"
 },
-"hash": "054e8fe59eedde3b",
+"hash": "9f0413e73fd4fe3b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-19T23:20:54+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-22T21:42:43+00:00",
+"last_changed": "2026-12-22T21:42:43+00:00"
 },
 {
 "id": "66903b1280dc",
@@ -97,11 +97,11 @@
 "facts": {
 "funding": "Poziv za učešće na konkursu za dodelu stipendija za master studije u Španiji"
 },
-"hash": "31ca8112caf9995d",
+"hash": "649331f941cad4b0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-19T23:20:54+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-22T21:42:43+00:00",
+"last_changed": "2026-12-22T21:42:43+00:00"
 },
 {
 "id": "33ee44eca62b",
@@ -152,7 +152,7 @@
 "hash": "853213cc5a8cdf2a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-19T23:20:54+00:00",
+"last_checked": "2026-12-22T21:42:43+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -209,6 +209,31 @@
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
+"id": "4dd46128f79b",
+"url": "https://fis.edu.rs/konkurs-za-stipendije",
+"title": "Konkurs za stipendije",
+"uni": "I4405284616",
+"uni_name": "Fakultet za islamske studije u Novom Pazaru",
+"country": "RS",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Obavještavamo studente da je Kancelarija za saradnju sa crkvama i vjerskim zajednicama Vlade Republike Srbije objavila konkurs za dodjelu stipendija visokih vjerskih škola.",
+"facts": {
+"funding": "Konkurs za stipendije"
+},
+"hash": "d6c112881e33c521",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-22T21:39:18+00:00",
+"last_changed": "2026-12-22T21:39:18+00:00"
+},
+{
 "id": "20c35167a676",
 "url": "https://www.gulfuniversity.edu.bh/apply/admission",
 "title": "Admission Enquiry",
@@ -230,7 +255,7 @@
 "hash": "d1608bc2a1ab22d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-19T23:20:54+00:00",
+"last_checked": "2026-12-22T21:42:43+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 }
 ]

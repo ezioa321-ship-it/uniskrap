@@ -1322,7 +1322,7 @@
 "hash": "94804da8a8c649b5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-22T21:42:43+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -1347,7 +1347,7 @@
 "hash": "22594044d4a71583",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-22T21:42:43+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -1374,7 +1374,7 @@
 "hash": "42e0bb6c1020f45b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-22T21:42:43+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -1399,7 +1399,7 @@
 "hash": "603a3d8fc4966183",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-22T21:42:43+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -1424,7 +1424,7 @@
 "hash": "9b677ef77b662442",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-22T21:42:43+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -1451,11 +1451,11 @@
 "duration": "The length of study is usually four semesters.",
 "language": "All courses are to be taught in the evenings and/or weekends and elected from the course offered in the M.Sc."
 },
-"hash": "eaec83b41a38183e",
+"hash": "6e880d297bec147f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
-"last_changed": "2026-12-20T05:22:17+00:00"
+"last_checked": "2026-12-22T21:42:43+00:00",
+"last_changed": "2026-12-22T21:42:43+00:00"
 },
 {
 "id": "bf9818b12069",
@@ -1481,7 +1481,7 @@
 "hash": "cbe4c01eb991736f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-22T21:42:43+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -1511,7 +1511,7 @@
 "hash": "32d7e7427a7b85b5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-22T21:42:43+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -4293,6 +4293,63 @@
 "first_seen": "2026-12-20T18:40:59+00:00",
 "last_checked": "2026-12-20T18:40:59+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "bc76932b7b4a",
+"url": "https://must.ac.bd/admission",
+"title": "Admission - Dr. Momtaz Begum University of Science and Technology",
+"uni": "I4405264512",
+"uni_name": "Dr. Momtaz Begum University of Science and Technology",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business",
+"physical-sciences",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Degree Completion Deadline & Requirements-"
+],
+"summary": "A student should have at least Second Division or minimum GPA 2.50 in both SSC & HSC examinations or a minimum GPA of 2.00 in SSC or in HSC, combined total being not lower than 6.00. A student must have at least 5 subjects in O level and 2 subjects in A Level (Must have B or GPA 4 in 4 subjects and ",
+"facts": {
+"duration": "Students on probation are allowed a maximum of three semesters to raise their GPA to 2.00. Students who fail to achieve a GPA of 2.00 within three semesters are dismissed from the University."
+},
+"hash": "0b109cb9db2aace9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-22T21:39:18+00:00",
+"last_changed": "2026-12-22T21:39:18+00:00"
+},
+{
+"id": "c2560f074a7a",
+"url": "https://must.ac.bd/admission/international-students-tuition-fees",
+"title": "International Students Tuition Fees",
+"uni": "I4405264512",
+"uni_name": "Dr. Momtaz Begum University of Science and Technology",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "For admission into any of the under-graduate programs, a student must have successfully completed 12 years of schooling and passed.",
+"facts": {
+"duration": "For admission into any of the under-graduate programs, a student must have successfully completed 12 years of schooling and passed."
+},
+"hash": "5bdd0096afad4e1f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-22T21:39:18+00:00",
+"last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
 "id": "2de536ca5784",
