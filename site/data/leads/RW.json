@@ -141,7 +141,7 @@
 "hash": "153208a0f7e969a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -166,7 +166,7 @@
 "hash": "48f3ccf40996f5c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -190,7 +190,7 @@
 "hash": "caf23a763e193d91",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -626,7 +626,7 @@
 "hash": "cf82e2ae1fafb6ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -705,5 +705,49 @@
 "first_seen": "2026-12-19T05:31:29+00:00",
 "last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "ffdf006fb540",
+"url": "https://www.umst.org/academics/graduate",
+"title": "Graduate Programs",
+"uni": "I4405279254",
+"uni_name": "University of Medical Sciences and Technology Rwanda",
+"country": "RW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore graduate programs at UMST Rwanda designed to advance knowledge, professional skills, and career opportunities for students.",
+"facts": {},
+"hash": "1ce8a1da34304c81",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "3acb5ba44f3e",
+"url": "https://www.umst.org/academics/postgraduate",
+"title": "Postgraduate Programs",
+"uni": "I4405279254",
+"uni_name": "University of Medical Sciences and Technology Rwanda",
+"country": "RW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Advance your career with postgraduate programs at UMST Rwanda offering specialized education, research opportunities, and academic growth.",
+"facts": {},
+"hash": "ebdece1e400fe11f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
 }
 ]

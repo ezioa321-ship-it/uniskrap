@@ -10177,7 +10177,7 @@
 "hash": "724c5c9cafb72bc6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -10841,6 +10841,35 @@
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
+"id": "377bb6a166b8",
+"url": "https://www.merz-akademie.de/bewerbung-master",
+"title": "Bewerbung Master",
+"uni": "I4210102616",
+"uni_name": "Merz Akademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"05. Oktober 2026 - 06. Februar 2027",
+"Vorlesungszeit Sommersemester 2027",
+"30. März - 9. Juli 2027"
+],
+"summary": "Die Studiengebühren des Masterstudiengangs betragen derzeit 595,- Euro pro Monat. Bitte beachten Sie, dass die Immatrikulationsgebühren (260,- Euro) und die erste Rate der Studiengebühren (595,- Euro) innerhalb von zwei Wochen...",
+"facts": {
+"duration": "Bewerber*innen, deren Bachelor-Abschluss 180 ECTS-Credits umfasst, müssen im Rahmen eines Vorsemesters 30 Credits in Form von zusätzlichen, studienrelevanten Leistungen erbringen, um das Masterstudium mit 300 ECTS-Credits abzuschließen.",
+"funding": "BAföG und Stipendien"
+},
+"hash": "8130c145f3f63f7b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
 "id": "ae7cee37ba34",
 "url": "https://www.hff-muc.de/de_DE/bewerbung",
 "title": "Bewerbung – HFF München",
@@ -11310,7 +11339,7 @@
 "hash": "49518ed506d5a590",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -12678,7 +12707,7 @@
 "hash": "c560a22b8dffcea0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -16548,7 +16577,7 @@
 "hash": "e5d4ff373dff5c81",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -17076,7 +17105,7 @@
 "hash": "9d4cfae4e7811be0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -18045,6 +18074,56 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "bbd468b696f5",
+"url": "https://th-ewersbach.de/studium/bewerben",
+"title": "Jetzt bewerben",
+"uni": "I4387154852",
+"uni_name": "Theologische Hochschule Ewersbach",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Bewirb Dich jetzt für ein Studium an der Theologischen Hochschule Ewersbach.",
+"facts": {
+"tuition": "Die Studiengebühren betragen 1250 Euro pro Semester.",
+"funding": "Es wird bei uns im Haus durch einen Stipendienausschuss entsprechend den gesetzlichen Regelungen vergeben."
+},
+"hash": "8806f6d5e77bce50",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "e0c0ef9dda7c",
+"url": "https://th-ewersbach.de/studium/master-ev-theol",
+"title": "Master evangelische Theologie",
+"uni": "I4387154852",
+"uni_name": "Theologische Hochschule Ewersbach",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Für leitende Aufgaben in Gemeinde und Mission bieten wir Dir einen Masterstudiengang an.",
+"facts": {
+"tuition": "Die Studiengebühren betragen 1250 Euro pro Semester.",
+"funding": "Es wird bei uns im Haus durch einen Stipendienausschuss entsprechend den gesetzlichen Regelungen vergeben."
+},
+"hash": "a9e54c148544c9f1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
 "id": "342238679f27",
 "url": "https://www.nbs.de/en/information-application/tuition-fees-financing/tuition-fees",
 "title": "Tuition fees: what your studies include",
@@ -18177,7 +18256,7 @@
 "hash": "8ec7a785b4f823ef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -18208,7 +18287,7 @@
 "hash": "32e0d1e0fe0e2485",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -18239,7 +18318,7 @@
 "hash": "327a34219f2a9547",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -18265,11 +18344,11 @@
 "funding": "Mit BAföG, Stipendien oder Studienkrediten gibt es viele Möglichkeiten, dein Studium zu finanzieren – und wir unterstützen dich dabei!",
 "duration": "Variante mit 120 Credit Points:"
 },
-"hash": "bce0c43a008df6c9",
+"hash": "7a589ffbc96a5d47",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
-"last_changed": "2026-12-19T18:41:35+00:00"
+"last_checked": "2026-12-22T07:03:47+00:00",
+"last_changed": "2026-12-22T07:03:47+00:00"
 },
 {
 "id": "c217b54629e3",
@@ -18293,11 +18372,11 @@
 "facts": {
 "funding": "Mit BAföG, Stipendien oder Studienkrediten gibt es viele Möglichkeiten, dein Studium zu finanzieren – und wir unterstützen dich dabei!"
 },
-"hash": "93dc0ffe7d2be848",
+"hash": "93d6f7ff5406b7a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
-"last_changed": "2026-12-19T18:41:35+00:00"
+"last_checked": "2026-12-22T07:03:47+00:00",
+"last_changed": "2026-12-22T07:03:47+00:00"
 },
 {
 "id": "96653d97c312",
@@ -18322,11 +18401,11 @@
 "duration": "Sie erwerben insgesamt 50 Credit Points über Anrechnung der fachpraktischen bzw.",
 "funding": "Mit BAföG, Stipendien oder Studienkrediten gibt es viele Möglichkeiten, dein Studium zu finanzieren – und wir unterstützen dich dabei!"
 },
-"hash": "debd7cbcbbb3d329",
+"hash": "f7fef793ea9c36bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
-"last_changed": "2026-12-19T18:41:35+00:00"
+"last_checked": "2026-12-22T07:03:47+00:00",
+"last_changed": "2026-12-22T07:03:47+00:00"
 },
 {
 "id": "80c55b7687f4",
@@ -18350,11 +18429,11 @@
 "facts": {
 "funding": "Mit BAföG, Stipendien oder Studienkrediten gibt es viele Möglichkeiten, dein Studium zu finanzieren – und wir unterstützen dich dabei!"
 },
-"hash": "c28ed1657d9f5598",
+"hash": "7cfb5b08b0567da0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
-"last_changed": "2026-12-19T18:41:35+00:00"
+"last_checked": "2026-12-22T07:03:47+00:00",
+"last_changed": "2026-12-22T07:03:47+00:00"
 },
 {
 "id": "f7267e6e9a84",
@@ -19149,7 +19228,7 @@
 "hash": "9706997f1cf2c204",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -19181,7 +19260,7 @@
 "hash": "ccbea7bb30432384",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -19213,7 +19292,7 @@
 "hash": "4f7d1843dcf76564",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -19242,7 +19321,7 @@
 "hash": "8cb119f6a08ab9a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -19271,7 +19350,7 @@
 "hash": "957be5f88fd28976",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -21344,6 +21423,187 @@
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
+"id": "493a63fef1da",
+"url": "https://www.barenboimsaid.de/de/zulassung/bewerbung",
+"title": "Apply Now",
+"uni": "I4405291268",
+"uni_name": "Barenboim-Said Akademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Our application portal for the Bachelor of Music, Master of Music, Preparatory, and Artist Diploma programs for the 2027-28 academic year opens on 2 November 2026 and will close on 8 January 2027.",
+"2027/28 academic year ADMISSIONS TIMELINE",
+"Applications available for the 2027/28 Academic Year",
+"Application recommended deadline"
+],
+"summary": "Our application portal for the Bachelor of Music, Master of Music, Preparatory, and Artist Diploma programs for the 2027-28 academic year opens on 2 November 2026 and will close on 8 January 2027.",
+"facts": {
+"funding": "e) Scholarships and Grants",
+"duration": "All other data will be deleted 4 years after graduation or ex-matriculation."
+},
+"hash": "e9fe8110243b9c86",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "d1b7d0d3c0ae",
+"url": "https://www.barenboimsaid.de/en/admissions",
+"title": "Admissions at the Barenboim-Said Akademie",
+"uni": "I4405291268",
+"uni_name": "Barenboim-Said Akademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"The application period opens each fall for admission to the Winter Semester of the following academic year.",
+"2027–28 Admissions Cycle",
+"Applications for the 2027–28 academic year will open in November 2026. The Barenboim-Said Akademie will accept applications for the Bachelor of Music, Master of Music, Preparatory Program, and Artist Diploma in all studios.",
+"For a complete overview of which studios are open for applications for the 2027-28 academic year, please see our Admissions Process page."
+],
+"summary": "The Barenboim-Said Akademie welcomes applications from talented young musicians of all backgrounds.",
+"facts": {},
+"hash": "6edd7e2e49e6df14",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "5c6b35bd35cb",
+"url": "https://www.barenboimsaid.de/en/admissions/admission-confirmed",
+"title": "Admission Confirmed",
+"uni": "I4405291268",
+"uni_name": "Barenboim-Said Akademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "We are delighted that you have accepted the offer of admission for the 2026-27 academic year.",
+"facts": {
+"funding": "Scholarship opportunities for Master and Artist Diploma students"
+},
+"hash": "113625c9aea09c43",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "71c0cac52f59",
+"url": "https://www.barenboimsaid.de/en/admissions/admissions-process",
+"title": "Admissions Process",
+"uni": "I4405291268",
+"uni_name": "Barenboim-Said Akademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"The application period opens each fall for admission to the Winter Semester of the following academic year.",
+"For the 2027–28 academic year, the application portal for the Bachelor of Music, Master of Music, Preparatory, and Artist Diploma programs will open on 2 November 2026 and close on 8 January 2027.",
+"Application Winter semester 2027/28",
+"For the 2027-28 academic year, the Akademie will be accepting applications for the Bachelor of Music, Master of Music, Preparatory, and Artist Diploma programs."
+],
+"summary": "The Barenboim-Said Akademie’s admissions process has two main stages: the submission and review of an online application, followed by an in-person audition for shortlisted candidates.",
+"facts": {},
+"hash": "d3e3a52be9598d37",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "628bdb722319",
+"url": "https://www.barenboimsaid.de/en/admissions/apply-now",
+"title": "Apply Now",
+"uni": "I4405291268",
+"uni_name": "Barenboim-Said Akademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Our application portal for the Bachelor of Music, Master of Music, Preparatory, and Artist Diploma programs for the 2027-28 academic year opens on 2 November 2026 and will close on 8 January 2027.",
+"2027/28 academic year ADMISSIONS TIMELINE",
+"Applications available for the 2027/28 Academic Year",
+"Application recommended deadline"
+],
+"summary": "Our application portal for the Bachelor of Music, Master of Music, Preparatory, and Artist Diploma programs for the 2027-28 academic year opens on 2 November 2026 and will close on 8 January 2027.",
+"facts": {
+"funding": "e) Scholarships and Grants",
+"duration": "All other data will be deleted 4 years after graduation or ex-matriculation."
+},
+"hash": "e5e890bc4cf99747",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "1558543c6238",
+"url": "https://www.barenboimsaid.de/en/admissions/resources",
+"title": "Resources",
+"uni": "I4405291268",
+"uni_name": "Barenboim-Said Akademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"For the 2027-28 admissions cylce, certificates must be dated October 2025 or later.",
+"Failure to submit the requried documentation by the deadline may affect an applicant's eligibility to continue in the admissions process.",
+"Missing the 15 April deadline"
+],
+"summary": "Bachelor of Music, Master of Music, and Artist Diploma students are required to have an overall B2 level of English.",
+"facts": {
+"duration": "Test certificates must be less than two years old.",
+"language": "Applicants who have completed an accredited undergraduate or graduate degree within the last 24 months at a university where English was the sole language of instruction for the entrie degree are exempt."
+},
+"hash": "c9d0b3535a51b623",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
 "id": "358ce130bfd4",
 "url": "https://media-hs.de/2019/02/14/die-mahs-vergibt-200-foerderstipendien",
 "title": "Die mAHS vergibt 200 Förderstipendien – mAHS, media Akademie",
@@ -23035,7 +23295,7 @@
 "hash": "923e7f98485967d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-19T12:34:08+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -23059,7 +23319,7 @@
 "hash": "df455feabf5e46cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-19T12:34:08+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -23085,7 +23345,7 @@
 "hash": "36c546cdb04f15e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-19T12:34:08+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {

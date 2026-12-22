@@ -598,6 +598,30 @@
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
+"id": "1f7964f5f77d",
+"url": "https://www.cuh.edu.mx/becas",
+"title": "Becas y Admisiones",
+"uni": "I4210086071",
+"uni_name": "Centro Universitario Hidalguense",
+"country": "MX",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Consulta información sobre admisiones, becas, apoyo financiero, requisitos y proceso de ingreso al Centro Universitario Hidalguense.",
+"facts": {
+"funding": "Admisiones y becas"
+},
+"hash": "53763d8a35dc7392",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
 "id": "94c9c9d2fd75",
 "url": "https://www.etac.edu.mx/blog-etac/index.php/9-pasos-tramitar-beca-universidad",
 "title": "9 pasos para tramitar tu beca de universidad",
@@ -1010,6 +1034,56 @@
 "first_seen": "2026-12-21T05:57:41+00:00",
 "last_checked": "2026-12-21T05:57:41+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "e94bd162d242",
+"url": "https://www.iufim.com.mx/apply-to-kingster",
+"title": "Apply To Kingster",
+"uni": "I4210118544",
+"uni_name": "Instituto Universitario Franco Inglés de México",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application Deadline"
+],
+"summary": "If you would like to study in the university in the heart of the city that focus on chaning the world for better to morrow, you’re choosin the right place.",
+"facts": {},
+"hash": "8f751c40c3d71165",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "04b958af9a43",
+"url": "https://www.iufim.com.mx/scholarships",
+"title": "Scholarships – IUFIM – Instituto Universitario Franco Inglés de México",
+"uni": "I4210118544",
+"uni_name": "Instituto Universitario Franco Inglés de México",
+"country": "MX",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university.",
+"facts": {
+"funding": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university."
+},
+"hash": "e4322f43402272dc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
 "id": "b3d674b9bb23",
@@ -1957,6 +2031,77 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
+"id": "24a4a610197b",
+"url": "https://universidadmundial.edu.mx/doctorados/administracion-y-gestion-digital",
+"title": "Administración y gestión digital",
+"uni": "I4210164539",
+"uni_name": "Universidad Mundial",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Requisitos de admisión Disposición para la realización de estudios de posgrado Entrevista de Admisión Solicitud de Admisión debidamente llena y firmada",
+"facts": {},
+"hash": "47be136d05de731d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "5acc9b665d7c",
+"url": "https://universidadmundial.edu.mx/doctorados/internacional-en-ciencias-politicas-y-sociales",
+"title": "Ciencias políticas y sociales",
+"uni": "I4210164539",
+"uni_name": "Universidad Mundial",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Requisitos de admisiónDisposición para la realización de estudios de posgradoEntrevista de AdmisiónSolicitud de Admisión debidamente llena y",
+"facts": {},
+"hash": "e3b8b1be9e9f30fa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "2c45da302484",
+"url": "https://universidadmundial.edu.mx/doctorados/liderazgo-educativo",
+"title": "Liderazgo educativo",
+"uni": "I4210164539",
+"uni_name": "Universidad Mundial",
+"country": "MX",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Requisitos de admisiónDisposición para la realización de estudios de posgradoEntrevista de AdmisiónSolicitud de Admisión debidamente llena y",
+"facts": {},
+"hash": "62b0d43de5d9923d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
 "id": "b45f73cee96a",
 "url": "https://www.unini.edu.mx/a/doctorados/doctorado-en-actividad-fisica-y-deporte",
 "title": "Doctorado en Actividad Física y Deporte – México",
@@ -2740,7 +2885,7 @@
 "hash": "7c86cc38aa4c4ce0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -2764,7 +2909,7 @@
 "hash": "cb807fbe8cd343ee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -2788,7 +2933,7 @@
 "hash": "e373f0902b23703a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -2812,7 +2957,7 @@
 "hash": "28a42041565739e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {

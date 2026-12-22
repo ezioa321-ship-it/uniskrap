@@ -818,7 +818,7 @@
 "hash": "6f38e341a6d0b627",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -850,7 +850,7 @@
 "hash": "476e89143b847a2a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -885,7 +885,7 @@
 "hash": "36dddea4c1540150",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -3403,6 +3403,61 @@
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
+"id": "f140a8ed437d",
+"url": "https://www.testament.sch.ng/admissions",
+"title": "Get Started",
+"uni": "I4405254663",
+"uni_name": "Testament Theological Seminary",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "To apply to a theological institution like Testament Theological Seminary, applicants generally follow these steps:",
+"facts": {
+"funding": "Complete any of the scholarship forms if you need any financial aid."
+},
+"hash": "05fb295465e480c1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "06e344e33605",
+"url": "https://www.testament.sch.ng/sots-admissions",
+"title": "SOTS Admissions",
+"uni": "I4405254663",
+"uni_name": "Testament Theological Seminary",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The following are the necessary documents to be submitted before admission into the Executive Certificate Programmes of the Seminary.",
+"The following are the necessary documents to be submitted before admission into the Graduate (PGD/MTS) Programmes:",
+"The following are the necessary documents to be submitted before admission into the Doctorate Degree Programmes:"
+],
+"summary": "The following are the necessary documents to be submitted before admission into the Executive Certificate Programmes of the Seminary.",
+"facts": {
+"language": "These programmes can be taught in a physical class.",
+"duration": "Postgraduate Diploma (PGD) in Faith, Leadership and Counselling (9 Months) – New"
+},
+"hash": "5a9c0830e273546c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
 "id": "031034659daa",
 "url": "https://neu.edu.ng/north-eastern-university-gombe-opens-postgraduate-admission-for-2026-2027-academic-session",
 "title": "North-Eastern University, Gombe Opens Postgraduate Admission for 2026/2027 Academic Session - North-Eastern University, Gombe",
@@ -4275,61 +4330,6 @@
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
-"id": "d71e6d3f90ef",
-"url": "https://afrigist.org/admission-guidelines",
-"title": "Admission Guidelines",
-"uni": "I4405259820",
-"uni_name": "African Regional Institute for Geospatial Information Science and Technology",
-"country": "NG",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"physical-sciences",
-"engineering",
-"business"
-],
-"intake_2027": false,
-"snippets": [
-"Submission Deadline: July 25th, 2025"
-],
-"summary": "Africa Regional Institute for Geospatial Information Science and Technology",
-"facts": {
-"tuition": "The application form fee is $100.00 payable to:"
-},
-"hash": "d28027cf55286d67",
-"status": "unverified_discovery",
-"first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
-"last_changed": "2026-12-19T18:41:35+00:00"
-},
-{
-"id": "ab219860713b",
-"url": "https://afrigist.org/admissions",
-"title": "ADMISSIONS",
-"uni": "I4405259820",
-"uni_name": "African Regional Institute for Geospatial Information Science and Technology",
-"country": "NG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Africa Regional Institute for Geospatial Information Science and Technology",
-"facts": {},
-"hash": "8ecf6228492befc6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
-"last_changed": "2026-12-19T18:41:35+00:00"
-},
-{
 "id": "46306b38f156",
 "url": "https://bupoly.edu.ng/admission",
 "title": "Admission – BINYAMINU USMAN POLYTECHNIC",
@@ -4907,6 +4907,58 @@
 "first_seen": "2026-12-21T23:15:57+00:00",
 "last_checked": "2026-12-21T23:15:57+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "5b367fbd8884",
+"url": "https://www.fuask.edu.ng/graduate.php",
+"title": "Federal University of Applied Sciences, Kaduna",
+"uni": "I4405290362",
+"uni_name": "Federal University of Applied Sciences, Kachia",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "FUASK is more than just a place of learning; it's a place where dreams take flight, where ideas flourish, and where you'll find the support and...",
+"facts": {
+"funding": "Scholarship & Financial Aid"
+},
+"hash": "90ae51932a5bf571",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "f3c5ecc9eeb4",
+"url": "https://www.fuask.edu.ng/undergraduate.php",
+"title": "Federal University of Applied Sciences, Kaduna",
+"uni": "I4405290362",
+"uni_name": "Federal University of Applied Sciences, Kachia",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "FUASK is more than just a place of learning; it's a place where dreams take flight, where ideas flourish, and where you'll find the support and...",
+"facts": {
+"funding": "Scholarship & Financial Aid"
+},
+"hash": "310140a5c2cdbe51",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
 "id": "775c98d479ae",

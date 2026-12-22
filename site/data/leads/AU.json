@@ -4081,7 +4081,7 @@
 "hash": "1e219d2d4ba834cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -4108,7 +4108,7 @@
 "hash": "0e3d3bf35585383a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -4136,7 +4136,7 @@
 "hash": "f8d9c572347424a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -4164,7 +4164,7 @@
 "hash": "338ff6c4a0b96046",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -5365,6 +5365,35 @@
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
+"id": "6106a5df1faf",
+"url": "https://burgmann.anu.edu.au/history/masters-principals",
+"title": "Masters & Principals",
+"uni": "I4405289932",
+"uni_name": "Burgmann College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business",
+"medicine",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Burgmann College has been privileged to have been led by many distinguished, wise and faithful Masters and Principals since its inception in 1971.",
+"facts": {
+"duration": "Reverend Affleck was ordained in 1959 under the Uniting Church of NSW, he devoted 44 years to ministry across the state."
+},
+"hash": "7f820e8b99ff6912",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
 "id": "2953ecc03d8b",
 "url": "http://coh.centre.uq.edu.au/article/2023/12/coh-phd-candidates-are-progressing-through-their-milestones-and-making-impact",
 "title": "COH PhD candidates are progressing through their milestones and making an impact – University of Queensland",
@@ -5422,6 +5451,143 @@
 "first_seen": "2026-12-21T23:15:57+00:00",
 "last_checked": "2026-12-21T23:15:57+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "f772b7abef47",
+"url": "https://www.wenona.nsw.edu.au/academic-scholarships",
+"title": "Academic Scholarships",
+"uni": "I4405290206",
+"uni_name": "Wenona School",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Academic Scholarships Home Scholarships Available to students entering Year 7 and Year 11 in 2028 Wenona’s Academic Scholarships recognise students of outstanding academic ability who demonstrate intellectual curiosity, critical thinking and a genuine love of learning. Academic Scholarships Awarded ",
+"facts": {
+"funding": "Academic Scholarships",
+"duration": "Mr Keeble is CEO and Managing Director of E&P Financial Group and has had a 30-year career in finance in Europe and Australia."
+},
+"hash": "c6527cc773614797",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "d4a38dd09d76",
+"url": "https://www.wenona.nsw.edu.au/apply-now-thank-you",
+"title": "Apply Now Thank You",
+"uni": "I4405290206",
+"uni_name": "Wenona School",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Thank You Thanks for contacting us! We will get in touch with you shortly.",
+"facts": {
+"duration": "Mr Keeble is CEO and Managing Director of E&P Financial Group and has had a 30-year career in finance in Europe and Australia."
+},
+"hash": "483fbeed8c408101",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "2051cb736358",
+"url": "https://www.wenona.nsw.edu.au/scholarship-thank-you",
+"title": "Scholarship Thank You",
+"uni": "I4405290206",
+"uni_name": "Wenona School",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Thank you – we have your enquiry Someone from our scholarships team will call you soon on the number you gave us. If we miss you the first time, we’ll try again. If you would rather speak to us sooner, call 02 9409 4403 between 8am and 4pm.",
+"facts": {
+"funding": "Someone from our scholarships team will call you soon on the number you gave us.",
+"duration": "Mr Keeble is CEO and Managing Director of E&P Financial Group and has had a 30-year career in finance in Europe and Australia."
+},
+"hash": "ed26504210a9357c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "1a846d82633f",
+"url": "https://eia.edu.au/master-of-business-administration",
+"title": "Master of Business Administration",
+"uni": "I4405290209",
+"uni_name": "Edvantage Institute Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore EIA's Master of Business Administration, with specialisations in Practical Modern Business, Information Technology for Management and Finance.",
+"facts": {
+"duration": "2 years (4 trimesters)",
+"funding": "EIA provide financial support through fee payment schedule and scholarships.",
+"tuition": "Current tuition fee is AUD $12,000"
+},
+"hash": "3be192cfecd483c4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "242f4f6573ac",
+"url": "https://eia.edu.au/master-of-information-technology",
+"title": "Master of Information Technology",
+"uni": "I4405290209",
+"uni_name": "Edvantage Institute Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore EIA's Master of Information Technology, with pathways in Cybersecurity and Networking & Cloud Computing plus applied industry projects.",
+"facts": {
+"duration": "2 years (4 trimesters)",
+"funding": "EIA provide financial support through fee payment schedule and scholarships.",
+"tuition": "Current tuition fee is AUD $24,000"
+},
+"hash": "f79241a4ee4512e6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
 "id": "1c0edf1b311c",
@@ -5699,6 +5865,187 @@
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
+"id": "509c7164dbfd",
+"url": "https://www.gca.edu.au/apply-now",
+"title": "Apply Now",
+"uni": "I4405290500",
+"uni_name": "Group Colleges Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Trimester 1, 2027",
+"Trimester 2, 2027",
+"Trimester 3, 2027"
+],
+"summary": "Do you wish to apply for Recognition of Prior Learning (RPL) or Credit Transfer (CT)?",
+"facts": {},
+"hash": "cc9c2f70ba46a120",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "b2747f37a617",
+"url": "https://www.gca.edu.au/apply-now-old",
+"title": "Apply Now Old",
+"uni": "I4405290500",
+"uni_name": "Group Colleges Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "GCA Application Form Apply Now Enrolling at Group Colleges Australia (GCA) is the first step toward a rewarding and globally recognised education. Our programs are designed to equip you with practical skills, industry-relevant knowledge, and real-world experience that will prepare you for success in",
+"facts": {},
+"hash": "1c0c847f910c4e44",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "769a3070f806",
+"url": "https://www.gca.edu.au/courses-old/postgraduate",
+"title": "Postgraduate Courses",
+"uni": "I4405290500",
+"uni_name": "Group Colleges Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Postgraduate Courses Our undergraduate programs are designed to give you a strong foundation in today’s most in-demand industries. Whether you’re passionate about Business, Information Technology, Accounting, or Early Childhood Education, GCA’s hands-on, career-focused degrees combine real-world lea",
+"facts": {},
+"hash": "677d8bb8729e5280",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "68c248d83450",
+"url": "https://www.gca.edu.au/courses-old/postgraduate/master-of-business-administration-major-in-accounting",
+"title": "MBA in Accounting (Australia) – MBA Accounting Degree",
+"uni": "I4405290500",
+"uni_name": "Group Colleges Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Strengthen your leadership and financial decision-making with an MBA in Accounting in Australia. Student-focused learning—enquire now.",
+"facts": {
+"duration": "2 years full-time"
+},
+"hash": "1db275db8aad5df4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "cb9077c76d97",
+"url": "https://www.gca.edu.au/courses-old/postgraduate/master-of-business-administration-major-in-entrepreneurship",
+"title": "Entrepreneurship MBA Degree – Build & Scale Ventures",
+"uni": "I4405290500",
+"uni_name": "Group Colleges Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Learn strategy, leadership, and innovation through an Entrepreneurship MBA degree designed for real-world impact—apply or enquire today.",
+"facts": {
+"duration": "2 years full-time"
+},
+"hash": "4d6a710755ec7b41",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "ac9407e23121",
+"url": "https://www.gca.edu.au/courses-old/postgraduate/master-of-business-administration-major-in-it-management",
+"title": "MBA IT Australia – Master of Business Administration",
+"uni": "I4405290500",
+"uni_name": "Group Colleges Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Lead digital transformation with an MBA IT specialisation. Industry-connected learning designed for career growth—apply or enquire today.",
+"facts": {
+"duration": "2 years full-time"
+},
+"hash": "713902d9e712f0f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "749ca6c541d4",
+"url": "https://www.gca.edu.au/student-graduate-information",
+"title": "Student & Graduate Information",
+"uni": "I4405290500",
+"uni_name": "Group Colleges Australia",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Celebrating an important milestone GCA Graduations Embark on a journey of celebration and accomplishment as we honor our graduates’ dedication and achievements, marking the beginning of their bright futures. UBSS Gradiations Celebrating Academic Excellence and Success Celebrate the culmination of yo",
+"facts": {},
+"hash": "70c6aee0ae04600e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
 "id": "65de8684911d",
 "url": "http://qaafi.uq.edu.au/undergraduate-research-program",
 "title": "Summer and Winter research program – Queensland Alliance for Agriculture and Food Innovation",
@@ -5810,6 +6157,37 @@
 "first_seen": "2026-12-21T05:57:41+00:00",
 "last_checked": "2026-12-21T05:57:41+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "5bacc751a832",
+"url": "https://www.uhe.edu.au/master-information-technology",
+"title": "Master of Information Technology – UHE Australia",
+"uni": "I4405290663",
+"uni_name": "Universal Higher Education",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"computer-science",
+"humanities",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Nov 2026 & March 2027"
+],
+"summary": "Enhance your IT career with UHE Australia’s Master of Information Technology, offering specializations in Artificial Intelligence or Cyber Security, delivered in Melbourne.",
+"facts": {
+"duration": "The Master of Information Technology (MIT) offers a 15-subject curriculum, including both practicum and theory, with a double-weighted Capstone Project (IT5004.20) delivered over two semesters.",
+"funding": "FEES & SCHOLARSHIPS"
+},
+"hash": "78523f3a089313e8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
 "id": "0d5c3dd058f2",
@@ -6534,7 +6912,7 @@
 "hash": "f88044de228d314e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -6558,7 +6936,7 @@
 "hash": "b87551deb5e749de",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -6698,7 +7076,7 @@
 "hash": "5b8e99c51296900a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -6729,7 +7107,7 @@
 "hash": "d23dccff98c97083",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -6759,7 +7137,7 @@
 "hash": "bb95fc6c9b856a9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -6790,7 +7168,7 @@
 "hash": "8e257189871fde42",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -6821,7 +7199,7 @@
 "hash": "1a6e461e623af639",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -6852,7 +7230,7 @@
 "hash": "c34ec7ea93c58a65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -6882,8 +7260,116 @@
 "hash": "63da1e7b24284eaa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "2a46ff29eb80",
+"url": "https://lincolnau.nsw.edu.au/category/master",
+"title": "Master",
+"uni": "I4405292748",
+"uni_name": "Lincoln Institute of Higher Education",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Master of Business Administration (MBA) CRICOS Course Code : 121421F Duration 24 Months Intakes March, July, November Level AQF 9 Brochure Download Apply Now Programme Overview The Master of Business Administration (MBA) is a two-year full-time, AQF Level 9 degree designed to help you develop strate",
+"facts": {},
+"hash": "53afdb51a4bce380",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "a8f407398991",
+"url": "https://lincolnau.nsw.edu.au/master-of-business-administration-mba",
+"title": "Master of Business Administration (MBA)",
+"uni": "I4405292748",
+"uni_name": "Lincoln Institute of Higher Education",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Business Administration (MBA) is a two-year full-time, AQF Level 9 degree designed to help you develop strategic insight and leadership capability and apply business knowledge to complex decisions.",
+"facts": {
+"duration": "The Master of Business Administration (MBA) is a two-year full-time, AQF Level 9 degree designed to help you develop strategic insight and leadership capability and apply business knowledge to complex decisions.",
+"tuition": "Tuition is AUD $12,000 per semester."
+},
+"hash": "7d1dfe4435dbffce",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "e916119dec68",
+"url": "https://lincolnau.nsw.edu.au/master-of-business-information-systems",
+"title": "Master of Business Information Systems",
+"uni": "I4405292748",
+"uni_name": "Lincoln Institute of Higher Education",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Business Information Systems (MBIS) aims to meet emerging challenges for business and technology in a global economy.",
+"facts": {
+"duration": "2 Years to complete the course.",
+"funding": "Tuition Fee And Scholarship"
+},
+"hash": "682f703d6477c27f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "688cc2fccb5b",
+"url": "https://lincolnau.nsw.edu.au/master-of-social-work-msw",
+"title": "Master of Social Work (MSW)",
+"uni": "I4405292748",
+"uni_name": "Lincoln Institute of Higher Education",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Social Work (MSW) is a two-year full-time, AQF Level 9 degree designed to help you build the knowledge, judgement and practice capability to make a meaningful difference in people’s lives.",
+"facts": {
+"duration": "The Master of Social Work (MSW) is a two-year full-time, AQF Level 9 degree designed to help you build the knowledge, judgement and practice capability to make a meaningful difference in people’s lives."
+},
+"hash": "6d917129222b8fb8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-22T06:58:48+00:00",
+"last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
 "id": "dd07e39f8750",
@@ -7023,7 +7509,7 @@
 "hash": "a94ff0d5c67d4588",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -7049,7 +7535,7 @@
 "hash": "7d6fed32a2d6b00c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -7077,7 +7563,7 @@
 "hash": "7f5475546b31ca50",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-19T18:41:35+00:00",
+"last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
