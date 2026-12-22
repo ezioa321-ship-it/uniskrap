@@ -34,11 +34,21 @@ This replaces the earlier PostgreSQL/FastAPI design, which can't be hosted insid
 | File | What | Written by |
 |---|---|---|
 | `site/data/universities.json` | ~32k institutions: id, name, country, city, homepage, domain, h_index, research_rank | `ggo.universities` |
-| `site/data/leads/<CC>.json` | unverified leads per country: url, title, kind, degrees, subjects, `intake_2027`, verbatim snippets, first_seen / last_checked / last_changed, text hash | `ggo.crawl` |
+| `site/data/leads/<CC>.json` | unverified leads per country: url, cleaned title (page's own title without the site name; h1 when the title is generic), kind, degrees, subjects, `intake_2027`, verbatim snippets, verbatim `summary` (meta description or first sentence), verbatim `facts` (first sentence about duration / language / fees / funding), first_seen / last_checked / last_changed, text hash. Each crawl run also re-reads the 1,500 least recently checked leads (`--refresh`). | `ggo.crawl` |
 | `site/data/records.json` | `{meta, record}` entries. `record` follows `extraction_schema.py`, `meta` carries verification | Claude / humans, checked by `ggo.records` |
 | `site/data/subjects.json` | editable subject taxonomy (keywords drive classification and CV matching) | humans |
 | `site/data/stats.json` | live counts for the dashboard | `ggo.records sync` |
 | `pipeline/state/crawl_state.json` | per-domain crawl status, failures, last crawl | `ggo.crawl` |
+
+### Schema changes (December 2026, all optional and backward compatible)
+
+- Every record: `duration` (a text fact, e.g. "2 years"; a value needs evidence).
+- Research positions: `benefits`, `employment_contract` (yes / no / unknown; yes or no needs `employment_evidence`), `start_date`,
+  `research_topics`, `skills`, `contact_url`. The site uses `employment_contract` to tell salaried jobs from studentships.
+- Browser storage (`localStorage`, prefix `ggo.`): `profile` (now also residence, birth year, degree title, subject, institution,
+  graduation year, English test date, intake, funding need), `saved` (tracker: status from the 10 statuses below, `next`, `date`, notes),
+  `compare` (up to 4 keys), `viewed` (last 10 keys). Old tracker statuses are mapped on load (Applied → Submitted, Accepted → Offer received,
+  Ready to apply → Application started, Waitlisted → Submitted). Backups are JSON files the user downloads and restores.
 
 ## 3. Trust rules (enforced in code)
 
@@ -57,6 +67,11 @@ All of it runs in the browser (`site/cv.js`), and the CV is never uploaded. pdf.
 
 This is explicitly a rule of thumb, **not** a probability of admission (spec §11).
 
+**Eligibility checks** (`checkRequirements` in `site/cv.js`) compare each published requirement of a record with the profile and give one of
+*Meets stated requirement*, *Does not meet stated requirement*, *Information missing* or *Manual confirmation needed*, with the requirement text,
+its evidence and the profile value used. Only English test scores, grades (as a share of the scale), age limits and experience months are compared
+automatically; everything else is "manual". No combined score is shown.
+
 ## 5. Status
 
 | Stage | Status |
@@ -65,12 +80,13 @@ This is explicitly a rule of thumb, **not** a probability of admission (spec §1
 | University list, worldwide (OpenAlex) | ✅ 31,818 institutions, 200 countries |
 | Crawler + rule classifier + change detection | ✅ tested on 11 real sites; runs every 6 h once pushed |
 | Claude extraction command + validator | ✅ first real record (TUM Linde/MDSI scholarship) |
-| Static site: dashboard, opportunities, scholarships, funded PhD, universities, CV match, deadlines, saved/tracker, CSV export, about/coverage | ✅ |
+| Static site: search-first planner, programmes / funding / research finders with filters, sorting and "My matches", detail pages with funding breakdown, profile & eligibility, comparison (2–4), calendar (list + month), application tracker with backup, preparation centre with templates and country guides, sources & verification | ✅ |
 | PDF documents (prospectuses) | not yet: PDFs are skipped by the crawler |
 | Duplicate detection across leads/records | partial: same URL → same lead id; cross-page duplicates are not detected yet |
 | Email alerts / digests | not possible at zero cost without a mail service; the site shows "last changed" instead |
-| Monthly calendar grid, saved searches, Excel (.xlsx) | not yet (list view and CSV exist) |
-| Supervisor discovery | not yet |
+| Saved searches, Excel (.xlsx), region filter, study-mode and language filters | not yet (no data for the last three) |
+| Supervisor discovery | search by supervisor / topic / skill works on research-position records; the crawler does not yet extract supervisors |
+| Conflict detection between sources | manual: extraction flags conflicts as `needs_review`; there is no automatic cross-source comparison |
 
 ## 6. Risks
 
