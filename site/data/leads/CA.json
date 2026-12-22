@@ -527,7 +527,7 @@
 "hash": "9cc6c5c450935432",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -560,7 +560,7 @@
 "hash": "865a37a9dd00ee5f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -585,7 +585,7 @@
 "hash": "47e27b06a2005fd0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -2682,7 +2682,7 @@
 "hash": "3a28cbff533e76d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -2713,7 +2713,7 @@
 "hash": "4e324064b6ac5106",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -2737,7 +2737,7 @@
 "hash": "1f4bf591a280c0a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -2761,7 +2761,7 @@
 "hash": "239d93e41187bc42",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -2786,8 +2786,41 @@
 "hash": "64125165e96995cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "463ee547c0f6",
+"url": "https://www.vanguardcollege.com/admissions/costs/tuition-fees",
+"title": "Tuition & Fees – Affordable Bible College Education",
+"uni": "I2799276830",
+"uni_name": "Vanguard College",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Payment Deadline, tuition and fees due in full",
+"Jan 26-Feb 1, 2027",
+"If you are using Student Loans, a Notice of Assessment must be received by the payment deadline provided you have been in communication with the Student Finance Administrator.",
+"Application for the payment plan must be made before the payment deadline, by contacting [email protected]."
+],
+"summary": "Vanguard College offers an excellent education at an affordable price, making pastoral training financially accessible to students.",
+"facts": {
+"funding": "Scholarships & Bursaries",
+"duration": "1 Year Tuition Estimates: Sample Costs",
+"tuition": "2026-27 Tuition $282"
+},
+"hash": "7b870f9bdd9469e4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
 "id": "0319df340530",
@@ -2916,6 +2949,106 @@
 "first_seen": "2026-12-19T05:31:29+00:00",
 "last_checked": "2026-12-21T06:01:27+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "54cc134ec1c7",
+"url": "https://www.summitpacific.ca/application-for-admission-fee",
+"title": "Application for Admission Fee",
+"uni": "I2799530222",
+"uni_name": "Summit Pacific College",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Asterisks indicate required fields which are necessary for the proper processing of your credit card.",
+"facts": {
+"tuition": "The Application for Admission Fee is $50 CA (non-refundable)."
+},
+"hash": "d847edaa5ba78407",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "d4903abf009c",
+"url": "https://www.summitpacific.ca/application-for-readmission-fee",
+"title": "Application for Re-Admission Fee",
+"uni": "I2799530222",
+"uni_name": "Summit Pacific College",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Asterisks indicate required fields which are necessary for the proper processing of your credit card.",
+"facts": {
+"tuition": "The Application for Re-Admission Fee is $30 CA (non-refundable)."
+},
+"hash": "23db10583006defe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "da9a5aae6002",
+"url": "https://www.summitpacific.ca/scholarships",
+"title": "Scholarships & Bursaries",
+"uni": "I2799530222",
+"uni_name": "Summit Pacific College",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Returning Student Bursary Application is available via Canvas or the Student Portal",
+"facts": {
+"funding": "Scholarships & Bursaries"
+},
+"hash": "ada142324bc55718",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "1af9607f3d9d",
+"url": "https://www.summitpacific.ca/tuition-fees",
+"title": "Tuition & Fees",
+"uni": "I2799530222",
+"uni_name": "Summit Pacific College",
+"country": "CA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "* Security Deposit is payable in the 1st semester and topped up every semester thereafter.",
+"facts": {
+"tuition": "Official Transcript Fee ($1 per each additional one)",
+"duration": "A $50 application fee applies to both new students applying for the first time, and to returning students applying after an absence of more than one semester.",
+"funding": "All Students who have received official acceptance are required to pay a $500 enrolment deposit by July 15, 2026 to secure bursary and scholarship awards, priority housing and program placement."
+},
+"hash": "6270aba50ddb3505",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
 "id": "67cf4c162aa3",
@@ -3925,7 +4058,7 @@
 "hash": "101ef6fefa8fc154",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -3949,7 +4082,7 @@
 "hash": "70afd01e611fdcc4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -4031,7 +4164,7 @@
 "hash": "71060bc3ffd84709",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -4325,6 +4458,72 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "46092b770bf0",
+"url": "https://www.redcrowcollege.com/admissions/grant-funding",
+"title": "Grant Funding",
+"uni": "I4210119002",
+"uni_name": "Red Crow Community College",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Foundational Learning Assistance is Funding provided by Alberta Government for the purpose of attending Adult Upgrading Course provided by Red Crow Community College.",
+"facts": {},
+"hash": "0768f44e6aa1275a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "5acf871d7f16",
+"url": "https://www.redcrowcollege.com/admissions/offsite-funding",
+"title": "Offsite Funding",
+"uni": "I4210119002",
+"uni_name": "Red Crow Community College",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "- Letter from Social Agencies stating the guardian is not receiving funds for care of child/children (If this applies to applicant).",
+"facts": {},
+"hash": "d52866926585ed35",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "65adeb51b1e6",
+"url": "https://www.redcrowcollege.com/admissions/post-secondary-funding",
+"title": "Post Secondary Funding",
+"uni": "I4210119002",
+"uni_name": "Red Crow Community College",
+"country": "CA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "To ensure that First Nations students have the same opportunities for success as other Canadian studentsapply now",
+"facts": {},
+"hash": "f53e876bc05be855",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
 "id": "e95afba6f7ed",
@@ -6819,7 +7018,7 @@
 "hash": "dda53275b792b181",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {

@@ -22,7 +22,7 @@
 "hash": "e98b1d21e0ff5a8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-19T18:44:58+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -82,7 +82,7 @@
 "hash": "db993f3c98e59370",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-19T18:44:58+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -407,7 +407,7 @@
 "hash": "8560e4045f9979ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-19T18:44:58+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -431,7 +431,7 @@
 "hash": "462d7ff673e120d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-19T18:44:58+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -457,7 +457,7 @@
 "hash": "fa03bfde546b2d48",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-19T18:44:58+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -480,7 +480,7 @@
 "hash": "0a3731969ff6d4d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-19T18:44:58+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -506,7 +506,7 @@
 "hash": "8c7555c52b716e36",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-19T18:44:58+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -717,6 +717,33 @@
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
+"id": "b607ec344374",
+"url": "https://strategyfirst.edu.mm/scholarship",
+"title": "University & MBA Scholarships in Yangon",
+"uni": "I4405277209",
+"uni_name": "Strategy First International College",
+"country": "MM",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Strategy First scholarships for university and MBA students in Yangon and Mandalay: full and partial awards, past winners, Rotary and SFUx scholarships.",
+"facts": {
+"funding": "Strategy First University & MBA Scholarships in Yangon and Mandalay"
+},
+"hash": "5e2e7a0ff620f3ee",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
 "id": "2eeb9a7bd5f9",
 "url": "https://ssbu.edu.mm/programs/ma-buddhist-librarianship-2027-2028",
 "title": "Master of Arts (MA) in Buddhist Librarianship 2027-2028 Academic Year",
@@ -873,6 +900,52 @@
 "last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
+"id": "db080b7e6628",
+"url": "https://infomyanmar.com/how-to-apply",
+"title": "How to Apply – Info Myanmar College",
+"uni": "I4405277829",
+"uni_name": "Info Myanmar University",
+"country": "MM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Entry requirements for the BTEC HND, B.Sc. Computing, and M.Sc. Information Technology programmes at Info Myanmar College.",
+"facts": {},
+"hash": "07b2a342e1f250ba",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "321d287cc63f",
+"url": "https://infomyanmar.com/msc-it-program",
+"title": "MSc IT Program – Info Myanmar College",
+"uni": "I4405277829",
+"uni_name": "Info Myanmar University",
+"country": "MM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Info Myanmar College has collaborated with SEGi University, Malaysia to deliver the M.Sc. Information Technology programme in Yangon.",
+"facts": {
+"duration": "1–1.5 Years, Full-Time"
+},
+"hash": "a10113f334b87465",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
 "id": "94797bb675c0",
 "url": "https://www.ucsy.edu.mm/ucsy/AdmissionFees.do",
 "title": "University of Computer Studies, Yangon",
@@ -984,7 +1057,7 @@
 "hash": "f889990361c5e62c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-19T18:44:58+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 }
 ]

@@ -3330,7 +3330,7 @@
 "hash": "1a44b9c414916306",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -6868,7 +6868,7 @@
 "hash": "79538276b7745ce2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -6890,7 +6890,7 @@
 "hash": "175fc136532f2693",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -6920,7 +6920,7 @@
 "hash": "58918f72718f67d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -7118,6 +7118,108 @@
 "first_seen": "2026-12-20T23:49:36+00:00",
 "last_checked": "2026-12-20T23:49:36+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "b8fbce1876c9",
+"url": "https://www.goodenough.ac.uk/apply-now",
+"title": "Apply to Goodenough College",
+"uni": "I2801557146",
+"uni_name": "Goodenough College",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"We are now accepting applications for January 2027 arrivals – find out how to apply"
+],
+"summary": "Apply now to join London's finest postgraduate community at Goodenough College. We have a diverse range of accommodation to choose from to suit all needs.",
+"facts": {},
+"hash": "696b6d287bbea1cd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "b0addc994fc6",
+"url": "https://www.goodenough.ac.uk/applynow",
+"title": "Central London postgraduate accommodation",
+"uni": "I2801557146",
+"uni_name": "Goodenough College",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Discover Goodenough's premium postgraduate accommodation in central London, ideal for individuals, couples and families. Apply now for 2024/25!",
+"facts": {
+"duration": "The College also offers very favourable contractual terms allowing you to give 28 days’ notice after the first three months.",
+"funding": "All of this in addition to over £700,000 of financial support through Scholarships and hardship funds."
+},
+"hash": "3b4a16931d224c5a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "698bb40cdec7",
+"url": "https://www.goodenough.ac.uk/scholarships",
+"title": "Scholarships",
+"uni": "I2801557146",
+"uni_name": "Goodenough College",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"See below for details of the Goodenough administered Scholarships available for the 2026-2027 academic year."
+],
+"summary": "The financial assistance offered through our Scholarships programme focuses on covering the College's accommodation fees, making joining the Goodenough community more accessible to postgraduate students with limited financial means.",
+"facts": {
+"funding": "The financial assistance offered through our Scholarships programme focuses on covering the College's accommodation fees, making joining the Goodenough community more accessible to postgraduate students with limited financial means.",
+"duration": "Awarded to a student from an African country who is studying on a one-year master's course at King’s College"
+},
+"hash": "37df3afdf3d52ebe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "95c62f8deec4",
+"url": "https://www.goodenough.ac.uk/scholarships/bloomsbury-institute-goodenough-college-scholarship",
+"title": "Bloomsbury Institute / Goodenough College Scholarship",
+"uni": "I2801557146",
+"uni_name": "Goodenough College",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "This partnership Scholarship, will be awarded to a Paraguayan student studying for a one-year MBA at the Bloomsbury Institute",
+"facts": {
+"funding": "Bloomsbury Institute / Goodenough College Scholarship",
+"duration": "This partnership Scholarship will be awarded to a Paraguayan student studying for a one-year MBA or MSc Management at the Bloomsbury Institute and living at Goodenough"
+},
+"hash": "80d5c7a464f0675a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
 "id": "fb64988c2aa6",
@@ -7446,6 +7548,34 @@
 "first_seen": "2026-12-14T08:46:29+00:00",
 "last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "5ada072c91ba",
+"url": "https://www.lcwc.ac.uk/postgraduate-certificate-in-education",
+"title": "Postgraduate Certificate in Education (Further Education and Skills Sector)",
+"uni": "I2889748465",
+"uni_name": "Lakes College",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"education"
+],
+"intake_2027": true,
+"snippets": [
+"Recruitment for 2025–2027 is now open."
+],
+"summary": "This course is for those wishing to pursue a career teaching young people and adults",
+"facts": {
+"duration": "You will study part-time over two years, and attend one three-hour evening session per week and a one-hour tutorial."
+},
+"hash": "2dbf2c97df0b736e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
 "id": "6f752bcee421",
@@ -8125,7 +8255,7 @@
 "hash": "7c1b5e9f86246a67",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -9971,6 +10101,97 @@
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
+"id": "8f2fe0459fe7",
+"url": "https://www.mountview.org.uk/announcing-the-wyld-tamashii-scholarship",
+"title": "Announcing the Wyld Tamashii scholarship – Mountview Academy of Theatre Arts",
+"uni": "I4210117280",
+"uni_name": "Mountview Theatre School",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"GENERATION NEXT 2027"
+],
+"summary": "We are delighted to announce a new full-fees scholarship for our Production Arts courses. The Wyld Tamashii Scholarship will support one student to complete a two-year FdA in either Stage Management or Technical Production, covering the full cost of tuition fees. The scholarship will also fund an ad",
+"facts": {
+"funding": "Announcing the Wyld Tamashii scholarship",
+"duration": "80 Years of Mountview"
+},
+"hash": "070090a2fedd1d01",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "3aebea20d037",
+"url": "https://www.mountview.org.uk/full-fee-scholarship-in-technical-production-arts-training-to-continue-supported-by-the-andrew-lloyd-webber-foundation-and-lw-theatres",
+"title": "Andrew Lloyd Webber Foundation & LW Theatres Continue Technical Production Arts Scholarships – Mountview Academy of Theatre Arts",
+"uni": "I4210117280",
+"uni_name": "Mountview Theatre School",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"GENERATION NEXT 2027"
+],
+"summary": "We are thrilled to announce the continuation of our technical production scholarship with Andrew Lloyd Webber Foundation and LW Theatres, two leading names in West End entertainment and philanthropic support for the arts. The Andrew Lloyd Webber Foundation x LW Theatres Scholarship, which was first ",
+"facts": {
+"funding": "Andrew Lloyd Webber Foundation & LW Theatres Continue Technical Production Arts Scholarships",
+"duration": "The Andrew Lloyd Webber Foundation x LW Theatres Scholarship, which was first awarded in 2024, supports one student to complete a two-year FdA in Technical Production at Mountview, covering full tuition fees plus a maintenance bursary."
+},
+"hash": "496e4a5045ed2449",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "9e5bddfa26c5",
+"url": "https://www.mountview.org.uk/funding-scholarships",
+"title": "FUNDING & SCHOLARSHIPS – Mountview Academy of Theatre Arts",
+"uni": "I4210117280",
+"uni_name": "Mountview Theatre School",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Please note the undergraduate student tuition fee loan is up to a maximum of £6,520 for courses commencing in September 2027 and does not cover the whole tuition fee.",
+"Please note that details for students starting in 2027 have not yet been released in full by the UK government.",
+"Please note that details for students starting in 2027 have not yet been released in full by SAAS.",
+"GENERATION NEXT 2027"
+],
+"summary": "There are lots of funding and scholarship options available at Mountview - read about DaDAs, and other bursaries and scholarships here.",
+"facts": {
+"funding": "FUNDING & SCHOLARSHIPS",
+"tuition": "Please note the undergraduate student tuition fee loan is up to a maximum of £6,520 for courses commencing in September 2027 and does not cover the whole tuition fee.",
+"duration": "80 Years of Mountview"
+},
+"hash": "7739e98837d84991",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
 "id": "c2cd97bfee9f",
 "url": "https://www.kcs.org.uk/our-masterplan",
 "title": "King’s College School",
@@ -10854,6 +11075,152 @@
 "first_seen": "2026-12-21T05:57:41+00:00",
 "last_checked": "2026-12-21T05:57:41+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "baa547b54b96",
+"url": "https://wrocah.ac.uk/funding/current-funding-for-2019-2025-students",
+"title": "Current Students (2019-2025 starters) – White Rose College of the Arts & Humanities",
+"uni": "I4394709194",
+"uni_name": "White Rose College of the Arts and Humanities",
+"country": "GB",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The White Rose College of the Arts & Humanities is a Doctoral Training Partnerships supported by the Arts and Humanities Research Council",
+"facts": {
+"duration": "Researcher Employability Project (REP), 1-3 months with a partner organisation working on a project using your doctoral-level research skills but unrelated to your research"
+},
+"hash": "7205db6aecfc21af",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "87cc3511121c",
+"url": "https://wrocah.ac.uk/funding/prospective-students",
+"title": "Prospective Students – White Rose College of the Arts & Humanities",
+"uni": "I4394709194",
+"uni_name": "White Rose College of the Arts and Humanities",
+"country": "GB",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The White Rose College of the Arts & Humanities will be offering PhD studentships starting in 2025 at Leeds, Sheffield and York, through the Arts and Humanities Research Council (AHRC) Doctoral Training Partnerships (DTP2) scheme.",
+"The deadline for expressions of interest is 12 noon BST on Tuesday 24th June 2025."
+],
+"summary": "The White Rose College of the Arts & Humanities is a Doctoral Training Partnerships supported by the Arts and Humanities Research Council",
+"facts": {},
+"hash": "6f7c86c6083f649e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "832600316b4c",
+"url": "https://wrocah.ac.uk/funding/prospective-students/2025-wrocah-ahrc-open-competition-studentships",
+"title": "2025 WRoCAH AHRC Open Competition Studentships – White Rose College of the Arts & Humanities",
+"uni": "I4394709194",
+"uni_name": "White Rose College of the Arts and Humanities",
+"country": "GB",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Please talk to your supervisor about how to scale the project to fit within this timeframe and ensure you are both planning towards this deadline."
+],
+"summary": "The White Rose College of the Arts & Humanities is a Doctoral Training Partnerships supported by the Arts and Humanities Research Council",
+"facts": {
+"duration": "40 months of stipend (36 months to cover the usual PhD funding duration, plus 4 months to cover mandatory WRoCAH activities)",
+"funding": "40 months of stipend (36 months to cover the usual PhD funding duration, plus 4 months to cover mandatory WRoCAH activities)"
+},
+"hash": "3ad2d6d82df3e468",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "922d36f908b9",
+"url": "https://wrocah.ac.uk/studentships/student-experience",
+"title": "Student Experience – White Rose College of the Arts & Humanities",
+"uni": "I4394709194",
+"uni_name": "White Rose College of the Arts and Humanities",
+"country": "GB",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The White Rose College of the Arts & Humanities is a Doctoral Training Partnerships supported by the Arts and Humanities Research Council",
+"facts": {
+"duration": "Research Employability Projects are a 1-3 month placement with one of our partner organisations or an employer that researchers choose to work."
+},
+"hash": "d842c79863158dac",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "7957a5fb88f5",
+"url": "https://wrocah.ac.uk/switch-off-connect-phd-retreat",
+"title": "The ‘Switch off and Connect’ PhD Retreat, by Marc Yeats – White Rose College of the Arts & Humanities",
+"uni": "I4394709194",
+"uni_name": "White Rose College of the Arts and Humanities",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The White Rose College of the Arts & Humanities is a Doctoral Training Partnerships supported by the Arts and Humanities Research Council",
+"facts": {},
+"hash": "042268ec39a9a110",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "5f073b5d3af1",
+"url": "https://wrocah.ac.uk/under-her-eye-fellowship",
+"title": "Under Her Eye Fellowship – White Rose College of the Arts & Humanities",
+"uni": "I4394709194",
+"uni_name": "White Rose College of the Arts and Humanities",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"environment"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The White Rose College of the Arts & Humanities is a Doctoral Training Partnerships supported by the Arts and Humanities Research Council",
+"facts": {},
+"hash": "62010765ae22675f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
 "id": "4e83fbc33930",
@@ -11953,7 +12320,7 @@
 "hash": "7605b000ccbdfb1f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -11979,7 +12346,7 @@
 "hash": "a04cff8a306902ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -12003,7 +12370,7 @@
 "hash": "e815b1a535a97c46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -12032,7 +12399,7 @@
 "hash": "bbd8a9a12bf1a630",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -12058,7 +12425,7 @@
 "hash": "fed27913f6928c5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {

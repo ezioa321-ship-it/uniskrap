@@ -10181,6 +10181,50 @@
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
+"id": "fa1957385d3d",
+"url": "https://lehrkraefteakademie.hessen.de/ausbildung-von-lehrkraeften/paedagogischer-vorbereitungsdienst/bewerbung",
+"title": "Bewerbung, Zulassung und Einstellung in den pädagogischen Vorbereitungsdienst – Hessen Lehrkräfteakademie",
+"uni": "I4210095090",
+"uni_name": "Hessische Lehrkräfteakademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Bewerbungen für den pädagogischen Vorbereitungsdienst erfolgen online über das Stellenportal des Landes Hessen.",
+"facts": {},
+"hash": "32fd4123a099bf6c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "567b6579dca8",
+"url": "https://lehrkraefteakademie.hessen.de/ausbildung-von-lehrkraeften/quereinstieg-in-den-hessischen-schuldienst/masterfoerderung",
+"title": "Masterstudium und Lehrkräfteausbildung – Hessen Lehrkräfteakademie",
+"uni": "I4210095090",
+"uni_name": "Hessische Lehrkräfteakademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die Masterförderung bietet finanzielle Förderung und zusätzliche Praxiserfahrungen bei gleichzeitiger professioneller Unterstützung durch die Studienseminare vor Ort.",
+"facts": {},
+"hash": "c88ea6fc8af4ea95",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
 "id": "8617f215e1ff",
 "url": "https://www.wb-fernstudium.de/kursseite/master-studiengang-wirtschaftsinformatik-msc.html",
 "title": "Wirtschaftsinformatik – Ihr Weg zum Master",
@@ -10203,7 +10247,7 @@
 "hash": "68938dcf19d1f3f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -10217,16 +10261,20 @@
 "degrees": [
 "masters"
 ],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Welche Kompetenzen Sie 2027 voranbringen"
+],
 "summary": "Durch ein Fernstudium zum Bachelor ✓ Master ✓ oder MBA ✓ an Deutschlands größter privater Hochschule für Technik ➤ Informieren Sie sich jetzt!",
 "facts": {},
-"hash": "f5f617cfe165ab34",
+"hash": "c848fd3b82203e01",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-22T16:08:46+00:00",
+"last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
 "id": "8ef4e8053426",
@@ -10249,7 +10297,7 @@
 "hash": "d1aaca86e0e194e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -10598,6 +10646,37 @@
 "first_seen": "2026-12-20T18:40:59+00:00",
 "last_checked": "2026-12-20T18:40:59+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "ba509b44588a",
+"url": "https://www.kunstakademie-muenster.de/bewerbung",
+"title": "Kunstakademie Münster – University of Fine Arts Münster: Bewerbung",
+"uni": "I4210098744",
+"uni_name": "Academy of Fine Arts Münster",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"04.01. – 09.02.2027",
+"Feststellungsverfahren 2027-28",
+"1) Online-Bewerbung vom 01.03.-15.03.2027 (Ausschlussfrist): Sie bewerben sich über unsere Onlineplattform und laden notwendige Unterlagen wie Hochschulzugangsberechtigung u.a.",
+"2a) Persönliche Mappenabgabe vom 14.04.-16.04.2027 (10-12 und 14-15 Uhr): Sie erhalten nach Schritt 1) eine Bewerbungsnummer und geben Ihre künstlerischen Arbeiten physisch an der Kunstakademie Münster, Leonardo-Campus 2, 48149 Münster ab (Unterlagen/Prozess siehe unten)."
+],
+"summary": "Beschreibung der Webseite der Kunstakademie Münster",
+"facts": {
+"duration": "Meisterbrief oder vergleichbare Qualifikation, Nachweis der beruflichen Tätigkeit (mindestens 3 Jahre) oder der gleichgestellten Tätigkeit lt."
+},
+"hash": "3476f7a6191c0536",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
 "id": "b5237163bd46",
@@ -11341,6 +11420,59 @@
 "first_seen": "2026-12-19T18:41:35+00:00",
 "last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "eacd215449ba",
+"url": "https://moehlerinstitut.de/stipendien/stipendienantrag-application",
+"title": "Stipendienantrag – Application",
+"uni": "I4210111805",
+"uni_name": "Johann Adam Möhler Institute for Ecumenism",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Applications for language scholarships must be submitted by March 31 of the respective year."
+],
+"summary": "Um ein Stipendium zu beantragen, schreiben Sie in einem Brief (in deutscher oder englischer Sprache) an die Stipendienkommission, welche Art von Stipendium Sie beantragen und warum Sie dieses Stipendium erhalten möchten.",
+"facts": {
+"funding": "Stipendienantrag",
+"duration": "Applications for research scholarships and a fellowship can be submitted at any time, but applications for a research scholarships must be submitted at least 3 months before the planned stay and applications for a fellowship at least 6 months before the start."
+},
+"hash": "c3da82e0aced67b2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "71e17b07f7fa",
+"url": "https://moehlerinstitut.de/stipendien/stipendienarten-scholarship-types",
+"title": "Stipendienarten – Scholarship types",
+"uni": "I4210111805",
+"uni_name": "Johann Adam Möhler Institute for Ecumenism",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Das Stipendienprogramm der Deutschen Bischofskonferenz bietet drei verschiedene Fördermöglichkeiten für Theologinnen und Theologen aus den orthodoxen und orientalisch-orthodoxen Kirchen: Sprachstipendien, Forschungsstipendien und Fellowships.",
+"facts": {
+"funding": "Das Stipendienprogramm der Deutschen Bischofskonferenz bietet drei verschiedene Fördermöglichkeiten für Theologinnen und Theologen aus den orthodoxen und orientalisch-orthodoxen Kirchen: Sprachstipendien, Forschungsstipendien und Fellowships.",
+"duration": "Research Scholarships are awarded for one, two, or a maximum of three months per year and can be used at any German university with a Faculty of Theology."
+},
+"hash": "6bc58d2a23ba9b14",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
 "id": "465894a67c84",
@@ -15220,6 +15352,68 @@
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
+"id": "fb4c45d5ae15",
+"url": "https://adbk-nuernberg.de/bewerbung/bewerbung-und-aufnahmeverfahren",
+"title": "Akademie der Bildenden Künste Nürnberg – Bewerbung und Aufnahmeverfahren",
+"uni": "I4210138840",
+"uni_name": "Academy of Fine Arts Nuremberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Mi21. Oktober19 Uhr08. Januar 2027",
+"Mi23. Dezember00 Uhr10. Januar 2027",
+"Do14. Januar 202714 Uhr15. Januar 2027",
+"Fr05. Februar 202718 Uhr07. Februar 2027"
+],
+"summary": "Bewerbung und Aufnahmeverfahren - Wie bewerbe ich mich?",
+"facts": {
+"funding": "KUNSTFONDS-Stipendiatin 2026"
+},
+"hash": "155b3bb6f80b7b6d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "d2547ea6feae",
+"url": "https://adbk-nuernberg.de/bewerbung/studienangebot-und-beratung",
+"title": "Akademie der Bildenden Künste Nürnberg – Studienangebot und Beratung",
+"uni": "I4210138840",
+"uni_name": "Academy of Fine Arts Nuremberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Bewerbungen für die Studiengänge Bildende Kunst, Kunstpädagogik und Live Art Forms nehmen wir vom 15. März bis zum 15. April 2027 sehr gerne entgegen.",
+"und der EU) für die Studiengänge Bildende Kunst und Kunstpädagogik können sich für den Studienbeginn im Wintersemester 2027 bis zum 15. Mai 2027 bewerben.",
+"Gaststudierende können sich für den Studienbeginn im Sommersemester 2027 bis zum 31. März 2027 bewerben.",
+"Mi21. Oktober19 Uhr08. Januar 2027"
+],
+"summary": "Studienangebot und Beratung - Lehrangebot, Studien- und Mappenberatung",
+"facts": {
+"funding": "KUNSTFONDS-Stipendiatin 2026"
+},
+"hash": "9486f46fea84361c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
 "id": "ef4aa1562434",
 "url": "https://www.mediadesign.de/de/master",
 "title": "Master – mdh Mediadesign Hochschule",
@@ -16452,7 +16646,7 @@
 "hash": "805fcc3168db1553",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -17219,6 +17413,83 @@
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
+"id": "bf4cee4516f0",
+"url": "https://www.hbk-essen.de/de/bewerbungsportal",
+"title": "Bewerbungsportal – HBK Essen",
+"uni": "I4387152572",
+"uni_name": "Hochschule der bildenden Künste Essen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"1. Gib Deine Mappe persönlich bei uns am Campus Essen ab (nach Vereinbarung, typischerweise montags bis freitags von 9 bis 17 Uhr; nicht während der Betriebsferien vom 21.12.2026 bis 03.01.2027).",
+"Freie Kunst (B.F.A.) startet erstmals zum Sommersemester 2027, vorbehaltlich der Entscheidung des Akkreditierungsrates.",
+"nach einer Mappenberatung persönlich abgeben (nach Vereinbarung, typischerweise montags bis freitags von 9 bis 17 Uhr; nicht während der Betriebsferien vom 21.12.2026 bis 03.01.2027).",
+"Frühentscheider-Bonus: Wer mindestens drei Monate vor Semesterstart den Studienvertrag abschließt, zahlt im ersten Monat keine Studiengebühr (Studienstart 1. April 2027: Vertrag bis 1. Januar 2027; Studienstart 1. Oktober 2027: Vertrag bis 1. Juli 2027)."
+],
+"summary": "Bewerbung an der HBK Essen: Ablauf, Unterlagen, Mappengespräch und Studiengebühren für Bachelor- und Masterstudiengänge in Kunst und Design.",
+"facts": {
+"funding": "Bei Fragen zu den Studieninhalten, Berufsperspektiven oder zu den Themen BAföG, Stipendien für Bewerber*innen und Förderungsmöglichkeiten stehen wir Dir ebenfalls gerne ganz unkompliziert telefonisch oder in einem persönlichen Gespräch zur Verfügung.",
+"language": "Die Unterrichtssprache an der HBK Essen ist Deutsch.",
+"tuition": "In den M.F.A.-Studiengängen betragen die Studiengebühren in der Regelstudienzeit von drei Semestern 550 EUR pro Monat (Kunst und Kooperation) bzw."
+},
+"hash": "d6506e425185cdf2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "ea2152a673d9",
+"url": "https://www.hbk-essen.de/de/masterkk",
+"title": "Kunst und Kooperation (M.F.A.) kennenlernen – HBK Essen",
+"uni": "I4387152572",
+"uni_name": "Hochschule der bildenden Künste Essen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Studiere Kunst und Kooperation (M.F.A.) an der HBK ESSEN. Staatlich anerkannt. Praxisnah und interdisziplinär.",
+"facts": {},
+"hash": "07062be603239771",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "7e171222fcac",
+"url": "https://www.hbk-essen.de/de/masterpgdm",
+"title": "Professional Games and Digital Media (M.F.A.) kennenlernen – HBK Essen",
+"uni": "I4387152572",
+"uni_name": "Hochschule der bildenden Künste Essen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Studiere Professional Games and Digital Media (M.F.A.) an der HBK ESSEN. Staatlich anerkannt. Praxisnah und interdisziplinär.",
+"facts": {},
+"hash": "5c73c31a04c4a873",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
 "id": "0831ccd4db84",
 "url": "https://rptu.de/international/phd/prospective-phd-students",
 "title": "Prospective PhD Students",
@@ -17741,7 +18012,7 @@
 "hash": "c8142c9169e00342",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -17772,7 +18043,7 @@
 "hash": "0737a2728c4da1aa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -17798,7 +18069,7 @@
 "hash": "020ccfa27108e3be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -18050,6 +18321,106 @@
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
+"id": "40c431d27209",
+"url": "https://www.th-reutlingen.de/de/bewerbung/studienberatung",
+"title": "Studienberatung",
+"uni": "I4387154216",
+"uni_name": "Theologische Hochschule Reutlingen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Wir beraten Sie gerne individuell über die Studienmöglichkeiten an der Theologischen Hochschule Reutlingen.",
+"facts": {},
+"hash": "a53eebfec39b44ea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "452120738ee5",
+"url": "https://www.th-reutlingen.de/de/bewerbung/studiengebuehren",
+"title": "Studiengebühren",
+"uni": "I4387154216",
+"uni_name": "Theologische Hochschule Reutlingen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Als private, gemeinnützige Hochschule finanzieren wir einen Teil des Studiengangs durch Studiengebühren.",
+"facts": {
+"tuition": "Jede/r Studierende zahlt zu Beginn jedes Semesters eine Studiengebühr in Höhe von 600 Euro.",
+"duration": "Teilzeitstudierende, die weniger als 10 Credits in einem Semester erwerben, und Studierende, die keine Lehrveranstaltungen mehr zu besuchen haben, aber noch Prüfungsleistungen erbringen müssen, zahlen ebenfalls nur 300 Euro.",
+"funding": "Es gibt die Möglichkeit, Stipendien zu beantragen."
+},
+"hash": "19c974b0aa5c79e8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "478935c29415",
+"url": "https://www.th-reutlingen.de/de/bewerbung/zulassungsvoraussetzungen",
+"title": "Zulassungsvoraussetzungen",
+"uni": "I4387154216",
+"uni_name": "Theologische Hochschule Reutlingen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "In besonderen Fällen ist auch eine Zulassung über berufliche Qualifikationen nach dem Landeshochschulgesetz möglich.",
+"facts": {},
+"hash": "21677c6d0fd8d32c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "df135801bee2",
+"url": "https://www.th-reutlingen.de/de/studiengaenge/master-theologie",
+"title": "Master Theologie",
+"uni": "I4387154216",
+"uni_name": "Theologische Hochschule Reutlingen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Vorlesungsverzeichnis WiSe 2026-2027 (folgt in Kürze)",
+"Wochenplan WiSe 2026-2027",
+"Modellstudienplan Master Theologie 2025-2027"
+],
+"summary": "Der Masterstudiengang Theologie führt zum Erwerb vertiefter Kenntnisse und Fähigkeiten - mit dem Berufsziel Pastorin und Pastor.",
+"facts": {
+"tuition": "Jede/r Studierende zahlt zu Beginn jedes Semesters eine Studiengebühr in Höhe von 600 Euro.",
+"duration": "Teilzeitstudierende (BA / MA), die weniger als 15 Credit Points in einem Semester erwerben, und Studierende, die keine Lehrveranstaltungen mehr zu besuchen haben, aber noch Prüfungsleistungen erbringen müssen, zahlen ebenfalls nur 300 Euro.",
+"funding": "Stipendium - ganzheitliche Förderung"
+},
+"hash": "8a5605b2e27f2244",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
 "id": "abcd2bcda802",
 "url": "https://www.mpinat.mpg.de/fellowships",
 "title": "Fellowship Program",
@@ -18122,6 +18493,133 @@
 "first_seen": "2026-12-22T06:58:48+00:00",
 "last_checked": "2026-12-22T06:58:48+00:00",
 "last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "e357a1eb23f5",
+"url": "https://www.th-elstal.de/studieren/bewerben",
+"title": "Bewerben",
+"uni": "I4387154992",
+"uni_name": "Theologische Hochschule Elstal",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Hier findest du Informationen zu Voraussetzungen, benötigten Unterlagen, Fristen und wie du dich auf eine Wohnung bewerben kannst.",
+"facts": {
+"funding": "Dazu gibt’s BAföG, Stipendien und Unterstützung vom Förderverein der TH Elstal."
+},
+"hash": "3f754c7bc801f22e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "aa0ad095808b",
+"url": "https://popakademie.de/de/studium/bewerbung",
+"title": "Bewerbung",
+"uni": "I4387155135",
+"uni_name": "Popakademie Baden-Württemberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Jetzt bewerben für einen Bachelor of Arts oder Master of Arts in Business oder Musik an der Popakademie Baden-Württemberg.",
+"facts": {
+"duration": "Speicherdauer: bis zu 2 Jahre"
+},
+"hash": "8de68085a7ead3e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "118c214f2b55",
+"url": "https://popakademie.de/de/studium/online-bewerbung",
+"title": "Studium – Online-Bewerbung",
+"uni": "I4387155135",
+"uni_name": "Popakademie Baden-Württemberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Popakademie Baden-Württemberg - Hochschuleinrichtung für Musikwirtschaft, Kreativwirtschaft und Populäre Musik",
+"facts": {
+"duration": "Speicherdauer: bis zu 2 Jahre"
+},
+"hash": "e47dae88686f30a7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "35c7f7be6e12",
+"url": "https://popakademie.de/en/studium/bewerbung",
+"title": "Application",
+"uni": "I4387155135",
+"uni_name": "Popakademie Baden-Württemberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Apply now for a Bachelor of Arts or Master of Arts in Business or Music at the Popakademie Baden-Württemberg.",
+"facts": {},
+"hash": "368ebcae1b59364d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "683569afc754",
+"url": "https://popakademie.de/en/studium/online-bewerbung",
+"title": "Academics – Online Application",
+"uni": "I4387155135",
+"uni_name": "Popakademie Baden-Württemberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Popakademie Baden-Württemberg - Hochschuleinrichtung für Musikwirtschaft, Kreativwirtschaft und Populäre Musik",
+"facts": {},
+"hash": "c950a601a23d264f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
 "id": "342238679f27",
@@ -20104,11 +20602,11 @@
 "facts": {
 "duration": "This is a one-year program (60 ECTS), divided into three terms."
 },
-"hash": "8f935f0575395a22",
+"hash": "f3ff19d434131d9a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-22T16:08:46+00:00",
+"last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
 "id": "452e8371424b",
@@ -20130,11 +20628,11 @@
 "facts": {
 "duration": "This is a one-year program (60 ECTS), divided into three terms."
 },
-"hash": "fb1eb621fece04aa",
+"hash": "642ac8e023879a18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-22T16:08:46+00:00",
+"last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
 "id": "44e1aedb8567",
@@ -20156,11 +20654,11 @@
 "facts": {
 "duration": "This is a one-year program (60 ECTS), divided into three terms."
 },
-"hash": "b71bd2887bb33ef7",
+"hash": "89bd29ca1bdce836",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-22T16:08:46+00:00",
+"last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
 "id": "12d22751ef86",
@@ -20184,7 +20682,7 @@
 "hash": "43f67c503c41144a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-19T23:17:40+00:00",
+"last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -21250,6 +21748,151 @@
 "first_seen": "2026-12-20T18:40:59+00:00",
 "last_checked": "2026-12-20T18:40:59+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "cf99e8974593",
+"url": "https://www.hfkm-regensburg.de/bewerbung/eignungspruefungen-termine/eignungspruefungen-gaststudierende-studienbeginn-ss-2027",
+"title": "Eignungsprüfungen für Gaststudierende, Studienbeginn im Sommersemester 2027 – HfKM Regensburg",
+"uni": "I4405290258",
+"uni_name": "Hochschule für katholische Kirchenmusik und Musikpädagogik Regensburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Studienbeginn im Sommersemester 2027",
+"22. bis 26. Februar 2027",
+"Studienbeginn im SoSe 2027 – Anmeldung zur Eignungsprüfung bis 31.01.2027",
+"Studienjahr 2027/28"
+],
+"summary": "",
+"facts": {
+"duration": "150 Jahre HfKM Regensburg"
+},
+"hash": "0b6bc98ce75e07da",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "78b0126caee1",
+"url": "https://www.hfkm-regensburg.de/bewerbung/eignungspruefungen-termine/eignungspruefungen-gaststudierende-studienbeginn-ws-2027-28",
+"title": "Eignungsprüfungen für Gaststudierende, Studienbeginn im Wintersemester 2027/28 – HfKM Regensburg",
+"uni": "I4405290258",
+"uni_name": "Hochschule für katholische Kirchenmusik und Musikpädagogik Regensburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Studienbeginn im Wintersemester 2027/28",
+"14. bis 18. Juni 2027",
+"Studienbeginn im SoSe 2027 – Anmeldung zur Eignungsprüfung bis 31.01.2027",
+"Studienjahr 2027/28"
+],
+"summary": "",
+"facts": {
+"duration": "150 Jahre HfKM Regensburg"
+},
+"hash": "d2c20f471a8bc940",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "8bd67144df93",
+"url": "https://www.hfkm-regensburg.de/bewerbung/eignungspruefungen-termine/eignungspruefungen-jungstudierende-studienbeginn-ss-2027",
+"title": "Eignungsprüfungen für Jungstudierende, Studienbeginn im Sommersemester 2027 – HfKM Regensburg",
+"uni": "I4405290258",
+"uni_name": "Hochschule für katholische Kirchenmusik und Musikpädagogik Regensburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Studienbeginn im Sommersemester 2027",
+"Mittwoch, 24. Februar 2027",
+"Studienbeginn im SoSe 2027 – Anmeldung zur Eignungsprüfung bis 31.01.2027",
+"Studienjahr 2027/28"
+],
+"summary": "",
+"facts": {
+"duration": "150 Jahre HfKM Regensburg"
+},
+"hash": "4c9c9594a28767f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "8c076e1b45d2",
+"url": "https://www.hfkm-regensburg.de/bewerbung/eignungspruefungen-termine/eignungspruefungen-jungstudierende-studienbeginn-ws-2027-28",
+"title": "Eignungsprüfungen für Jungstudierende, Studienbeginn im Wintersemester 2027/28 – HfKM Regensburg",
+"uni": "I4405290258",
+"uni_name": "Hochschule für katholische Kirchenmusik und Musikpädagogik Regensburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Studienbeginn im Wintersemester 2027/28",
+"Samstag, 10. Juli 2027",
+"Studienbeginn im SoSe 2027 – Anmeldung zur Eignungsprüfung bis 31.01.2027",
+"Studienjahr 2027/28"
+],
+"summary": "",
+"facts": {
+"duration": "150 Jahre HfKM Regensburg"
+},
+"hash": "1968d76b9bbda0d3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "95d4d892a205",
+"url": "https://www.hfkm-regensburg.de/bewerbung/eignungspruefungen-termine/eignungspruefungen-schulmusik-lehramt-gymnasium-studienbeginn-ws-2027-28",
+"title": "Eignungsprüfungen für Schulmusik / Lehramt am Gymnasium, Studienbeginn im Wintersemester 2027/28 – HfKM Regensburg",
+"uni": "I4405290258",
+"uni_name": "Hochschule für katholische Kirchenmusik und Musikpädagogik Regensburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Studienbeginn im Wintersemester 2027/28",
+"Eignungsprüfung 2027 (Lehramt Musik an Gymnasien)",
+"14. Juni bis 18. Juni 2027",
+"Studienbeginn im SoSe 2027 – Anmeldung zur Eignungsprüfung bis 31.01.2027"
+],
+"summary": "",
+"facts": {
+"duration": "150 Jahre HfKM Regensburg"
+},
+"hash": "fa385b6a5d61c69f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-22T16:05:53+00:00",
+"last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
 "id": "0cc0d9a06c88",
