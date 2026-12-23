@@ -551,7 +551,7 @@
 "hash": "88f3190420c9011b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -578,7 +578,7 @@
 "hash": "a96dee880aa60a2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -871,33 +871,6 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
-"id": "e89faa149652",
-"url": "https://www.uni-bonn.de/de/forschung-lehre/early-career/nach-der-promotion/qualifizierung/careers-plus-zertifikate/careers-plus-veranstaltungen/modul-1-fuehrung/2027-09-22-supervision-of-phd-candidates",
-"title": "Supervision of PhD Candidates – Universität Bonn",
-"uni": "I135140700",
-"uni_name": "University of Bonn",
-"country": "DE",
-"kind": "research_position",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Wednesday, September 22, 2027",
-"Thursday, September 23, 2027"
-],
-"summary": "In-person Workshop on September 22 and Individual Online Coaching on September 23, 2027",
-"facts": {},
-"hash": "c96ad5477fa658f5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
-},
-{
 "id": "e40f65ba60e4",
 "url": "https://www.uni-bonn.de/de/forschung-lehre/early-career/nach-der-promotion/qualifizierung/careers-plus-zertifikate/careers-plus-veranstaltungen/modul-5-karriereplanung/2027-01-18-making-the-move",
 "title": "Making the Move: Job Applications Beyond Academia – Universität Bonn",
@@ -920,7 +893,7 @@
 "hash": "0430025718102fc2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -946,7 +919,7 @@
 "hash": "40cacab118779ec7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -972,8 +945,32 @@
 "hash": "93baf55af4d829bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "44f738045e43",
+"url": "https://www.uni-bonn.de/de/forschung-lehre/early-career/waehrend-der-promotion/qualifizierung/doctorate-plus-wintersemester-2026-27/evaluationen/evaluation-promotionsfinanzierung-fokus-stipendien",
+"title": "Evaluation: Promotionsfinanzierung – Fokus: Stipendien",
+"uni": "I135140700",
+"uni_name": "University of Bonn",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Welche weiteren Themen würden Sie sich für unser Qualifizierungsprogramm Doctorate plus wünschen?",
+"facts": {
+"funding": "Evaluation: Promotionsfinanzierung - Fokus: Stipendien"
+},
+"hash": "09c9ab2dc33cf0b2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "d4422a72548f",
@@ -1944,6 +1941,55 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "8d098f233659",
+"url": "https://uni-freiburg.de/studium/bewerben/wie-bewerbe-ich-mich",
+"title": "Wie bewerbe ich mich? – Universität Freiburg",
+"uni": "I161046081",
+"uni_name": "University of Freiburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Vom 21.12.2026 – 08.01.2027 findet keine Sprechstunde statt.",
+"Ab dem 11.01.2027 sind wir wieder für Sie da."
+],
+"summary": "Die Universität Freiburg gehört zu den forschungsstärksten Universitäten Deutschlands, verfügt über herausragende Lehre und treibt den gesellschaftlichen Transfer von Wissen, Technologie und Bildung voran.",
+"facts": {},
+"hash": "a3e929b007702906",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "be0328ab38c1",
+"url": "https://uni-freiburg.de/studium/bewerben/wie-bewerbe-ich-mich/faq",
+"title": "Häufig gestellte Fragen zur Bewerbung – Universität Freiburg",
+"uni": "I161046081",
+"uni_name": "University of Freiburg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die Universität Freiburg gehört zu den forschungsstärksten Universitäten Deutschlands, verfügt über herausragende Lehre und treibt den gesellschaftlichen Transfer von Wissen, Technologie und Bildung voran.",
+"facts": {},
+"hash": "2bdf66abebde4463",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "d5445eb2bf08",
@@ -4967,7 +5013,7 @@
 "hash": "3ba1b6aaa189b647",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4991,7 +5037,7 @@
 "hash": "9509e4d2e2d303f0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -5013,7 +5059,7 @@
 "hash": "6184bd46845bf242",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -5036,7 +5082,7 @@
 "hash": "462f994038720ffd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -6260,11 +6306,11 @@
 ],
 "summary": "Akademie der Bildenden Künste München. Die Kunstakademie ist eine der bedeutendsten und ältesten Kunsthochschulen Deutschlands.",
 "facts": {},
-"hash": "e6ed40abf6984ee0",
+"hash": "eac8850651583af2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
-"last_changed": "2026-12-20T12:40:24+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "7e0b8439135e",
@@ -8100,7 +8146,7 @@
 "hash": "98bedacb1caa5c07",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -8124,7 +8170,7 @@
 "hash": "2b94a508a8a964a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -8148,7 +8194,7 @@
 "hash": "02ca6424e085f914",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -8173,7 +8219,7 @@
 "hash": "639d974403c3cbc0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -8941,7 +8987,7 @@
 "hash": "3b2c355959920f19",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -8971,7 +9017,7 @@
 "hash": "9978870224053bc2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9002,7 +9048,7 @@
 "hash": "3781a1325bf44362",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9032,7 +9078,7 @@
 "hash": "f149040248ab6c35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9062,7 +9108,7 @@
 "hash": "4e7e54b18fe81567",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9093,7 +9139,7 @@
 "hash": "9efd7a440feaefc5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9122,7 +9168,7 @@
 "hash": "9bf62395181eaf0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9152,7 +9198,7 @@
 "hash": "fecbd10bae3754b8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9829,7 +9875,7 @@
 "hash": "64638c004ba9e036",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9853,7 +9899,7 @@
 "hash": "1cf4cfd304dc72a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9876,11 +9922,11 @@
 "facts": {
 "duration": "90 (insgesamt werden für den Masterabschluss 300 ECTS-Punkte benötigt)."
 },
-"hash": "4bc5ac4d2d80f30e",
+"hash": "c4a5755a00d4a337",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "96e4e22eb23a",
@@ -9904,7 +9950,7 @@
 "hash": "a9c11411a4ebf514",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -10089,7 +10135,7 @@
 "hash": "f5a3f2985643e6ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -10118,7 +10164,7 @@
 "hash": "619685038e740989",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -11569,7 +11615,7 @@
 "hash": "14c8e8461ed8df9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -11594,7 +11640,7 @@
 "hash": "a403979143df8929",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -11616,7 +11662,7 @@
 "hash": "90e633ca40c0bd34",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12330,7 +12376,7 @@
 "hash": "c1aedfbca3e2db95",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -12359,7 +12405,7 @@
 "hash": "83cb814a27326806",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -13108,7 +13154,7 @@
 "hash": "828254baa201cba1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -13136,7 +13182,7 @@
 "hash": "097fd751028b2f20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -13162,7 +13208,7 @@
 "hash": "9664c416935a0737",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -13188,7 +13234,7 @@
 "hash": "b23cfb5025a5c6d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -13217,7 +13263,7 @@
 "hash": "bdd601a1bd23ba5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -13796,7 +13842,7 @@
 "hash": "4afc47bbfe82f907",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -14150,7 +14196,7 @@
 "hash": "70cfda738077ab1d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -14178,7 +14224,7 @@
 "hash": "968f3a51a4854afd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -14499,7 +14545,7 @@
 "hash": "f4e95740b37048d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -14526,7 +14572,7 @@
 "hash": "b6dc40297cc3f949",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -14550,7 +14596,7 @@
 "hash": "fe87a885facb16db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -14574,7 +14620,7 @@
 "hash": "591f0da6666084b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -14598,7 +14644,7 @@
 "hash": "2964500c3ece076d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -14622,7 +14668,7 @@
 "hash": "894e3ad2a0c6c7aa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15134,7 +15180,7 @@
 "hash": "aacb1d78f1db6857",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15162,11 +15208,11 @@
 "language": "Unterrichtssprache: Deutsch",
 "duration": "Regelstudienzeit: 5 Semester berufsbegleitend (Individuelle Verkürzungen der Regelstudienzeit sind möglich – bitte sprechen Sie uns an!)"
 },
-"hash": "5b39e396397dde04",
+"hash": "e1fbf7802cd53347",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "3fbbe5504b95",
@@ -15188,11 +15234,11 @@
 "facts": {
 "duration": "Regelstudienzeit: 5 Semester Teilzeit"
 },
-"hash": "393ed58689a82540",
+"hash": "b86f3b007e15fa6b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "d311def1cc8e",
@@ -15214,11 +15260,11 @@
 "facts": {
 "duration": "Regelstudienzeit: 4 Semester Teilzeit"
 },
-"hash": "c011880731cc23bc",
+"hash": "fc387e6146663017",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "576a65db636a",
@@ -15244,11 +15290,11 @@
 "duration": "4 Semester Vollzeit",
 "language": "Unterrichtssprache: Deutsch oder Englisch"
 },
-"hash": "d08475f081abd4a6",
+"hash": "66f9c8a92b9db01c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "085d9697578e",
@@ -15272,7 +15318,7 @@
 "hash": "009af11d49577870",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15490,7 +15536,7 @@
 "hash": "6055513f4a297333",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15514,7 +15560,7 @@
 "hash": "6055513f4a297333",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15540,7 +15586,7 @@
 "hash": "9dbac68ad8421575",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15566,7 +15612,7 @@
 "hash": "6413c5af5fd81396",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15592,7 +15638,7 @@
 "hash": "fe972e885dc109ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15679,7 +15725,7 @@
 "hash": "6fb465a50d9eda79",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -15709,11 +15755,11 @@
 "duration": "3 Semester, Vollzeit",
 "language": "Englisch als Unterrichtssprache: Bereitet auf internationales Arbeiten vor und verbessert die Sprachkenntnisse."
 },
-"hash": "1d2828acde3ea16d",
+"hash": "932595b6f22df436",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
-"last_changed": "2026-12-20T12:40:24+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "1511a17ac12a",
@@ -15736,7 +15782,7 @@
 "hash": "dc137385773f5dac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -15754,17 +15800,19 @@
 "humanities",
 "engineering"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"01.10.2027 (Wintersemester, geplant)"
+],
 "summary": "Front-End Development & Usability (M.Sc.) ✦ Entwickle digitale Lösungen mit UX, Webentwicklung und moderner Technologie 💻 Jetzt informieren ► Mehr erfahre",
 "facts": {
 "duration": "3 Semester, Vollzeit"
 },
-"hash": "69f95e61e2640449",
+"hash": "520571e414fe9f46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
-"last_changed": "2026-12-20T12:40:24+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "8a9e8082c6e3",
@@ -15788,7 +15836,7 @@
 "hash": "5b77146480210010",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -15817,11 +15865,11 @@
 "facts": {
 "tuition": "For all courses we charge a one-time registration fee of 490,00 EUR and a one-time examination fee of 1.050,00 EUR."
 },
-"hash": "9068357e4e7d67b5",
+"hash": "29006781cc80f003",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
-"last_changed": "2026-12-20T12:40:24+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "e8d0012867e3",
@@ -15839,17 +15887,19 @@
 "engineering",
 "computer-science"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"01.10.2027 (Wintersemester, planned)"
+],
 "summary": "M.Sc. IT – Front-End Development & Usability ✦ Combine user experience, interface design and modern web technologies for digital innovation. Apply now!",
 "facts": {
 "tuition": "For all degree programmes we charge a one-off registration fee of 490.00 EUR and a one-off examination fee of 1,050.00 EUR."
 },
-"hash": "c851be25b776938b",
+"hash": "62331c264f73f312",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
-"last_changed": "2026-12-20T12:40:24+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "065fc7e72038",
@@ -15892,7 +15942,7 @@
 "hash": "4a30a46ec0ff42de",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15914,7 +15964,7 @@
 "hash": "9eb64e4e4fdffa01",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15936,7 +15986,7 @@
 "hash": "cf98680ce71f36da",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15958,7 +16008,7 @@
 "hash": "3e2f9c74a6ccf8c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15982,7 +16032,7 @@
 "hash": "e7a86681f7d24bea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -16807,7 +16857,7 @@
 "hash": "3592d8d23b4b5290",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -16990,6 +17040,28 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-20T23:52:46+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "af61a9db7366",
+"url": "https://www.uniwind.org/publikation/uniwind-publication4-doctoral-supervision",
+"title": "UniWinD Publication Vol. 4: Doctoral Supervision – UniWinD",
+"uni": "I4210150598",
+"uni_name": "German University Association of Advanced Graduate Training",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Publikationsdaten Titel: Doctoral Supervision - Recommendations and good practice for universities and doctoral supervisors Reihe: UniWinD-Publikationen",
+"facts": {},
+"hash": "999606493268a67c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "782da8025df3",
@@ -19024,6 +19096,28 @@
 "first_seen": "2026-12-22T16:05:53+00:00",
 "last_checked": "2026-12-22T16:05:53+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "142d5204844f",
+"url": "https://www.hochschule-kirchenmusik.de/studium/zulassung-bewerbung",
+"title": "Zulassung, Bewerbung",
+"uni": "I4387155275",
+"uni_name": "Hochschule für Kirchenmusik der Evangelischen Kirche von Westfalen",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "die Mitgliedschaft in der Evangelischen Kirche oder einer Kirche, die mit der EKD Kirchengemeinschaft pflegt.",
+"facts": {},
+"hash": "1852c761524b2dfc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "342238679f27",
@@ -21320,6 +21414,109 @@
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
+"id": "53bf1fc60b56",
+"url": "https://www.lmu.de/de/studium/internationale-vollzeit-studierende/studienbewerbung/bewerbungshilfen-und-faq/leitfaden-fuer-die-bewerbung-zum-masterstudium",
+"title": "Leitfaden für die Bewerbung zum Masterstudium – LMU München",
+"uni": "I4405263804",
+"uni_name": "Cluster of Excellence Cross-Cultural Philology",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Internationale Bewerberinnen und Bewerber finden hier Unterstützung zur Bewerbung für ein Masterstudium.",
+"facts": {},
+"hash": "4772c7df856bc738",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "cc7b9cbd3fea",
+"url": "https://www.lmu.de/de/studium/internationale-vollzeit-studierende/studienbewerbung/bewerbungshilfen-und-faq/leitfaden-fuer-die-bewerbung-zum-promotionsstudium",
+"title": "Leitfaden für die Bewerbung zum Promotionsstudium – LMU München",
+"uni": "I4405263804",
+"uni_name": "Cluster of Excellence Cross-Cultural Philology",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Internationale Bewerberinnen und Bewerber finden hier Unterstützung zur Bewerbung für ein Promotionsstudium.",
+"facts": {
+"funding": "Stipendien für internationale Promotionsstudierende"
+},
+"hash": "3df914e8ed1666f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "1154cbe5f236",
+"url": "https://www.lmu.de/en/study/degree-students/applications-for-admission/guidelines-and-faqs/guide-to-applying-for-a-masters-degree",
+"title": "Guide to applying for a master's degree – LMU Munich",
+"uni": "I4405263804",
+"uni_name": "Cluster of Excellence Cross-Cultural Philology",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Please apply separately / additionally to the through the LMU application portal (deadline for applying for the summer semester for NON-EU citizens: 15 January / for the winter semester: 15 July).",
+"Once you have a letter of admission, you must register before the deadline."
+],
+"summary": "Here international applicants will find all the help they need to apply for a master's degree program.",
+"facts": {},
+"hash": "c18cb0bec50ed8ac",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "de1025878977",
+"url": "https://www.lmu.de/en/study/degree-students/applications-for-admission/guidelines-and-faqs/guide-to-applying-for-doctoral-studies",
+"title": "Guide to applying for doctoral studies – LMU Munich",
+"uni": "I4405263804",
+"uni_name": "Cluster of Excellence Cross-Cultural Philology",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [
+"Deadline: 20 October or 20 April for the following semester.",
+"Once you have a letter of admission, you must register before the deadline, submitting all necessary documents."
+],
+"summary": "Find out what to expect if you're an international student looking to do a doctorate. Find out what to expect if you're an international student looking to do a doctorate.",
+"facts": {
+"duration": "However, you may only register for a maximum of 8 semesters.",
+"funding": "Scholarships for international doctoral students"
+},
+"hash": "efa2b1409fd40d22",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
 "id": "54046db1a8f1",
 "url": "https://www.helmholtz-munich.de/en/icb/news-detail/from-discovery-to-application-three-helmholtz-munich-projects-receive-go-bio-initial-funding",
 "title": "From Discovery to Application: Three Helmholtz Munich Projects Receive GO-Bio Initial Funding",
@@ -22119,6 +22316,32 @@
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
+"id": "ae0d56ec18b7",
+"url": "https://www.promotionsverband-bw.de/pursue-a-doctorate",
+"title": "Pursue a Doctorate – Promotionsverband BW",
+"uni": "I4405289062",
+"uni_name": "Promotionsverband der Hochschulen für angewandte Wissenschaften Baden-Württemberg",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [
+"In order to fully process your application, a notarized copy of your degree certificate entitling you to pursue a doctorate (generally a Master’s degree) with your final grade displayed, must be submitted by post to the following address:"
+],
+"summary": "The doctorate is your first independent research project which contributes significantly to science and research.",
+"facts": {},
+"hash": "3b182aa19b2e37bd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
 "id": "a6f4ab8b98ea",
 "url": "https://eiiet.com/admission-process-in-germany",
 "title": "Admission Process in Germany Institute",
@@ -22713,6 +22936,32 @@
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
+"id": "6637d6775b3d",
+"url": "https://hessische-theaterakademie.de/en/promotion",
+"title": "New Master's Programmes",
+"uni": "I4405290390",
+"uni_name": "Hessische Theaterakademie",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Four new Master’s programmes have been established within Hessian Theatre Academy (HTA) since its foundation in 2002 – on the one hand to fill existing gaps in the training and education on offer, on the other hand to illustrate and promote the primary idea of co-operation at a structural level.",
+"facts": {
+"funding": "Together with the Frankfurt LAB, the HTA has been awarding funding for artistic research projects by former students every year since 2014. From 2022 on, the fundings are framed as two months scholarships, with a total funding of 5.000,00 EUR per scholar."
+},
+"hash": "120fea7ba6d0c6d4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
 "id": "0cc0d9a06c88",
 "url": "https://www.api-potsdam.de/bewerbung-pp",
 "title": "Bewerbung für die PP-Ausbildung – API Potsdam",
@@ -22731,7 +22980,7 @@
 "hash": "8f9b4a38bea76f7d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -23107,6 +23356,198 @@
 "first_seen": "2026-12-22T21:39:18+00:00",
 "last_checked": "2026-12-22T21:39:18+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
+},
+{
+"id": "5711010aab81",
+"url": "https://www.law.nagoya-u.ac.jp/admissions/about-postgraduate",
+"title": "入学試験案内│名古屋大学",
+"uni": "I4405292108",
+"uni_name": "Institute for Business Litigation",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "bb83fa2138a8a7ef",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "da78d71b5c4c",
+"url": "https://www.law.nagoya-u.ac.jp/admissions/about-postgraduate/examination",
+"title": "過去の入学試験問題│名古屋大学",
+"uni": "I4405292108",
+"uni_name": "Institute for Business Litigation",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "d52c7e76e33461dc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "506eb877125e",
+"url": "https://www.law.nagoya-u.ac.jp/admissions/about-postgraduate/index_ls.html",
+"title": "入学者受入れ・選抜の方針（アドミッション・ポリシー）│名古屋大学",
+"uni": "I4405292108",
+"uni_name": "Institute for Business Litigation",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "b6d504a9d20bac0a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "94e13dd1b529",
+"url": "https://www.law.nagoya-u.ac.jp/admissions/about-postgraduate/kohyo.html",
+"title": "教育課程等の公表事項│名古屋大学",
+"uni": "I4405292108",
+"uni_name": "Institute for Business Litigation",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "c3b365ea12bd9fcc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "a05d0ac2eb21",
+"url": "https://www.law.nagoya-u.ac.jp/admissions/about-postgraduate/process.html",
+"title": "入学試験のプロセス│名古屋大学",
+"uni": "I4405292108",
+"uni_name": "Institute for Business Litigation",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "853819508c513191",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "a137b47012d5",
+"url": "https://www.law.nagoya-u.ac.jp/admissions/about-postgraduate/result.html",
+"title": "入学試験の結果│名古屋大学",
+"uni": "I4405292108",
+"uni_name": "Institute for Business Litigation",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "6b775efe29fc0192",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "6d2ab50e22c4",
+"url": "https://www.law.nagoya-u.ac.jp/admissions/about-undergraduate",
+"title": "法学部募集要項│名古屋大学",
+"uni": "I4405292108",
+"uni_name": "Institute for Business Litigation",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "aeac45babbd7b4c9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "9947b268e26b",
+"url": "https://www.law.nagoya-u.ac.jp/admissions/about-undergraduate/exm.html",
+"title": "名古屋大学法学研究科総合法政専攻の過去の入学者選抜試験問題│名古屋大学",
+"uni": "I4405292108",
+"uni_name": "Institute for Business Litigation",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "e4fed4b07e2c1baf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "358ce130bfd4",
@@ -24101,7 +24542,7 @@
 "hash": "f5bc1cbafcb8e326",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:17:04+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -24123,7 +24564,7 @@
 "hash": "6e03ced42f706694",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:17:04+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -24145,7 +24586,7 @@
 "hash": "dd68fa4cd7ad1a47",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:17:04+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -24174,13 +24615,13 @@
 "hash": "81f868406e28ba6f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:17:04+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "49d416206446",
 "url": "https://www.tum.de/studium/studienfinanzierung/stipendien/tum-stipendien/linde-master-stipendium",
-"title": "Linde Master Stipendium - TUM",
+"title": "Linde Master Stipendium",
 "uni": "I62916508",
 "uni_name": "Technical University of Munich",
 "country": "DE",
@@ -24195,11 +24636,15 @@
 "snippets": [
 "Die Bewerbungsfrist für die nächste Stipendienvergabe ist der 31. Januar 2027. Erfolgreiche Bewerberinnen und Bewerber werden ab dem 1. April 2027 mit dem Stipendium unterstützt."
 ],
-"hash": "a7ab739d555bf252",
+"summary": "Mit dem Linde/MDSI-Masterstipendium am Munich Data Science Institute (MDSI) fördern Linde und das MDSI besonders engagierte und begabte Studierende in den Masterstudiengängen AI in Biomedicine, AI in Society, Data Engineering and Analytics, Information Engineering, und Mathematics in Data Science.",
+"facts": {
+"funding": "Das Linde / MDSI Master Stipendium beträgt 1000 € monatlich und wird für höchstens zwölf Monate gewährt."
+},
+"hash": "a9625563b3eea744",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:15:42+00:00",
-"last_checked": "2026-12-14T08:17:49+00:00",
-"last_changed": "2026-12-14T08:17:49+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00",
 "extracted": true
 },
 {
@@ -24901,7 +25346,7 @@
 "hash": "019d6fa41ffbef42",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -24923,7 +25368,7 @@
 "hash": "3c24f4b8267b7507",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -24945,111 +25390,8 @@
 "hash": "a7741a8d38728e4d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "53bf1fc60b56",
-"url": "https://www.lmu.de/de/studium/internationale-vollzeit-studierende/studienbewerbung/bewerbungshilfen-und-faq/leitfaden-fuer-die-bewerbung-zum-masterstudium",
-"title": "Leitfaden für die Bewerbung zum Masterstudium – LMU München",
-"uni": "I8204097",
-"uni_name": "Ludwig-Maximilians-Universität München",
-"country": "DE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Internationale Bewerberinnen und Bewerber finden hier Unterstützung zur Bewerbung für ein Masterstudium.",
-"facts": {},
-"hash": "4772c7df856bc738",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
-},
-{
-"id": "cc7b9cbd3fea",
-"url": "https://www.lmu.de/de/studium/internationale-vollzeit-studierende/studienbewerbung/bewerbungshilfen-und-faq/leitfaden-fuer-die-bewerbung-zum-promotionsstudium",
-"title": "Leitfaden für die Bewerbung zum Promotionsstudium – LMU München",
-"uni": "I8204097",
-"uni_name": "Ludwig-Maximilians-Universität München",
-"country": "DE",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Internationale Bewerberinnen und Bewerber finden hier Unterstützung zur Bewerbung für ein Promotionsstudium.",
-"facts": {
-"funding": "Stipendien für internationale Promotionsstudierende"
-},
-"hash": "3df914e8ed1666f8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
-},
-{
-"id": "1154cbe5f236",
-"url": "https://www.lmu.de/en/study/degree-students/applications-for-admission/guidelines-and-faqs/guide-to-applying-for-a-masters-degree",
-"title": "Guide to applying for a master's degree – LMU Munich",
-"uni": "I8204097",
-"uni_name": "Ludwig-Maximilians-Universität München",
-"country": "DE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Please apply separately / additionally to the through the LMU application portal (deadline for applying for the summer semester for NON-EU citizens: 15 January / for the winter semester: 15 July).",
-"Once you have a letter of admission, you must register before the deadline."
-],
-"summary": "Here international applicants will find all the help they need to apply for a master's degree program.",
-"facts": {},
-"hash": "c18cb0bec50ed8ac",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
-},
-{
-"id": "de1025878977",
-"url": "https://www.lmu.de/en/study/degree-students/applications-for-admission/guidelines-and-faqs/guide-to-applying-for-doctoral-studies",
-"title": "Guide to applying for doctoral studies – LMU Munich",
-"uni": "I8204097",
-"uni_name": "Ludwig-Maximilians-Universität München",
-"country": "DE",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"physical-sciences",
-"medicine"
-],
-"intake_2027": false,
-"snippets": [
-"Deadline: 20 October or 20 April for the following semester.",
-"Once you have a letter of admission, you must register before the deadline, submitting all necessary documents."
-],
-"summary": "Find out what to expect if you're an international student looking to do a doctorate. Find out what to expect if you're an international student looking to do a doctorate.",
-"facts": {
-"duration": "However, you may only register for a maximum of 8 semesters.",
-"funding": "Scholarships for international doctoral students"
-},
-"hash": "efa2b1409fd40d22",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
 "id": "e322061e7b15",
@@ -25224,7 +25566,7 @@
 "hash": "01a02a47b1c73deb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -25249,7 +25591,7 @@
 "hash": "abc8e88c242558cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -25271,7 +25613,7 @@
 "hash": "6ff37ea721a131e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -25293,7 +25635,7 @@
 "hash": "6a81bb56b6972cf4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -25320,7 +25662,7 @@
 "hash": "fc929dfa64d3f9c6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {

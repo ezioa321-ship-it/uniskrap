@@ -788,7 +788,7 @@
 "hash": "9ed19b0174ae1c6b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -815,7 +815,7 @@
 "hash": "19ef1064700c9df5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -846,7 +846,7 @@
 "hash": "94787e89102a9fd4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -876,7 +876,7 @@
 "hash": "cea85a2f35679ed1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -898,7 +898,7 @@
 "hash": "afc6a4a11e7307e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -1503,6 +1503,34 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
+"id": "4f0f0dc1dd38",
+"url": "https://filmovka.cz/ifs/admission",
+"title": "Filmové školy v Písku",
+"uni": "I4210093881",
+"uni_name": "Film Academy of Miroslav Ondříček",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The 2027/28 academic year will begin on the 13th of September, 2027.",
+"The application deadline to our Certificate, Diploma, Bachelor and Master degree study programs will close on the 30th of April, 2027. Entrance exams will be held shorly thereafter via online conference platform at a date and time suitable for both the applicant and school administrator.",
+"APPLY NOW TO THE ACADEMIC YEAR 2027 / 2028"
+],
+"summary": "The application deadline to our Certificate, Diploma, Bachelor and Master degree study programs will close on the 30th of April, 2027. Entrance exams will be held shorly thereafter via online conference platform at a date and time suitable for both the applicant and school administrator.",
+"facts": {
+"funding": "FAMO in Písek is a private school, therefore it does not offer any type of scholarships."
+},
+"hash": "5588bcedc9b69bd8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
 "id": "dc3f29d40193",
 "url": "https://www.mvso.cz/en/master-of-economics-management",
 "title": "Master of Economics & Management – MVŠO",
@@ -1528,6 +1556,38 @@
 "first_seen": "2026-12-19T12:31:17+00:00",
 "last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "eff871b2ac2b",
+"url": "https://www.archip.eu/master-programme",
+"title": "Master programme",
+"uni": "I4210114074",
+"uni_name": "Architectural Institute in Prague",
+"country": "CZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"January 31, 2027",
+"Important dates for academic year 2026/2027",
+"AUG 31 – DEC 18, 2027",
+"FEB 01 – MAY 21, 2027"
+],
+"summary": "Master programme The Master programme at ARCHIP is a two-year graduate professional degree programme. While independent from the Bachelor programme, within the interdisciplinary studio environment, they are linked. We place emphasis on an intense integration of each semester, incorporating all aspec",
+"facts": {
+"duration": "The Master programme at ARCHIP is a two-year graduate professional degree programme.",
+"funding": "ARCHIP scholarships are awarded to those who perform above-average in terms of academia and successfully complete all enrolled courses."
+},
+"hash": "968f8e38eacb1c8f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "5f7a7138b3d5",
@@ -1857,7 +1917,7 @@
 {
 "id": "1d397ddd38a4",
 "url": "https://www.savs.cz/en/applicant/admissions/masters-czech",
-"title": "One moment, please...",
+"title": "Master's programme in Czech – Škoda Auto Vysoká Škola",
 "uni": "I44930506",
 "uni_name": "Škoda Auto University",
 "country": "CZ",
@@ -1866,20 +1926,25 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
+"intake_2027": true,
+"snippets": [
+"Admission procedure deadlines - Summer Semester 2026/2027",
+"1. by 31 Jan 2027",
+"18 Feb 2027 (in Mladá Boleslav)",
+"Admission procedure deadlines - Winter Semester 2027/2028"
+],
+"summary": "If you completed your bachelor's studies at Škoda Auto University, you do not need to submit a copy of your bachelor's diploma.",
 "facts": {},
-"hash": "c19a192dff1f2561",
+"hash": "a53cb97d564fbc8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "fc765466eeca",
 "url": "https://www.savs.cz/en/applicant/admissions/masters-english",
-"title": "One moment, please...",
+"title": "Master's programme in English – Škoda Auto Vysoká Škola",
 "uni": "I44930506",
 "uni_name": "Škoda Auto University",
 "country": "CZ",
@@ -1887,16 +1952,25 @@
 "degrees": [
 "masters"
 ],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "c19a192dff1f2561",
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"1. 30 April 2027",
+"15 September 2027",
+"17 February 2027",
+"Electronic applications for the spring semester of the 2026/2027 academic year, which begins in February 2027, are open; the enrolment date is 17 Feb 2027."
+],
+"summary": "Electronic applications for the spring semester of the 2026/2027 academic year, which begins in February 2027, are open; the enrolment date is 17 Feb 2027.",
+"facts": {
+"tuition": "Pay the administrative fee for the admission procedure of EUR 100."
+},
+"hash": "b541cf62333a3457",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "e19c36d1b6d0",

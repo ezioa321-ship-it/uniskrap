@@ -22,7 +22,7 @@
 "hash": "466b22c28c9031f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -37,20 +37,18 @@
 "masters",
 "doctoral"
 ],
-"subjects": [
-"business"
-],
+"subjects": [],
 "intake_2027": false,
 "snippets": [],
 "summary": "Apply online to EUCLID (Euclid University) or EULER in about 10 minutes: choose your master’s, MBA, doctoral or certificate program, upload your documents and create your student account.",
 "facts": {
-"tuition": "An admission evaluation fee of USD 100 (GMD 7,500 for residents of The Gambia) is payable online once the application and all required documents are submitted."
+"tuition": "The evaluation fee is USD 100, paid online after the application is submitted."
 },
-"hash": "82fdb586c8cc57ab",
+"hash": "8e8eba60edbff524",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "cffd97b4cc21",
@@ -73,7 +71,7 @@
 "hash": "56a3d3b61185791c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -97,7 +95,7 @@
 "hash": "91b48be8005517b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -113,18 +111,21 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"These amounts apply from January 1, 2027, and are reviewed every January 1, or sooner if the GMD/USD rate moves by more than 10%.",
+"GMD AMOUNTS FROM 01/01/2027"
+],
 "summary": "Information about tuition and fees for online degree programs at EUCLID (Euclid University), including scholarship programs.",
 "facts": {
 "tuition": "(1) Upon enrollment, students are charged a one-time non-refundable fee of $850 (USD) (Initial Admission Fee).",
 "duration": "^ 90 credits of post-graduate studies after the bachelor’s represents the international standard for doctoral programs."
 },
-"hash": "ba1bc3e58be89558",
+"hash": "f4db1ede0af4ef55",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "0fd544502373",
@@ -150,7 +151,7 @@
 "hash": "4cdd6d82a18329d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -175,7 +176,7 @@
 "hash": "9e084503c075e2ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -206,7 +207,7 @@
 "hash": "1fc32cf49d2b5552",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -232,7 +233,7 @@
 "hash": "4e9d6135e12d511c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -259,7 +260,7 @@
 "hash": "a74e4e49c9009249",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {

@@ -558,7 +558,7 @@
 "hash": "6c8bfe309d83bc2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -584,7 +584,7 @@
 "hash": "7006b050bb0ee8c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -908,9 +908,9 @@
 "last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
-"id": "13ab6c47e004",
-"url": "https://www.sydney.edu.au/business/study/mba/mba-events/mba-tds-webinar-14-jan-2027.html",
-"title": "MBA (Technology and Digital Strategy) Webinar 14 January 2027",
+"id": "27bfbec9e9be",
+"url": "https://www.sydney.edu.au/business/study/mba/mba-events/mba-webinar-23-feb-2027.html",
+"title": "MBA Webinar 23 February 2027",
 "uni": "I129604602",
 "uni_name": "The University of Sydney",
 "country": "AU",
@@ -922,18 +922,17 @@
 "business"
 ],
 "intake_2027": true,
-"snippets": [
-"Thursday 14 January 2027, 6:00pm - 7:00pm (AEDT)"
-],
-"summary": "Join us for a webinar to learn about the new and highly interactive MBA (Technology and Digital Strategy).",
+"snippets": [],
+"summary": "Join the University of Sydney’s MBA webinar on 23 February 2027. Explore the program, entry requirements, scholarships and career opportunities.",
 "facts": {
-"funding": "Scholarships and fees"
+"duration": "Taught over 18 months in deliberately small class sizes, our full-time MBA will develop your personal skills, business knowledge and your agility to enable you to build and lead enterprises in the fourth industrial revolution and beyond.",
+"funding": "scholarships and fees"
 },
-"hash": "ed97a003d40a3714",
+"hash": "163dd1fcb8bd876f",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-14T08:46:29+00:00"
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "71ca627e03d4",
@@ -961,7 +960,7 @@
 "hash": "9c2c88079a031f2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -993,7 +992,7 @@
 "hash": "29e6ee7680a3fc3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -1216,6 +1215,33 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "238e0441bf73",
+"url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/community-scholarships",
+"title": "Community scholarships",
+"uni": "I177877127",
+"uni_name": "The University of Western Australia",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "At a time when many students have to work part-time to support themselves while they study, the value of scholarships cannot be overstated.",
+"facts": {
+"funding": "Community scholarships",
+"duration": "For example, $15,000 for an annual scholarship of $5,000 for three years."
+},
+"hash": "20034e215968deb8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
 "id": "fb9fe4a17470",
 "url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/hdr-scholarships",
 "title": "HDR scholarships",
@@ -1243,8 +1269,58 @@
 "hash": "e1f630830739d3a7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "4d12d7138ebc",
+"url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/asean-scholarship",
+"title": "ASEAN Scholarship",
+"uni": "I177877127",
+"uni_name": "The University of Western Australia",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The University of Western Australia’s ASEAN Scholarship supports students across Southeast Asia to pursue your study and career goals at a global top 100 university (QS 2027) with 15% off tuition fees for the entire duration of your undergraduate or postgraduate course."
+],
+"summary": "UWA's ASEAN Scholarship supports students across Southeast Asia to pursue study goals with 15% off tuition fees for the entire duration of your course.",
+"facts": {
+"funding": "ASEAN Scholarship"
+},
+"hash": "92b27cc6ce8d6c5f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "dd1b5fbb6d0b",
+"url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/global-alumni-pathway-scholarship",
+"title": "Global Alumni Pathway Scholarship",
+"uni": "I177877127",
+"uni_name": "The University of Western Australia",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The University of Western Australia is committed to support our alumni to reach their full potential as they return or continue their study journey with us.",
+"facts": {
+"funding": "Global Alumni Pathway Scholarship"
+},
+"hash": "20d75f99389295a4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "ef80425f5885",
@@ -1274,8 +1350,36 @@
 "hash": "7b58d20de4b814d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
+},
+{
+"id": "299bdf3673cc",
+"url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/wardan-bidi-postgraduate-scholarship",
+"title": "Wardan Bidi Postgraduate Scholarship",
+"uni": "I177877127",
+"uni_name": "The University of Western Australia",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The Wardan Bidi Postgraduate Scholarship for Indigenous Students is available from Semester 1, 2027. If you start your postgraduate coursework degree at UWA in or after Semester 1, 2027, the scholarship applies to your tuition fees.",
+"If you’re a current UWA student, it applies to your course fees from Semester 1, 2027 onwards.",
+"Applications open on 14 December 2026. The Wardan Bidi Postgraduate Scholarship for Indigenous Students is available from Semester 1, 2027. If you start your postgraduate coursework degree at UWA in or after Semester 1, 2027, the scholarship applies to your tuition fees."
+],
+"summary": "With your full tuition fees covered, you can focus on what matters: furthering your education, growing your career and making an impact.",
+"facts": {
+"funding": "Wardan Bidi Postgraduate Scholarship for Indigenous students"
+},
+"hash": "3e6409f8b4205001",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "6991a3f8f6a9",
@@ -2300,7 +2404,7 @@
 "hash": "58efbd3bb82ffd30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -3141,7 +3245,7 @@
 "hash": "957b50a7afe12f28",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3166,7 +3270,7 @@
 "hash": "4b7232ded65b000c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3636,6 +3740,33 @@
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
+"id": "1058d4e5e77d",
+"url": "https://helpmannacademy.com.au/neil-curnow-award-2027-recipient-announced",
+"title": "Neil Curnow Award 2027 Recipient Announced",
+"uni": "I4210113350",
+"uni_name": "Helpmann Academy",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Neil Curnow Award 2027 Recipient Announced",
+"We are thrilled to announce Danielle Lim as the 2027 recipient of the $10,000 Neil Curnow Award!",
+"With this award, Danielle will travel to London in 2027 for a four-week course at the Giles Foreman Centre for Acting, followed by a two-week professional attachment with acclaimed intercultural theatre company Border Crossings.",
+"In early 2027, she will be launching X Elle Creative – her new creative producing business that supports culturally diverse artists working in live performance."
+],
+"summary": "Wednesday 9 December 2026 We are thrilled to announce Danielle Lim as the 2027 recipient of the $10,000 Neil Curnow Award! With this award, Danielle will We are thrilled to announce that Julia Vosnakis, Flinders University, is the recipient of the Neil Curnow Award.",
+"facts": {},
+"hash": "97349639f87c250e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
 "id": "b32c38d04d14",
 "url": "https://www.ridley.edu.au/study-with-us/applying/overseas-students",
 "title": "International Students",
@@ -3651,11 +3782,11 @@
 "snippets": [],
 "summary": "Ridley is an internationally recognised theological college which attracts and welcomes students from all over the world. Find out how to apply!",
 "facts": {},
-"hash": "754866b671c70923",
+"hash": "11974c4c7977d1ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
-"last_changed": "2026-12-20T12:40:24+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "dd5e19019a9e",
@@ -3684,11 +3815,11 @@
 "duration": "The cost of individual units varies depending upon the credit points assigned for the unit; a standard unit is worth 12 credit points (cps).",
 "tuition": "Students auditing a unit/s (participating in learning but not submitting assessment or receiving academic credit) are invoiced a fee of $425 per 12cps unit."
 },
-"hash": "478725da68898715",
+"hash": "aeaee69a3910b65d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
-"last_changed": "2026-12-20T12:40:24+00:00"
+"last_checked": "2026-12-23T11:48:23+00:00",
+"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "88617e0bafdf",
@@ -4124,6 +4255,30 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "068b96c5340c",
+"url": "https://adelaide.edu.au/research/graduate-research-school/scholarship-funding-opportunities/funding-and-support-services-for-first-nations-students",
+"title": "Funding and support services for First Nations students – Graduate Research School",
+"uni": "I4405259444",
+"uni_name": "Adelaide University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore funding, scholarships and support services available to Aboriginal and Torres Strait Islander graduate researchers at Adelaide University.",
+"facts": {
+"funding": "Adelaide University has a range of scholarship and funding opportunities specifically to support Aboriginal and Torres Strait Islander graduate research students undertaking a research degree."
+},
+"hash": "9ebc2912a66dd820",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T08:46:29+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "63d143d40284",
@@ -4702,6 +4857,32 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
+"id": "d0e8f15953a1",
+"url": "https://www.dit.edu.au/scholarships",
+"title": "Scholarships – Darwin Institute of Trade",
+"uni": "I4405288269",
+"uni_name": "Darwin Institute of Trade",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university.",
+"facts": {
+"funding": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university."
+},
+"hash": "d5d342d535730873",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
 "id": "bae3d23083a8",
 "url": "https://www.aihe.sa.edu.au/courses/graduate-certificate-in-management",
 "title": "Graduate Certificate in Management – Study Business in Australia",
@@ -5158,7 +5339,7 @@
 "hash": "8c48f7ec471f3e9a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -5180,7 +5361,7 @@
 "hash": "b7fcea2010ee0067",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -6162,7 +6343,7 @@
 "hash": "972e21d37a92a318",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -6188,7 +6369,7 @@
 "hash": "4a65fcbd8de0bd1f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -6217,7 +6398,7 @@
 "hash": "439f7e381c3961de",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -6243,7 +6424,7 @@
 "hash": "eed2039185c1f01b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -6274,7 +6455,7 @@
 "hash": "8773e853bdf4c057",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -8742,30 +8923,6 @@
 "first_seen": "2026-12-19T18:41:35+00:00",
 "last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
-},
-{
-"id": "068b96c5340c",
-"url": "https://adelaide.edu.au/research/graduate-research-school/scholarship-funding-opportunities/funding-and-support-services-for-first-nations-students",
-"title": "Funding and support services for First Nations students – Graduate Research School",
-"uni": "I5681781",
-"uni_name": "The University of Adelaide",
-"country": "AU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Explore funding, scholarships and support services available to Aboriginal and Torres Strait Islander graduate researchers at Adelaide University.",
-"facts": {
-"funding": "Adelaide University has a range of scholarship and funding opportunities specifically to support Aboriginal and Torres Strait Islander graduate research students undertaking a research degree."
-},
-"hash": "2ac86851604cccfe",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
 "id": "3b5bb3f1d24f",

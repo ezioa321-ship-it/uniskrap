@@ -103,6 +103,30 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "e2751f9e76d9",
+"url": "https://www.nus.edu.sg/admissions",
+"title": "Programmes",
+"uni": "I165932596",
+"uni_name": "National University of Singapore",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "National University of Singapore is ranked consistently as one of the world's top universities. We offer the most extensive college degree courses in Singapore.",
+"facts": {
+"funding": "special talents, we offer a range of scholarships and awards."
+},
+"hash": "6e910d436e20bc9b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
 "id": "8b6ebced2a62",
 "url": "https://www.nus.edu.sg/registrar/administrative-policies-procedures/graduate/graduate-fees",
 "title": "Fees",
@@ -126,7 +150,7 @@
 "hash": "24846fc47866b802",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -929,6 +953,32 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
+"id": "c28051ddf55e",
+"url": "https://www.gla.ac.uk/postgraduate",
+"title": "Postgraduate study",
+"uni": "I4210158759",
+"uni_name": "University of Glasgow Singapore",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Our next events are: online in March 2027 and on-campus in May 2027. Registration will be available soon."
+],
+"summary": "Find out more about studying a Postgraduate Taught degree at University of Glasgow. With over 300 courses, we are sure to have one to suit you",
+"facts": {
+"funding": "Search our scholarships database"
+},
+"hash": "de17c48ae2fe4d8b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
 "id": "c09a86d5e339",
 "url": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships",
 "title": "Diplomas & Degrees Scholarship",
@@ -1531,103 +1581,6 @@
 "first_seen": "2026-12-20T05:22:17+00:00",
 "last_checked": "2026-12-23T02:40:10+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
-},
-{
-"id": "7b9d9cb417a3",
-"url": "https://www.cfps.org.sg/accelerated-graduate-diploma-in-fm",
-"title": "Accelerated Graduate Diploma in Family Medicine",
-"uni": "I4405277179",
-"uni_name": "College of Family Physicians Singapore",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Registration for Accelerated GDFM 2027-28",
-"19 Feb 2027 (Friday), 5.30pm",
-"Application window (Online)",
-"20 Feb – 7 Mar 2027 (2359hrs)"
-],
-"summary": "If you already have an account with CFPS please register for the program Register Here If you do not have an account with CFPS please create an account before applying for the membership. Create New Account Registration for Accelerated GDFM 2027-28",
-"facts": {
-"duration": "Have passed the Graduate Diploma of Family Medicine (GDFM) more than 5 years from the commencement of the course",
-"tuition": "All prospective applicants will be charged a non-refundable administrative fee of $218 (inclusive of GST) at the point of the course application."
-},
-"hash": "e830e408eccdee25",
-"status": "unverified_discovery",
-"first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
-"last_changed": "2026-12-20T12:40:24+00:00"
-},
-{
-"id": "1aa74142a65c",
-"url": "https://www.cfps.org.sg/master-of-medicine-in-fm",
-"title": "Master of Medicine in Family Medicine",
-"uni": "I4405277179",
-"uni_name": "College of Family Physicians Singapore",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Registration for MMed(FM) College Programme 2027-28",
-"The application window for MMed(FM) College Programme 2027-28 is now closed.",
-"Application window (Online)",
-"Course Fee (2027-2028 intake)"
-],
-"summary": "If you already have an account with CFPS please register for the program Register Here If you do not have an account with CFPS please create an account before applying for the membership. Create New Account Registration for MMed(FM) College Programme 2027-28 The",
-"facts": {
-"duration": "The Master of Medicine in Family Medicine [MMed(FM)] College Programme is a 22-month structured programme which trains and prepares eligible doctors for the MMed(FM) examinations.",
-"tuition": "All prospective applicants will be charged a non-refundable administrative fee of $218 (inclusive of GST) at the point of the course application."
-},
-"hash": "4e65f7ae3b3ee7f5",
-"status": "unverified_discovery",
-"first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
-"last_changed": "2026-12-20T12:40:24+00:00"
-},
-{
-"id": "bb07150200f5",
-"url": "https://www.cfps.org.sg/master-of-medicine-in-fm/faq",
-"title": "MMed(FM) College Programme: Frequently Asked Questions",
-"uni": "I4405277179",
-"uni_name": "College of Family Physicians Singapore",
-"country": "SG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"A: For the 2027–2028 intake, the date on the applicant’s GDFM certificate must be no earlier than 1 January 2022, i.e.",
-"no more than five years before 1 January 2027.",
-"A: You would need to apply by 2030 (2031-2032 intake)."
-],
-"summary": "This Q&A addresses common questions from applicants to the MMed(FM) College Programme, including eligibility, training requirements, subsidies, assessments, interviews, preceptors, attendance, audit projects, and progression pathways. Eligibility: Clinical Work During Training Q: Would someone doing",
-"facts": {
-"duration": "no more than five years before 1 January 2027.",
-"tuition": "A: The subsidy is 50% of the course fee capped at $12,500 inclusive of GST per trainee."
-},
-"hash": "4a85bb8378dbdfbf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
-"last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
 "id": "5dc3e25f17eb",

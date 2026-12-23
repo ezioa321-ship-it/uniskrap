@@ -558,7 +558,7 @@
 "hash": "0e127fbec6ff01d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -584,7 +584,7 @@
 "hash": "0af6112727d8d5bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -1019,6 +1019,28 @@
 "first_seen": "2026-12-20T05:22:17+00:00",
 "last_checked": "2026-12-23T02:40:10+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "93d31fc958f9",
+"url": "https://isdl.sn/conditions-dadmission",
+"title": "Conditions d’admission",
+"uni": "I4405286569",
+"uni_name": "Institut Supérieur de Développement Local",
+"country": "SN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Être titulaire d’un BTS en conduite et gestion des exploitations agricoles ou d’un BTS admis en équivalence ou être titulaire d’un Bac +2 admis en équivalence,",
+"facts": {},
+"hash": "635230ace233ee81",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "a53984317f25",

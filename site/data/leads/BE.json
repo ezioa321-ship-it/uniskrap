@@ -20,7 +20,7 @@
 "hash": "750057e30686ef35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1059,6 +1059,141 @@
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
+"id": "a0110f15f6dc",
+"url": "https://www.bu.edu/admissions-overview",
+"title": "Admissions Overview",
+"uni": "I4210120062",
+"uni_name": "Boston University Brussels",
+"country": "BE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Boston University is a leading private research institution with two primary campuses in the heart of Boston and programs around the world.",
+"facts": {
+"duration": "BU has been educating students of all kinds for more than 150 years: undergraduates, international scholars, master's and doctoral degree candidates, and busy professionals looking to extend their education."
+},
+"hash": "f19ddafafa3a2537",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "35c5fe776070",
+"url": "https://www.bu.edu/articles/2010/mastering-fine-art",
+"title": "Mastering Fine Art – BU Today",
+"uni": "I4210120062",
+"uni_name": "Boston University Brussels",
+"country": "BE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Boston University is a leading private research institution with two primary campuses in the heart of Boston and programs around the world.",
+"facts": {
+"duration": "BU Holiday Reads Has Been Sending Student-Athletes to Boston Elementary Schools for 30 Years"
+},
+"hash": "44e1325176022e06",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "34c37c0a6b7e",
+"url": "https://www.bu.edu/articles/2019/alex-leo-graduate-bu",
+"title": "Alex & Leo – BU Today",
+"uni": "I4210120062",
+"uni_name": "Boston University Brussels",
+"country": "BE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"public-health",
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A BU grad student is unexpectedly a surrogate father to a little boy undergoing life-saving surgeries in Boston.",
+"facts": {
+"duration": "Now, five years later, their lives are forever changed—and eternally entwined.",
+"funding": "He was accepted at SPH, with a focus on program management and global health, and the school’s Lamstein Family/JSI Scholarship, which funds the school’s students based on financial need and academic merit, covered his tuition."
+},
+"hash": "1f296a2dc457f321",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "4ada3d7d2dad",
+"url": "https://www.bu.edu/articles/2019/med-campus-promotions",
+"title": "Promotion to Associate Professor for 18 Medical Campus Faculty – BU Today",
+"uni": "I4210120062",
+"uni_name": "Boston University Brussels",
+"country": "BE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"public-health",
+"business",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A list of the 18 faculty from the Medical Campus who have recently been promoted to the rank of associate professor",
+"facts": {
+"duration": "She is the primary investigator (PI) of three grants, co-PI/co-investigator on four, and recently was awarded a five-year, $2.2 million grant from the Warren Alpert Foundation to study the impact of nutrition and parasites on tuberculosis in India."
+},
+"hash": "b6aa0e64d79e76aa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "0c146d238c7b",
+"url": "https://www.bu.edu/articles/2019/pregnant-and-phd",
+"title": "Pregnant and Pursuing a PhD, the Ultimate Juggling Act – BU Today",
+"uni": "I4210120062",
+"uni_name": "Boston University Brussels",
+"country": "BE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Liz Upton recently completed a PhD in statistics at BU. While working on it, she became a first-time mom.",
+"facts": {
+"duration": "Liz Upton with her daughter, two-year-old Eleanor."
+},
+"hash": "d24733eae3bcdf9e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
 "id": "8a1c402acbe6",
 "url": "https://www.saint-luc.be/rendez-vous-2027",
 "title": "Saint-Luc Liège",
@@ -1929,6 +2064,52 @@
 "first_seen": "2026-12-18T13:05:09+00:00",
 "last_checked": "2026-12-20T18:44:18+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "7913e94a4768",
+"url": "https://www.eafc-sudlux.be/enseignement-de-promotion-sociale",
+"title": "L’enseignement pour adulte – EAFC Sud-Luxembourg",
+"uni": "I4405283160",
+"uni_name": "Établissement d'Enseignement pour Adultes et de Formation Continue Sud-Luxembourg",
+"country": "BE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "L’enseignement pour adulte Commencez à lire Pour une nouvelle vie ! Un nouveau départ pour une nouvelle vie ! Une formation pour adultes adaptée à chaque besoin Un nouveau départ pour une nouvelle vie ! Vous êtes de plus en plus nombreux à vouloir changer de vie, changer de boulot, vous ouvrir vers ",
+"facts": {},
+"hash": "4fd4e95e5c963f1e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "a1bd59fa5d4a",
+"url": "https://www.eafc-sudlux.be/le-decret-de-bologne-et-l-enseignement-de-promotion-sociale",
+"title": "Le décret de Bologne et l’enseignement de promotion sociale – EAFC Sud-Luxembourg",
+"uni": "I4405283160",
+"uni_name": "Établissement d'Enseignement pour Adultes et de Formation Continue Sud-Luxembourg",
+"country": "BE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Le décret de Bologne et l’enseignement de promotion sociale Le décret de la Communauté française du 31 mars 2004, dit décret « Bologne », restructure l’enseignement supérieur de la Communauté française. Les grands objectifs définis par la « déclaration de Bologne » sont les suivants : Adopter un sys",
+"facts": {
+"duration": "Le bachelier organisé dans l’enseignement de Promotion sociale se veut en effet un cycle de formation professionnalisante, de 180 ECTS et d’une durée minimale de 3 ans."
+},
+"hash": "916b86c9fe180ae7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T11:44:39+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "35fac234337d",
