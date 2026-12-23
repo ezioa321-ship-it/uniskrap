@@ -2200,7 +2200,7 @@
 "hash": "29f6dd3cca51e3e4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-23T02:40:10+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -2225,7 +2225,7 @@
 "hash": "60b11cddd72ca476",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-23T02:40:10+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -2252,7 +2252,7 @@
 "hash": "43e88b1cf82a81e1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-23T02:40:10+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -2281,7 +2281,7 @@
 "hash": "3a902d43dbd3e864",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-23T02:40:10+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -2306,7 +2306,7 @@
 "hash": "1ea039b55f88b81b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-23T02:40:10+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -2335,8 +2335,92 @@
 "hash": "e1b0c6d7ccbf5427",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-20T05:22:17+00:00",
+"last_checked": "2026-12-23T02:40:10+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
+},
+{
+"id": "6deb6dc1ea82",
+"url": "https://medievalstudies.nl/current-phd-projects",
+"title": "Current PhD-Projects",
+"uni": "I4210126953",
+"uni_name": "Dutch Research School for Medieval Studies",
+"country": "NL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Current PhD-Projects On this page you will find information on the research that is being conducted by PhD-Students at each of the participating universities. Utrecht",
+"facts": {
+"funding": "This subproject of EMERGENCE examines the lasting influence of 19th-century scholarship on Old English studies, particularly its transnational reception in Europe."
+},
+"hash": "06d8935a4bf452c2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T02:36:31+00:00",
+"last_checked": "2026-12-23T02:36:31+00:00",
+"last_changed": "2026-12-23T02:36:31+00:00"
+},
+{
+"id": "928fdf32e669",
+"url": "https://medievalstudies.nl/funded-ma-and-phd-at-ceu",
+"title": "Funded MA and PhD at Central European University, vienna",
+"uni": "I4210126953",
+"uni_name": "Dutch Research School for Medieval Studies",
+"country": "NL",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The Department of Historical Studies at Central European University (Vienna, Austria) is pleased to announce its call for applications for the 2026/2027 academic year.",
+"The deadline is February 4, 2026."
+],
+"summary": "Central European University (Vienna, Austria) is pleased to announce its call for applications for the 2026/2027 academic year.",
+"facts": {
+"funding": "PhD in Late Antique, Medieval and Early Modern Studies (5 fully funded positions)",
+"duration": "1-year MA and 2-year MA in Historical Studies (History track and Late Antique & Medieval Studies track)"
+},
+"hash": "27f26c135c2efd53",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T02:36:31+00:00",
+"last_checked": "2026-12-23T02:36:31+00:00",
+"last_changed": "2026-12-23T02:36:31+00:00"
+},
+{
+"id": "3fb4c2988785",
+"url": "https://medievalstudies.nl/funding-opportunities",
+"title": "Funding opportunities",
+"uni": "I4210126953",
+"uni_name": "Dutch Research School for Medieval Studies",
+"country": "NL",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"To stimulate research and teaching within the field of medieval studies in the Netherlands, the Research School for Medieval Studies offers funding for congresses, workshops, and masterclasses for the period 2022-2027.",
+"Please note that it is not possible to request funding for events that take place after 2027.",
+"The request for funding has to be (co-)submitted by a member of the Research School for Medieval Studies who is affiliated with one of the six participating universities (Radboud University Nijmegen, Groningen University, University of Amsterdam, Leiden University, Utrecht University, VU Amsterdam).",
+"Rolling deadline"
+],
+"summary": "The Research School for Medieval Studies offers the opportunity to submit requests for the funding of congresses, workshops and master classes.",
+"facts": {},
+"hash": "1e98668608cf0e23",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T02:36:31+00:00",
+"last_checked": "2026-12-23T02:36:31+00:00",
+"last_changed": "2026-12-23T02:36:31+00:00"
 },
 {
 "id": "3334e3c600df",
