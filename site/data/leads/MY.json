@@ -253,13 +253,13 @@
 "snippets": [],
 "summary": "This is about the FINANCIAL ASSISTANCE & SCHOLARSHIPS at UPM",
 "facts": {
-"funding": "FINANCIAL ASSISTANCE & SCHOLARSHIPS"
+"funding": "» FINANCIAL ASSISTANCE & SCHOLARSHIPS"
 },
-"hash": "09ee3447eab7ab02",
+"hash": "7493a3b36ed6983d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "4dcb48a0b8d2",
@@ -278,11 +278,11 @@
 "snippets": [],
 "summary": "Applications for admission to UPM's undergraduate programs, including Diploma and Foundation in Science programs, are made through the UPUOnline system managed by the IPTA Student Admission Division (BKPA) under the Ministry of Higher Education.",
 "facts": {},
-"hash": "46f01f26c35ecc1e",
+"hash": "8eeb3220a2145836",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "4b971521be4a",
@@ -305,11 +305,80 @@
 "snippets": [],
 "summary": "UPM offers more than 265 fields of postgraduate study in its effort to transform Malaysia into a higher education hub of excellence at the regional and international level.",
 "facts": {},
-"hash": "5105734f99086b06",
+"hash": "365712c13639faf1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "bd96e7302df4",
+"url": "https://admission.usm.my/",
+"title": "Admission USM",
+"uni": "I139322472",
+"uni_name": "Universiti Sains Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Discover world-class academic programmes, innovative research opportunities, and a vibrant campus environment designed for your success.",
+"facts": {},
+"hash": "4aae9851d03979bc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "21d4980dc735",
+"url": "https://admission.usm.my/index.php/main/postgraduate",
+"title": "Admission USM",
+"uni": "I139322472",
+"uni_name": "Universiti Sains Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Universiti Sains Malaysia (USM) offers a wide range of postgraduate programmes through its academic schools and research centres, in line with its status as an APEX and Research University.",
+"facts": {},
+"hash": "fb5550d933d39d04",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "472b685ad645",
+"url": "https://www.usm.my/admission",
+"title": "Admission USM",
+"uni": "I139322472",
+"uni_name": "Universiti Sains Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Whether you are beginning your academic journey, advancing your career or exploring a new field, discover the study pathway that best fits your goals.",
+"facts": {},
+"hash": "6dd2c75ecd6ed086",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "658768ad9d3f",
@@ -862,6 +931,61 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "15e24ce5547a",
+"url": "https://aasd.um.edu.my/financial-aid-for-postgraduate",
+"title": "Academic Services Department (ASD)",
+"uni": "I33849332",
+"uni_name": "University of Malaya",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Application Deadline: 29 November 2026More Details",
+"Deadline : Open All Year",
+"Application Deadline: 31 December 2026More Details",
+"2027 Merdeka Award Grant for International Attachment"
+],
+"summary": "Universiti Malaya concerns about the welfare of students in obtaining scholarships, financial assistances, and loans so that students can continue their studies despite economic burdens.",
+"facts": {
+"funding": "Universiti Malaya concerns about the welfare of students in obtaining scholarships, financial assistances, and loans so that students can continue their studies despite economic burdens."
+},
+"hash": "1e983567d7b0c70f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "f2bf23cd7973",
+"url": "https://apply.um.edu.my/",
+"title": "University Malaya Online Application",
+"uni": "I33849332",
+"uni_name": "University of Malaya",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2026/2027 Semester I: Program Khas Bahasa Arab (PKBA)"
+],
+"summary": "Jika anda belum pernah memohon atau belajar di Universiti Malaya, cipta akaun dengan mengklik butang di bawah:",
+"facts": {
+"duration": "2026/2027 Semester I: Program Khas Bahasa Arab (PKBA)"
+},
+"hash": "16e104c7c788b2c9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "18f17e1f545b",
 "url": "https://study.um.edu.my/how-to-apply",
 "title": "HOW TO APPLY",
@@ -888,7 +1012,7 @@
 "hash": "3234a47e80eb463f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2354,7 +2478,7 @@
 "hash": "befdbb74a86dbf12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -2380,7 +2504,7 @@
 "hash": "6499a86b2db37bd2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -2407,7 +2531,7 @@
 "hash": "7833e8272a5cf2bc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -2433,7 +2557,7 @@
 "hash": "994b390e843b8e0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -2459,7 +2583,7 @@
 "hash": "ddc4831579ea8fee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -2486,7 +2610,7 @@
 "hash": "b388aa843cc4fb7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -2911,7 +3035,7 @@
 "hash": "772c9bf4ab0d952a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -2933,7 +3057,7 @@
 "hash": "69d3ea18f0125747",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -5042,59 +5166,6 @@
 "last_changed": "2026-12-19T18:44:58+00:00"
 },
 {
-"id": "ac83fb83df66",
-"url": "https://www.utm.my/fkm-utm-phd-candidate-receives-ikm-research-prize-2026",
-"title": "FKM UTM PhD candidate receives IKM Research Prize 2026 – UTM NewsHub",
-"uni": "I4576418",
-"uni_name": "University of Technology Malaysia",
-"country": "MY",
-"kind": "research_position",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"engineering"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Nurul Aina Anahar, a PhD candidate from Universiti Teknologi Malaysia, received the IKM Research Prize in Polymer and Materials Science 2026 for her research on hybrid composite materials. The award recognizes her outstanding ability and contributions to the field of polymer and materials science. H",
-"facts": {},
-"hash": "84f154a0be864f66",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
-},
-{
-"id": "91d0fd38af23",
-"url": "https://www.utm.my/learning-the-instrument-a-utm-phd-journey-at-japans-nims",
-"title": "Learning the instrument: A UTM PhD journey at Japan’s NIMS – UTM NewsHub",
-"uni": "I4576418",
-"uni_name": "University of Technology Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"Ji Zhang returns with practical command of crystal growth, soft-chemical exfoliation and nanoscale characterisation, together with less visible skills: planning experiments against a deadline, troubleshooting quickly and presenting unfinished work to an international audience.",
-"Ji Zhang, who expects to complete his PhD in 2027, returns with techniques, instincts and contacts that no literature review could have supplied, convinced that a research career is best built alongside those who built the field."
-],
-"summary": "A UTM PhD student, Tai Ji Zhang, spent 61 days at Japan's National Institute for Materials Science (NIMS) as a recipient of the NIMS Internship Program, where he learned to make and measure nanomaterials. During his stay, he gained hands-on experience with various instruments and techniques, includi",
-"facts": {
-"duration": "Once I started asking properly, the two months opened up.”"
-},
-"hash": "a61435ce8c143e9b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
-},
-{
 "id": "407f98216809",
 "url": "https://aeu.edu.my/aeus-phd-graduate-sharing-her-learning-experience",
 "title": "AeU's PhD Graduate Sharing Her Learning Experience",
@@ -5952,6 +6023,28 @@
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
+"id": "7955cc0d1e55",
+"url": "https://uitm.edu.my/en/admission/programmes/part-time-distance-learning",
+"title": "Part Time Distance Learning",
+"uni": "I82724352",
+"uni_name": "Universiti Teknologi MARA",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Discover flexible part-time distance learning programs that fit your schedule. Enhance your skills and advance your career from anywhere at your own pace!",
+"facts": {},
+"hash": "369d48407a67a317",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "0238d4b75c8d",
 "url": "https://uitm.edu.my/en/admission/programmes/postgraduate",
 "title": "Postgraduate",
@@ -5971,11 +6064,11 @@
 "facts": {
 "funding": "UiTM is very committed to facilitating scholarship funding and assistance for postgraduate students."
 },
-"hash": "059cddc5c27a81ad",
+"hash": "3f6c82e99ef72cc3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "f90948518465",
@@ -5995,11 +6088,11 @@
 "snippets": [],
 "summary": "Unlock your potential with Pre-Diploma programs designed to prepare you for academic success. Explore diverse courses and jumpstart your future today!",
 "facts": {},
-"hash": "60f42a293dbff851",
+"hash": "fe74a6724d298426",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "de92c18223de",
@@ -6017,11 +6110,35 @@
 "snippets": [],
 "summary": "Unlock your potential with Pre-Graduate! Explore resources, guidance, and support tailored for students preparing for their academic journey",
 "facts": {},
-"hash": "4500950ed9685348",
+"hash": "bbb0aa4c180edd54",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "c1ceea923a93",
+"url": "https://uitm.edu.my/en/discover-uitm/career-vacancies",
+"title": "Career Vacancies",
+"uni": "I82724352",
+"uni_name": "Universiti Teknologi MARA",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore exciting career opportunities at UiTM. Discover job vacancies that match your skills and passions. Join us in shaping a brighter future",
+"facts": {},
+"hash": "528f4b918163371c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "08ab77758307",
@@ -6190,7 +6307,7 @@
 "hash": "5e9ad649d70da71d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -6219,7 +6336,7 @@
 "hash": "5bed463043ea8056",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {

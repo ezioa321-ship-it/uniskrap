@@ -230,7 +230,7 @@
 "hash": "bafdbc8ae7cdcb61",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -259,7 +259,7 @@
 "hash": "9ae5ae1af1d9b468",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -285,7 +285,7 @@
 "hash": "62452c24a1ef89b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -315,7 +315,7 @@
 "hash": "94723a6e9b088468",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -449,7 +449,7 @@
 "hash": "efcb45e946fa6a6b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -566,128 +566,6 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
-"id": "7558bf38240f",
-"url": "https://ens-paris-saclay.fr/actualite/appel-candidature-2027-contrats-doctoraux-specifiques-normaliens",
-"title": "Appel à candidature 2027 : contrats doctoraux spécifiques normaliens | ENS-PARIS-SACLAY",
-"uni": "I11559806",
-"uni_name": "École Normale Supérieure Paris-Saclay",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Appel à candidature 2027 : contrats doctoraux spécifiques normaliens",
-"La campagne de dépôt des dossiers de candidature aux contrats doctoraux spécifiques normaliens (CDSN) a lieu du mercredi 4 novembre 2026 au mardi 9 mars 2027 minuit.",
-"Décembre 2026-février 2027 : échanges entre les candidats et les directions de département de l'ENS sur les dossiers",
-"Mardi 9 mars 2027 minuit : fin de la campagne de dépôt des dossiers de candidature CDSN"
-],
-"hash": "20a0db4cf5f60566",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "b1abad1a1038",
-"url": "https://ens-paris-saclay.fr/actualite/candidature-sur-dossier-pour-20262027",
-"title": "Candidature sur dossier pour 2026/2027 | ENS-PARIS-SACLAY",
-"uni": "I11559806",
-"uni_name": "École Normale Supérieure Paris-Saclay",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Candidature sur dossier pour 2026/2027"
-],
-"hash": "75619a5dd27d614e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "dd49748e445a",
-"url": "https://ens-paris-saclay.fr/actualite/se-loger-pour-la-rentree-20262027",
-"title": "Se loger pour la rentrée 2026/2027 | ENS-PARIS-SACLAY",
-"uni": "I11559806",
-"uni_name": "École Normale Supérieure Paris-Saclay",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Se loger pour la rentrée 2026/2027",
-"Consultez toutes les informations pour trouver un logement pour la rentrée 2026/2027.",
-"Faites votre demande de logement réservé pour la rentrée 2026/2027."
-],
-"hash": "614493df6a7d0964",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "8d8620f7b7eb",
-"url": "https://ens-paris-saclay.fr/actualite/trouver-un-logement-pour-20262027",
-"title": "Trouver un logement pour 2026/2027 | ENS-PARIS-SACLAY",
-"uni": "I11559806",
-"uni_name": "École Normale Supérieure Paris-Saclay",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Trouver un logement pour 2026/2027",
-"La campagne de logement 2026/2027 a débuté."
-],
-"hash": "190015060dc80d74",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "8ccfec0a4eeb",
-"url": "https://ens-paris-saclay.fr/agenda/ecole-dete-deconomie-2027",
-"title": "École d’été d’économie 2027 | ENS-PARIS-SACLAY",
-"uni": "I11559806",
-"uni_name": "École Normale Supérieure Paris-Saclay",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"École d’été d’économie 2027",
-"Le Centre d’économie de Paris-Saclay (CEPS) organise la Paris-Saclay Summer School in Economics du lundi 5 au samedi 10 juillet 2027 à l’ENS Paris-Saclay.",
-"Les candidatures sont ouvertes jusqu’au vendredi 15 janvier 2027.",
-"Du 05/07/2027 - 09:00 au 10/07/2027 - 18:00"
-],
-"hash": "9976ddb3656a6db0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
 "id": "ff1a71793d28",
 "url": "https://www.enscm.fr/en/applying/why-enscm",
 "title": "Why ENSCM",
@@ -711,7 +589,7 @@
 "hash": "3c6dae3dd76c6238",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1331,6 +1209,33 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "359cec53aaff",
+"url": "https://ecoledesponts.fr/actualites-evenements/doctorantes-et-doctorants-candidatez-au-programme-de-mentorat-eelisa-2027",
+"title": "Doctorantes et doctorants : candidatez au programme de mentorat EELISA 2027 !",
+"uni": "I142631665",
+"uni_name": "École nationale des ponts et chaussées",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Doctorantes et doctorants : candidatez au programme de mentorat EELISA 2027 !",
+"L'alliance EELISA ouvre les candidatures pour les doctorantes et doctorants souhaitant bénéficier d'un accompagnement personnalisé dans le cadre de son programme de mentorat 2027.",
+"20 places de mentorés sont disponibles pour l'édition 2027",
+"Les candidatures doivent être déposées avant le 15 janvier 2027, via le EELISA Digital Campus, avec un CV et une déclaration de motivation."
+],
+"summary": "L'alliance EELISA ouvre les candidatures pour les doctorantes et doctorants souhaitant bénéficier d'un accompagnement personnalisé dans le cadre de son programme de ment…",
+"facts": {},
+"hash": "7317b7bef4c6b566",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "aa82f528efe7",
 "url": "https://ecoledesponts.fr/actualites-evenements/ouverture-de-la-1re-vague-de-candidatures-en-masters-pour-la-rentree-2027-2028",
 "title": "Ouverture de la 1re vague de candidatures en Masters pour la rentrée 2027-2028",
@@ -1351,11 +1256,11 @@
 ],
 "summary": "La 1re session de candidatures aux Masters pour la rentrée 2027-2028 est ouverte jusqu'au 14 janvier 2027.",
 "facts": {},
-"hash": "ed61eb2d80972698",
+"hash": "53c33df71290b99e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "79ae975564a0",
@@ -1378,8 +1283,35 @@
 "hash": "7281cb8e9e0e7573",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "6ccdfb0cee9f",
+"url": "https://ecoledesponts.fr/en/news-events/phd-candidates-apply-eelisa-mentorship-programme-2027",
+"title": "PhD Candidates: apply to the EELISA Mentorship Programme 2027!",
+"uni": "I142631665",
+"uni_name": "École nationale des ponts et chaussées",
+"country": "FR",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"PhD Candidates: apply to the EELISA Mentorship Programme 2027!",
+"The EELISA Alliance is inviting doctoral candidates to apply for its 2027 Mentorship Programme and benefit from personalised guidance throughout their academic journey.",
+"20 mentee positions are available for the 2027 edition",
+"Applications must be submitted through the EELISA Digital Campus by 15 January 2027, including a CV and a statement of motivation."
+],
+"summary": "The EELISA Alliance is inviting doctoral candidates to apply for its 2027 Mentorship Programme and benefit from personalised guidance throughout their academic journey.",
+"facts": {},
+"hash": "82c3070817ebf466",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "6b8d148672c1",
@@ -1621,7 +1553,7 @@
 "hash": "6bf72e5bd3d705f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1643,7 +1575,7 @@
 "hash": "be5c2f4950d04714",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1665,7 +1597,7 @@
 "hash": "f7e7da9c52e3f056",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1717,7 +1649,7 @@
 "hash": "657866d16d37ed4b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1741,7 +1673,7 @@
 "hash": "d82a6b5ae46b812d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2132,7 +2064,7 @@
 "hash": "e4bfc4d692f956e8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2232,7 +2164,7 @@
 "hash": "20312b1ad2f09113",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2256,7 +2188,7 @@
 "hash": "51789d4449c70543",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2985,29 +2917,7 @@
 "hash": "cef43362738147dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "272f195fa512",
-"url": "https://www.uvsq.fr/inscriptions-et-reinscriptions-2026-2027",
-"title": "Inscriptions et réinscriptions 2026",
-"uni": "I195731000",
-"uni_name": "Université de Versailles Saint-Quentin-en-Yvelines",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "> En fin d'inscription, pensez à poursuivre vos démarches numériques : https://inscription.uvsq.fr/fin-primo/",
-"facts": {},
-"hash": "167cb26eb69bff8c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3165,28 +3075,6 @@
 "summary": "soutenir-sa-these, doctorat, soutenir-sa-these, doctorat, doctorat INSA Toulouse, recherche",
 "facts": {},
 "hash": "eb847f55fc55a013",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "aa4d57b9cb09",
-"url": "https://www.uca.fr/candidature-et-inscription/candidature/mon-master/modalites-dadmission-et-capacites-daccueil-en-master",
-"title": "Conditions de saisine sur le Portail Master",
-"uni": "I198244214",
-"uni_name": "Université Clermont Auvergne",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Vous êtes ici : AccueilAdmissionCandidatureMon MasterConditions de saisine sur le Portail Master",
-"facts": {},
-"hash": "c30a5a8aead0f9cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-21T06:01:27+00:00",
@@ -3359,11 +3247,11 @@
 "facts": {
 "funding": "Bourse d’excellence Eiffel 2027"
 },
-"hash": "b290be27f3754ece",
+"hash": "81ce32dd2e732378",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "e35e36635ea1",
@@ -3390,91 +3278,68 @@
 "funding": "Eiffel Excellence scholarship 2027",
 "duration": "Applicants who have previously received an Eiffel Scholarship at Master’s level may apply again, except for the 36-month doctoral scholarship."
 },
-"hash": "61c2efb371916ff4",
+"hash": "840a3db881d7907c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
-"id": "3a3df643460f",
-"url": "https://u-paris.fr/ma-these-en-180-secondes-relevez-le-defi-en-2027",
-"title": "Ma thèse en 180 secondes : relevez le défi en 2027 !",
+"id": "cd093ff87d96",
+"url": "https://u-paris.fr/language/en/smarts-up-graduate-schools-welcome-their-new-international-cohort-for-2026-2027",
+"title": "[SMARTS-UP] Graduate Schools welcome their new international cohort for 2026–2027",
 "uni": "I204730241",
 "uni_name": "Université Paris Cité",
 "country": "FR",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Ma thèse en 180 secondes : relevez le défi en 2027 !",
-"Le concours international francophone Ma thèse en 180 secondes (MT180) revient en 2027 !",
-"Être inscrit.e en doctorat pour l’année universitaire en cours (2026-2027), ou avoir obtenu son doctorat lors de l’année universitaire précédente à savoir 2025-2026 ;",
-"Pour vérifier votre admissibilité, consultez le Cahier du candidat 2027."
-],
-"summary": "Et si vous aviez trois minutes pour faire découvrir votre recherche au grand public ?",
-"facts": {},
-"hash": "156e9142966150aa",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "8004bd633a3a",
-"url": "https://u-paris.fr/partez-faire-vos-etudes-a-linternational-pour-lannee-2027-2028",
-"title": "Partez faire vos études à l’international pour l’année 2027-2028",
-"uni": "I204730241",
-"uni_name": "Université Paris Cité",
-"country": "FR",
-"kind": "admission",
+"kind": "scholarship",
 "degrees": [
 "masters"
 ],
 "subjects": [],
 "intake_2027": true,
 "snippets": [
-"Partez faire vos études à l’international pour l’année 2027-2028",
-"Mobilité en Europe : du 1er au 15 février 2027",
-"Mobilité en Europe : du 1er au 28 février 2027. Seuls les Doubles Diplômes en Génétique resteront ouverts jusqu’au 15 mars.",
-"Stages cliniques non-partenaires : du 16 novembre 2026 au 17 janvier 2027"
+"[SMARTS-UP] Graduate Schools welcome their new international cohort for 2026–2027",
+"The 2026–2027 SMARTS-UP Excellence Scholarship Recipients",
+"For the 2026–2027 academic year, the SMARTS-UP call for applications was a great success, attracting a record 3,139 applications for 197 scholarship recipients from dozens of different countries.",
+"The SMARTS-UP call for applications for incoming mobility scholarships for Master’s students is open until January 15, 2027. The SMARTS-UP Graduate Schools programme, managed..."
 ],
-"summary": "Faculté de Santé, Faculté des Sciences, Faculté Sociétés et Humanités, International, Mobilité étudiante",
+"summary": "​The SMARTS-UP Graduate Schools programme, which led to the creation of the university’s 30 Graduate Schools, aims to promote the internationalisation of Master’s programmes and help attract the best international students in order to constitute a pool of excellence for the recruitment of future doc",
 "facts": {
-"funding": "Critères sociaux d’attribution des bourses de mobilité de l’université"
+"funding": "Through its mobility scholarships, the programme supported 197 students this year, who came together on 15 December for an evening of warm exchanges and conviviality."
 },
-"hash": "2448be4bc694986f",
+"hash": "b36f53e58d911cb4",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
-"id": "c2481d3b1a62",
-"url": "https://www.inp-toulouse.fr/fr/recherche/doctorat.html",
-"title": "Doctorat – Toulouse INP",
-"uni": "I205747304",
-"uni_name": "Institut National Polytechnique de Toulouse",
+"id": "41018c2187ce",
+"url": "https://u-paris.fr/smarts-up-les-graduate-schools-accueillent-leur-nouvelle-promotion-internationale-2026-2027",
+"title": "[SMARTS-UP] Les Graduate Schools accueillent leur nouvelle promotion internationale 2026-2027",
+"uni": "I204730241",
+"uni_name": "Université Paris Cité",
 "country": "FR",
 "kind": "admission",
 "degrees": [
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Le doctorat à Toulouse INPTitulaire d'un Master, lancez-vous dans la recherche !",
+"intake_2027": true,
+"snippets": [
+"[SMARTS-UP] Les Graduate Schools accueillent leur nouvelle promotion internationale 2026-2027",
+"Les lauréates et lauréats de la bourse d’excellence SMARTS-UP, promotion 2026-2027",
+"Pour l’année universitaire 2026-2027, l’appel à candidatures SMARTS-UP a rencontré un vif succès, avec un nombre record de 3 139 candidatures pour 197 lauréates et lauréats, provenant de plusieurs dizaines de pays différents."
+],
+"summary": "Le programme SMARTS-UP, à l’origine des 30 Graduate Schools* de l’université, vise à promouvoir l’internationalisation des formations de master et faciliter l’accueil des meilleurs profils internationaux, afin de constituer un vivier d’excellence pour le recrutement de futures doctorantes et doctora",
 "facts": {
-"funding": "Inscriptions dès la mise en place du financement toute l'année universitaire (hors fermetures administratives), sauf pour les contrats doctoraux avec bourse ministérielle (ED - INP) : du 1er au 30 septembre 2026."
+"funding": "À travers ses bourses de mobilité, le programme a soutenu cette année 197 étudiantes et étudiants, réunis le 15 décembre dernier lors d’une soirée placée sous le signe de la convivialité."
 },
-"hash": "0673cd6c72722ac7",
+"hash": "dbc6dea70a14b8e0",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "bb0fb927bb7f",
@@ -3498,7 +3363,7 @@
 "hash": "61163bcfa5359e82",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3520,7 +3385,7 @@
 "hash": "88e9731a3baf3995",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3545,7 +3410,7 @@
 "hash": "2e46e4b6beab27d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3569,7 +3434,7 @@
 "hash": "3b920feba3ec0f22",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3593,7 +3458,7 @@
 "hash": "8db03591436ebf80",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3814,32 +3679,6 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
-"id": "2d34c688eaf8",
-"url": "https://www.psl.eu/admission/candidater/admissions-en-master",
-"title": "Admissions en master – Université PSL",
-"uni": "I2746051580",
-"uni_name": "Université Paris Sciences et Lettres",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Vous souhaitez intégrer l'Université PSL ? Découvrez ici toutes les modalités pour préparer votre admission en master.",
-"facts": {
-"funding": "Découvrir les bourses et aides"
-},
-"hash": "de6587f7faaabdb0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
 "id": "aca50831f5ae",
 "url": "https://www.psl.eu/admission/candidater/admissions-en-master/candidater-master",
 "title": "Candidater en master – Université PSL",
@@ -3867,7 +3706,7 @@
 "hash": "75122c7c796a894f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3894,7 +3733,7 @@
 "hash": "3d7639acddf00b6d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3923,7 +3762,7 @@
 "hash": "dac99749006b53ef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3958,7 +3797,7 @@
 "hash": "7a1279162e73a0d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3982,7 +3821,7 @@
 "hash": "b5f989ce71e77fa8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4009,7 +3848,7 @@
 "hash": "9b71e74a361f85b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4033,7 +3872,7 @@
 "hash": "835e412cc53ec5d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4063,7 +3902,7 @@
 "hash": "12b6562b122d4bbe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4090,7 +3929,7 @@
 "hash": "7e0bc2b8a20b5d49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -5304,7 +5143,7 @@
 "hash": "768c40797cae46c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7870,7 +7709,7 @@
 "hash": "26aa16425dbf7f29",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7894,7 +7733,7 @@
 "hash": "579026a5c7eb7956",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7918,7 +7757,7 @@
 "hash": "9fa768b371ee7e27",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7942,7 +7781,7 @@
 "hash": "7b06b83f12fe09df",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7966,7 +7805,7 @@
 "hash": "c906e472e1f2ffea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -11415,11 +11254,11 @@
 ],
 "summary": "La procédure d’admission sur Parcoursup évolue pour 19 Écoles nationales supérieures d’architecture.",
 "facts": {},
-"hash": "afbc4810bac9e26c",
+"hash": "bb0fd3576fac70df",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
-"last_changed": "2026-12-20T18:40:59+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "885e07e4a676",
@@ -11447,11 +11286,11 @@
 "facts": {
 "duration": "Le premier cycle de licence, d’une durée de 6 semestres, est construit dans une logique de progressivité pour permettre d’acquérir les bases d’une culture architecturale élargie."
 },
-"hash": "1b137e34308ae472",
+"hash": "b10b98b2f87ad2d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
-"last_changed": "2026-12-20T18:40:59+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "703ead13dce9",
@@ -13635,7 +13474,7 @@
 "hash": "086d14da3dc55cdb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -13662,7 +13501,7 @@
 "hash": "68979b33cfc91294",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -15180,7 +15019,7 @@
 "hash": "d63856381e74abe7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -15211,7 +15050,7 @@
 "hash": "790fb9116c8b071e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -15244,7 +15083,7 @@
 "hash": "f43c8b1064a6d077",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -15920,7 +15759,7 @@
 "hash": "5867f67271269ec6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -15946,7 +15785,7 @@
 "hash": "de799b1d5d2f4225",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -15973,7 +15812,7 @@
 "hash": "3537069859b568f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -16048,7 +15887,7 @@
 "hash": "677007a33e146b36",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -16072,7 +15911,7 @@
 "hash": "1f2f2e55034a561b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -16096,7 +15935,7 @@
 "hash": "25642f14c08192f0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -16258,7 +16097,7 @@
 "hash": "52c0eb5de85bf47e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -16284,7 +16123,7 @@
 "hash": "8ec4c70ced1b29ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-20T12:40:24+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -17642,7 +17481,7 @@
 "hash": "33b93d93030d8fbd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -17668,73 +17507,7 @@
 "hash": "1aabda6bff379098",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "466b34591754",
-"url": "https://www.insa-lyon.fr/fr/formation/formations-insa-lyon/masteres-specialises/mastere-specialise-informatique-systemes",
-"title": "Mastère spécialisé informatique | INSA Lyon",
-"uni": "I48430043",
-"uni_name": "Institut National des Sciences Appliquées de Lyon",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Rentrée 2026-2027 : mercredi 30 septembre 2026"
-],
-"hash": "b6ed580a1c263d69",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "950e174dccd5",
-"url": "https://www.insa-lyon.fr/fr/formation/formations-insa-lyon/masters-internationaux/master-international-acoustique",
-"title": "Master international acoustique | INSA Lyon",
-"uni": "I48430043",
-"uni_name": "Institut National des Sciences Appliquées de Lyon",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "4e4e9b65e4084e0f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "d35eaddaa4fe",
-"url": "https://www.insa-lyon.fr/fr/formation/formations-insa-lyon/masters-internationaux/master-international-minds-ai-intelligence",
-"title": "Master MINDS : intelligence artificielle | INSA Lyon",
-"uni": "I48430043",
-"uni_name": "Institut National des Sciences Appliquées de Lyon",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"computer-science",
-"engineering"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "63857aa9435d33fe",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18020,7 +17793,7 @@
 "hash": "ec74cfcac9b7d968",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -18042,7 +17815,7 @@
 "hash": "ef41bfd802db43b5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18064,7 +17837,7 @@
 "hash": "c8acbe4794fba4e1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18086,7 +17859,7 @@
 "hash": "8f9ea60d1498ab46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18108,7 +17881,7 @@
 "hash": "e0cfc6fedd568bf6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18377,7 +18150,7 @@
 "hash": "07e875afe2756660",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18401,92 +18174,7 @@
 "hash": "a7d696293b9213b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "0aa2404c6a99",
-"url": "https://www.unilim.fr/research/phd-doctoral-studies/preparacion-de-una-tesis-doctoral/doctoral-financing?lang=es",
-"title": "Financiación doctoral - Université de Limoges",
-"uni": "I65806277",
-"uni_name": "Université de Limoges",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "a625be493515ae5e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "30747d3618fd",
-"url": "https://www.unilim.fr/research/phd-doctoral-studies/preparing-a-phd-thesis/admission-criteria-for-the-doctorate?lang=en",
-"title": "Admission criteria for the doctorate - Université de Limoges",
-"uni": "I65806277",
-"uni_name": "Université de Limoges",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "db0228b534ffe065",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "905ccccd7659",
-"url": "https://www.unilim.fr/research/phd-doctoral-studies/preparing-a-phd-thesis/doctoral-financing?lang=en",
-"title": "Doctoral financing - Université de Limoges",
-"uni": "I65806277",
-"uni_name": "Université de Limoges",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"hash": "a9e0dc204f4579c6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "db2fb56f751c",
-"url": "https://www.unilim.fr/research/phd-doctoral-studies/preparing-a-phd-thesis/start-a-phd-at-the-university-of-limoges?lang=en",
-"title": "Start a PhD at the University of Limoges - Université de Limoges",
-"uni": "I65806277",
-"uni_name": "Université de Limoges",
-"country": "FR",
-"kind": "research_position",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"hash": "180718a8458b21b1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18508,7 +18196,7 @@
 "hash": "e04b124300b275fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18535,7 +18223,7 @@
 "hash": "844a96798d3e6438",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -18559,7 +18247,7 @@
 "hash": "8a323267472e7a4e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18585,7 +18273,7 @@
 "hash": "077b439d380edd9f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18613,7 +18301,7 @@
 "hash": "059aff09e3725658",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -19270,34 +18958,6 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
-"id": "48c6603de675",
-"url": "https://www.univ-grenoble-alpes.fr/actualites/appels-et-campagnes/bourses-2027-28-fulbright-france-pour-les-etats-unis-1817211.kjsp",
-"title": "Bourses 2027/28 Fulbright France pour les Etats-Unis",
-"uni": "I899635006",
-"uni_name": "Université Grenoble Alpes",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Bourses 2027/28 Fulbright France pour les Etats-Unis",
-"➡ Départ : entre le 1er août 2027 et le 1er mai 2028",
-"https://www.univ-grenoble-alpes.fr/actualites/appels-et-campagnes/bourses-2027-28-fulbright-france-pour-les-etats-unis-1817211.kjsp?RH=1767711762287"
-],
-"summary": "Financée conjointement par les gouvernements français et américain ainsi que des partenaires, la Commission franco-américaine Fulbright France permet aux lauréats de réaliser leurs projets aux États-Unis ou en France et d’être pleinement acteurs du dialogue entre la France et les Etats-Unis. Découvr",
-"facts": {
-"funding": "Bourses 2027/28 Fulbright France pour les Etats-Unis"
-},
-"hash": "754057f96401d3cd",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:28:51+00:00"
-},
-{
 "id": "f5cad633e24f",
 "url": "https://www.edhec.edu/fr/programmes/grande-ecole/admissions-et-financement/voies-admission/admission-cycle-master",
 "title": "Admission sur titres français en 2e année",
@@ -19676,7 +19336,7 @@
 "hash": "2f662c4a3c495c24",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -19705,7 +19365,7 @@
 "hash": "853b787be0fbd709",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -19852,221 +19512,6 @@
 "last_changed": "2026-12-19T05:34:39+00:00"
 },
 {
-"id": "d46a82398619",
-"url": "https://www.unicaen.fr/recherche/etudes-doctorales/college-des-ecoles-doctorales/ecoles-doctorales/ed-242-egn-ecole-doctorale-economie-gestion-normandie",
-"title": "ED 242 · EGN · École doctorale économie-gestion Normandie",
-"uni": "I98702875",
-"uni_name": "Université de Caen Normandie",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Réforme 2027 des études de santé"
-],
-"summary": "École doctorale en économie, gestion, commune aux universités de Caen Normandie, Le Havre Normandie et Rouen Normandie.",
-"facts": {
-"funding": "Bourses, aides et accompagnements"
-},
-"hash": "ffe1e9af5399f667",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "0b4690607e83",
-"url": "https://www.unicaen.fr/recherche/etudes-doctorales/college-des-ecoles-doctorales/ecoles-doctorales/ed-497-nbise-ecole-doctorale-normande-de-biologie-integrative-sante-environnement",
-"title": "ED 497 · NBISE · École doctorale Normande de biologie intégrative, santé, environnement",
-"uni": "I98702875",
-"uni_name": "Université de Caen Normandie",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Réforme 2027 des études de santé"
-],
-"summary": "École doctorale en biologie intégrative, santé, environnement, commune aux universités de Caen Normandie, Le Havre Normandie et Rouen Normandie.",
-"facts": {
-"funding": "Bourses, aides et accompagnements"
-},
-"hash": "544963122d593bd8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "ef5e3b113a0e",
-"url": "https://www.unicaen.fr/recherche/etudes-doctorales/college-des-ecoles-doctorales/ecoles-doctorales/ed-508-ednc-ecole-doctorale-normande-de-chimie",
-"title": "ED 508 · EDNC · École doctorale Normande de chimie",
-"uni": "I98702875",
-"uni_name": "Université de Caen Normandie",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Réforme 2027 des études de santé"
-],
-"summary": "École doctorale en chimie, commune aux universités de Caen Normandie, Le Havre Normandie et Rouen Normandie, à l'ENSICAEN et à l'INSA de Rouen.",
-"facts": {
-"funding": "Bourses, aides et accompagnements"
-},
-"hash": "fd2c445ce49f8394",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "eb85b2f14305",
-"url": "https://www.unicaen.fr/recherche/etudes-doctorales/college-des-ecoles-doctorales/ecoles-doctorales/ed-556-hsrt-ecole-doctorale-homme-societes-risques-territoire",
-"title": "ED 556 · HSRT · École doctorale Homme, sociétés, risques, territoire",
-"uni": "I98702875",
-"uni_name": "Université de Caen Normandie",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Réforme 2027 des études de santé"
-],
-"summary": "École doctorale en sociétés et territoire, commune aux universités de Caen Normandie, Le Havre Normandie et Rouen Normandie.",
-"facts": {
-"funding": "Bourses, aides et accompagnements"
-},
-"hash": "ff0b2959e448b00f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "b6a22c2b4d60",
-"url": "https://www.unicaen.fr/recherche/etudes-doctorales/college-des-ecoles-doctorales/ecoles-doctorales/ed-590-miis-ecole-doctorale-mathematiques-information-ingenierie-des-systemes",
-"title": "ED 590 · MIIS · École doctorale Mathématiques, information, ingénierie des systèmes",
-"uni": "I98702875",
-"uni_name": "Université de Caen Normandie",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Réforme 2027 des études de santé"
-],
-"summary": "École doctorale en mathématiques, ingénierie, commune aux universités de Caen Normandie, Le Havre Normandie et Rouen Normandie, à l’ENSICAEN.",
-"facts": {
-"funding": "Bourses, aides et accompagnements"
-},
-"hash": "a59a3999351e2f13",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "f1cdac137de7",
-"url": "https://www.unicaen.fr/recherche/etudes-doctorales/college-des-ecoles-doctorales/ecoles-doctorales/ed-591-psime-ecole-doctorale-physique-sciences-de-lingenieur-materiaux-energie",
-"title": "ED 591 · PSIME · École doctorale Physique, sciences de l’ingénieur, matériaux, énergie",
-"uni": "I98702875",
-"uni_name": "Université de Caen Normandie",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Réforme 2027 des études de santé"
-],
-"summary": "École doctorale en physique, sciences de l’ingénieur, commune aux Universités de Caen Normandie, Le Havre Normandie et Rouen Normandie, à l’ENSICAEN, à l’INSA de Rouen Normandie.",
-"facts": {
-"funding": "Bourses, aides et accompagnements"
-},
-"hash": "08ca5edaa7616397",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "8811a478d378",
-"url": "https://www.unicaen.fr/recherche/etudes-doctorales/college-des-ecoles-doctorales/ecoles-doctorales/ed-98-dn-ecole-doctorale-droit-normandie",
-"title": "ED 98 · DN · École doctorale Droit-Normandie",
-"uni": "I98702875",
-"uni_name": "Université de Caen Normandie",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Réforme 2027 des études de santé"
-],
-"summary": "École doctorale en droit, commune aux universités de Caen Normandie, Le Havre Normandie et Rouen Normandie..",
-"facts": {
-"funding": "Bourses, aides et accompagnements"
-},
-"hash": "ad357bbc6c6320f8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "a9be20a592c0",
-"url": "https://www.unicaen.fr/recherche/etudes-doctorales/faire-une-these/sinscrire-en-doctorat/doctorat-en-formation-initiale/modalites-dinscription-en-1re-annee-de-doctorat",
-"title": "Modalités d’inscription en 1re année de doctorat",
-"uni": "I98702875",
-"uni_name": "Université de Caen Normandie",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Réforme 2027 des études de santé"
-],
-"summary": "Pour s'inscrire en 1re année de doctorat, il faut un diplôme de master ou équivalent. En l'absence de ce diplôme, une dérogation peut être demandée avec validation des acquis.",
-"facts": {
-"funding": "Bourses, aides et accompagnements"
-},
-"hash": "fbcd68ed9b811f19",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
 "id": "2e6c79b3f19d",
 "url": "https://www.espci.psl.eu/actualites/top-depart-pour-la-premiere-promotion-du-mastere-specialise-action",
 "title": "Top départ pour la première promotion du Mastère Spécialisé ACTION",
@@ -20085,7 +19530,7 @@
 "hash": "ce494e85f6b40cb1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -20114,8 +19559,54 @@
 "hash": "afd6f4e4609d3212",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "74dfe716d508",
+"url": "https://www.espci.psl.eu/formation/cycle-ingenieur/admissions/admissions-en-deuxieme-annee-du-cycle-ingenieur",
+"title": "Admissions en deuxième année du cycle ingénieur",
+"uni": "I98910050",
+"uni_name": "ESPCI Paris",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"L’ouverture de cette voie d’admission pour la rentrée 2027 reste à confirmer."
+],
+"summary": "L’ESPCI Paris – PSL accueille directement en deuxième année du cycle ingénieur des étudiants issus de formations scientifiques en France et à l’internationa ...",
+"facts": {},
+"hash": "7bccb2b97a0dbf22",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "0665ea0ec729",
+"url": "https://www.espci.psl.eu/formation/cycle-ingenieur/admissions/admissions-en-troisieme-annee-du-cycle-ingenieur",
+"title": "Admissions en troisième année du cycle ingénieur",
+"uni": "I98910050",
+"uni_name": "ESPCI Paris",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Vous étudiez dans une école d’ingénieurs ou une université partenaire de l’ESPCI Paris – PSL ? Vous pouvez rejoindre la troisième année du cycle ingénieur d .....",
+"facts": {},
+"hash": "13bbc7676df9a503",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "fdfb75d6355c",
@@ -20136,7 +19627,7 @@
 "hash": "ad5b3c0d1772c2ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {

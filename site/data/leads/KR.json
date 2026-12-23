@@ -141,6 +141,34 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "6820d4824aae",
+"url": "https://global.jnu.ac.kr/Academics/Resources/Scholarships",
+"title": "Scholarships < Academic Resources < Academics < Chonnam National University",
+"uni": "I111277659",
+"uni_name": "Chonnam National University",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application period: application period for International students (April/October)",
+"Application period: application period for international students (April, October)"
+],
+"summary": "How to select : Selected every semester in accordance with scholarship / college guidelines without making separate requests from each student.",
+"facts": {
+"funding": "Scholarship for Academic Excellence",
+"duration": "Duration of support: four semesters during years of enrollment"
+},
+"hash": "1424f7c23d5a1adf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "6fdfd002dff3",
 "url": "https://www.handong.edu/eng/admission/graduate",
 "title": "Handong Global University",
@@ -237,6 +265,28 @@
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
+"id": "c0df6512a972",
+"url": "http://www.ewha.ac.kr/ewhaen/admission/admission.do",
+"title": "EWHA WOMANS UNIVERSITY | Admissions | Admissions",
+"uni": "I138925566",
+"uni_name": "Ewha Womans University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The greatest driving force behind Ewha pursuing challenges in fields originally deemed impossible and thus achieving the status of being the “First” and the “Best” was the essence of Ewha, creating “Tomorrow” together fearlessly.",
+"facts": {},
+"hash": "fb96adaf508fd651",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "5938bf734207",
 "url": "http://www.ewha.ac.kr/ewhaen/bachelor/scholarship-graduate.do",
 "title": "Academics",
@@ -261,7 +311,7 @@
 "hash": "b04854b8be47a22e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -313,8 +363,38 @@
 "hash": "04c1de3ee84aad40",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "8df3f54d2300",
+"url": "https://adgraduate.kangwon.ac.kr/",
+"title": "대학원 입시모음",
+"uni": "I165507594",
+"uni_name": "Kangwon National University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"등록금 고지서 조회기간: 2027. 2. 2.(화) 10:00(예정) ~ 2. 4.(목) 16:00",
+"등록금 납부기간: 2027. 2. 2.(화) 10:00 ~ 2. 4.(목) 16:00(은행마감시간)",
+"★등록금 고지서 조회: 2027. 2. 2.(화) ~ 2. 4.(목) 16:00 다.",
+"등록금 납부 기간: 2027. 2. 2.(화) ~ 2. 4.(목) 16:00 합격자 조회 바로가기 ※ 첨부된 2026학년도 등록금 납입액표는 2026학년도 기준이므로 2027학년도 등록금심의위원회 결정에 따라 일부 변동이 있을 수 있습니다."
+],
+"summary": "등록금 납부 기간: 2027. 2. 2.(화) ~ 2. 4.(목) 16:00 합격자 조회 바로가기 ※ 첨부된 2026학년도 등록금 납입액표는 2026학년도 기준이므로 2027학년도 등록금심의위원회 결정에 따라 일부 변동이 있을 수 있습니다.",
+"facts": {
+"funding": "Please check your admission type and scholarship eligibility before applying."
+},
+"hash": "5f7d6d351ccdb4e6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "35201dfd5c50",
@@ -412,6 +492,40 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "0423bb35e32c",
+"url": "https://graduate.sejong.ac.kr/graduate/index.do",
+"title": "세종대학교 일반대학원",
+"uni": "I28777354",
+"uni_name": "Sejong University",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"humanities",
+"computer-science",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"[국립국제교육원] 2027-2028 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 안내",
+"[(주)인공지능팩토리] [AI Co-Scientist Challenge Korea 2027(ASK 2027)] 참가 안내 및 홍보",
+"[한국문화예술위원회] 2027 청년문화패스 현장소통 릴레이 공개토론회 참석 및 홍보",
+"[2027-1학기 신입생 장학금 지급 기준 및 제출 서류]는 어떻게 되나요?"
+],
+"summary": "Convergence Major in Materials, Parts, and Equipment Industry for Space Exploration",
+"facts": {
+"funding": "[국립국제교육원] 2027-2028 헝가리 정부초청 장학생(Stipendium Hungaricum) 선발 안내"
+},
+"hash": "1aaeb3a6cb4bc8f9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "bc96bd5f6018",
 "url": "https://www.sejong.ac.kr/kor/academics/freshman-scholarship_2027.do",
 "title": "2027 – 세종대학교",
@@ -431,8 +545,76 @@
 "hash": "0ea4a478aed2a0d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "a111d9088da7",
+"url": "https://www.sejong.ac.kr/kor/admission/foreign-admissions.do",
+"title": "외국인 입학 – 세종대학교",
+"uni": "I28777354",
+"uni_name": "Sejong University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "2eca923a812f92d5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "bc9742447a7f",
+"url": "https://www.sejong.ac.kr/kor/admission/graduate-admission.do",
+"title": "대학원 입학 – 세종대학교",
+"uni": "I28777354",
+"uni_name": "Sejong University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "b6a468394f68c97d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "1b78c248d90c",
+"url": "https://www.sejong.ac.kr/kor/college/graduate.do",
+"title": "대학원 전체보기 – 세종대학교",
+"uni": "I28777354",
+"uni_name": "Sejong University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "85a6ad942678390e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "a81c20ae89a5",
@@ -574,10 +756,10 @@
 {
 "id": "61d53fe30eb2",
 "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-for-doctorate-and-doctoral-training-programme.htm/tuitiondoctorate20262027",
-"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2026-2027 – Info for Ghent University students",
-"uni": "I4210132857",
-"uni_name": "Ghent University Global Campus",
-"country": "KR",
+"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2026-2027",
+"uni": "I32597200",
+"uni_name": "Ghent University",
+"country": "BE",
 "kind": "admission",
 "degrees": [
 "doctoral"
@@ -595,16 +777,16 @@
 "hash": "00470ea1535af539",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "0da844c7fcef",
 "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-for-doctorate-and-doctoral-training-programme.htm/tuitiondoctorate20272028",
-"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2027-2028 – Info for Ghent University students",
-"uni": "I4210132857",
-"uni_name": "Ghent University Global Campus",
-"country": "KR",
+"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2027-2028",
+"uni": "I32597200",
+"uni_name": "Ghent University",
+"country": "BE",
 "kind": "admission",
 "degrees": [
 "doctoral"
@@ -622,16 +804,16 @@
 "hash": "80d64787294cc88b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "92ec8ba4bd5b",
 "url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-master-programme-not-advanced-and-masters-programme-in-teaching.htm/tuitionmasterteacher20272028.htm",
-"title": "Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028 – Info for Ghent University students",
-"uni": "I4210132857",
-"uni_name": "Ghent University Global Campus",
-"country": "KR",
+"title": "Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028",
+"uni": "I32597200",
+"uni_name": "Ghent University",
+"country": "BE",
 "kind": "admission",
 "degrees": [
 "masters"
@@ -654,7 +836,7 @@
 "hash": "63ecf669b48f5539",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {

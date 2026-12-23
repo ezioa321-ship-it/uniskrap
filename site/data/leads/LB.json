@@ -167,7 +167,7 @@
 "hash": "777eecaef2388fbc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -189,7 +189,7 @@
 "hash": "6e2850b551378925",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -211,7 +211,7 @@
 "hash": "c47a4acdfc3b043b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -235,7 +235,7 @@
 "hash": "98e57e2c60b8d4ee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -257,7 +257,7 @@
 "hash": "a1bca90c52c18394",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -281,7 +281,7 @@
 "hash": "acd55378b8f28387",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -305,7 +305,7 @@
 "hash": "9d1923572bb7f9ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -329,7 +329,7 @@
 "hash": "78991e314f2cc952",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1310,6 +1310,96 @@
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
+"id": "c8b407f85f4a",
+"url": "https://www.aub.edu.lb/graduatecouncil/Pages/admissionsrequirements.aspx",
+"title": "Graduate Admissions Requirements",
+"uni": "I98635879",
+"uni_name": "American University of Beirut",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore AUB's 90+ master's & PhD programs in various fields. Check admission requirements, deadlines, funding opportunities & apply online today!",
+"facts": {},
+"hash": "03870c4538966cde",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "9e31fd39d86a",
+"url": "https://www.aub.edu.lb/graduatecouncil/Pages/boardofgraduatestudies.aspx",
+"title": "Board of Graduate Studies (BGS)",
+"uni": "I98635879",
+"uni_name": "American University of Beirut",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "We take data privacy seriously and adhere to all applicable data privacy laws and regulations.",
+"facts": {},
+"hash": "b9c62632929950f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "1adb638d1673",
+"url": "https://www.aub.edu.lb/graduatecouncil/Pages/fundingopportunities.aspx",
+"title": "Funding Opportunities",
+"uni": "I98635879",
+"uni_name": "American University of Beirut",
+"country": "LB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Discover AUB’s merit-based & need-based funding for master’s & PhD students. Explore scholarships, grants & financial aid options to support your education.",
+"facts": {},
+"hash": "bc4b534674a08618",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "13760dd310a7",
+"url": "https://www.aub.edu.lb/graduatecouncil/Pages/graduateresearchthesispublishingseries.aspx",
+"title": "Graduate Research, Thesis, and Publishing Series",
+"uni": "I98635879",
+"uni_name": "American University of Beirut",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Since academic year 2014-15, the Graduate Council has been coordinating a series on research, thesis, and publishing in collaboration with the University Libraries and the Writing Center.",
+"facts": {},
+"hash": "fffaaeb8095e1b25",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "f35335b979e8",
 "url": "https://www.aub.edu.lb/graduatecouncil/Pages/mastersfunding.aspx",
 "title": "Master's Funding",
@@ -1330,7 +1420,7 @@
 "hash": "1b19e2f0938cbe9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1354,7 +1444,7 @@
 "hash": "155ef75e2d485826",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1376,7 +1466,7 @@
 "hash": "4ea1e01296322182",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1398,7 +1488,7 @@
 "hash": "476adee778b69557",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]

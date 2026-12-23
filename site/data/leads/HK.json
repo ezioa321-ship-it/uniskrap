@@ -202,6 +202,30 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "b8881f4e8288",
+"url": "https://ar.hkbu.edu.hk/tpg-admissions",
+"title": "TPG Admissions – HKBU AR",
+"uni": "I141568987",
+"uni_name": "Hong Kong Baptist University",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "HKBU Admission Scheme for Olympians for Admission to Taught Postgraduate Programmes (ASO-TPG)",
+"facts": {
+"funding": "Hong Kong Future Talents Scholarship Scheme for Advanced Studies"
+},
+"hash": "16765ebbd4abffbd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "50e4c82e5f8c",
 "url": "https://gs.hkbu.edu.hk/admission/research-postgraduate-programmes/introduction",
 "title": "Research Postgraduate (RPg) Programmes – HKBU Graduate School",
@@ -227,7 +251,7 @@
 "hash": "a48dfc92d433d991",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -260,8 +284,78 @@
 "hash": "402c44f18847a182",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
+},
+{
+"id": "6e0badad173a",
+"url": "https://www.polyu.edu.hk/media/media-releases/2023/1013_polyu-information-day-undergraduate-and-taught-postgraduate-programmes",
+"title": "「理大资讯日 (本科及修课式研究生课程）」将于 10 月 21 日举行 加入人工智能科技元素 介绍最新升学及课程信息 – 香港理工大学",
+"uni": "I14243506",
+"uni_name": "Hong Kong Polytechnic University",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "「理大资讯日 (本科及修课式研究生课程）」将于 10 月 21 日举行 加入人工智能科技元素 介绍最新升学及课程信息",
+"facts": {},
+"hash": "95e997d1be436589",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "bf52169cdece",
+"url": "https://www.polyu.edu.hk/media/media-releases/2026/1110_polyu-recognised-at-ces-2027-innovation-awards",
+"title": "理大于2027年消费电子展连夺两奖 – 香港理工大学",
+"uni": "I14243506",
+"uni_name": "Hong Kong Polytechnic University",
+"country": "HK",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"CES由美国消费技术协会（CTA）主办，聚焦消费电子领域的突破性创新，是全球具影响力的消费电子技术盛事之一。理大将率领得奖团队及十三家理大初创企业，参与于2027年1月6日至9日在美国拉斯维加斯举行的CES 2027，展出上述获奖技术，以及理大其他前沿研究成果。"
+],
+"summary": "",
+"facts": {},
+"hash": "55ffd0506c3a037a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "670f0a41d05c",
+"url": "https://www.polyu.edu.hk/sc/admissions/tuition-fees-and-scholarships",
+"title": "香港理工大学 – 学生资助计划资格，学费及奖学金",
+"uni": "I14243506",
+"uni_name": "Hong Kong Polytechnic University",
+"country": "HK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "香港理工大学提供多种类型的奖学金，以嘉许在学术或非学术领域取得成就的新生及在校生。学生资助计划为符合资格的学生提供额外的支持，确保更多学生能够专注于学业，并在理工大学的学习旅程中取得成功。",
+"facts": {
+"funding": "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/scholarships"
+},
+"hash": "01d51a80c254350e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "3e2ed3e3faa7",
@@ -284,8 +378,32 @@
 "hash": "55ffd0506c3a037a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "1c987bd7712d",
+"url": "https://www.polyu.edu.hk/tc/admissions/tuition-fees-and-scholarships",
+"title": "大學學費、學生資助計劃資格與獎學金 – 香港理工大學",
+"uni": "I14243506",
+"uni_name": "Hong Kong Polytechnic University",
+"country": "HK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "瞭解理大學費詳情、學生資助計劃資格及各項獎學金。我們為學生提供全面財政支援，減輕經濟負擔，鼓勵你在學術與個人發展上專注追求卓越成就。",
+"facts": {
+"funding": "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/scholarships"
+},
+"hash": "f3a323414108511e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "be7c97ed7a5d",
@@ -359,6 +477,109 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-21T15:47:23+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "53039f3e878d",
+"url": "https://cityu.edu.hk/pg/taught-postgraduate-programmes",
+"title": "Master's Programmes : Introduction – CityUHK Postgraduate Admissions",
+"uni": "I168719708",
+"uni_name": "City University of Hong Kong",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "CityUHK offers more than 50 master's programmes in diverse and extensive subject areas to help students pursue their personal interests, professional excellence and career advancement.",
+"facts": {
+"duration": "Programmes may be offered in full-time, part-time or combined mode and generally require one to two years of study, subject to the credit load requirements of individual programmes.",
+"funding": "All programmes are self-financing except for the Postgraduate Certificate in Laws, on which some government-funded places are available."
+},
+"hash": "0fd28108b38745ba",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "e24b5afd26dd",
+"url": "https://www.cityu.edu.hk/en/admissions",
+"title": "Admissions | City University of Hong Kong",
+"uni": "I168719708",
+"uni_name": "City University of Hong Kong",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"2026-2027 Best Global",
+"Asia University Rankings 2027",
+"World University Rankings 2027"
+],
+"summary": "Located in the heart of Hong Kong, City University of Hong Kong (CityUHK) has a well-earned reputation as an innovative hub for research and professional education and for addressing global issues and empowering positive change.",
+"facts": {
+"duration": "6-year Bachelor of Veterinary Medicine programme in Asia designed to meet",
+"funding": "Johnny Lau Chun-leung was awarded two sports scholarships this year, namely the Mr Herman Hu Outstanding Sports Scholarships and the College of Liberal Arts and Social Science Sports Awards."
+},
+"hash": "4c57ede8fd4a57bc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "1b637e1a1fdd",
+"url": "https://www.cityu.edu.hk/en/admissions/enquiries",
+"title": "Admissions Enquiries",
+"uni": "I168719708",
+"uni_name": "City University of Hong Kong",
+"country": "HK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Room 3210, 3/F, Yip Kit Chuen Building, City University of Hong Kong, 83 Tat Chee Avenue, Kowloon Tong, Kowloon, Hong Kong SAR",
+"facts": {},
+"hash": "3f1ce826e0344e51",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "c50d30213edf",
+"url": "https://www.cityu.edu.hk/en/admissions/scholarship",
+"title": "Scholarships",
+"uni": "I168719708",
+"uni_name": "City University of Hong Kong",
+"country": "HK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The University identifies high calibre students with outstanding academic and/or non-academic achievement for the entrance scholarships upon successful admission; students do not have to submit application separately.",
+"facts": {
+"funding": "Entrance Scholarships for Undergraduate Studies"
+},
+"hash": "b5d169e173448fc7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "f7b81767e5bf",
@@ -446,8 +667,38 @@
 "hash": "e7fbf555221ce531",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "819f3949de9e",
+"url": "https://hkust.edu.hk/admissions",
+"title": "University Exchange Programmes & Scholarships in Asia",
+"uni": "I200769079",
+"uni_name": "Hong Kong University of Science and Technology",
+"country": "HK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [
+"Boosting the knowledge of high school students by giving them a head start in university education."
+],
+"summary": "Being one of the most comprehensive in Asia, our signature university exchange programs, alongside our university scholarships for Asia based and other students, immerse students in a fascinating learning culture.",
+"facts": {
+"funding": "Scholarship, Financial Aid and Insurance"
+},
+"hash": "c6d6dabb4bb1b1d2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "b2e600206501",
@@ -469,7 +720,7 @@
 "hash": "71883d712eec1060",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {

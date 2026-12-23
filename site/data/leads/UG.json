@@ -473,7 +473,7 @@
 "hash": "27a2b6e9a772d798",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -501,7 +501,7 @@
 "hash": "49fdbdd8e9c85f1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -527,7 +527,7 @@
 "hash": "b11d08daecc2ef70",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -553,7 +553,7 @@
 "hash": "b3004b1533026b3f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1714,5 +1714,105 @@
 "first_seen": "2026-12-19T12:31:17+00:00",
 "last_checked": "2026-12-21T23:19:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "b1bfae43f967",
+"url": "https://mak.ac.ug/how-apply/postgraduate-applications",
+"title": "Postgraduate Applications",
+"uni": "I72227227",
+"uni_name": "Makerere University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Please note that applications open in January and Close in March/April each year"
+],
+"summary": "Normally a Bachelor’s degree or its equivalent from a recognised University in a subject or subjects relevant to the course applied for.",
+"facts": {
+"duration": "This will be useful as a guide for PROVISIONAL ADMISSION for one year during which time the applicant will develop a comprehensive research proposal necessary for a FULL ADMISSION as soon as the proposal is approved."
+},
+"hash": "9f811b733a8ccce0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "70bd705a5ef2",
+"url": "https://mak.ac.ug/how-apply/short-term-studentship-scheme",
+"title": "Short Term Studentship Scheme",
+"uni": "I72227227",
+"uni_name": "Makerere University",
+"country": "UG",
+"kind": "research_position",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Scheme caters for students who come to Makerere from other recognized Universities.",
+"facts": {
+"duration": "A short-term student is one whose duration of studentship at the University is at least one Semester and who is not at the time of application, studies or registered for the a Certificate, Diploma or Degree Programme of Makerere University."
+},
+"hash": "4639b236835c1833",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "cebf47143b42",
+"url": "https://mak.ac.ug/study-mak/how-apply",
+"title": "How to Apply",
+"uni": "I72227227",
+"uni_name": "Makerere University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Please note that applications open in Mid-May and close by the End of July each year."
+],
+"summary": "Offering a wide range of study opportunities at different levels of your career, our programmes range from undergraduate, graduate as well as continuing career enhancement options.",
+"facts": {
+"language": "These programmes which are conducted in English as the language of instruction range from undergraduate, graduate as well as continuing career enhancement options."
+},
+"hash": "7747d9cd707373c5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "32c6ccba022b",
+"url": "https://mak.ac.ug/study-mak/scholarships",
+"title": "Scholarships",
+"uni": "I72227227",
+"uni_name": "Makerere University",
+"country": "UG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Chinese Embassy in Uganda offers Makerere University 30 scholarships to be awarded to continuing students in various Colleges each Academic Year.",
+"facts": {
+"funding": "Scholarship & funding opportunities for prospective and continuing students"
+},
+"hash": "f47618905dfde3f1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 }
 ]

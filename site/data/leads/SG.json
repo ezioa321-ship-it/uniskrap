@@ -20,7 +20,7 @@
 "hash": "8574c8c1747c0c35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -46,7 +46,7 @@
 "hash": "82bd61b3df226168",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -72,7 +72,7 @@
 "hash": "139511897b04fadb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -99,7 +99,7 @@
 "hash": "6a21353d89808f3d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -590,7 +590,7 @@
 "hash": "48c8b1fa0ef87e0d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -621,7 +621,7 @@
 "hash": "60869d1882c71338",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -655,7 +655,7 @@
 "hash": "501da3a07121290f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -686,7 +686,7 @@
 "hash": "b2e29e359a95e3ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -713,8 +713,88 @@
 "hash": "d39c9b172b065ab9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "e950b34a6c99",
+"url": "https://www.nuhs.edu.sg/patient-care/find-a-doctor/doctor-details/Mo_Yin",
+"title": "Adj. A/Prof Mo Yin",
+"uni": "I4210150261",
+"uni_name": "National University Health System",
+"country": "SG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Dr Mo Yin is a highly motivated Infectious Diseases physician driven by the ideal of using quality clinical research to influence patient care and propel health policies.",
+"facts": {
+"funding": "MOHH Healthcare Scholarships and NUHS Sponsorships",
+"duration": "Bacteremia: Emulating a Target Randomised Trial with a 13-year Retrospective Cohort."
+},
+"hash": "ecd8997c5a8ac9af",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "d6500ae90555",
+"url": "https://www.nuhs.edu.sg/patient-care/find-a-doctor/doctor-details/Roy_Ng",
+"title": "A/Prof Roy Ng",
+"uni": "I4210150261",
+"uni_name": "National University Health System",
+"country": "SG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "A/Prof Roy Ng obtained his basic medical degree from the University of Mysore, India.",
+"facts": {
+"funding": "MOHH Healthcare Scholarships and NUHS Sponsorships"
+},
+"hash": "7a40f2f93f24ce57",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "9610c83619bb",
+"url": "https://www.nuhs.edu.sg/patient-care/find-a-doctor/doctor-details/Zan_Ng",
+"title": "Dr Zan Ng Zhe Yan",
+"uni": "I4210150261",
+"uni_name": "National University Health System",
+"country": "SG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Dr Zan Ng Zhe Yan, Cardiologist of NUHCS, specialises in Cardiac Critical Care, Heart Failure & Cardiac Imaging.",
+"facts": {
+"funding": "MOHH Healthcare Scholarships and NUHS Sponsorships",
+"duration": "One-year outcomes of patients with ST-segment elevation myocardial infarction during the COVID-19 pandemic."
+},
+"hash": "19a54265462d794b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "a3ceefadb182",
@@ -1629,7 +1709,7 @@
 "hash": "22cc08a3e7ace5bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1656,7 +1736,7 @@
 "hash": "22bfee59e7db66ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1685,7 +1765,7 @@
 "hash": "44a9d6d50a8c0d7b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1711,7 +1791,7 @@
 "hash": "b4f7e21164d2bf94",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -3377,7 +3457,7 @@
 "hash": "ebdcac16c6fb3e2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -3401,7 +3481,7 @@
 "hash": "0aabd9b5c3f34caf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -3425,7 +3505,7 @@
 "hash": "a7dff37e3be0cf5f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -3449,7 +3529,7 @@
 "hash": "1db622ee27a7f2ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -3480,7 +3560,7 @@
 "hash": "b1433e7697fd8dd9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]

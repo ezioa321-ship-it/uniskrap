@@ -860,9 +860,9 @@
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
-"id": "96176e43abd6",
-"url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-laws",
-"title": "Master of Laws",
+"id": "44a5d84466c6",
+"url": "https://www.canterbury.ac.nz/about-uc/why-uc/our-alumni/honorary-doctorates",
+"title": "Honorary Doctorates",
 "uni": "I185492890",
 "uni_name": "University of Canterbury",
 "country": "NZ",
@@ -871,26 +871,17 @@
 "masters"
 ],
 "subjects": [
-"law",
 "business"
 ],
-"intake_2027": true,
-"snippets": [
-"Degree Structure - Start In",
-"2027 tuition fee estimate: $9,508 (120 points)",
-"2027 Special Programme Fee: $45,800 (120 points)",
-"2027 SSF: $10.71 per point ($1,285.40 per 120 points)"
-],
-"summary": "With a Master of Laws (LLM) from the University of Canterbury you will develop in-depth expertise in a particular field of legal specialisation. Learn more.",
-"facts": {
-"duration": "1–2 years full-time, 2–4 years part-time",
-"tuition": "2026 tuition fee estimate: $8,970 (120 points)"
-},
-"hash": "5154fc65695ac0ac",
+"intake_2027": false,
+"snippets": [],
+"summary": "UC awards Honorary Doctorates to people in our communities who have made outstanding contributions in their field. See who has received our Honorary Doctorates.",
+"facts": {},
+"hash": "c22919991daeb466",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "e08526ea3cf2",
@@ -913,8 +904,134 @@
 "hash": "4835be16cce471eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "f2a332a42bee",
+"url": "https://www.canterbury.ac.nz/study/getting-started/admission-and-enrolment/enrolment-topics/english-language-proficiency/postgraduate-level-2",
+"title": "Postgraduate Level 2",
+"uni": "I185492890",
+"uni_name": "University of Canterbury",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "English language requirements for postgraduate qualifications - Level 2 at UC.",
+"facts": {},
+"hash": "c45000bb02b18e7e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "e9ff67cfe5fb",
+"url": "https://www.canterbury.ac.nz/study/getting-started/admission-and-enrolment/enrolment-topics/english-language-proficiency/postgraduate-level-3",
+"title": "Postgraduate Level 3",
+"uni": "I185492890",
+"uni_name": "University of Canterbury",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "English language requirements for postgraduate qualifications - Level 3 at UC.",
+"facts": {},
+"hash": "433b0e0b2e342f62",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "de3b325e3692",
+"url": "https://www.canterbury.ac.nz/study/getting-started/admission-and-enrolment/enrolment-topics/transfer-of-credit/transfer-credit-from-a-nz-tertiary-institution/apply-for-credit-from-nz",
+"title": "Apply for credit from NZ",
+"uni": "I185492890",
+"uni_name": "University of Canterbury",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "If you want to transfer credit from a New Zealand tertiary university or institution to your UC qualification, you'll need to complete this form.",
+"facts": {},
+"hash": "55b4099a5cc00e15",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "636255bd852d",
+"url": "https://www.canterbury.ac.nz/study/getting-started/admission-and-enrolment/enrolment-topics/transfer-of-credit/transfer-credit-from-an-overseas-institution/apply-for-credit-from-overseas",
+"title": "Apply for credit from overseas",
+"uni": "I185492890",
+"uni_name": "University of Canterbury",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "If you want to transfer a credit from an overseas university to your UC qualification, you'll need to complete this form. Apply to transfer a credit from overseas.",
+"facts": {},
+"hash": "b82df0e4648dd9ae",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "c627ac3063cb",
+"url": "https://www.canterbury.ac.nz/study/uc-graduate-school/future-research-students/research-projects/can-skilled-intuition-be-trained--cognitive-science-and-virtual-",
+"title": "Can Skilled Intuition Be Trained? Cognitive Science and Virtual Reality for Construction Safety",
+"uni": "I185492890",
+"uni_name": "University of Canterbury",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"The preferred starting date is 1 March 2027."
+],
+"summary": "This PhD project at the University of Canterbury asks how construction safety experts recognise hazards quickly and accurately, and whether less experienced workers can develop similar judgement through structured training.",
+"facts": {
+"funding": "Yes: A three-year scholarship is available, providing a stipend of NZ$35,000 per year and full PhD tuition fee coverage."
+},
+"hash": "e6b89541c700a6f9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "7ca1e02e4ae0",
@@ -938,7 +1055,7 @@
 "hash": "541be3c1ca7ad96e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1035,7 +1152,7 @@
 "hash": "36a45723e2f259ef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1067,7 +1184,7 @@
 "hash": "fcce5325ecb08374",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1099,7 +1216,7 @@
 "hash": "3eade759cebe5e76",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1131,7 +1248,7 @@
 "hash": "db7d22386381371c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1164,7 +1281,7 @@
 "hash": "2f5f1b3ad0e3e1c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1197,7 +1314,7 @@
 "hash": "7a78569db95bce53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1229,7 +1346,7 @@
 "hash": "c2e50db6e29556ce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1262,7 +1379,7 @@
 "hash": "025d7de474bd9523",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1965,6 +2082,140 @@
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
+"id": "0a6fc449068c",
+"url": "https://www.massey.ac.nz/study/about-postgraduate-study/masters-study/how-to-apply-for-masters-study",
+"title": "How to apply for a master’s degree",
+"uni": "I51158804",
+"uni_name": "Massey University",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Check if you meet the academic and English language requirements for a master’s degree and find out about application due dates and other information.",
+"facts": {
+"duration": "to have successfully completed university study taught in English within the last two years",
+"language": "to have successfully completed university study taught in English within the last two years"
+},
+"hash": "f92faddd45be7420",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "285a59655a9c",
+"url": "https://www.massey.ac.nz/study/about-postgraduate-study/phds-and-professional-doctorates/how-to-apply-for-a-doctoral-degree",
+"title": "How to apply for a PhD or professional doctorate",
+"uni": "I51158804",
+"uni_name": "Massey University",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Find out about entry requirements, finding a supervisor, paying an Admissions with Equivalent Status fee and how to apply for a PhD or doctorate at Massey.",
+"facts": {
+"duration": "A completed research project, dissertation, or thesis of at least 30 credits or a minimum of 25 per cent of your honours or master’s degree, with a B+ or higher grade."
+},
+"hash": "7270cf16d0059992",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "ad3d1088cde4",
+"url": "https://www.massey.ac.nz/study/about-postgraduate-study/phds-and-professional-doctorates/what-you-can-study-as-a-phd-or-professional-doctoral-student",
+"title": "Study options for postgraduate, doctorate and PhD students",
+"uni": "I51158804",
+"uni_name": "Massey University",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities",
+"business",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Find out about the types of doctoral degree you can study as a postgraduate student at Massey, including PhDs and professional doctorates.",
+"facts": {
+"duration": "You can expect your doctoral degree to take 3 to 4 years if you’re studying full-time.",
+"funding": "You may be able to get a scholarship to help cover your fees and living expenses."
+},
+"hash": "31954e1871d278d5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "68a6c8ec82bc",
+"url": "https://www.massey.ac.nz/study/fees-and-funding/international-students-financial-aid/us-students-and-financial-aid/apply-for-us-financial-aid",
+"title": "Apply for US financial aid",
+"uni": "I51158804",
+"uni_name": "Massey University",
+"country": "NZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"If you want to start in:",
+"Semester 1 in 2027, complete the 2026-27 FAFSA",
+"Semester 2 in 2027, complete the 2027-28 FAFSA",
+"Semester 1 in 2028, complete the 2027-28 FAFSA"
+],
+"summary": "Learn how to apply as a new student or a returning student at Massey. Fill in your FAFSA and other financial aid forms each year to borrow US federal loans.",
+"facts": {
+"duration": "If you have completed all the application steps, we send your award letter by email around 3 months before your first semester."
+},
+"hash": "c31eafca1793d66d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "46fae1a07943",
+"url": "https://www.massey.ac.nz/study/fees-and-funding/international-students-financial-aid/us-students-and-financial-aid/who-can-apply-for-us-financial-aid",
+"title": "Who can apply for US financial aid",
+"uni": "I51158804",
+"uni_name": "Massey University",
+"country": "NZ",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Check if you can apply for US federal aid loans and see how your student loans are unique financial aid packages for you.",
+"facts": {
+"duration": "enrol for at least half-time study – 30 credits or more each semester",
+"funding": "International students may be eligible for financial aid, such as US students' financial aid, Canadian students' financial aid, US veterans' benefits or the Manaaki New Zealand Scholarship."
+},
+"hash": "b0a7b8a9d5ac47bb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "5af682af89a7",
 "url": "https://www.waikato.ac.nz/study/scholarships/find-a-scholarship/china-scholarship-council-csc-scholarship",
 "title": "China Scholarship Council (CSC) scholarship",
@@ -1986,7 +2237,7 @@
 "hash": "eca3a23853875632",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2014,8 +2265,34 @@
 "hash": "6d19c82b2e63f17c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "617ca9dded75",
+"url": "https://www.waikato.ac.nz/study/scholarships/find-a-scholarship/te-piringa-faculty-of-law-graduate-scholarship",
+"title": "Te Piringa – Faculty of Law Graduate Scholarship",
+"uni": "I52179390",
+"uni_name": "University of Waikato",
+"country": "NZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "For students who are eligible for admission and will be enrolling full- or part-time in a Master of Laws at Te Piringa - Faculty of Law, in the year of tenure.",
+"facts": {
+"funding": "Te Piringa - Faculty of Law Graduate Scholarship"
+},
+"hash": "24294f7f8a4cd0fc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "5ce1ddb73932",
@@ -2039,7 +2316,7 @@
 "hash": "a2c8b842f05d31fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2063,7 +2340,7 @@
 "hash": "a6f89ec5565a76ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2088,7 +2365,7 @@
 "hash": "953ef4919feb0f85",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {

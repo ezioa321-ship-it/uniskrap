@@ -221,7 +221,7 @@
 "hash": "6e58553b4eb8af88",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -245,7 +245,7 @@
 "hash": "01cc2eeb8b4322d6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -276,7 +276,7 @@
 "hash": "c2b178c9008f0afa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -298,7 +298,7 @@
 "hash": "421818a6858ca493",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -320,7 +320,7 @@
 "hash": "421818a6858ca493",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -342,34 +342,7 @@
 "hash": "421818a6858ca493",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "8d3477b88860",
-"url": "https://gmu.ac.ae/admissions-apply",
-"title": "Registration",
-"uni": "I163074564",
-"uni_name": "Gulf Medical University",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Fall Admissions (2027-28)",
-"Enquire for AY 2027–28"
-],
-"summary": "GMU offers accredited medical and health sciences programs with hands-on clinical training and research opportunities.",
-"facts": {
-"funding": "NAFIS Full Scholarship"
-},
-"hash": "e9702ee6f123135f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -393,11 +366,11 @@
 "facts": {
 "duration": "MUS program is delivered over 2 years (42 credit hours) with program learning outcomes aligned to Level 7 of the National Qualifications Framework (QF Emirates)."
 },
-"hash": "c8aec627c2764abb",
+"hash": "a28fc67474043307",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "d28baa915913",
@@ -424,8 +397,54 @@
 "hash": "dc8f5fd905990f3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "77574cc11db1",
+"url": "https://www.ku.ac.ae/admissions/graduate-admissions/graduate-admissions-procedure",
+"title": "Graduate Admissions Procedure",
+"uni": "I176601375",
+"uni_name": "Khalifa University of Science and Technology",
+"country": "AE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Khalifa University accepts all the application forms online, via the university’s graduate admission portal. Visit our website to avail complete information in the admissions procedure.",
+"facts": {
+"duration": "It is the applicant’s responsibility to contact the Office of Student Recruitment and Admissions at least two months from the start of the following semester for the re-activation of his/her record."
+},
+"hash": "794a6d054c9a9044",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "c43ee8571704",
+"url": "https://www.ku.ac.ae/admissions/graduate-admissions/graduate-admissions-required-documents",
+"title": "Graduate Admissions – Required Documents",
+"uni": "I176601375",
+"uni_name": "Khalifa University of Science and Technology",
+"country": "AE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The following required documents should be scanned in a clear and legible form and be uploaded to the online application: Certified copy of Bachelor’s/Master’s degree certificate (as applicable). Equivalency certificate issued by the UAE Ministry of Education for applicants that have graduated from ",
+"facts": {},
+"hash": "9ffa8ccc7d1411eb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "d41f36f73eac",
@@ -451,7 +470,7 @@
 "hash": "61df6a4192ba6c53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -473,7 +492,7 @@
 "hash": "f1fa09cc227b234b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -501,7 +520,7 @@
 "hash": "467c6aa009d764e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -526,7 +545,7 @@
 "hash": "e0b36f27e5ea065f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -556,7 +575,7 @@
 "hash": "aa874cab3416ab9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -581,7 +600,7 @@
 "hash": "6b94985a9c590cc9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -614,7 +633,7 @@
 "hash": "d033aa0d8350545c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -639,7 +658,7 @@
 "hash": "988b3e948eafbd7a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -669,7 +688,7 @@
 "hash": "45cf7c800e4b7399",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -694,7 +713,7 @@
 "hash": "89e468e8a2678d7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -726,7 +745,7 @@
 "hash": "06d7b006eea3aa2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -753,7 +772,7 @@
 "hash": "19e9738239758aa5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -783,7 +802,7 @@
 "hash": "1530fe7cefa91151",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -813,98 +832,8 @@
 "hash": "631d6f8b6851d4cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "0a32b60c10ea",
-"url": "https://www.sharjah.ac.ae/Admissions/Doctoral-PhD-Degree",
-"title": "Doctoral (PhD) Degree",
-"uni": "I29891158",
-"uni_name": "University of Sharjah",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"humanities",
-"medicine",
-"law",
-"engineering"
-],
-"intake_2027": false,
-"snippets": [
-"Students must submit their scholarship applications directly to the sponsoring entity during the specified application period.",
-"Applicants nominated for admission are required to reserve their seat by paying AED 12,000 within the specified deadline.",
-"Pay any remaining tuition fees within the specified deadline and in accordance with the University's financial regulations and payment instructions."
-],
-"summary": "Explore the available Doctoral programs across our colleges and select a college to view the programs and specializations offered.",
-"facts": {
-"funding": "04Explore Scholarships and Benefits",
-"language": "Applicants to Doctoral programs taught in English must obtain one of the following minimum scores:"
-},
-"hash": "58566841a17a5578",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "4b52da3b63eb",
-"url": "https://www.sharjah.ac.ae/Admissions/Postgraduate-Admission-FAQs",
-"title": "Frequently Asked Questions About Postgraduate Admissions",
-"uni": "I29891158",
-"uni_name": "University of Sharjah",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"law",
-"social-sciences"
-],
-"intake_2027": false,
-"snippets": [
-"If any documents are missing, you must submit them within the deadline given to you.",
-"When does the application period open?",
-"The program may not be open for admission in the current semester, the application period may be closed, or the available places may have been filled.",
-"You must reserve your place by paying the required fee within the stated deadline, complete any documents or conditions listed in your admission letter, register for courses during the registration period and pay the remaining tuition fees."
-],
-"summary": "The University of Sharjah offers Postgraduate Diploma, Master’s and Doctoral programs.",
-"facts": {
-"funding": "06Fees, Scholarships and Discounts",
-"language": "Yes, for programs taught in English.",
-"duration": "English test results are valid for two years from the test date."
-},
-"hash": "6545f7634c0e0885",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "507084dd84ca",
-"url": "https://www.sharjah.ac.ae/ar/Admissions/Doctoral-PhD-Degree",
-"title": "درجة الدكتوراه",
-"uni": "I29891158",
-"uni_name": "University of Sharjah",
-"country": "AE",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "تعرّف على برامج الدكتوراه المقدمة في مختلف الكليات، واختر الكلية لاستعراض البرامج والتخصصات المتاحة.",
-"facts": {},
-"hash": "fba28e7926fed760",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "553f177428e7",
@@ -1144,7 +1073,7 @@
 "hash": "e50de6cf8f5aa04b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1168,7 +1097,7 @@
 "hash": "fbf66b581fdfec52",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1202,7 +1131,7 @@
 "hash": "f53ab8e2f5d44488",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1223,17 +1152,19 @@
 ],
 "intake_2027": true,
 "snippets": [
-"ADMISSIONS OPEN - JAN 2027"
+"ADMISSIONS OPEN - JAN 2027",
+"Saturday 09th Jan, 2027",
+"Our next Open Day is on Saturday 09th January, 2027, from 3:00 PM - 7:00 PM."
 ],
 "summary": "Join Amity University Dubai, a CAA-accredited international university offering globally recognised degrees. Study in Dubai and unlock opportunities for a brighter future.",
 "facts": {
 "funding": "50%Scholarships Available"
 },
-"hash": "1922df5d4f298af5",
+"hash": "38fe76fe513ec7bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "a4e1ac1d58ff",
@@ -1250,18 +1181,20 @@
 "humanities",
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"Our next Open Day is on Saturday 09th January, 2027, from 3:00 PM - 7:00 PM."
+],
 "summary": "Explore the master's degrees on offer at Amity University Dubai, one of the top universities in the UAE. Interested in doing a master's degree in Dubai? Book a consultation now.",
 "facts": {
 "duration": "Master's programmes typically range from 16 months to two years in duration and are structured to",
 "funding": "Does Amity University Dubai offer scholarships for master's degree applicants?"
 },
-"hash": "c9c5095ea56e5772",
+"hash": "a4857b009b6bb9f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "ed0454668e9c",
@@ -1278,17 +1211,19 @@
 "business"
 ],
 "intake_2027": true,
-"snippets": [],
+"snippets": [
+"Our next Open Day is on Saturday 09th January, 2027, from 3:00 PM - 7:00 PM."
+],
 "summary": "Elevate your career with Amity University Dubai's Executive MBA programme, tailored for working professionals. Strengthen leadership skills and achieve your goals. Apply now!",
 "facts": {
 "duration": "2 Years (Part-time)",
 "funding": "Are scholarship opportunities available at Amity University Dubai?"
 },
-"hash": "59240989bfeb1b21",
+"hash": "e8263ce68c97dad6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "df7d2901eda2",
@@ -1305,17 +1240,19 @@
 "business"
 ],
 "intake_2027": true,
-"snippets": [],
+"snippets": [
+"Our next Open Day is on Saturday 09th January, 2027, from 3:00 PM - 7:00 PM."
+],
 "summary": "Advance your career with Amity University Dubai's MBA programme. Experience world-class business education in Dubai with excellent placement opportunities. Apply today.",
 "facts": {
 "duration": "This one-year course consists of 30 credit hours, with classes held in the evenings.",
 "funding": "Are there any scholarships available for MBA students?"
 },
-"hash": "65d0158696204a43",
+"hash": "951a7999e20c7171",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "1871cea267b4",
@@ -1332,17 +1269,19 @@
 "social-sciences"
 ],
 "intake_2027": true,
-"snippets": [],
+"snippets": [
+"Our next Open Day is on Saturday 09th January, 2027, from 3:00 PM - 7:00 PM."
+],
 "summary": "Amity University Dubai's Master’s (MA) in Applied Psychology degree gives you the flexibility to pursue a career in marketing, teaching, counselling or social work. Enrol now.",
 "facts": {
 "duration": "This two-year master's degree offers a unique opportunity to gain advanced analytical and reporting skills that can be applied in different industries such as business, healthcare, education, non-profit organisations, government, social services, and law.",
 "funding": "Are there scholarship opportunities available for the Master of Science in Psychology?"
 },
-"hash": "e02483dd391915ac",
+"hash": "685af43a52ce1fe4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "d6839424a40f",
@@ -1361,16 +1300,18 @@
 "business"
 ],
 "intake_2027": true,
-"snippets": [],
+"snippets": [
+"Our next Open Day is on Saturday 09th January, 2027, from 3:00 PM - 7:00 PM."
+],
 "summary": "Explore advanced forensic science courses in Dubai, earn a top-tier forensic science degree, and prepare for a rewarding career in the UAE. Enroll Now!",
 "facts": {
 "funding": "Are there any scholarships or financial aid options available for international students at Amity University Dubai?"
 },
-"hash": "00f6010220cec2dd",
+"hash": "847d11da50f57b83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "45e20fcc9766",
@@ -1395,7 +1336,7 @@
 "hash": "0b5a0f2be5b2d4fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1421,7 +1362,7 @@
 "hash": "0b5a0f2be5b2d4fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1449,7 +1390,7 @@
 "hash": "b0fd8fe87947f6f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1481,7 +1422,7 @@
 "hash": "461ad7340c6f4bb1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1514,7 +1455,7 @@
 "hash": "09124dd86c123d2c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1542,7 +1483,7 @@
 "hash": "cadccbd17e733363",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1571,7 +1512,7 @@
 "hash": "b096df848167aa4f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1598,7 +1539,7 @@
 "hash": "8974dcc78fe46dba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1619,11 +1560,11 @@
 "facts": {
 "funding": "Apply for Scholarship"
 },
-"hash": "a7eaa94ee89de437",
+"hash": "c2797782b87581f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "90630cc7ab7d",
@@ -1645,11 +1586,11 @@
 "facts": {
 "funding": "Apply for Scholarship"
 },
-"hash": "3eda08b7569363c0",
+"hash": "6204569ca3c583fe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "3b33cba09c17",
@@ -1675,11 +1616,11 @@
 "funding": "Apply for Scholarship",
 "duration": "Master’s Degree (1-Year/2-Semester): After a 4-year/8-semester bachelor's degree, from a UGC-recognized institution with at least 60% marks."
 },
-"hash": "f6a4a859d567224a",
+"hash": "1cb095153a3b61a7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "e5fe4fd0d52f",
@@ -1705,11 +1646,11 @@
 "funding": "Apply for Scholarship",
 "duration": "Master’s Degree (1-Year/2-Semester): After a 4-year/8-semester bachelor's degree, from a UGC-recognized institution with at least 60% marks."
 },
-"hash": "d2407eb88992b294",
+"hash": "9c349ddb3ef1b74e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "115d74820324",
@@ -1735,11 +1676,11 @@
 "funding": "Apply for Scholarship",
 "duration": "Master’s Degree (1-Year/2-Semester): After a 4-year/8-semester bachelor's degree, from a UGC-recognized institution with at least 60% marks."
 },
-"hash": "4f95943e3eb1b9d4",
+"hash": "e7268ae51d611777",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "f6f1a31a9b8f",
@@ -1854,7 +1795,7 @@
 "hash": "fcdc3a8d301de9cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
@@ -1880,7 +1821,7 @@
 "hash": "b49c969a5aef9fdd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
@@ -1908,7 +1849,7 @@
 "hash": "ecf0f6666f207914",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
@@ -1938,7 +1879,7 @@
 "hash": "5b6be2f2a406f2ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
@@ -1964,7 +1905,7 @@
 "hash": "11b3819baa45039c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
@@ -1988,7 +1929,7 @@
 "hash": "839eff5f4801ab84",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
@@ -2019,7 +1960,7 @@
 "hash": "03a374c11ee2d1c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
@@ -2050,7 +1991,7 @@
 "hash": "9f878293d8f62e42",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
@@ -2145,7 +2086,7 @@
 "hash": "d167f44f76804eec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2173,7 +2114,7 @@
 "hash": "b4f6c855ac6e391f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2428,7 +2369,7 @@
 "hash": "0d8b680c667a104c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2460,7 +2401,7 @@
 "hash": "5f35d98d992349b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2494,7 +2435,7 @@
 "hash": "9d78987884845dc2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2527,7 +2468,7 @@
 "hash": "e91b258934f1a590",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2560,7 +2501,7 @@
 "hash": "2773a9e0f0121c9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2587,7 +2528,7 @@
 "hash": "d5063fd653c3a879",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2617,7 +2558,7 @@
 "hash": "4fb1d1165e048f22",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2646,7 +2587,7 @@
 "hash": "01f9b6a40dcd479c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 }
 ]

@@ -18,7 +18,7 @@
 "hash": "ecc2b15dfe4d53eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -53,7 +53,7 @@
 "hash": "5218f98c11382a2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -81,7 +81,7 @@
 "hash": "014cae6330b8a8f2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -266,6 +266,33 @@
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
+"id": "844905f28ea3",
+"url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Honours-degrees-&-postgraduate-diplomas",
+"title": "Honours degrees & postgraduate diplomas",
+"uni": "I165390105",
+"uni_name": "University of South Africa",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"What's new for 2027?",
+"Applications for admission to limited honours degrees & postgraduate diplomas open on 4 January 2027.",
+"If you’re accepted for the 2027 academic year, you’ll be allowed to register during the relevant registration period, but you must submit your SAQA certificate of evaluation by the closing date of registration.",
+"If you are a first-time Unisa applicant and do not have a myLife e-mail address, Unisa will communicate with you via the e-mail address and cellphone number you provided during the application period."
+],
+"summary": "Applications for admission to limited honours degrees & postgraduate diplomas open on 4 January 2027.",
+"facts": {},
+"hash": "21bf8e4b3429b72a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "3238bd2b470a",
 "url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Master%27s-&-doctoral-degrees",
 "title": "Master's & doctoral degrees",
@@ -285,8 +312,30 @@
 "hash": "9142d07dcbc365a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "b516deb95557",
+"url": "https://www.unisa.ac.za/sites/corporate/default/Apply-for-admission/Student-fees-and-funding-your-studies",
+"title": "Student fees and funding your studies",
+"uni": "I165390105",
+"uni_name": "University of South Africa",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Unisa's study fees are generally lower than other higher education institutions, but studying is still a significant investment either way.",
+"facts": {},
+"hash": "a6ddc94e64121802",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "c6095796bd95",
@@ -304,11 +353,11 @@
 "snippets": [],
 "summary": "Unisa payment methods and banking details",
 "facts": {},
-"hash": "c57b7f1bb824a39b",
+"hash": "417b29b0e77485bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "cc32ebaa607a",
@@ -334,7 +383,7 @@
 "hash": "80b4d6c286491d51",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -438,8 +487,34 @@
 "hash": "3f26738e3995bec9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "5befbd648ba3",
+"url": "https://studies.nwu.ac.za/studies/apply",
+"title": "How to Apply for University – NWU Online Application Guide",
+"uni": "I27765905",
+"uni_name": "North-West University",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Applications open: 1 June 2026",
+"General courses and residence applications close: 31 August 2026",
+"Higher degrees (Master's & doctoral) applications close: 30 November 2026"
+],
+"summary": "Apply online to study at NWU. Learn how to apply for undergraduate & postgraduate programs. Advance your career with our courses & start your application!",
+"facts": {},
+"hash": "b3636b9149dad8b6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "21304639651b",
@@ -491,7 +566,7 @@
 "hash": "9aad9569a1997a3f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -518,7 +593,7 @@
 "hash": "fbb877e5d95df4ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -545,7 +620,7 @@
 "hash": "ac76915e7f713ec1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -569,7 +644,7 @@
 "hash": "5f83c3b8b9f3ba67",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -924,7 +999,7 @@
 "hash": "8cb9c734f8a0ebfe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1353,7 +1428,7 @@
 "hash": "e4eeb3e3a1b22251",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1592,7 +1667,7 @@
 "hash": "75811cf9af3d8bac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1621,7 +1696,7 @@
 "hash": "9d6d4cae9cf5062e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1651,7 +1726,7 @@
 "hash": "380c9d7191504e0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1678,7 +1753,7 @@
 "hash": "af0b180298b9ac06",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1705,7 +1780,7 @@
 "hash": "e1ef3ad0b1b9ccda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1731,7 +1806,7 @@
 "hash": "4f66f8d1b75a46d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1762,7 +1837,7 @@
 "hash": "c35be2c1a6436946",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1793,7 +1868,7 @@
 "hash": "3a8ec593af9de08e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1824,7 +1899,7 @@
 "hash": "5d6ec80cf1b2eeac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1855,7 +1930,7 @@
 "hash": "013bc1ca39c6dc28",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1886,7 +1961,7 @@
 "hash": "bab2a207e90c25b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1917,7 +1992,7 @@
 "hash": "dc8ac51cc74f8da2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1949,7 +2024,7 @@
 "hash": "08750137398940cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1980,7 +2055,7 @@
 "hash": "17b2e8d42f1d2804",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -2194,7 +2269,7 @@
 "hash": "9ba33e35de80e267",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2219,7 +2294,7 @@
 "hash": "bb793566d16fc4b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2252,7 +2327,7 @@
 "hash": "6f1f21f91b796569",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2279,7 +2354,7 @@
 "hash": "2203c69050f8a3e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2312,7 +2387,7 @@
 "hash": "7068f3463b41f793",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2342,7 +2417,7 @@
 "hash": "5eeba3735da44256",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2372,7 +2447,7 @@
 "hash": "aa6caa6d5b739770",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2396,7 +2471,7 @@
 "hash": "9593b8aefe5c30b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2421,7 +2496,7 @@
 "hash": "f0cec3d68df3846e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2448,7 +2523,7 @@
 "hash": "a3107b46fc150409",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2476,7 +2551,7 @@
 "hash": "0992f94e6a8fcff9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2505,7 +2580,7 @@
 "hash": "6b0f0c6edf0fdb80",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2529,7 +2604,7 @@
 "hash": "e7c4796c093025fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2579,7 +2654,7 @@
 "hash": "3c2598dfd7583058",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -2605,7 +2680,7 @@
 "hash": "629f0bd954c52113",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -2631,11 +2706,11 @@
 "facts": {
 "duration": "Choose a 24, 30, or 36-month Open Distance e-Learning path built to fit your professional schedule."
 },
-"hash": "d03be8bf6923deb7",
+"hash": "58c1704c134e00e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
-"last_changed": "2026-12-20T18:40:59+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "c6d2f1939d25",
@@ -2659,11 +2734,11 @@
 "facts": {
 "duration": "Minimum 1 year; maximum 3 years"
 },
-"hash": "5fc84dd4acbe8612",
+"hash": "d5ba6f4d8cf15d0a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
-"last_changed": "2026-12-20T18:40:59+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "2de90ea0dad1",
@@ -2686,11 +2761,11 @@
 "facts": {
 "duration": "Complete this professional programme via a flexible 1-year or 2-year Open Distance e-Learning (ODeL) structure."
 },
-"hash": "40b23ca543558cc9",
+"hash": "c6325590dae4f075",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
-"last_changed": "2026-12-20T18:40:59+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "25911a723244",
@@ -2715,10 +2790,10 @@
 "facts": {
 "duration": "Position yourself for senior leadership or further postgraduate studies through flexible 12, 18, or 24-month Open Distance e-Learning (ODeL) options."
 },
-"hash": "92197701357b2e6d",
+"hash": "023aaee0b7ac7c8c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
-"last_changed": "2026-12-20T18:40:59+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 }
 ]

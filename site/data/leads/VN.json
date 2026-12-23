@@ -28,7 +28,7 @@
 "hash": "644d12ab032989b5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -56,7 +56,7 @@
 "hash": "e2ff562a4e41c9bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -88,7 +88,7 @@
 "hash": "bd8064c6e86ebe83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -119,7 +119,7 @@
 "hash": "12187f0c357ccf9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -148,7 +148,7 @@
 "hash": "2d32567b783e10e1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -175,41 +175,8 @@
 "hash": "28b4381109f23a77",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "01fbc7af9495",
-"url": "https://duytan.edu.vn/academic-graduate/dtu-now-enrolling-2018-masters-programs-r6r",
-"title": "DTU Now Enrolling 2018 Master's Programs",
-"uni": "I170238339",
-"uni_name": "Duy Tan University",
-"country": "VN",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering",
-"computer-science",
-"medicine"
-],
-"intake_2027": false,
-"snippets": [
-"Start date: in July and December"
-],
-"summary": "In order to satisfy the socio-economic needs of Vietnam, DTU has always been executing its mission to graduate more and more highly-educated resources. As a result of the university’s success at the undergraduate level, DTU is now able to offer six more advanced Master's degree courses to students .",
-"facts": {
-"duration": "Over the past 30 years of establishment and development, Duy Tan University has enrolled over 140,000 PhD candidates, Master's students, and Undergraduate students.",
-"language": "The two international-standard programs, Business Administration and Computer Science, are taught in English to perfect language and professional skills.",
-"funding": "Scholarships are also offered to qualified Master’s degree students."
-},
-"hash": "1b78d560b5838717",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "70d6896ab113",
@@ -239,7 +206,7 @@
 "hash": "783dcd59012383fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -270,7 +237,7 @@
 "hash": "a87daee75ea9ad14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -302,8 +269,40 @@
 "hash": "2e111392357ac0e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "d7c5a938af4f",
+"url": "https://duytan.edu.vn/master-of-computer-science/master-of-computer-science-mcs-wcz",
+"title": "Master’s in Computer Science",
+"uni": "I170238339",
+"uni_name": "Duy Tan University",
+"country": "VN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"computer-science",
+"business",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [
+"Start date: in July and December"
+],
+"summary": "The Master's Program in Computer Science has a duty to give qualified human resources in the field of international computer science in particular, as well as Information Technology in general at the same time it contributes to improving the competitiveness of Vietnamese education within the ...",
+"facts": {
+"duration": "Over the past 30 years of establishment and development, Duy Tan University has enrolled over 140,000 PhD candidates, Master's students, and Undergraduate students.",
+"funding": "Scholarships for students"
+},
+"hash": "f22c559257f4ecff",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "97700600d93e",
@@ -334,7 +333,7 @@
 "hash": "b1685c9e5558a968",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -365,7 +364,7 @@
 "hash": "4300a1a32f19b8b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -396,7 +395,7 @@
 "hash": "41920b5308db2d14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -427,7 +426,7 @@
 "hash": "46622f1d46f61e3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -454,11 +453,11 @@
 "duration": "Duration: 18 – 24 months",
 "funding": "Nguyen Tat Thanh University awards nearly 12 billion VND in scholarships to 70 high schools at STEM Festival in Dong Thap Province"
 },
-"hash": "e764570ea9fb550c",
+"hash": "ecac4269dfa2ad21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "6e075e94eb63",
@@ -481,11 +480,11 @@
 "duration": "Duration: 1,5 years",
 "funding": "Nguyen Tat Thanh University awards nearly 12 billion VND in scholarships to 70 high schools at STEM Festival in Dong Thap Province"
 },
-"hash": "fb8397b6ed232691",
+"hash": "81af876d51416d16",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "94edd8df80bb",
@@ -499,17 +498,15 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": true,
-"snippets": [
-"Bứt phá khoa học công nghệ và hợp tác quốc tế, tạo đà phát triển mới cho UFLS năm 2027"
-],
+"intake_2027": false,
+"snippets": [],
 "summary": "<p class=\"titleText\" style=\"font-size:14px !important;\"> </p>",
 "facts": {},
-"hash": "94062f955a65a03c",
+"hash": "8d8931c1630e92d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "a6b568d54862",
@@ -531,11 +528,11 @@
 "facts": {
 "funding": "Nagao Scholarship Award Ceremony 2024–2025: Empowering Scientific Research in Nature Conservation"
 },
-"hash": "cd99ab1cfa6b3226",
+"hash": "bd75a1648d734e17",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "5e8fc055d2b1",
@@ -556,11 +553,11 @@
 "duration": "ANNOUNCEMENT OF STUDENT ADMISSION TO BOOK 2 YEAR 2018",
 "funding": "Nagao Scholarship Award Ceremony 2024–2025: Empowering Scientific Research in Nature Conservation"
 },
-"hash": "6a873b36e2f8238d",
+"hash": "c5d5d880050c57d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "6b5e7521d22e",
@@ -581,11 +578,11 @@
 "funding": "Announcement of the NAGAO Scholarship Program in Vietnam for the 2018-2019",
 "duration": "ANNOUNCEMENT OF STUDENT ADMISSION TO BOOK 2 YEAR 2018"
 },
-"hash": "a700f55596b06892",
+"hash": "3b4e254e61a7f83c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "82f35889d9ea",
@@ -609,11 +606,11 @@
 "funding": "Homepage >> News >> The call for application for APFNet 2020 Scholarship Program (ASP) is now open.",
 "duration": "ASP still offers Master’s Degree Program for two years and Ph.D."
 },
-"hash": "0318e9b890a3bd77",
+"hash": "7da3768b533a79b7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "f650d2252d37",
@@ -637,7 +634,7 @@
 "hash": "102c15ce0ad2ffee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -669,7 +666,7 @@
 "hash": "f88ae31301ec54c0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -686,7 +683,7 @@
 "subjects": [
 "business"
 ],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [],
 "summary": "Leave your details and a member of our Student Recruitment team will help you choose the right programme and guide you on your next steps.",
 "facts": {
@@ -694,11 +691,11 @@
 "duration": "The tests must have been taken within 24 months of the Intake date.",
 "funding": "British University Vietnam Launches MOU Scholarship for 2022 Intake"
 },
-"hash": "623bd5f7db9ac146",
+"hash": "2dd07e42373dfd40",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "a941637f134f",
@@ -719,7 +716,7 @@
 "hash": "ccf4357b994b0610",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -745,11 +742,11 @@
 "facts": {
 "funding": "Thông báo Học bổng Chính phủ Thụy Sĩ 2027 (Research Fellowship & PhD Scholarship)"
 },
-"hash": "278fb5b5f83482af",
+"hash": "05fde8dd8194ba60",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "8ebb8e1ed2ad",
@@ -774,11 +771,11 @@
 "facts": {
 "funding": "Các loại học bổng được cấp bao gồm: Học bổng Nghiên cứu khoa học (Research Fellowships), Học bổng Tiến sĩ (PhD Scholarships) và Học bổng Sau Tiến sĩ (Postdoctoral Scholarships)."
 },
-"hash": "948973c2e2d4c25f",
+"hash": "15308c4245e4d46d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "743b1e9e9f25",
@@ -803,11 +800,11 @@
 "facts": {
 "funding": "Bằng tiếng Pháp : https://ares-ac.be/fr/bourses-de-formations-internationales-2027-2028"
 },
-"hash": "c2741ab27bc9aba6",
+"hash": "08d54b0ecbfebd68",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "8f5e28a75783",
@@ -1391,7 +1388,7 @@
 "hash": "799e1c0e2bd5f96d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1414,11 +1411,11 @@
 "facts": {
 "funding": "France scholarships: Tổng quan học bổng du học Pháp"
 },
-"hash": "c63128355397712d",
+"hash": "436cefba498047b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "26aed4e3735d",
@@ -1444,11 +1441,11 @@
 "facts": {
 "funding": "Full Master’s and PhD Scholarships"
 },
-"hash": "1bbbbc4ef7f0fccb",
+"hash": "788ac2bbd92e3c2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "3f01d7d13fb8",
@@ -1471,11 +1468,11 @@
 "facts": {
 "funding": "Full Master’s and PhD Scholarships"
 },
-"hash": "e46f4a3f8104be34",
+"hash": "18d857ab219c3a7d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "02618089c563",
@@ -1508,7 +1505,7 @@
 "hash": "4aac3279354a03d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1541,7 +1538,7 @@
 "hash": "79ac4100243a13af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1676,11 +1673,11 @@
 "facts": {
 "funding": "Explore our programmes, entry requirements and scholarships"
 },
-"hash": "205ea7fe48df28b3",
+"hash": "4cf4bd68807e435e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "d0161dd94e38",
@@ -1705,11 +1702,11 @@
 "facts": {
 "funding": "Explore our programmes, entry requirements and scholarships"
 },
-"hash": "ec00df3271c2fdb9",
+"hash": "d17d10998c2d6eb8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "a215ad785946",
@@ -1733,11 +1730,11 @@
 "facts": {
 "funding": "Training duration, tuition fees, scholarships and other support"
 },
-"hash": "920c2681b9a6c60a",
+"hash": "bb167d2ec0057a84",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "7ac44b8adcbd",
@@ -1819,11 +1816,11 @@
 "facts": {
 "funding": "NLU Welcomes the Taipei Economic and Cultural Office in Ho Chi Minh City and Representatives from 23 Taiwanese Universities for a Working Visit and Postgraduate Scholarship Information Session 10 Mar 2026"
 },
-"hash": "e74740335dc78553",
+"hash": "7a1dde1ceca1300e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
-"last_changed": "2026-12-20T12:45:32+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "5a2f704f9464",
@@ -1853,7 +1850,7 @@
 "hash": "bbae8e02bee0f13f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -1879,7 +1876,7 @@
 "hash": "ebfa0328b8a42ee0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T12:45:32+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 }
 ]

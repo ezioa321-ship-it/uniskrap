@@ -277,7 +277,7 @@
 "hash": "e71e222e504e2a8d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -307,7 +307,7 @@
 "hash": "ab624c9016cfc3b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -335,8 +335,67 @@
 "hash": "201d3aa2706aa8a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "35c8ee52758d",
+"url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/doctors--co-scholarship",
+"title": "Doctors & Co Scholarship",
+"uni": "I114017466",
+"uni_name": "University of Technology Sydney",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanitarian"
+],
+"intake_2027": false,
+"snippets": [
+"Application Open",
+"Application Close"
+],
+"summary": "The Doctors & Co Scholarship has been established to provide financial support for a commencing student residing in Greater Western Region (Sydney, New South Wales), who can demonstrate one or more disadvantages, and whom are from a Culturally and Linguistically Diverse (C&LD) background.",
+"facts": {
+"funding": "Doctors & Co Scholarship"
+},
+"hash": "fa85604fd3fe0a7b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "534a8b8cf5a7",
+"url": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/jumbunna-postgraduate-research-scholarship",
+"title": "Jumbunna Postgraduate Research Scholarship",
+"uni": "I114017466",
+"uni_name": "University of Technology Sydney",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Living Allowance - $59,000 per annum (commencing 01 January 2027)",
+"Application Open",
+"Application Close",
+"Applicants should ensure that they submit their completed application, including all required supporting documentation, by the relevant application deadline."
+],
+"summary": "Funded by the Commonwealth Government Department of Education and Training and Jumbunna Institute for Indigenous Education and Research, this scholarship is offered to commencing Indigenous Australian students of exceptional research potential to undertake a higher degree by research at UTS.",
+"facts": {
+"funding": "Jumbunna Postgraduate Research Scholarship",
+"duration": "Up to 4 years FT (PhD) and 2 years FT(MRes)"
+},
+"hash": "7258bfd00d553f24",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "99488ea1cdfa",
@@ -361,7 +420,7 @@
 "hash": "556f992acdfba3f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -392,7 +451,7 @@
 "hash": "eabe012851b4b444",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -421,7 +480,7 @@
 "hash": "980bc3890576d8af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -613,7 +672,7 @@
 "hash": "9079f037cf20af59",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -644,7 +703,7 @@
 "hash": "17f8a5c10ee0b512",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -676,11 +735,11 @@
 "funding": "See Fees and Scholarships for further information.",
 "tuition": "International students - estimated 1st year indicative fee AUD $44,150"
 },
-"hash": "672ecefae402ba3d",
+"hash": "a8b5a75c10b6cfe3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-20T18:44:18+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "074efac093bc",
@@ -712,7 +771,7 @@
 "hash": "e490e8128d78cc34",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -745,7 +804,7 @@
 "hash": "e2bbfb0cd2e909c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -777,11 +836,11 @@
 "tuition": "Commonwealth supported - estimated 1st year indicative fee AUD $9,900",
 "funding": "See Fees and Scholarships for further information."
 },
-"hash": "884779b300f88417",
+"hash": "b92e8776bfde8e2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-20T18:44:18+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "116ab05cff65",
@@ -812,7 +871,7 @@
 "hash": "d6d934cb7274b80c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -838,7 +897,7 @@
 "hash": "4b3247a3eba26874",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -869,11 +928,11 @@
 "tuition": "Commonwealth supported - estimated 1st year indicative fee AUD $4,950",
 "funding": "See Fees and Scholarships for further information."
 },
-"hash": "def14a8255436c6c",
+"hash": "c10e459e4d68261c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-20T18:44:18+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "4411eb2a1552",
@@ -901,11 +960,11 @@
 "tuition": "Domestic fee paying - estimated 1st year indicative fee AUD $28,850",
 "funding": "See Fees and Scholarships for further information."
 },
-"hash": "804ba52bc4105118",
+"hash": "af2123d6d6ddebe0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-20T18:44:18+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "27bfbec9e9be",
@@ -1022,7 +1081,7 @@
 "hash": "0d84b81845474d5c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1053,8 +1112,223 @@
 "hash": "fd1345db19af3ece",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "823725623947",
+"url": "https://www.flinders.edu.au/scholarships/a-phd-scholarship-for-a-phd-student-to-work-in-a-dementia-care-project",
+"title": "A PhD scholarship for a PhD student to work in a dementia care project",
+"uni": "I169541294",
+"uni_name": "Flinders University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "We are seeking one outstanding candidate for PhD scholarship for an NHMRC Project entitled: A ‘culturally tailored iSupport model’ for carers of people with dementia.",
+"facts": {
+"funding": "A PhD scholarship for a PhD student to work in a dementia care project",
+"duration": "The scholarship will be awarded for 3.5 years"
+},
+"hash": "a77d348ff2744c42",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "70ee39d7160b",
+"url": "https://www.flinders.edu.au/scholarships/australian-research-council-arc-future-fellowship-phd-scholarship",
+"title": "Australian Research Council (ARC) Future Fellowship PhD Scholarship",
+"uni": "I169541294",
+"uni_name": "Flinders University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "A PhD scholarship is available to work on the ARC Future Fellowship Project: Molecular movies using time-resolved momentum spectroscopies.",
+"facts": {
+"funding": "Australian Research Council (ARC) Future Fellowship PhD Scholarship",
+"duration": "The scholarship will be awarded for up to 3 years"
+},
+"hash": "0d3a8a6e70b36dd6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "5273c19da892",
+"url": "https://www.flinders.edu.au/scholarships/csiro-postgraduate-scholarships-top-up-scholarships",
+"title": "CSIRO Postgraduate Scholarships – Top-Up scholarships",
+"uni": "I169541294",
+"uni_name": "Flinders University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Applications close 1 November 2023"
+],
+"summary": "CSIRO’s Postgraduate Top-Up Scholarship Program provides opportunities in science and engineering for outstanding graduates at Australian tertiary institutions.",
+"facts": {
+"funding": "CSIRO Postgraduate Scholarships - Top-Up scholarships",
+"duration": "Top-up Postgraduate Scholarships are offered for periods of up to four years (full-time equivalent), and are available to doctoral students who gain or expect to gain a research training program scholarship (RTP) or equivalent university award."
+},
+"hash": "8965600a0c365cc0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "a9187e0e28e6",
+"url": "https://www.flinders.edu.au/scholarships/enterprise-phd-scholarship-national-industry-phd-scholarship-for-a-phd-student-to-work-in-psychology-ai-and-education-technology",
+"title": "Enterprise PhD Scholarship: Industry PhD scholarship for a PhD student to work in Psychology, AI and Education Technology",
+"uni": "I169541294",
+"uni_name": "Flinders University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Enterprise PhD Scholarship: Industry PhD scholarship for a PhD student to work in Psychology, AI and Education Technology",
+"facts": {
+"funding": "Enterprise PhD Scholarship: Industry PhD scholarship for a PhD student to work in Psychology, AI and Education Technology",
+"duration": "The scholarship will be awarded for 3 years"
+},
+"hash": "ac52fd096752d1b3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "222bf47ec6eb",
+"url": "https://www.flinders.edu.au/scholarships/graduate-women-sa-trust-doctoral-scholarship",
+"title": "Graduate Women SA Trust Doctoral Scholarship",
+"uni": "I169541294",
+"uni_name": "Flinders University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Completed applications must be emailed by the specific deadline to: info@gwsa-trust.com.au and marked: APPLICATION with the scholarship Title in the subject line"
+],
+"summary": "For women who are Australian citizens or permanent residents, enrolled in a postgraduate doctoral level degree (PhD or professional doctorate) at a South Australian university.",
+"facts": {
+"funding": "Graduate Women SA Trust Doctoral Scholarship",
+"duration": "No one will be awarded more than one scholarship in any one year."
+},
+"hash": "19766987b5aa7d66",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "fcaf410a3ddb",
+"url": "https://www.flinders.edu.au/scholarships/graduate-women-sa-trust-masters-scholarship",
+"title": "Graduate Women SA Trust Masters Scholarship",
+"uni": "I169541294",
+"uni_name": "Flinders University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The only exception to this is official documentation not available by the closing date, such as evidence of enrolment at an institution.",
+"Please list such items in a covering email accompanying your application and forward them no later than three weeks after the closing date for applications."
+],
+"summary": "Until 2009 funds for these scholarships were raised annually by the Academic Hoods and Gowns Hiring Service run on a voluntary basis by the then trustees, members of The AFUW-SA Inc.",
+"facts": {
+"funding": "Graduate Women SA Trust Masters Scholarship",
+"duration": "No one will be awarded more than one scholarship in any one year."
+},
+"hash": "07cc41b5ff6345d7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "0d8cb243976b",
+"url": "https://www.flinders.edu.au/scholarships/postgraduate-women-sa-trust-doctoral-scholarship",
+"title": "Postgraduate Women SA Trust Doctoral Scholarship",
+"uni": "I169541294",
+"uni_name": "Flinders University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Completed applications must be emailed by the specified deadline to: bursaries@afuwsa-trust.com.au and marked: APPLICATION with the Scholarship Title in the subject line."
+],
+"summary": "Until 2009 funds for these scholarships were raised annually by the Academic Hoods and Gowns Hiring Service run on a voluntary basis by the then trustees, members of AFUW-SA Inc.",
+"facts": {
+"funding": "Postgraduate Women SA Trust Doctoral Scholarship",
+"duration": "have completed at least 18 months of PhD or professional doctorate study; and"
+},
+"hash": "f3c85972883b6e6e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "ffee7f0f2ec6",
+"url": "https://www.flinders.edu.au/scholarships/wine-australias-phd-and-masters-by-research-scholarships",
+"title": "Wine Australia’s PhD and Masters by Research Scholarships",
+"uni": "I169541294",
+"uni_name": "Flinders University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Wine Australia is the single Australian Government statutory service body for the Australian grape and wine community.",
+"facts": {
+"funding": "Wine Australia’s PhD and Masters by Research Scholarships",
+"duration": "3 years for PhD, 2 years for Master by Research"
+},
+"hash": "0d2b3949aa119556",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "918f366893fb",
@@ -1086,7 +1360,7 @@
 "hash": "8c6568e54e168e0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1118,7 +1392,7 @@
 "hash": "7c2625c4d6cc7c4c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1151,7 +1425,7 @@
 "hash": "07d430b0511ecb27",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1185,8 +1459,32 @@
 "hash": "e52e3874734e24e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "5fd9d82d4d3d",
+"url": "https://www.murdoch.edu.au/study/how-to-apply/apply-to-murdoch",
+"title": "Apply to Murdoch",
+"uni": "I176790772",
+"uni_name": "Murdoch University",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Discover higher education in Perth. Start your uni application to Murdoch University today and join a dynamic, vibrant student community.",
+"facts": {
+"duration": "If you’d like to come to Perth to study at Murdoch for one or two semesters or participate in one of our Intensive Short Courses, you can apply for our Study Abroad and Exchange program."
+},
+"hash": "f30cb39b0007e0cf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "cb10cef3a184",
@@ -1211,7 +1509,7 @@
 "hash": "d4858ac950c652b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1457,7 +1755,7 @@
 "hash": "8ab3b410e476cedc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1486,7 +1784,7 @@
 "hash": "819890104d41ec7a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1516,7 +1814,7 @@
 "hash": "68cd91e599a30a01",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1546,7 +1844,7 @@
 "hash": "a902aa919d72e31b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1574,7 +1872,7 @@
 "hash": "22a39169e072e2dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1599,8 +1897,38 @@
 "hash": "db5cb1c63e709208",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "e9cdee679363",
+"url": "https://www.canberra.edu.au/scholarships/act-education-scholarships",
+"title": "Education scholarships",
+"uni": "I188329596",
+"uni_name": "University of Canberra",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"education"
+],
+"intake_2027": true,
+"snippets": [
+"From 2027, scholarship applications will open from August and will be included as part of the standard course application process.",
+"From 2027, scholarship applications will open from August and will form part of the standard course application process."
+],
+"summary": "Explore UC’s education scholarships and financial support services for undergraduate and postgraduate students.",
+"facts": {
+"funding": "ACT Government Teacher Education Scholarships",
+"duration": "Up to $11,000 per year for up to four years, paid annually for the standard full time duration of your degree."
+},
+"hash": "eabaf32936a697cd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "b1b32c92d926",
@@ -1630,7 +1958,7 @@
 "hash": "a1a548f05336d373",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1661,7 +1989,7 @@
 "hash": "a1a548f05336d373",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1694,7 +2022,7 @@
 "hash": "b489f020fdcb4f8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1727,7 +2055,7 @@
 "hash": "b489f020fdcb4f8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1760,7 +2088,7 @@
 "hash": "658903728997b0c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1793,72 +2121,8 @@
 "hash": "658903728997b0c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "0f05f9288f16",
-"url": "https://www.uow.edu.au/research/graduate-research/scholarships/items/phd-scholarship--the-economics-of-university-reputation-measurement-value-an.php",
-"title": "Items – PhD Scholarship",
-"uni": "I204824540",
-"uni_name": "University of Wollongong",
-"country": "AU",
-"kind": "scholarship",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"business",
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"Closing date: 14 February 2027",
-"Application closing date",
-"14 February 2027"
-],
-"summary": "We use cookies to improve your experience on our site and to show you personalised advertising.",
-"facts": {
-"funding": "PhD Scholarship – The Economics of University Reputation: Measurement, Value, and Rankings",
-"duration": "3.5 years - Full-time"
-},
-"hash": "5de1a3cd48b73861",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "98e1dc6e904e",
-"url": "https://www.uow.edu.au/research/graduate-research/scholarships/items/phd-scholarship--the-economics-of-university-reputation-measurement-value-and-rankings.php",
-"title": "Items – PhD Scholarship",
-"uni": "I204824540",
-"uni_name": "University of Wollongong",
-"country": "AU",
-"kind": "scholarship",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"business",
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"Closing date: 14 February 2027",
-"Application closing date",
-"14 February 2027"
-],
-"summary": "We use cookies to improve your experience on our site and to show you personalised advertising.",
-"facts": {
-"funding": "PhD Scholarship – The Economics of University Reputation: Measurement, Value, and Rankings",
-"duration": "3.5 years - Full-time"
-},
-"hash": "5de1a3cd48b73861",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
 "id": "4d5fde5a3ba8",
@@ -1886,7 +2150,7 @@
 "hash": "553a4510d13375c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1912,7 +2176,7 @@
 "hash": "cd3877320faf8936",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2020,7 +2284,7 @@
 "hash": "70eff292c022a4f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2048,7 +2312,7 @@
 "hash": "b0281bea92c58ad6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2074,7 +2338,7 @@
 "hash": "bdeb25ee748a8d35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2212,11 +2476,11 @@
 "snippets": [],
 "summary": "Lucy Osborn MACN (ENL) provides advice for student nurses on how to best prepare for graduate program applications in the time of COVID-19.",
 "facts": {},
-"hash": "5e8694b7dbb64775",
+"hash": "87a8f3642ff0d5bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-18T18:14:08+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "35895deae3b6",
@@ -2240,11 +2504,11 @@
 "facts": {
 "funding": "ACN is dedicated to helping you be the best you can be by providing access to scholarships, grants and awards."
 },
-"hash": "9582b937d9f7dcae",
+"hash": "53e3912938156256",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-18T18:14:08+00:00"
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
 "id": "609752ceb5fa",
@@ -2613,7 +2877,7 @@
 "hash": "36349200853eef62",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2639,7 +2903,7 @@
 "hash": "2bf1e46dae5ecfc9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2665,7 +2929,7 @@
 "hash": "48bb8018028c1864",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2693,7 +2957,7 @@
 "hash": "83dacd688557a3a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2721,7 +2985,7 @@
 "hash": "2d747685fe7451ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2750,7 +3014,7 @@
 "hash": "e61bb3997206b5ee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2779,7 +3043,7 @@
 "hash": "21b056238304787c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2808,7 +3072,7 @@
 "hash": "032e6b23c41693ce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -3302,8 +3566,64 @@
 "hash": "20d6d5cd30a154d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "3ea9f5297b99",
+"url": "https://www.cdu.edu.au/international/how-apply/scholarships/australia-award-scholarships",
+"title": "Australia Award Scholarships",
+"uni": "I29894533",
+"uni_name": "Charles Darwin University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Discover Australia Award Scholarships at CDU. Check eligibility, key dates and how to apply. Apply now or enquire today.",
+"facts": {
+"funding": "Australia Award Scholarships",
+"duration": "The Australia Awards has successfully been operating for over 70 years and welcomes students from a long list of countries."
+},
+"hash": "53fd9c718e581870",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "1de28eb53b6a",
+"url": "https://www.cdu.edu.au/scholarships/external-scholarships",
+"title": "External scholarships",
+"uni": "I29894533",
+"uni_name": "Charles Darwin University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"humanities",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [
+"A Start in Life (Tertiary Program)"
+],
+"summary": "Discover External scholarships at CDU. Check eligibility, key dates and how to apply. Apply now or enquire today.",
+"facts": {
+"funding": "External scholarships"
+},
+"hash": "a2a7ed5b4ec28cf0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "ba7e222103ca",
@@ -3329,7 +3649,7 @@
 "hash": "b8da9fd8f858e743",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3358,11 +3678,41 @@
 "facts": {
 "funding": "CDU is committed to providing opportunities to students through our scholarship program."
 },
-"hash": "3492a61701f91f1f",
+"hash": "e96a008dc94c443e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-18T19:12:35+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "40b78b28547f",
+"url": "https://www.cdu.edu.au/scholarships/scholarships-explained",
+"title": "Scholarships explained",
+"uni": "I29894533",
+"uni_name": "Charles Darwin University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Applications open",
+"Applications close",
+"Please be advised that certain scholarships may close before the designated closing date.",
+"We recommend checking each scholarship to confirm its deadline."
+],
+"summary": "Discover Scholarships explained at CDU. Check eligibility, key dates and how to apply. Apply now or enquire today.",
+"facts": {
+"funding": "Scholarships explained",
+"duration": "Enrolment status Full-time (30 credit points or more), or part-time (less than 30 credit points) in a semester- excluding the Summer semester"
+},
+"hash": "0d88e6d71b2ca929",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "61028552e4a3",
@@ -3392,7 +3742,7 @@
 "hash": "f8215943e1d69329",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3420,7 +3770,7 @@
 "hash": "e1dfa2da31e9e21b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3446,7 +3796,7 @@
 "hash": "b0f8a5f7d2d35243",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3473,7 +3823,7 @@
 "hash": "0d11af3f185ab358",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3499,7 +3849,7 @@
 "hash": "e6746511b0ae880e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3529,7 +3879,7 @@
 "hash": "83afff48d9a2dd9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3556,7 +3906,7 @@
 "hash": "ad4c88d24b63150f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3583,7 +3933,7 @@
 "hash": "01bcfd559f8cf13a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3736,7 +4086,7 @@
 "hash": "87741f213d296f1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -3847,7 +4197,7 @@
 "hash": "e6e8fcb878eff8bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -3873,7 +4223,7 @@
 "hash": "9a3d4e8d6144eb45",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -3901,7 +4251,7 @@
 "hash": "51d26e1c0d3d7b8c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -3929,7 +4279,7 @@
 "hash": "ba3e536f5395218a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -3961,7 +4311,7 @@
 "hash": "431a6f2dcddca374",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -3996,7 +4346,7 @@
 "hash": "6b63b0da58ef5582",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -4024,7 +4374,7 @@
 "hash": "fcd4a75dc16e62e1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -4053,7 +4403,7 @@
 "hash": "3fe1111caf95b91d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -4080,7 +4430,7 @@
 "hash": "2805dabe5dbb6e0d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -4109,7 +4459,7 @@
 "hash": "d6d83c5cf81c58a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -4196,7 +4546,7 @@
 "hash": "f311e5f213488023",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4221,7 +4571,7 @@
 "hash": "4686058a3e5ae648",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4253,7 +4603,7 @@
 "hash": "7e381c8a66d4f402",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4726,7 +5076,7 @@
 "hash": "7c357b264ada7d3f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -5288,7 +5638,7 @@
 "hash": "0b53a81e44527d7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5880,7 +6230,7 @@
 "hash": "b73d813e35a4c583",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -5935,7 +6285,7 @@
 "hash": "b02f9f694abcb93c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6666,7 +7016,7 @@
 "hash": "d83d72c002b7136a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -7379,7 +7729,7 @@
 "hash": "f331a19d4d71a751",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -7403,7 +7753,7 @@
 "hash": "45046382dc62be0c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -7429,7 +7779,7 @@
 "hash": "75928c313cf018f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -7456,7 +7806,7 @@
 "hash": "64e1eed38bb73710",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -7859,7 +8209,7 @@
 "hash": "27b470ebfc516b68",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -7887,7 +8237,7 @@
 "hash": "6fe9f38b04627010",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -8925,9 +9275,9 @@
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
-"id": "3b5bb3f1d24f",
-"url": "https://www.swinburne.edu.au/course/postgraduate/master-of-engineering-practice-master-of-construction-management-practice",
-"title": "Master of Engineering Practice/ Master of Construction Management Practice",
+"id": "9b7246e3d6fe",
+"url": "https://www.swinburne.edu.au/courses/applying/how-to-apply-local-postgraduate",
+"title": "Postgraduate Applications: How to Apply as a Local Student",
 "uni": "I57093077",
 "uni_name": "Swinburne University of Technology",
 "country": "AU",
@@ -8935,26 +9285,18 @@
 "degrees": [
 "masters"
 ],
-"subjects": [
-"engineering",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"The fee shown is the capped amount for 2027.",
-"Scholarship applications for 2026 and 2027 are open.",
-"24-February-2027"
-],
-"summary": "This dual masters enhances knowledge and provides continuing professional development in engineering and construction management. Guaranteed industry project.",
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Learn how to apply for a postgraduate course at Swinburne as a local student, from master degrees to graduate certificates and diplomas.",
 "facts": {
-"duration": "2 years full time or equivalent part time",
-"funding": "Fees & Scholarships"
+"funding": "Check your eligibility for Swinburne scholarships"
 },
-"hash": "41411c8a821c6968",
+"hash": "fbe1a568b8377777",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-20T18:44:18+00:00"
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "bf878be19649",
@@ -8978,7 +9320,7 @@
 "hash": "8697491e6a0c9f2b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9006,8 +9348,71 @@
 "hash": "39638e9f9831c6dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "bf31fff49ae1",
+"url": "https://www.swinburne.edu.au/courses/scholarships/swinburne-research-stipend-scholarships",
+"title": "Swinburne Research Stipend Scholarships",
+"uni": "I57093077",
+"uni_name": "Swinburne University of Technology",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"be currently enrolled in a Swinburne PhD or professional doctorate for less than two years at the closing date of the application round and have demonstrated outstanding progress in their doctoral studies",
+"Your referees must send their completed referee reports directly to HDRrefereereports@swin.edu.au by the scholarship round's closing date.",
+"Applications and referee reports must be received by the closing date to be considered.",
+"2027 application rounds"
+],
+"summary": "Swinburne Research Stipend (SRS) scholarships are awarded to candidates of exceptional research potential undertaking doctoral studies. The awards are provided to assist with general living costs. Tuition fees are also covered.",
+"facts": {
+"funding": "$35,500 per annum stipend",
+"duration": "Annual stipend of $35,500 (indexed) for up to three years (2026 rate) with possible six-month extension."
+},
+"hash": "6e373dd7333a7416",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "aead9e6e6db9",
+"url": "https://www.swinburne.edu.au/courses/scholarships/tuition-fee-scholarship",
+"title": "Tuition Fee Scholarship",
+"uni": "I57093077",
+"uni_name": "Swinburne University of Technology",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Friday 31 December 2027",
+"Closes 31 Dec 2027"
+],
+"summary": "Awarded to prospective international research students for a place in a Higher Degree by Research (HDR) program to cover tuition fees.",
+"facts": {
+"funding": "Scholarships available",
+"duration": "This scholarship covers the cost of research tuition fees up to a maximum of four years full-time equivalent for doctoral students and two years for research masters students."
+},
+"hash": "1684be025f43b947",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "92ea27bdc736",
@@ -9038,8 +9443,35 @@
 "hash": "562ad2f7a2403ada",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "7c4076dc42c6",
+"url": "https://www.westernsydney.edu.au/international/applying/fees-and-costs/scholarships/aus-access-scholarship",
+"title": "AUS Access Scholarship",
+"uni": "I63525965",
+"uni_name": "Western Sydney University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"commence a new program of study in 2025, 2026 or 2027 for the first time"
+],
+"summary": "Western Sydney University is offering the AUS Access Scholarship to eligible undergraduate and postgraduate students at our Western Sydney University Vietnam.",
+"facts": {
+"funding": "AUS Access Scholarship",
+"duration": "The AUS Access Scholarship is for students enrolling in 70 credit points or less, in eligible Western Sydney University undergraduate or postgraduate courses in Australia."
+},
+"hash": "62a01b79db59a57f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "83cf6f823e4d",
@@ -9066,7 +9498,7 @@
 "hash": "2de8cef36bb3a8da",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -9096,40 +9528,44 @@
 "hash": "6f17db3525dda8f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "8b1ea5c6ee1d",
-"url": "https://www.scu.edu.au/study/courses/graduate-diploma-in-business-1107295/2027",
-"title": "Graduate Diploma of Business – 2027",
+"id": "90f89fec5a15",
+"url": "https://www.scu.edu.au/study/courses/graduate-diploma-of-teaching-1108004/2027",
+"title": "Graduate Diploma of Teaching – 2027",
 "uni": "I66809481",
 "uni_name": "Southern Cross University",
 "country": "AU",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
 "subjects": [
+"education",
+"physical-sciences",
+"humanities",
 "business"
 ],
 "intake_2027": true,
 "snippets": [
-"Term 1 March 2027 Apply",
-"Term 3 July 2027 Apply",
-"Term 5 October 2027 Apply",
-"Term 3 June 2027 Apply"
+"The course is recognised in Western Australia until 30 June 2027. Students should review TRBWA registration requirements before applying.",
+"The Graduate Diploma of Teaching is recognised by the Teacher Registration Board of Western Australia (TRBWA) until 30 June 2027.",
+"After 30 June 2027, graduates may be eligible for Limited Registration in Western Australia.",
+"have achieved within (2) years of the proposed start date, International Language Testing System (IELTS) Academic test score minimum of 7.0 across all bands or approved equivalent as outlined in Rules Relating to Awards – Rule 2 – Section 2. Language requirements"
 ],
-"summary": "The business world is constantly evolving, with issues such as changing technology and increasing competition as factors in this process. As a business owner or professional, you need to understand the core business principles that help you succeed and stay ahead in today’s fast-paced world. This on",
+"summary": "Get an early start on your teaching career with the Graduate Diploma of Teaching. This course provides a flexible pathway for graduates of other disciplines who wish to become a teacher in either a primary or secondary school setting. The course develops evidence-based practice for a career where yo",
 "facts": {
 "duration": "1 year full-time; 2 years part-time",
-"funding": "Fees and scholarships"
+"funding": "Fees and scholarships",
+"language": "have completed approved qualifications where language of instruction was English as outlined in Rules Relating to Awards – Rule 2 – Section 2; or"
 },
-"hash": "91e51b7da20d38c9",
+"hash": "ce8c984f30169847",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "05b10e3750dd",
@@ -9161,7 +9597,7 @@
 "hash": "9fc6f0d5da92dcb3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9195,7 +9631,7 @@
 "hash": "73e3b295fad3f29e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9229,7 +9665,7 @@
 "hash": "2026683a96bd12e8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9259,7 +9695,7 @@
 "hash": "751ec178d90d43bc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9294,7 +9730,7 @@
 "hash": "23a505597755a6ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9327,7 +9763,7 @@
 "hash": "f58a3e1576e4beda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9349,10 +9785,10 @@
 ],
 "intake_2027": true,
 "snippets": [
-"have achieved within (2) years of the proposed start date, an overall score of 7.0, with no band below 7.0 in the English International English Language Test System (IELTS) test or approved equivalent as outlined in Rules Relating to Awards – Rule 2 – Section 2. To register as a teacher in Australia",
-"Failure to comply by the deadline will result in the cancellation of your Professional Experience, which means you will be withdrawn and not be permitted to continue in this unit.",
-"Failure to comply by the deadline will result in the cancellation of your WIL and you will not be permitted to continue in the unit.",
-"Term 1 March 2027 Apply"
+"As part of this process, Southern Cross University has submitted its Master of Teaching program to the NSW Education Standards Authority (NESA) for reaccreditation after the previous accreditation period ended on 31 December 2026. From 1 January 2027, the Primary and Secondary streams are listed as ",
+"An outcome is anticipated by April 2027. Subject to NESA approval, renewed accreditation is expected to apply retrospectively from 1 January 2027.",
+"Students commencing in 2027: Subject to successful reaccreditation, graduates who meet all program requirements, including the Literacy and Numeracy Test for Initial Teacher Education (LANTITE), will be eligible to apply for Provisional teacher accreditation in NSW.",
+"have achieved within (2) years of the proposed start date, an overall score of 7.0, with no band below 7.0 in the English International English Language Test System (IELTS) test or approved equivalent as outlined in Rules Relating to Awards – Rule 2 – Section 2. To register as a teacher in Australia"
 ],
 "summary": "Our two-year Master of Teaching program qualifies you to be a teacher in Australia, and many countries overseas. Teaching is a career in which you can make a positive and life-long impact on the lives of children and young people. You can choose to specialise in early childhood education, primary ed",
 "facts": {
@@ -9360,11 +9796,11 @@
 "funding": "Fees and scholarships",
 "language": "have completed approved qualifications where language of instruction was English as outlined in Rules Relating to Awards – Rule 2 – Section 2; or"
 },
-"hash": "a3b51d30074ae366",
+"hash": "9bfcb50a00ef4d28",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-20T18:44:18+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "e10966b2e1c5",
@@ -9399,7 +9835,7 @@
 "hash": "dd5403eb6ddc04cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9433,7 +9869,7 @@
 "hash": "69de2467b9d30d0e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9464,7 +9900,7 @@
 "hash": "36e4abe4209bd852",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9495,7 +9931,7 @@
 "hash": "c316a786b17b9a31",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9526,7 +9962,7 @@
 "hash": "9d262ac008977d12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9557,8 +9993,68 @@
 "hash": "4dd5ef05f52da7ef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "564d48984076",
+"url": "https://www.rmit.edu.au/scholarships/international-scholarships/rmit-vietnam-alumni-postgraduate-scholarship",
+"title": "RMIT Vietnam Alumni Postgraduate Scholarship",
+"uni": "I82951845",
+"uni_name": "RMIT University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Applications open"
+],
+"summary": "This scholarship is awarded to RMIT Vietnam alumni who will commence Master by Coursework program at RMIT Australia.",
+"facts": {
+"funding": "RMIT Vietnam Alumni Postgraduate Scholarship",
+"duration": "an undergraduate degree or postgraduate degree (including those who undertake exchange for up to 1 year in RMIT Melbourne campuses)"
+},
+"hash": "1b020ed040406a96",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "943edea797d3",
+"url": "https://www.rmit.edu.au/scholarships/international-scholarships/vietnam-postgraduate-pathway-scholarship",
+"title": "RMIT Vietnam Postgraduate Pathway Scholarship",
+"uni": "I82951845",
+"uni_name": "RMIT University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Applications open",
+"Applications close",
+"hold an offer for an eligible postgraduate program commencing in Semester 1 2027 or later",
+"The scholarship is available for eligible postgraduate degrees commencing in Semester 1 2027 or later."
+],
+"summary": "This scholarship offers a 20% tuition fee reduction on an eligible postgraduate coursework packaged with an RMIT bachelor degree.",
+"facts": {
+"funding": "RMIT Vietnam Postgraduate Pathway Scholarship"
+},
+"hash": "bf929fe0ebb6c480",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "3f4fe12627a0",
@@ -9585,7 +10081,7 @@
 "hash": "5f98486864a71d24",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9611,7 +10107,7 @@
 "hash": "31dfc59c0bd5dcba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9638,7 +10134,7 @@
 "hash": "e7d93b89b6148a5f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9666,7 +10162,7 @@
 "hash": "5e15168715daf441",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9783,7 +10279,7 @@
 "hash": "1e5f96eb973b456a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9814,7 +10310,7 @@
 "hash": "8b378714213e777c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9848,7 +10344,7 @@
 "hash": "716a1d6ff5d2b5d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9877,7 +10373,7 @@
 "hash": "1e6c5970e8afd250",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9904,7 +10400,7 @@
 "hash": "e77289ca7c247bc7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9930,7 +10426,7 @@
 "hash": "a935dc6d2227b323",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9959,7 +10455,7 @@
 "hash": "8059fdd46c9504b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9990,7 +10486,7 @@
 "hash": "eeb3d1d3a1193402",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]

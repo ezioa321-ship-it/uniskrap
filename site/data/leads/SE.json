@@ -167,7 +167,7 @@
 "hash": "f3778a01c8789232",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -196,7 +196,7 @@
 "hash": "fc11bb49c0443157",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -218,7 +218,7 @@
 "hash": "f25eaddfe29db5cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -482,33 +482,126 @@
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
-"id": "e06da2b01860",
-"url": "https://www.hhs.se/education/information/scholarships/gels-scholarship/application-and-admission",
-"title": "Application & admission – Handelshögskolan",
+"id": "b5e16fa723e9",
+"url": "https://www.hhs.se/education/new-student-2027/new-emba-participants",
+"title": "Welcome to the SSE MBA Executive Format – Handelshögskolan",
 "uni": "I180242103",
 "uni_name": "Stockholm School of Economics",
 "country": "SE",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
-"subjects": [],
+"subjects": [
+"business"
+],
 "intake_2027": false,
 "snippets": [
-"Step 1: Voluntary topic draft application (deadline: May 20, 2026)",
-"​​​​​​​​​​​​​​​​​Step 2: Voluntary application draft (deadline: October 7, 2026)",
-"Step 3: Final application (deadline: November 7, 2026)"
+"Deadline to upload the answers to the cases on Canvas:"
 ],
-"summary": "On this page, you will find more information about eligibility requirements and the application process for the GELS scholarship.",
+"summary": "Below, you will find general information about what to expect before, during, and after the program.",
 "facts": {
-"funding": "On this page, you will find more information about eligibility requirements and the application process for the GELS scholarship.",
-"duration": "​The project should be planned to be implemented during the year for which the scholarship is granted and must be completed within 18 months from the grant.​"
+"duration": "Citizens of countries that do not require a visa to enter Sweden may travel to Sweden and stay for up to three months within a one-year period without a visa, including for participation in the SSE MBA Executive Format."
 },
-"hash": "93c95b61706887c6",
+"hash": "34475de8f5bfa3c2",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "7197921af950",
+"url": "https://www.hhs.se/education/new-student-2027/new-msc-student",
+"title": "New MSc students 2027 – Handelshögskolan",
+"uni": "I180242103",
+"uni_name": "Stockholm School of Economics",
+"country": "SE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"New MSc students 2027",
+"If you require a residence permit to study in Sweden, you should submit your application through the Swedish Migration Agency website as soon as possible, and no later than June 1, 2027.",
+"The pre-registration for the program takes place online by filling out a form that will be available from June 1 to August 20, 2027. The link to the pre-registration form will be sent to you by email.",
+"February 28, 2027 | 10:30 - 12:00 | Sign up now!"
+],
+"summary": "Below, you will find all the practical information you need to prepare for your studies.",
+"facts": {
+"duration": "This permit is currently granted for up to 12 months.",
+"language": "Although all programs at SSE are taught entirely in English - and English is widely spoken throughout Sweden - many international students choose to learn some Swedish to feel more connected to everyday life in Stockholm and Swedish society."
+},
+"hash": "c9ef3bb87f533408",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "641771586ad2",
+"url": "https://www.hhs.se/education/new-student-2027/new-msc-student/msc-student-compass",
+"title": "MSc Student compass – Handelshögskolan",
+"uni": "I180242103",
+"uni_name": "Stockholm School of Economics",
+"country": "SE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"environment",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"The program starts in October, and application details will be shared at the beginning of the semester."
+],
+"summary": "It provides an overview of the program’s structure and content, what applies at SSE, and where to find more detailed information.",
+"facts": {
+"duration": "The SSE academic year consists of two semesters, fall (August–December) and spring (January–June), each worth 30 ECTS credits.",
+"language": "You do not need to speak Swedish to enroll in or succeed in the program, as all MSc courses at SSE are taught in English."
+},
+"hash": "a8b24632d63a03cc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "4b3c4c2e898d",
+"url": "https://www.hhs.se/education/new-student-2027/new-phd-student",
+"title": "New PhD students 2027 – Handelshögskolan",
+"uni": "I180242103",
+"uni_name": "Stockholm School of Economics",
+"country": "SE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"New PhD students 2027",
+"Please also note that student residence permits may begin as early as August 1, regardless of the official program start date."
+],
+"summary": "Below, you will find all the practical information you need to prepare for your studies.",
+"facts": {
+"duration": "As a PhD student, you may be granted a residence permit for up to four years at a time, depending on the validity period of your passport.",
+"funding": "All admitted PhD students receive a scholarship from SSE during the first two years of the program and are guaranteed continued funding throughout the PhD studies, conditional upon satisfactory academic performance.",
+"language": "Although all programs at SSE are taught entirely in English - and English is widely spoken throughout Sweden - many international students choose to learn some Swedish to feel more connected to everyday life in Stockholm and Swedish society."
+},
+"hash": "0a9c6305265e4150",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "d49434d3de17",
@@ -780,7 +873,7 @@
 "hash": "6f23a31855e30037",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -808,7 +901,7 @@
 "hash": "51dfc8c39c337c69",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -836,7 +929,7 @@
 "hash": "7f4b977acb71d807",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -862,8 +955,36 @@
 "hash": "c83760b0917c3b73",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "d32cd5d6cecb",
+"url": "https://www.oru.se/english/schools/medical-sciences/study/doctoral-education/i-want-to-apply-for-doctoral-education/doctoral-studies-with-externalother-types-of-funding/annons?jid=20260356",
+"title": "Doktorand vid Institutionen för medicinska vetenskaper / Doctoral student at the School of Medical Science – School of Medical Sciences",
+"uni": "I26437253",
+"uni_name": "Örebro University",
+"country": "SE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Sista dagen att ansöka inför antagningsseminarium under 2027:",
+"Last day for application for admission seminars in 2027:",
+"After the deadline for submission has passed and the application has been reviewed and is complete, you will be informed about exact starting time for your admission seminar."
+],
+"summary": "Här gör du din ansökan till utbildning på forskarnivå i följande ämnen: Medicinsk vetenskap med inriktning Biomedicin Kirurgi Medicin Observera att denna",
+"facts": {},
+"hash": "51dfc8c39c337c69",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "12afdd538483",
@@ -890,8 +1011,37 @@
 "hash": "7f4b977acb71d807",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "564b488aa385",
+"url": "https://www.oru.se/english/study/master-students/scholarships/ORUscholarship/scholarship-holder-nanduni",
+"title": "\"The application process for a scholarship was smooth and well-organised.\"",
+"uni": "I26437253",
+"uni_name": "Örebro University",
+"country": "SE",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [
+"I submitted my scholarship application documents to the university after receiving the selection results from UniversityAdmission.se, careful not to miss the deadline."
+],
+"summary": "Meet Nanduni Daluwatta, a 2025 alumn and former Örebro University scholarship recipient from the Master's programme in Sports Physiology and Medicine...",
+"facts": {
+"funding": "\"The application process for a scholarship was smooth and well-organised.\""
+},
+"hash": "8ac40e32d414e123",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "b53400304f9e",
@@ -1185,6 +1335,39 @@
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
+"id": "0560472db4b6",
+"url": "https://www.slu.se/en/student-web/studies/courses-and-programmes/course-search/kurser/t/theme-course-2027",
+"title": "Theme course 2027 – slu.se",
+"uni": "I298625061",
+"uni_name": "Swedish University of Agricultural Sciences",
+"country": "SE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"environment",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Theme course 2027",
+"LK0470, Theme course 2027, 15.0 Hp",
+"Valid from : Spring semester 2027 (2027-01-18)",
+"For the assessment of an independent project (degree project), the examiner may also allow a student to add supplemental information after the deadline for submission."
+],
+"summary": "SLU - Science and Education for Sustainable Life",
+"facts": {
+"duration": "Knowledge equivalent to 120 credits, of which 90 credits in one of the following subjects:"
+},
+"hash": "d76ef3f4071952a2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-14T09:14:20+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
 "id": "5a0aeeff9199",
 "url": "https://www.kau.se/en/research/doctoral-studies/graduate-programs/graduate-student-association/information-phd-students",
 "title": "INFORMATION FOR PHD STUDENTS",
@@ -1294,39 +1477,6 @@
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
-"id": "0560472db4b6",
-"url": "https://www.slu.se/en/student-web/studies/courses-and-programmes/course-search/kurser/t/theme-course-2027",
-"title": "Theme course 2027 – slu.se",
-"uni": "I4405263100",
-"uni_name": "Swedish University of Agricultural Sciences, Alnarp",
-"country": "SE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"environment",
-"humanities"
-],
-"intake_2027": true,
-"snippets": [
-"Theme course 2027",
-"LK0470, Theme course 2027, 15.0 Hp",
-"Valid from : Spring semester 2027 (2027-01-18)",
-"For the assessment of an independent project (degree project), the examiner may also allow a student to add supplemental information after the deadline for submission."
-],
-"summary": "SLU - Science and Education for Sustainable Life",
-"facts": {
-"duration": "Knowledge equivalent to 120 credits, of which 90 credits in one of the following subjects:"
-},
-"hash": "d76ef3f4071952a2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
 "id": "95a073d198dc",
 "url": "https://www.umu.se/en/student/your-studies/degree/apply-for-your-degree",
 "title": "Apply for your degree",
@@ -1349,7 +1499,7 @@
 "hash": "0c6c18cbebe80bea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-22T21:42:43+00:00"
 },
 {
@@ -1383,7 +1533,7 @@
 "hash": "f9a8b526289e8b9d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1417,7 +1567,7 @@
 "hash": "e7b4ecf17458cfb1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1451,7 +1601,7 @@
 "hash": "4693a4ffa8e26453",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1477,7 +1627,7 @@
 "hash": "953134206aeb54aa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1511,7 +1661,7 @@
 "hash": "6bffa15a8ee72eb9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1544,7 +1694,7 @@
 "hash": "3337d48d9c4ff17c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1578,7 +1728,7 @@
 "hash": "91eb9116c4926400",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1612,7 +1762,7 @@
 "hash": "039d23a83480b86b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1646,7 +1796,7 @@
 "hash": "315048f70c0a73ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1679,7 +1829,7 @@
 "hash": "fc65be5917503ef1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1714,7 +1864,7 @@
 "hash": "219265e2a11bf6be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1749,7 +1899,7 @@
 "hash": "85dd6880b88eeaa7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]

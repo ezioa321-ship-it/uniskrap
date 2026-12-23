@@ -12,17 +12,15 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": true,
-"snippets": [
-"令和９（2027）年度金沢大学法科大学院入学試験（C日程）合格者発表"
-],
+"intake_2027": false,
+"snippets": [],
 "summary": "「学びたい」が叶う総合大学として、多様な入試制度と経過選択制を採用、大学院までの充実した学修支援があり、キャリアサポートにより高い就職率を維持しています。",
 "facts": {},
-"hash": "7f4a40091a59d765",
+"hash": "c839431c71a65513",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-22T07:03:47+00:00"
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "3bfef0736817",
@@ -578,6 +576,32 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "34314489515f",
+"url": "https://www.hiroshima-u.ac.jp/en/schools/graduate",
+"title": "Graduate Schools",
+"uni": "I113306721",
+"uni_name": "Hiroshima University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"engineering",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Graduate level studies at Hiroshima University consist of 4 graduate schools including Education, Biomedical & Health Sciences, Engineering, and many other majors.",
+"facts": {},
+"hash": "7163703e77badf8c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "d5b91f6fd2de",
 "url": "https://www.okinawa-nurs.ac.jp/daigakuin/admission",
 "title": "教育方針（ポリシー） – 沖縄県立看護大学",
@@ -773,7 +797,7 @@
 "hash": "ade5ab22b1093b9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -798,7 +822,7 @@
 "hash": "4fdc6a7375f37286",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -822,7 +846,7 @@
 "hash": "f8d3b6554817b06e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -849,7 +873,7 @@
 "hash": "f9c8b669b72a1a2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1188,7 +1212,7 @@
 "hash": "3c6a941edfb9ed99",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1966,7 +1990,7 @@
 "hash": "c3ac45d411ae20dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2201,6 +2225,80 @@
 "first_seen": "2026-12-15T07:55:36+00:00",
 "last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "f51ceeaaf41f",
+"url": "https://www.kyushu-u.ac.jp/en/admission",
+"title": "入試・入学 Admissions",
+"uni": "I135598925",
+"uni_name": "Kyushu University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Enroll at any of our undergraduate schools for programs taught in Japanese, or consider applying to one of our several programs taught entirely in English.",
+"facts": {
+"language": "Enroll at any of our undergraduate schools for programs taught in Japanese, or consider applying to one of our several programs taught entirely in English.",
+"duration": "Check details about admissions on the respective school's website or explore options for enrolling as a one-year research student here.",
+"funding": "Tuition, Fees, & Scholarships"
+},
+"hash": "ca79ac4059e8f1dd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "ebe7d37a6696",
+"url": "https://www.kyushu-u.ac.jp/en/admission/entrance",
+"title": "Graduate Admissions",
+"uni": "I135598925",
+"uni_name": "Kyushu University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"funding": "Tuition, Fees, & Scholarships"
+},
+"hash": "92a5c2569059ffef",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "562e49928229",
+"url": "https://www.kyushu-u.ac.jp/en/admission/fees/scholarship",
+"title": "Tuition, Fees, & Scholarships",
+"uni": "I135598925",
+"uni_name": "Kyushu University",
+"country": "JP",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The State Scholarship Study Abroad Program for Graduate Studies at the China National University of Construction by the Chinese Scholarship Council",
+"facts": {
+"funding": "Tuition, Fees, & Scholarships"
+},
+"hash": "261f76422cd490c5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "cb7f60c05caa",
@@ -2456,7 +2554,7 @@
 "hash": "ba456ccbe6bfd8b8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2880,7 +2978,7 @@
 "hash": "6b49089b93e29854",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2902,7 +3000,7 @@
 "hash": "bb2730619db734fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2924,7 +3022,7 @@
 "hash": "d040091cc87fb3c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2946,7 +3044,7 @@
 "hash": "bb1b8113c5b6e3d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2970,7 +3068,7 @@
 "hash": "d495b8e41b9e67ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2992,7 +3090,7 @@
 "hash": "29b79c1b22150f14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3014,7 +3112,7 @@
 "hash": "5c4480522263a654",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3131,7 +3229,7 @@
 "hash": "967f0f9dadaea978",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3156,7 +3254,7 @@
 "hash": "16033d6c83fc0e30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3181,7 +3279,7 @@
 "hash": "eb364416df1da0ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4086,7 +4184,7 @@
 "hash": "d646ddf9ae11db2a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -5965,7 +6063,7 @@
 "hash": "5e2f7a81f9d9f582",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -5990,7 +6088,7 @@
 "hash": "d5ca86b070b96c59",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -6590,31 +6688,6 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "f81f1d62b228",
-"url": "https://www.keio.ac.jp/ja/admissions/grad",
-"title": "大学院入学案内 – 慶應義塾",
-"uni": "I203951103",
-"uni_name": "Keio University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"2027（令和9）年度修士課程及び専門職学位課程 進学予定者に係る日本学生支援機構第一種奨学金（授業料後払い制度を含む）「特に優れた業績による返還免除内定候補者」の募集について"
-],
-"summary": "",
-"facts": {},
-"hash": "d52241a5d6830570",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
 "id": "17e1e7ff59b2",
 "url": "https://www.ompu.ac.jp/admission/graduate/medical/admission.html",
 "title": "医学専攻博士課程 2027年4月入学 入学試験情報 – 大阪医科薬科大学",
@@ -6830,7 +6903,7 @@
 "hash": "9154013d232a6d26",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -6858,7 +6931,7 @@
 "hash": "2bb99da7b45fe97f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -6885,7 +6958,7 @@
 "hash": "b92913c85dfafe05",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -6910,7 +6983,7 @@
 "hash": "fd5c7b783c008e87",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -6938,7 +7011,7 @@
 "hash": "43834084b1bd4a3c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9514,7 +9587,7 @@
 "hash": "72dcaaeee051cb5b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -9769,7 +9842,7 @@
 "hash": "24023bcc882c8c3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -9791,7 +9864,7 @@
 "hash": "515dc2eca9cced03",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -9813,7 +9886,7 @@
 "hash": "a7b5c614b3bc0080",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -9835,7 +9908,7 @@
 "hash": "7ee23122419e1ceb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -9857,7 +9930,7 @@
 "hash": "72252d927b01f8bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -9879,7 +9952,7 @@
 "hash": "f33713c630402015",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -10700,7 +10773,7 @@
 "hash": "48e0c50f12b4ad0f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -10722,7 +10795,7 @@
 "hash": "542a59b0508df0f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -10745,7 +10818,7 @@
 "hash": "c445462fe8411a83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -10767,29 +10840,7 @@
 "hash": "223db4915a5ce6ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "aba9a8091f9c",
-"url": "https://www.nagoya-cu.ac.jp/admissions/graduate/phar",
-"title": "薬学研究科 – 入試情報",
-"uni": "I33858575",
-"uni_name": "Nagoya City University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "公立大学法人名古屋市立大学の公式ホームページです。大学案内、入試情報、学部・大学院、図書館、教育・学生生活、就職、研究、産学官連携、社会貢献、国際交流・留学などの情報を掲載しています。",
-"facts": {},
-"hash": "a118170951290c15",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -10812,7 +10863,7 @@
 "hash": "d755f0ac30b27af6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -11947,7 +11998,7 @@
 "hash": "a4b6c3b7c8c8b039",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -11978,7 +12029,7 @@
 "hash": "de4d189fb32582df",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -12006,7 +12057,7 @@
 "hash": "e7972e2a0418c68c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -12033,7 +12084,7 @@
 "hash": "1f6d1ed03a13633e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -12059,7 +12110,7 @@
 "hash": "01e36d143a2a0d89",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -12088,7 +12139,7 @@
 "hash": "678fb1c5af2ba8cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -12118,7 +12169,7 @@
 "hash": "fef1bb4dd6d17797",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -12149,7 +12200,7 @@
 "hash": "2d20e35f68c315d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -12656,7 +12707,7 @@
 "hash": "6c6f73ea3fb3514e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -12941,7 +12992,7 @@
 "hash": "6907e50dab7170d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -13832,6 +13883,31 @@
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
+"id": "4f1350187816",
+"url": "https://www.gifu-u.ac.jp/admission/rs/rs.html",
+"title": "研究生について – 入試・入学案内",
+"uni": "I42405503",
+"uni_name": "Gifu University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"令和9年度(2027)（予定）納入期日"
+],
+"summary": "岐阜大学公式サイトです。大学案内、学部・大学院案内、附属施設、教育研究やイベント情報など、岐阜大学の情報をお届けします。",
+"facts": {},
+"hash": "26a36b4b5b12df06",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
 "id": "33f543ae2dae",
 "url": "https://kaishi-pu.ac.jp/admissions/business",
 "title": "事業創造学部 受験生応援サイト – 【公式】開志専門職大学｜ビジネス・起業・IoT・データサイエンス・アニメ・マンガのプロになる。",
@@ -14344,7 +14420,7 @@
 "hash": "d94462101ae1e87c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -14366,7 +14442,7 @@
 "hash": "3245ffe456bb5712",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -14388,7 +14464,7 @@
 "hash": "9e65131ef3e899e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -14410,7 +14486,7 @@
 "hash": "8038293e3a3d1fa0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -14432,7 +14508,7 @@
 "hash": "ce5376d2110dfb33",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -14454,7 +14530,7 @@
 "hash": "381e252fd707ae9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -15736,8 +15812,38 @@
 "hash": "978194192186eefa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "8a5badacd247",
+"url": "https://en.nagoya-u.ac.jp/admissions/financial/tuition",
+"title": "Tuition fees",
+"uni": "I60134161",
+"uni_name": "Nagoya University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"If you take a leave of absence or withdraw from the University, the payment Deadline will be different from the above.",
+"Payment deadline is the initial month of the planned enrollment period or the month enrollment is approved.",
+"Q2: Can I receive a document stating the amount of tuition and payment deadline?",
+"Q8: I was unable to pay the tuition fee by the payment deadline."
+],
+"summary": "Study in Japan's fourth largest city, and home to some of its most well-known companies—all without the Tokyo prices and Kyoto crowds.",
+"facts": {},
+"hash": "0d99f472820c5c85",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "cc711b1077ba",
@@ -15758,7 +15864,7 @@
 "hash": "292c085a6f42df12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -15786,7 +15892,7 @@
 "hash": "1a3591cf1a0c2017",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -15813,7 +15919,7 @@
 "hash": "9af51a460fbd93c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -16061,7 +16167,7 @@
 "hash": "5a602057fc8b4378",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -16086,7 +16192,7 @@
 "hash": "09b2a81bd95bd410",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -16108,7 +16214,7 @@
 "hash": "1025045a40c0966f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -16227,7 +16333,7 @@
 "hash": "aab25365be5a3cd2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -16250,13 +16356,13 @@
 "hash": "c37bec81bb08c0f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "15c130075450",
-"url": "https://www.niigata-u.ac.jp/admissions/graduate/policy/health",
-"title": "保健学研究科 – アドミッション・ポリシー",
+"id": "367bcda239d7",
+"url": "https://www.niigata-u.ac.jp/admissions/graduate/policy/modern",
+"title": "現代社会文化研究科 – アドミッション・ポリシー",
 "uni": "I71395657",
 "uni_name": "Niigata University",
 "country": "JP",
@@ -16268,13 +16374,35 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"summary": "看護学分野（博士前期課程） 教育理念・目標 保健学は，人々の健康，疾病並びに障害を研究し，健康と福祉の向上に寄与することを追求する学問であり，医学や医療学だけでなく，社会学，心理学，社会福祉学及び理工学などを包括する総合 […]",
+"summary": "現代文化専攻（博士前期課程） 社会文化専攻（博士前期課程） 法政社会専攻（博士前期課程） 経済経営専攻（博士前期課程） 人間形成研究専攻（博士後期課程） 共生文化研究専攻（博士後期課程） 共生社会研究専攻（博士後期課程） […]",
 "facts": {},
-"hash": "eca935db3a7b4220",
+"hash": "15c06a837adcdd7e",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "7a4b2e92be17",
+"url": "https://www.niigata-u.ac.jp/admissions/graduate/policy/sougou",
+"title": "総合学術研究科 – アドミッション・ポリシー",
+"uni": "I71395657",
+"uni_name": "Niigata University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "１．求める人材像 【総合学術研究科（修士課程）】 本課程での学修を通して高度な専門知識を涵養した上で、ライフ・イノベーションのフロントランナーとして、異分野との融合を通じて新たな知識や価値を創造し、社会課題の解決や真理の […]",
+"facts": {},
+"hash": "7c05e0f93f363df5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "67d57dcdc947",
@@ -16295,7 +16423,7 @@
 "hash": "67db9190f849bc40",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -16680,7 +16808,7 @@
 "hash": "9946fb52b57af776",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -16703,7 +16831,7 @@
 "hash": "da030564f7e45b35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -16725,7 +16853,7 @@
 "hash": "e4a80299b458ad19",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -16755,7 +16883,7 @@
 "hash": "e9ccaa2961f18ec0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -16963,7 +17091,7 @@
 "hash": "7a514e9f66cad528",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -16985,7 +17113,7 @@
 "hash": "7d580c55ff206f93",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -17008,7 +17136,7 @@
 "hash": "6a0f734b29604278",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -17030,7 +17158,7 @@
 "hash": "70c6eef9a5144627",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -18078,7 +18206,7 @@
 "hash": "638ba0f720a8e89d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18101,7 +18229,7 @@
 "hash": "6f3ba85397ab79e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18125,51 +18253,6 @@
 "first_seen": "2026-12-18T13:05:09+00:00",
 "last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
-},
-{
-"id": "ae6b3448064e",
-"url": "https://www.tuat.ac.jp/admission/nyushi_daigakuin/admission_policy",
-"title": "アドミッション・ポリシー – 大学院：入試情報",
-"uni": "I92614990",
-"uni_name": "Tokyo University of Agriculture and Technology",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "20世紀の社会と科学技術が顕在化させた「持続発展可能な社会の実現」に向けた課題を正面から受け止め、農学、工学およびその融合領域における自由な発想に基づく教育研究を通して、世界の平和と社会や自然環境と調和した科学技術の進展に貢献するとともに、課題解決とその実現を担う人材の育成と知の創造に邁進することを基本理念としています。この基本理念を「使命志向型教育研究－美しい地球持続のための全学的努力」（MORE SENSE：Mission Oriented Research and Education giving Synergy in Endeavors toward a Sustainable Ear",
-"facts": {},
-"hash": "0324fcec7e19b4e1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "336c11677d97",
-"url": "https://www.tuat.ac.jp/admission/nyushi_daigakuin/admission_policy/base",
-"title": "生物システム応用科学府アドミッション・ポリシー – アドミッション・ポリシー",
-"uni": "I92614990",
-"uni_name": "Tokyo University of Agriculture and Technology",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "1acf3ef385dd7164",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "de720e694fde",
@@ -18260,6 +18343,32 @@
 "first_seen": "2026-12-18T13:05:09+00:00",
 "last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "a62954a8f2bb",
+"url": "https://www.kumamoto-u.ac.jp/nyuushi/whatnew/oshirase/admission-kumamoto.u",
+"title": "インターネット入学手続【Internet admission and registration】 – 熊本大学",
+"uni": "I96036126",
+"uni_name": "Kumamoto University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Admission Guidebook（2027 Academic Year）【Last Updated: 26 November 2026】"
+],
+"summary": "English explanation ( for graduate students only ) is at the bottom of the page.",
+"facts": {},
+"hash": "297db70f3888e070",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "6d735c464034",

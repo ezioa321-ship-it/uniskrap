@@ -22,7 +22,7 @@
 "hash": "c02312fd2b620297",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -53,7 +53,7 @@
 "hash": "95873b266acff619",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -82,7 +82,7 @@
 "hash": "4864ba083732b13a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -110,7 +110,7 @@
 "hash": "65e822dc14caee2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -142,7 +142,7 @@
 "hash": "0ff8391a5cf40617",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -173,7 +173,7 @@
 "hash": "c82dc4aff9ed0488",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -197,58 +197,78 @@
 "hash": "53d31f6cb2db29b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "73a43d6fe6b6",
-"url": "https://www.sdu.dk/da/forskning/phd/phd_humaniora/bliv-phd",
-"title": "Ph.d.-udannelsen ved Det Humanistiske Fakultet",
-"uni": "I177969490",
-"uni_name": "University of Southern Denmark",
+"id": "8a48fdc77977",
+"url": "https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-department-strategy-and-innovation-2027",
+"title": "PhD in Department of Strategy and Innovation 2027",
+"uni": "I180519160",
+"uni_name": "Copenhagen Business School",
 "country": "DK",
 "kind": "admission",
 "degrees": [
 "doctoral"
 ],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Ph.d.-uddannelsen er en forskeruddannelse, der på højeste internationale niveau kvalificerer den ph.d.-studerende til selvstændigt at varetage forsknings-, formidlings- og undervisningsopgaver.",
+"subjects": [
+"business",
+"social-sciences",
+"humanities",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"Application deadline",
+"10 February 2027",
+"Expected starting date is 1 September 2027.",
+"Copenhagen Business School must receive all application material, including all appendices by the application deadline."
+],
+"summary": "Copenhagen Business School invites applications for a number of vacant PhD scholarships at the Department of Strategy and Innovation.",
 "facts": {
-"duration": "Uddannelsen er normeret til 180 ECTS-point, hvilket svarer til 3 års fuldtidsstudium.",
-"funding": "Uanset om dit stipendium er eksternt eller privat finansieret, eller du er ansat som ph.d.-studerende på SDU, bliver du tilknyttet et af de to humanistiske institutter, og får mindst én vejleder fra pågældende institut."
+"funding": "Copenhagen Business School invites applications for a number of vacant PhD scholarships at the Department of Strategy and Innovation.",
+"duration": "The three-year PhD program at CBS allows you to conduct research under the supervision of CBS professors, supported by research training courses."
 },
-"hash": "9870e6ca1e6268b1",
+"hash": "7f0c8db859e22098",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
-"id": "9f077533feb6",
-"url": "https://www.sdu.dk/en/forskning/phd/phd_humaniora/bliv-phd",
-"title": "About the PhD programme",
-"uni": "I177969490",
-"uni_name": "University of Southern Denmark",
+"id": "9c9d073869fe",
+"url": "https://www.cbs.dk/om-cbs/job-og-karriere/ledige-stillinger/phd-department-strategy-and-innovation-2027",
+"title": "PhD in Department of Strategy and Innovation 2027",
+"uni": "I180519160",
+"uni_name": "Copenhagen Business School",
 "country": "DK",
 "kind": "admission",
 "degrees": [
 "doctoral"
 ],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Learn more about the PhD programme at The Faculty of Humanities at SDU",
+"subjects": [
+"business",
+"social-sciences",
+"humanities",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"10. februar 2027",
+"Expected starting date is 1 September 2027.",
+"Copenhagen Business School must receive all application material, including all appendices by the application deadline.",
+"All applicants will be notified of their status in the recruitment process shortly after the application deadline."
+],
+"summary": "Copenhagen Business School invites applications for a number of vacant PhD scholarships at the Department of Strategy and Innovation.",
 "facts": {
-"duration": "The programme is worth 180 ECTS credits, which corresponds to three years of full-time study.",
-"funding": "Whether your scholarship is externally or privately funded or you are employed as a PhD fellow at SDU, you will be affiliated with one of the two humanities departments and will have at least one supervisor from that department."
+"funding": "Copenhagen Business School invites applications for a number of vacant PhD scholarships at the Department of Strategy and Innovation.",
+"duration": "The three-year PhD program at CBS allows you to conduct research under the supervision of CBS professors, supported by research training courses."
 },
-"hash": "3a6723b1c2dfe9fd",
+"hash": "0e85d3fa692589fa",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"first_seen": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-23T19:15:13+00:00",
+"last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
 "id": "39aa15880a53",
