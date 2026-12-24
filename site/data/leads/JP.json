@@ -620,7 +620,7 @@
 "hash": "be8a354040e545d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -642,7 +642,7 @@
 "hash": "be8a354040e545d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -664,7 +664,7 @@
 "hash": "be8a354040e545d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -686,7 +686,7 @@
 "hash": "be8a354040e545d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -928,7 +928,7 @@
 "hash": "ba1cbd31f5d0cf8b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -960,8 +960,33 @@
 "hash": "05583905d7d17ca8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "011da36fad20",
+"url": "http://www.grips.ac.jp/en/admissions/bulletin-1",
+"title": "GRIPS Bulletin (Student Life Guide)",
+"uni": "I116292333",
+"uni_name": "National Graduate Institute for Policy Studies",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "GRIPS is a graduate school in Tokyo that offers MA & PhD programs taught in English on public policy, development, economics, political science, international relations, and operations research, etc. Full scholarships are available. On- and off-campus interaction with Japanese students who share the",
+"facts": {
+"funding": "Admissions / Scholarships"
+},
+"hash": "65212978eac582c5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "03480c0e098d",
@@ -987,7 +1012,7 @@
 "hash": "12986adc4eadd8e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1018,7 +1043,7 @@
 "hash": "b45d9de93668ebd0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1044,7 +1069,7 @@
 "hash": "820886488dd857cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1068,7 +1093,7 @@
 "hash": "599f978bba24b30d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1095,33 +1120,7 @@
 "hash": "270449e0345947f2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "31d1f53aad21",
-"url": "http://www.grips.ac.jp/en/admissions/prearrival",
-"title": "Pre-arrival FAQs",
-"uni": "I116292333",
-"uni_name": "National Graduate Institute for Policy Studies",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "GRIPS is a graduate school in Tokyo that offers MA & PhD programs taught in English on public policy, development, economics, political science, international relations, and operations research, etc. Full scholarships are available. On- and off-campus interaction with Japanese students who share the",
-"facts": {
-"funding": "Admissions / Scholarships",
-"duration": "Leasing agreements are drawn up for a one-year period, and room changes (e.g."
-},
-"hash": "683b9e4ff8c79455",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1427,7 +1426,7 @@
 "hash": "a6b8d396b72c60d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1455,7 +1454,7 @@
 "hash": "ae8e9a226fd1d86b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1962,7 +1961,7 @@
 "hash": "3ab335ca019aa35d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2748,6 +2747,28 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "aa06eca4de75",
+"url": "https://www.usp.ac.jp/english/admission/adm",
+"title": "Admission for International Students",
+"uni": "I139159150",
+"uni_name": "University of Shiga Prefecture",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "* In order to apply to Privately Financed International Student Examination at the University of Shiga Prefecture, an applicant must have completed a total of 12 years of primary and secondary education abroad and taken the EJU (Examination for Japanese University Admission for International Student",
+"facts": {},
+"hash": "0a181b96cce6c442",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
 "id": "8172395bd39b",
 "url": "https://osaka-kyoiku.ac.jp/academic/graduate_school/rengokyoshoku",
 "title": "大学院連合教職実践研究科（連合教職大学院） – 国立大学法人 大阪教育大学",
@@ -2764,11 +2785,11 @@
 "snippets": [],
 "summary": "大学院連合教職実践研究科（連合教職大学院）のページです。（国立大学法人大阪教育大学の公式ウェブページ）",
 "facts": {},
-"hash": "29ef82b9c9c3c98b",
+"hash": "e34476392f010f31",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "61a5fdfbac08",
@@ -2786,11 +2807,11 @@
 "snippets": [],
 "summary": "教育学研究科（修士課程）のページです。（国立大学法人大阪教育大学の公式ウェブページ）",
 "facts": {},
-"hash": "1896edec852f5890",
+"hash": "c56decc8c21b0216",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "a348b15d5731",
@@ -3468,7 +3489,7 @@
 "hash": "4c1fddc449531c59",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -3491,7 +3512,7 @@
 "hash": "d58a3a204663c467",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4539,7 +4560,7 @@
 "hash": "c03841f31a9777b5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4563,7 +4584,7 @@
 "hash": "1c899c5db23f7827",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4586,7 +4607,7 @@
 "hash": "96046b24f50629b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4609,8 +4630,56 @@
 "hash": "861befc593d1dc3c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "72de9c1233a1",
+"url": "https://www.kitakyu-u.ac.jp/department/graduate/law",
+"title": "法学研究科 – 公立大学法人北九州市立大学",
+"uni": "I17056963",
+"uni_name": "The University of Kitakyushu",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "法学研究科のオリジナルサイト 基本データ 教育目的 アドミッションポリシー（...",
+"facts": {},
+"hash": "85e30b213bfcea16",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "75ab71f780b9",
+"url": "https://www.kitakyu-u.ac.jp/department/graduate/mba",
+"title": "マネジメント研究科 – 公立大学法人北九州市立大学",
+"uni": "I17056963",
+"uni_name": "The University of Kitakyushu",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "マネジメント研究科（ビジネススクール） マネジメント研究科オリジナルサイトはこち...",
+"facts": {},
+"hash": "17090b9cf93a9d54",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "2fae9dca8f1d",
@@ -4974,7 +5043,7 @@
 "hash": "aa9904b7e739da61",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -5084,7 +5153,7 @@
 "hash": "a334d1c6c2781124",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -5107,7 +5176,7 @@
 "hash": "3d1431aaea814c94",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -5667,7 +5736,7 @@
 "hash": "b14a31707bc6b2a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -6184,7 +6253,7 @@
 "hash": "66c7226e93c955f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -6207,7 +6276,7 @@
 "hash": "9a5df047c3bd53c9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -6230,7 +6299,7 @@
 "hash": "d40c3a90342cf892",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -6382,190 +6451,6 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "87bc488d57c4",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_2027-2",
-"title": "令和９年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I200684654",
-"uni_name": "Ishikawa Prefectural University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "577e8a2fef5cab72",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "5f980f6c855e",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2020",
-"title": "令和2年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I200684654",
-"uni_name": "Ishikawa Prefectural University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "4d01b4846463d2fd",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "15c5f4f49e6a",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2021",
-"title": "令和3年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I200684654",
-"uni_name": "Ishikawa Prefectural University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "c1701c802c407334",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "b708697a84bf",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2022",
-"title": "令和4年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I200684654",
-"uni_name": "Ishikawa Prefectural University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "40c6d2f65e1961a0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "ea393a28d1e0",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2023",
-"title": "令和５年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I200684654",
-"uni_name": "Ishikawa Prefectural University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "a70b254bce615399",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "9def7232c34a",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2024",
-"title": "令和６年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I200684654",
-"uni_name": "Ishikawa Prefectural University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "d2dfea089020f7c4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "2c307b5b8962",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2025",
-"title": "令和７年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I200684654",
-"uni_name": "Ishikawa Prefectural University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "58c51024b504960d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "2679d7d88fc7",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2026",
-"title": "令和８年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I200684654",
-"uni_name": "Ishikawa Prefectural University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "9210d2c0c6f0e032",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "a3aac4ab819a",
@@ -7823,7 +7708,7 @@
 "hash": "3099aa31e0138487",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -8988,7 +8873,7 @@
 "hash": "299a9e590eb65fe9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -9010,7 +8895,7 @@
 "hash": "b9b9e440c2cbcdde",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -11195,7 +11080,7 @@
 "hash": "f64d48dfb9b4f704",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -11218,53 +11103,7 @@
 "hash": "1d68b150016bb19b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "d844a10e9957",
-"url": "https://www.kochi-tech.ac.jp/admission/r_public",
-"title": "合格発表 – 合格発表",
-"uni": "I35568498",
-"uni_name": "Kochi University of Technology",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "合格発表。令和9年度入学試験 合格発表 ・ 令和９年度大学院春季入学Ⅱ期募集 修士課程...。",
-"facts": {},
-"hash": "e6b2ba7b3892a109",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "b618707ef910",
-"url": "https://www.kochi-tech.ac.jp/admission/r_public/index.html",
-"title": "合格発表 – 合格発表",
-"uni": "I35568498",
-"uni_name": "Kochi University of Technology",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "合格発表。令和9年度入学試験 合格発表 ・ 令和９年度大学院春季入学Ⅱ期募集 修士課程...。",
-"facts": {},
-"hash": "e6b2ba7b3892a109",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -11647,7 +11486,7 @@
 "hash": "58b4ff77b42f6691",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -11669,7 +11508,7 @@
 "hash": "9a647db9d34f270a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12972,7 +12811,7 @@
 "hash": "6a5e094b60cf53c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -12994,7 +12833,7 @@
 "hash": "8e6f0c3cbbc585a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -13368,7 +13207,7 @@
 "hash": "b5226bee7e8ee568",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -13391,7 +13230,7 @@
 "hash": "088e6f218b209c68",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -13413,7 +13252,7 @@
 "hash": "692692daf570a9fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -13628,7 +13467,7 @@
 "hash": "7f07d5aacb14d267",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -13984,7 +13823,7 @@
 "hash": "8f1f87644f05d875",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -14949,7 +14788,7 @@
 "hash": "706b95768c77fd84",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -14971,7 +14810,7 @@
 "hash": "a42773585aa08a39",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -15043,6 +14882,72 @@
 "first_seen": "2026-12-22T21:39:18+00:00",
 "last_checked": "2026-12-22T21:39:18+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
+},
+{
+"id": "be2f8eb41a60",
+"url": "https://www.iae.kyoto-u.ac.jp/prospective-students/admissions",
+"title": "京都大学 エネルギー理工学研究所",
+"uni": "I4405263917",
+"uni_name": "Institute of Advanced Energy, Kyoto University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Institute of Advanced Energy (IAE) is an affiliate of Kyoto University, and does not have an admission policy of its own.",
+"facts": {},
+"hash": "88a8c392dd31eabd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "08cf7d4a0ffe",
+"url": "https://www.iae.kyoto-u.ac.jp/researcher-en/researchvideos/graduate_admissions_seminar",
+"title": "Kyoto University Graduate Admissions Seminar – Life Science & Energy Science",
+"uni": "I4405263917",
+"uni_name": "Institute of Advanced Energy, Kyoto University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "8a946b1c95f46b90",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "4c9a932eea95",
+"url": "https://www.iae.kyoto-u.ac.jp/researcher/organization/researchvideos/graduate_admissions_seminar",
+"title": "Kyoto University Graduate Admissions Seminar – Life Science & Energy Science",
+"uni": "I4405263917",
+"uni_name": "Institute of Advanced Energy, Kyoto University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "8a946b1c95f46b90",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "d6a3c1585c68",
@@ -15154,7 +15059,7 @@
 "hash": "890bee9694394234",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -15616,6 +15521,190 @@
 "first_seen": "2026-12-20T23:49:36+00:00",
 "last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
+},
+{
+"id": "87bc488d57c4",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_2027-2",
+"title": "令和９年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I4405287648",
+"uni_name": "Ishikawa Public University Corporation",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "577e8a2fef5cab72",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "5f980f6c855e",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2020",
+"title": "令和2年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I4405287648",
+"uni_name": "Ishikawa Public University Corporation",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "4d01b4846463d2fd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "15c5f4f49e6a",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2021",
+"title": "令和3年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I4405287648",
+"uni_name": "Ishikawa Public University Corporation",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "c1701c802c407334",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "b708697a84bf",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2022",
+"title": "令和4年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I4405287648",
+"uni_name": "Ishikawa Public University Corporation",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "40c6d2f65e1961a0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "ea393a28d1e0",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2023",
+"title": "令和５年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I4405287648",
+"uni_name": "Ishikawa Public University Corporation",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "a70b254bce615399",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "9def7232c34a",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2024",
+"title": "令和６年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I4405287648",
+"uni_name": "Ishikawa Public University Corporation",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "d2dfea089020f7c4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "2c307b5b8962",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2025",
+"title": "令和７年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I4405287648",
+"uni_name": "Ishikawa Public University Corporation",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "58c51024b504960d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "2679d7d88fc7",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2026",
+"title": "令和８年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I4405287648",
+"uni_name": "Ishikawa Public University Corporation",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "9210d2c0c6f0e032",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "cb86a132afcf",
@@ -16091,7 +16180,7 @@
 "hash": "5c3154fe702bf250",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -16385,6 +16474,28 @@
 "first_seen": "2026-12-17T23:53:25+00:00",
 "last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "75400a77b1e5",
+"url": "https://www.meisei-u.ac.jp/campus_life/procedures/tuition/scholarship.html",
+"title": "奨学金 – 学生生活・就職",
+"uni": "I63030401",
+"uni_name": "Meisei University",
+"country": "JP",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "教育の明星大学—明星大学の公式ウェブサイトです。大学案内、入試情報、学部・大学院の紹介のほか、サポート体制、就職・キャリア情報、教育研究機関など、「教育の明星大学」に関する情報をご覧いただけます。",
+"facts": {},
+"hash": "d65b2fe7d9bdc402",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "dd9b0264cc16",
@@ -17060,7 +17171,7 @@
 "hash": "63d6ed0a853984bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -17816,7 +17927,7 @@
 "hash": "4200b42be065f08e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -17838,7 +17949,7 @@
 "hash": "854c4a426a311325",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -17860,7 +17971,7 @@
 "hash": "c932c7669c74c671",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -18362,7 +18473,7 @@
 "hash": "789b1f671811125c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -18385,7 +18496,7 @@
 "hash": "815c22a0ca423b12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -18407,7 +18518,7 @@
 "hash": "ff0506cfa9eab371",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -18429,7 +18540,7 @@
 "hash": "0d885be56a8d5318",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -18451,7 +18562,7 @@
 "hash": "9c4cca9fc27fdac8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -19078,17 +19189,15 @@
 "intake_2027": true,
 "snippets": [
 "令和9（2027）年度一般選抜出願直前進学相談会を開催します",
-"令和9（2027）年度工学部編入学試験（第2次募集）　合格発表",
-"令和9（2027）年度工学部学校推薦型選抜　合格発表",
-"令和9（2027）年度総合型選抜（私費外国人留学生入試）　合格発表"
+"令和9（2027）年度工学部一般選抜学生募集要項及び学校推薦型選抜学生募集要項を公表しました。 詳しくは学部入…"
 ],
 "summary": "",
 "facts": {},
-"hash": "22f4e1ce51ccde51",
+"hash": "f125707dc63ac1f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "0fc3f81ba8ff",
@@ -19111,7 +19220,7 @@
 "hash": "6e02c5edd5cfa8e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {

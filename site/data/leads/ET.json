@@ -21,7 +21,7 @@
 "hash": "0d72dee18a9122ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -118,7 +118,7 @@
 "hash": "29a152f8d9219f7e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -143,7 +143,7 @@
 "hash": "a47d4084569dcdf6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -171,7 +171,7 @@
 "hash": "05b6982a7925c7c6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -197,7 +197,7 @@
 "hash": "09d9acbf80bf0bc1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -423,11 +423,134 @@
 "facts": {
 "funding": "Annually, ASTU offers scholarship opportunities to build human resource capacity in various sectors of the local government organizations."
 },
-"hash": "9351eb15370795f1",
+"hash": "69b8922d963c12ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-21T15:47:23+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "c9103d5fc522",
+"url": "https://www.astu.edu.et/admission/importants/academic-calendar",
+"title": "Academic Calendar",
+"uni": "I865572129",
+"uni_name": "Adama Science and Technology University",
+"country": "ET",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"2026/2027 (2019 E.C.) ACADEMIC CALENDAR"
+],
+"summary": "Welcome to Adama Science and Technology University",
+"facts": {},
+"hash": "4f04068fa17954fa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "f970aae2e493",
+"url": "https://www.astu.edu.et/admission/importants/application-procedure",
+"title": "Registration Procedure",
+"uni": "I865572129",
+"uni_name": "Adama Science and Technology University",
+"country": "ET",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Welcome to Adama Science and Technology University",
+"facts": {},
+"hash": "c96119c7a4293e79",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "64cb8ea18157",
+"url": "https://www.astu.edu.et/admission/importants/downloads",
+"title": "Important Documents",
+"uni": "I865572129",
+"uni_name": "Adama Science and Technology University",
+"country": "ET",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Welcome to Adama Science and Technology University",
+"facts": {},
+"hash": "ac452e394b44c059",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "25a9ad94cab4",
+"url": "https://www.astu.edu.et/admission/importants/what-is-new",
+"title": "What is New?",
+"uni": "I865572129",
+"uni_name": "Adama Science and Technology University",
+"country": "ET",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Welcome to Adama Science and Technology University",
+"facts": {},
+"hash": "3ff51414d572eadd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "34e465eef27e",
+"url": "https://www.astu.edu.et/admission/school-programs/postgraduate",
+"title": "Postgraduate - Adama Science and Technology University",
+"uni": "I865572129",
+"uni_name": "Adama Science and Technology University",
+"country": "ET",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Welcome to Adama Science and Technology University",
+"facts": {},
+"hash": "2ec309ac47897d0f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "742e5b0d116e",

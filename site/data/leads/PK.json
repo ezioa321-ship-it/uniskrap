@@ -1004,6 +1004,32 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "74f2a98a7737",
+"url": "http://www.buitms.edu.pk/Admission",
+"title": "Addmission",
+"uni": "I143719379",
+"uni_name": "Balochistan University of Information Technology, Engineering and Management Sciences",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Send the complete application to the BUITEMS admissions oﬃce, make sure that the hard copy of your application reaches the admission oﬃce before the closing date."
+],
+"summary": "Therefore, you should make sure to choose a ﬁeld that interests and excites you.",
+"facts": {
+"duration": "The duration of BS programs is four years, equally divided into eight semesters."
+},
+"hash": "a8119c11a92fd1c0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
 "id": "795e89e0049d",
 "url": "http://www.buitms.edu.pk/Scholarships",
 "title": "Scholarships",
@@ -1027,7 +1053,7 @@
 "hash": "8885da1909f36b55",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1577,7 +1603,7 @@
 "hash": "dc55f6962bf468b5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1602,7 +1628,7 @@
 "hash": "101ffbf95520675b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1627,33 +1653,108 @@
 "hash": "4e56b2215888b146",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
-"id": "996092becbb6",
-"url": "https://www.muet.edu.pk/news-events/2026-11/admissions-open-masters-and-phd-programs-batch-27",
-"title": "Admissions Open for Master's and PhD Programs – Batch 27",
+"id": "f0eb28cc0def",
+"url": "https://www.muet.edu.pk/admissions/undergraduate-programs/barch-bcrp",
+"title": "B.Arch & B.CRP",
 "uni": "I180291457",
 "uni_name": "Mehran University of Engineering and Technology",
 "country": "PK",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "These are five and four-year Bachelor of Architecture & Bachelor of City & Regional Planning programs respectively, offered by Department of Architecture & Department of City & Regional Planning.",
+"facts": {
+"duration": "These are five and four-year Bachelor of Architecture & Bachelor of City & Regional Planning programs respectively, offered by Department of Architecture & Department of City & Regional Planning."
+},
+"hash": "ac31db1c682c58da",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "cc81a05bf4b0",
+"url": "https://www.muet.edu.pk/admissions/undergraduate-programs/be-programs",
+"title": "B.E. Programs",
+"uni": "I180291457",
+"uni_name": "Mehran University of Engineering and Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
 ],
 "subjects": [
 "engineering"
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": "Mehran University of Engineering and Technology (MUET), Jamshoro, invites aspiring scholars to apply for its Master's and PhD degree programs for Batch 27. With a wide range of postgraduate programs across Engineering, Sciences, Technology, Management, Computing, Energy, Environmental Sciences, and ",
-"facts": {},
-"hash": "b2b130c66176c8e4",
+"summary": "These are four-year Bachelor of Engineering (B.E.) programs offered by various departments.",
+"facts": {
+"duration": "These are four-year Bachelor of Engineering (B.E.) programs offered by various departments."
+},
+"hash": "99b4ad7dbb69eb72",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "620a065b8931",
+"url": "https://www.muet.edu.pk/admissions/undergraduate-programs/be-technology",
+"title": "B.E. Technology",
+"uni": "I180291457",
+"uni_name": "Mehran University of Engineering and Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "For detailed information, please visit the admissions(Opens in a new tab/window) site or the respective departmental pages.",
+"facts": {
+"duration": "These are four-year B.E."
+},
+"hash": "fee3438babf51913",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "4c27b4d1af76",
+"url": "https://www.muet.edu.pk/admissions/undergraduate-programs/bs-programs",
+"title": "BS Programs",
+"uni": "I180291457",
+"uni_name": "Mehran University of Engineering and Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "For detailed information, please visit the admissions(Opens in a new tab/window) site or the respective departmental pages.",
+"facts": {
+"duration": "These are four-year Bachelor programs offered by various departments."
+},
+"hash": "4fabfacf89618594",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "2fe261d0089f",
@@ -3452,7 +3553,7 @@
 "hash": "c38162eb3eea4452",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -3477,7 +3578,7 @@
 "hash": "bcb7f3ac6cbd01b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -3507,8 +3608,34 @@
 "hash": "f8e7c0319956cfe1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "c2e9dc198c06",
+"url": "https://hitecuni.edu.pk/Admission/Scholarship",
+"title": "Scholarships",
+"uni": "I29698356",
+"uni_name": "HITEC University",
+"country": "PK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Scholarship programs available for graduate and undergraduate students at HITEC University, including merit, need-based, and endowment fund scholarships.",
+"facts": {
+"funding": "HITEC University offers a range of scholarship"
+},
+"hash": "854455f8b46872f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "b61f6967f728",
@@ -3534,7 +3661,7 @@
 "hash": "c0b6b7701ee73f70",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -3560,7 +3687,7 @@
 "hash": "bffbd4cd334feb38",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -4457,11 +4584,11 @@
 ],
 "summary": "Top motivations for pursuing PhD. Management Sciences, acquiring an advantage in the job market to becoming a scholar-practitioner in 2023.",
 "facts": {},
-"hash": "fc425840820e9ef9",
+"hash": "3efb4b4ae3247c7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "6d6eb2003f7d",
@@ -4490,11 +4617,11 @@
 "funding": "CUST has opened its fall admissions for 2026. This blog will be a comprehensive guide for students looking for Islamabad Fall Admissions 2026. You will explore the subjects, the application methods, scholarships, and advantages of enrolling at CUST.",
 "duration": "These programmes are four-year degrees."
 },
-"hash": "875ad67fa3e52475",
+"hash": "27182307ea4e2349",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "00723050398b",
@@ -4510,6 +4637,7 @@
 "subjects": [
 "physical-sciences",
 "humanities",
+"computer-science",
 "business"
 ],
 "intake_2027": true,
@@ -4520,11 +4648,11 @@
 ],
 "summary": "The MPhil Mathematics Admission 2023 is closing soon at the Capital University, Islamabad. So, you should register for a well-developed master’s degree ASAP.",
 "facts": {},
-"hash": "24d87a99d7b3d14f",
+"hash": "094123974a8a29df",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "0a40b15f985f",
@@ -4553,11 +4681,11 @@
 "funding": "In CUST admissions Spring 2026, you can enrol in 43 programmes, get scholarships, and continue your studies without waiting for the next fall cycle.",
 "duration": "The undergraduate programmes are commonly known as the bachelor’s or BS programmes; these degrees have a duration of four years."
 },
-"hash": "0b518342668f0be2",
+"hash": "cda268477982f44e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "357af80fd76c",
@@ -4580,8 +4708,35 @@
 "hash": "f0e7949e9b2b6409",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "a0836856cfd2",
+"url": "https://cust.edu.pk/scholarships-at-cust-and-financial-aids-in-spring-2024",
+"title": "Get Scholarships at CUST and Financial Aid Options in Spring 2024!",
+"uni": "I4210088086",
+"uni_name": "Capital University of Science and Technology",
+"country": "PK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Spring 2027 Admissions at CUST: Your Gateway to Higher Education in Pakistan"
+],
+"summary": "Scholarships at CUST offer a lifeline to students to excel academically. Know how to get scholarship and financial aid options you need at CUST!",
+"facts": {
+"funding": "Get Scholarships at CUST and Financial Aid Options in Spring 2024!",
+"duration": "Faculty with at least 3-year service"
+},
+"hash": "d20ae0db7dcb96a8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "3ba1e95bf455",
@@ -4596,8 +4751,8 @@
 "doctoral"
 ],
 "subjects": [
-"business",
 "engineering",
+"business",
 "computer-science",
 "physical-sciences"
 ],
@@ -4613,11 +4768,11 @@
 "duration": "For students who have completed intermediate or an equivalent qualification, CUST offers four-year bachelor’s programmes across five faculties: Management and Social Sciences; Computing; Health and Life Sciences; Engineering; and Pharmacy.",
 "funding": "Scholarships and Financial Assistance"
 },
-"hash": "f8d0b95d9312cf2e",
+"hash": "edb1a8da2cfcd158",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "a49b6b150015",
@@ -4641,7 +4796,7 @@
 "hash": "5e5475700caf9054",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4665,7 +4820,7 @@
 "hash": "d4dd4eebd1a57213",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4689,8 +4844,54 @@
 "hash": "99b826c9d409c6f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "ead9d798fb2c",
+"url": "https://mnsuam.edu.pk/students/scholarships/scholarship-offers",
+"title": "Scholarship offers",
+"uni": "I4210096473",
+"uni_name": "Muhammad Nawaz Shareef University of Agriculture",
+"country": "PK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "AKORA SEEDS SCHOLARSHIP FOR POST GRADUATE DEGREE PROGRAMS AT MNSUAM (2026) Click here to Apply! International Scholarships: Undergraduate Masters PhD…",
+"facts": {
+"funding": "AKORA SEEDS SCHOLARSHIP FOR POST GRADUATE DEGREE PROGRAMS AT MNSUAM (2026)"
+},
+"hash": "17fbdf12b9c0a355",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "5af99b14dc06",
+"url": "https://www.superior.edu.pk/academics/postgraduate/entry-requirements-for-postgraduates",
+"title": "Entry Requirements For Postgraduates",
+"uni": "I4210100043",
+"uni_name": "Superior University",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore postgraduate entry requirements at Superior University: eligibility criteria, documentation & guidance to seamlessly advance your academic journey.",
+"facts": {},
+"hash": "539e60f0685b207d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "1e5855113fe3",
@@ -4722,7 +4923,7 @@
 "hash": "745e9827072a71ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4747,7 +4948,7 @@
 "hash": "0a852c0d8c4ae6c6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4769,7 +4970,7 @@
 "hash": "c0b0cf624780bd61",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4796,7 +4997,7 @@
 "hash": "64419a93a5d78285",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5799,6 +6000,33 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "f8b9b7b67668",
+"url": "https://iobm.edu.pk/admission-requirement",
+"title": "Admission Requirement",
+"uni": "I4210150297",
+"uni_name": "Institute of Business Management",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The admission for Engineering Programs under IoBM Outreach Program would be based on the following:",
+"facts": {
+"duration": "Successful candidates will be admitted to IoBM’s four years’ degree program on merit cum need base"
+},
+"hash": "f4ab3e5d59eb36dc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
 "id": "8b9ded3a5102",
 "url": "https://iobm.edu.pk/admissions-home",
 "title": "admissions-home",
@@ -5819,11 +6047,11 @@
 "facts": {
 "duration": "The validity of SAT score is one year only"
 },
-"hash": "526fedabbc2cfd6e",
+"hash": "7e7999077e0ef9f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "414d9bf48675",
@@ -5851,7 +6079,7 @@
 "hash": "2b4c770c24c12e52",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5878,7 +6106,7 @@
 "hash": "eff0cc54c9a1f69c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5904,7 +6132,7 @@
 "hash": "34d0f45c7eb6745e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5931,8 +6159,34 @@
 "hash": "087b6dfcf444586c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "da610da096f4",
+"url": "https://iobm.edu.pk/types-of-scholarships",
+"title": "Types of scholarships",
+"uni": "I4210150297",
+"uni_name": "Institute of Business Management",
+"country": "PK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "IoBM offers Merit Scholarships to its meritorious students which is 50% of the tuition fee and automatically renewed for the next semester, subject to maintaining the specified criteria and GPA in the first semester.",
+"facts": {
+"funding": "MERIT SCHOLARSHIPS"
+},
+"hash": "b62708262c09c777",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "8477918ab4b2",
@@ -5961,7 +6215,7 @@
 "hash": "8e9a542823e25d2a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-22T21:42:43+00:00"
 },
 {
@@ -6216,7 +6470,7 @@
 "hash": "0e80979f002dbeea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -6243,7 +6497,7 @@
 "hash": "a67ef1a4ddc1e7a4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -6270,7 +6524,7 @@
 "hash": "c30764df45568897",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -6297,7 +6551,7 @@
 "hash": "d7742b38b812d5d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -6322,7 +6576,7 @@
 "hash": "869833dd0bfdd70d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -6355,7 +6609,7 @@
 "hash": "63d3d01f1c4b0d66",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-22T21:42:43+00:00"
 },
 {
@@ -6385,7 +6639,7 @@
 "hash": "cd88c8fa8ac02476",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -7667,7 +7921,7 @@
 "hash": "c7457e6e35b80b70",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -7694,7 +7948,7 @@
 "hash": "9a2a442556ea0c20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -7721,7 +7975,7 @@
 "hash": "25395a5bb746a5c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -7749,7 +8003,7 @@
 "hash": "b87a2c18346fcc27",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -7899,7 +8153,7 @@
 "hash": "ac93e594a991c442",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -8171,32 +8425,6 @@
 "last_changed": "2026-12-22T21:42:43+00:00"
 },
 {
-"id": "d156cd911c65",
-"url": "https://giki.edu.pk/2026/01/13/phd-student-for-hec-nrpu-project",
-"title": "PhD Student for HEC NRPU Project",
-"uni": "I5400463",
-"uni_name": "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"engineering"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "One PhD student is required for the project related to High Entropy Bulk Metallic Glasses and related Crystalline Materials.",
-"facts": {
-"funding": "Undergraduate Scholarships"
-},
-"hash": "3f5a8f27842cb433",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
 "id": "58cb898f2bef",
 "url": "https://giki.edu.pk/2026/11/18/notice-for-phd-dissertation-defense-presentation-and-examination-by-ms-nadia-anwar-reg-no-es2156-phd-student-fbs",
 "title": "Notice for PhD Dissertation Defense Presentation and Examination by Ms. Nadia Anwar, Reg. No. ES2156, PhD Student, FBS",
@@ -8219,7 +8447,7 @@
 "hash": "ef8e2562ba80ddd2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -8246,7 +8474,7 @@
 "hash": "b30e875080ce92b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -8424,11 +8652,11 @@
 "snippets": [],
 "summary": "MUST, Mirpur AJ&K in collaboration with Faizan Global Relief Foundation (FGRF) launched Tree Plantation Campaign at Jarikas CampusAugust 15, 2025",
 "facts": {},
-"hash": "45dfdd4ee815358e",
+"hash": "7a65340ad72c684f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "2d583b861867",
@@ -8447,11 +8675,11 @@
 "snippets": [],
 "summary": "Niaz Ahmad Akhtar SI, Chairman Higher Education Commission of PakistanOctober 9, 2026",
 "facts": {},
-"hash": "b2bcd12f47a4a573",
+"hash": "82a9b5849a855874",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "643f7e67a9c3",
@@ -8471,11 +8699,77 @@
 "snippets": [],
 "summary": "The Department of Mechanical Engineering proudly announces the successful PhD defense of its third doctoral graduate, Mr. Faraz Ikram, Assistant Professor at the department. His research, […]",
 "facts": {},
-"hash": "6b72d8676c55946d",
+"hash": "d6e559c502acfe0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "1bd7900702f6",
+"url": "https://must.edu.pk/university-graduate-admission-test-ugat-l",
+"title": "University Graduate Admission Test (UGAT-1)",
+"uni": "I69716792",
+"uni_name": "Mirpur University of Science and Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "MUST, Mirpur AJ&K to conduct UGAT-1 2026 – Gateway to MS/M.Phil, M.Sc Engineering & PhD Admissions on October 25, 2026. Last Date to Apply: October 20, […]",
+"facts": {},
+"hash": "5bd96d2eeafcec60",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "5cd088727d0a",
+"url": "https://must.edu.pk/university-graduate-admission-test-ugat-ll",
+"title": "University Graduate Admission Test (UGAT-II)",
+"uni": "I69716792",
+"uni_name": "Mirpur University of Science and Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "MUST, Mirpur AJ&K to conduct UGAT-II 2026 – Gateway to MS/M.Phil, M.Sc Engineering & PhD Admissions on December 20, 2026 – Last Date to Apply: December […]",
+"facts": {},
+"hash": "2b08c8c4da8954e3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "01c3e0d7d2bc",
+"url": "https://must.edu.pk/university-graduate-admission-test-ugat-lll",
+"title": "University Graduate Admission Test (UGAT-lll)",
+"uni": "I69716792",
+"uni_name": "Mirpur University of Science and Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Vice Chancellor, MUST, Mirpur AJ&K inaugurated Quaid-e-Azam Hostel after its comprehensive retrofitting & renovationNovember 7, 2025",
+"facts": {},
+"hash": "fac3c2d25de061b7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "96fe5b8a2e66",

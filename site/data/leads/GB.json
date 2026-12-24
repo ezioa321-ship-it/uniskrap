@@ -29,8 +29,38 @@
 "hash": "890949d0341ce9ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "9021590a7395",
+"url": "https://www.chi.ac.uk/study/postgraduate/fees-finance/tuition-fees",
+"title": "Tuition Fees",
+"uni": "I104658917",
+"uni_name": "University of Chichester",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"2027/28 Postgraduate Tuition Fees",
+"2027/28 Postgraduate Fees [Excel]",
+"2027/28 Postgraduate Fees [PDF]"
+],
+"summary": "Tuition fees are dependent on where you're from and the course you choose. The documents below include each undergraduate course and fees.",
+"facts": {
+"funding": "International Scholarships"
+},
+"hash": "8321c89619a8c29c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "876cc1bd991b",
@@ -58,8 +88,119 @@
 "hash": "82a218c1723a7e5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "14d382b7dbe1",
+"url": "https://www.chi.ac.uk/study/undergraduate/applying",
+"title": "Applying",
+"uni": "I104658917",
+"uni_name": "University of Chichester",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Thinking about applying to the University of Chichester? Explore our step by step guide and find out everything to you need to do before and after applying.",
+"facts": {
+"funding": "International Scholarships"
+},
+"hash": "40e2975386ed9fb2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "929855d812ac",
+"url": "https://www.chi.ac.uk/study/undergraduate/applying/how-to-apply/contextual-offers",
+"title": "Contextual Offers",
+"uni": "I104658917",
+"uni_name": "University of Chichester",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Based on your circumstances, you may be eligible for a contextual offer. This is an offer with grade requirements that are lower than the standard offer.",
+"facts": {
+"funding": "International Scholarships",
+"duration": "Being a care leaver – having been in formal care for at least three months."
+},
+"hash": "150e59e1cd5ee15f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "43ccb6bc23b1",
+"url": "https://www.chi.ac.uk/study/undergraduate/applying/how-to-apply/t-levels",
+"title": "T Levels",
+"uni": "I104658917",
+"uni_name": "University of Chichester",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"law",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "At the University of Chichester, we welcome applicants with T Level qualifications which align with certain degree subjects. Learn more here.",
+"facts": {
+"funding": "International Scholarships"
+},
+"hash": "1960754d3cd597d9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "edb1aad06d3d",
+"url": "https://www.chi.ac.uk/study/undergraduate/fees-finance/funding-and-advice/subject-specific-funding",
+"title": "Subject Specific Funding",
+"uni": "I104658917",
+"uni_name": "University of Chichester",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"social-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Some of our programmes offer specific funding options. Read more and check to see what is available for your chosen course.",
+"facts": {
+"funding": "International Scholarships",
+"duration": "A bursary is paid over 10 months between October and July."
+},
+"hash": "bb9096b7118b1511",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "1a8dd40bdc7c",
@@ -89,7 +230,7 @@
 "hash": "a629efc8da469a1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -117,7 +258,7 @@
 "hash": "23ebf78e72986565",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -141,7 +282,7 @@
 "hash": "c1e19148ba0254ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -191,7 +332,7 @@
 "hash": "68845f4696f9cc07",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -216,7 +357,7 @@
 "hash": "68845f4696f9cc07",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -246,7 +387,7 @@
 "hash": "850ccf15f13c3acb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1016,11 +1157,11 @@
 "duration": "The MA Social Work at the University of Suffolk is a two-year, full-time postgraduate course.",
 "tuition": "The tuition fee for the MA Social Work for students starting in 2026/27 is £9,990 for the first year of study."
 },
-"hash": "9c14d46b78aad1bd",
+"hash": "91b96abfc7b0007c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "3ee609f8ad70",
@@ -1040,11 +1181,11 @@
 "facts": {
 "funding": "Postgraduate Scholarships"
 },
-"hash": "1ab9e2f173b07966",
+"hash": "71814642dfaf8c37",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "51233bd97d15",
@@ -1069,11 +1210,11 @@
 "funding": "UK Suffolk MBA Scholarship",
 "tuition": "The scholarship will be applied to your tuition fee account, reducing the published tuition fee by £1,000. The reduction will be shown on the statement of account."
 },
-"hash": "95aa4c8c7a200277",
+"hash": "f25290fbde31b09f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "565f28d18973",
@@ -1094,11 +1235,11 @@
 "duration": "Students will study for around 3–4 years full-time and 6–7 years part-time.",
 "funding": "PhD Funding and Scholarships"
 },
-"hash": "773f1973361b4390",
+"hash": "5b8c8ab9c7c92e70",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "c85e46024567",
@@ -1117,11 +1258,11 @@
 "snippets": [],
 "summary": "Learn how to apply for a PhD at the University of Suffolk. Explore entry criteria, initial enquiry steps, research proposals, and interview guidance.",
 "facts": {},
-"hash": "af75f29c14143977",
+"hash": "a138c30f383abd8e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "0da26442bd67",
@@ -1147,11 +1288,11 @@
 "funding": "PhD Funding and Scholarships",
 "duration": "Write-up period (up to one year full-time or two years part-time): no fee *"
 },
-"hash": "eb6253711ca0a867",
+"hash": "db221efaf092c572",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "ef531624c793",
@@ -1738,7 +1879,7 @@
 "hash": "f8d1a2b0ecde6be0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -1767,7 +1908,7 @@
 "hash": "457209dd516e4a57",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -1797,7 +1938,7 @@
 "hash": "ea9b2306fcda4313",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -1831,7 +1972,7 @@
 "hash": "f9c719289e23f194",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -2182,7 +2323,7 @@
 "hash": "98e2eff333e27bce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2213,7 +2354,7 @@
 "hash": "c699bf7137dd3462",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2240,7 +2381,7 @@
 "hash": "dcd8e8452858e3dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2268,7 +2409,7 @@
 "hash": "4d3793debfe81e5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2295,7 +2436,7 @@
 "hash": "9bcf081a3baaa446",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2321,7 +2462,7 @@
 "hash": "83bfd6e6f347edf5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2347,7 +2488,7 @@
 "hash": "92680f34cd0cd198",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2531,7 +2672,7 @@
 "hash": "2de3901c36f96786",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2630,7 +2771,7 @@
 "hash": "4da89a7ba1e7ae5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2801,7 +2942,7 @@
 "hash": "66ff3e97e13dcfa0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2825,7 +2966,7 @@
 "hash": "450caf76ca8800de",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2857,7 +2998,7 @@
 "hash": "f5d1c24f6edfa5f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2890,7 +3031,7 @@
 "hash": "39a7394b664178e1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2923,7 +3064,7 @@
 "hash": "c4b9389872f01562",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2949,7 +3090,7 @@
 "hash": "0428cded4a4a566d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2972,7 +3113,7 @@
 "hash": "3dbb268ba10ddafe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -3684,11 +3825,11 @@
 "funding": "It focuses on principles of good scholarship and academic practice that will be required throughout university study and in a future professional work environment.",
 "duration": "Do I apply for three or four years?"
 },
-"hash": "3a23a3889faf86b1",
+"hash": "3b38854879ef7417",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "5fd0e6f5663a",
@@ -3719,11 +3860,11 @@
 "funding": "You’ll have the unique opportunity to join the only Psi Chi chapter in the UK, the International Honor Society in Psychology, which encourages excellence in scholarship and advances the science of psychology.",
 "duration": "Do I apply for three or four years?"
 },
-"hash": "b5ffa84cccf3d459",
+"hash": "66c262306bfd0e79",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "f922a6ddb71b",
@@ -3753,11 +3894,11 @@
 "funding": "It focuses on principles of good scholarship and academic practice that will be required throughout university study and in a future professional work environment.",
 "duration": "Do I apply for three or four years?"
 },
-"hash": "540da10b7777c6c1",
+"hash": "d3bbbf3faa25adef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "1514cd3a68cb",
@@ -3788,11 +3929,11 @@
 "funding": "It focuses on principles of good scholarship and academic practice that will be required throughout university study and in a future professional work environment.",
 "duration": "Do I apply for three or four years?"
 },
-"hash": "579fbadb5aaa6832",
+"hash": "50967cbeb626ce73",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "d9712cb4674f",
@@ -3822,11 +3963,11 @@
 "funding": "It focuses on principles of good scholarship and academic practice that will be required throughout university study and in a future professional work environment.",
 "duration": "Do I apply for three or four years?"
 },
-"hash": "6dc6e28c91891c50",
+"hash": "539b3ee7303b7f9f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "6e517ffd9fb2",
@@ -3857,11 +3998,11 @@
 "funding": "It focuses on principles of good scholarship and academic practice that will be required throughout university study and in a future professional work environment.",
 "duration": "Do I apply for three or four years?"
 },
-"hash": "ce3fdd18f1015fd3",
+"hash": "fa3871460d85ba0a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "32e6ae5d1bff",
@@ -4392,6 +4533,52 @@
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
+"id": "25bd781da984",
+"url": "https://winchester.ac.uk/News-and-Events/On-Campus-Events/Postgraduate-Events",
+"title": "Postgraduate Events",
+"uni": "I184461854",
+"uni_name": "University of Winchester",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Get in touch by phone on +44 (0) 1962 827234 or via email at Admissions@winchester.ac.uk.",
+"facts": {},
+"hash": "2e26eccf9c8d6dc7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "2cc7e4381cb3",
+"url": "https://winchester.ac.uk/Student-Life/Scholarships-bursaries-and-awards",
+"title": "Scholarships, bursaries and awards",
+"uni": "I184461854",
+"uni_name": "University of Winchester",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "The University of Winchester offers a range of scholarships, bursaries, scholarships and",
+"facts": {
+"funding": "Undergraduate scholarships, bursaries and awards"
+},
+"hash": "b19b4c870e2d1bc7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
 "id": "cdd3a50bcae3",
 "url": "https://winchester.ac.uk/study/Postgraduate",
 "title": "Postgraduate - University of Winchester",
@@ -4414,8 +4601,30 @@
 "hash": "fb8e9ae40187a1f7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "7af7f2e70218",
+"url": "https://winchester.ac.uk/study/how-to-apply",
+"title": "How to Apply",
+"uni": "I184461854",
+"uni_name": "University of Winchester",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "For information on how to apply for each of our courses visit the relevant link and find out everything you need to know about applying to Winchester.",
+"facts": {},
+"hash": "7dc25d8db00a289a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "cb39819ef7a1",
@@ -4699,7 +4908,7 @@
 "hash": "c98de16e4a0b8ab5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -4729,7 +4938,7 @@
 "hash": "619b98d032a36989",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -4757,7 +4966,7 @@
 "hash": "36409c01cf8ea65e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -5071,7 +5280,7 @@
 "hash": "29ca54d16667d3e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -5427,7 +5636,7 @@
 "hash": "b0ae642079ce32b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -5453,7 +5662,7 @@
 "hash": "f89a2e842f286844",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -5585,7 +5794,7 @@
 "hash": "88dad62409b028c8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -5610,7 +5819,7 @@
 "hash": "7c152132bc837a35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -5637,7 +5846,7 @@
 "hash": "f78f392742d3db9a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -6302,11 +6511,11 @@
 "funding": "Study for a level of the CFA charter alongside your programme without additional cost, and gain the opportunity to be awarded a full exam scholarship.",
 "duration": "of graduates were employed or pursuing further studies one year after graduation"
 },
-"hash": "a30ac923348f2fd2",
+"hash": "2e95b125195e9bbb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-21T15:47:23+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "311ae4cc89b3",
@@ -6333,7 +6542,7 @@
 "hash": "b1b273ff746af47f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6364,7 +6573,7 @@
 "hash": "5ade5ece580688e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6386,7 +6595,7 @@
 "hash": "ab13b0335e50ab22",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6415,7 +6624,7 @@
 "hash": "dc56d0e62fada53e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6445,7 +6654,7 @@
 "hash": "12474f489ba2a23e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6467,7 +6676,7 @@
 "hash": "b9fa851cce26165e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6522,7 +6731,7 @@
 "hash": "cc6c91f4b1aadfc6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -6550,7 +6759,7 @@
 "hash": "6ff2ea00c9fd0846",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -6584,7 +6793,7 @@
 "hash": "991e81ae5b9361fb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -6641,7 +6850,7 @@
 "hash": "fd323306749bf17a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -6671,7 +6880,7 @@
 "hash": "83aa2847e6575638",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -6699,7 +6908,7 @@
 "hash": "e82d02daf6bacb0d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -6729,7 +6938,7 @@
 "hash": "83aa2847e6575638",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -6808,7 +7017,7 @@
 "hash": "819fa5b116d01a92",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -6832,7 +7041,7 @@
 "hash": "d0cd991aa6d66a68",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -6861,7 +7070,7 @@
 "hash": "b1e4680e0221e703",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -6890,7 +7099,7 @@
 "hash": "b1e4680e0221e703",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -6922,7 +7131,7 @@
 "hash": "79493d25fabab96d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -6951,7 +7160,7 @@
 "hash": "3d933bdd79bb0b61",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -6983,7 +7192,7 @@
 "hash": "1cb090f8ed84785d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -7038,7 +7247,7 @@
 "hash": "f97d7096441110e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -7063,7 +7272,7 @@
 "hash": "b2f079a6767d165f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -7084,11 +7293,11 @@
 "facts": {
 "funding": "Get clear guidance on the application process, tuition fees, scholarships and next steps"
 },
-"hash": "2c240ebd3e5b1a5d",
+"hash": "01ebee0d1399617a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "0047001ee221",
@@ -8236,7 +8445,7 @@
 "hash": "770e70332446702f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -8412,7 +8621,7 @@
 "hash": "a91a515f36ae414b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -8434,7 +8643,7 @@
 "hash": "a91a515f36ae414b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -8456,7 +8665,7 @@
 "hash": "a91a515f36ae414b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -8480,7 +8689,7 @@
 "hash": "2f5a4b21bd2ff2ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -8769,7 +8978,7 @@
 "hash": "718af9f9898a4922",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -8799,7 +9008,7 @@
 "hash": "228a1bebd26f0d35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -8827,7 +9036,7 @@
 "hash": "bd919c503b1419f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -8855,7 +9064,7 @@
 "hash": "e89e3d58fc37874f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -9144,7 +9353,7 @@
 "hash": "c8bffe9481fa57da",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -9176,7 +9385,7 @@
 "hash": "bb61794ea0dda386",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -9425,12 +9634,12 @@
 "Select start date",
 "Sep 2027 entry: UK £10,725, INT £18,750"
 ],
-"summary": "Discover accounting and finance at Ravensbourne University London - our course is designed for international students seeking to develop their skills in finance",
+"summary": "Study a one-year MSc Accounting and Finance in London, accredited by ACCA. Work on live, simulated and consultancy projects. Start in January or September.",
 "facts": {},
 "hash": "4dd1f657c98fd156",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9460,7 +9669,7 @@
 "hash": "61a36e6de5958ab7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9492,7 +9701,7 @@
 "hash": "10165be2ab69a3ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9522,7 +9731,7 @@
 "hash": "e2dc273952b17353",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9550,7 +9759,7 @@
 "hash": "576c920b9779eadc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9580,7 +9789,7 @@
 "hash": "8b97e622194c30b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9611,7 +9820,7 @@
 "hash": "820b96d536df3414",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9635,7 +9844,7 @@
 "hash": "4bd679995fcce5e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9815,7 +10024,7 @@
 "hash": "7776efe9171ffd0d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -9849,7 +10058,7 @@
 "hash": "11bbe2e2b0995ee0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -9883,7 +10092,7 @@
 "hash": "d79dbc4bae16753c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -9902,7 +10111,7 @@
 ],
 "intake_2027": true,
 "snippets": [
-"50 days until application deadline for February 2027 domestic students",
+"46 days until application deadline for February 2027 domestic students",
 "Application and booking deadlines vary by intake - take a look at our key application and enrolment deadline dates for more information.",
 "With so many options for studying this course, you can be sure to find a start date and study option to suit your needs.",
 "LLM course dates 2026-2027 ➔"
@@ -9913,11 +10122,11 @@
 "tuition": "All fees above include a deposit of £250.",
 "funding": "The University of Law offers a wide range of scholarships and bursaries which makes studying more affordable than ever."
 },
-"hash": "dd676f65295ac993",
+"hash": "7e1cc91c11706003",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "3d80469ff05c",
@@ -9947,11 +10156,11 @@
 "tuition": "All fees above include a deposit amount of £250.",
 "funding": "Visit our International Scholarships and Bursaries page for more details."
 },
-"hash": "b5b0d8ea6f99fbb0",
+"hash": "7b60d0670bff3e2a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "badc7587eb76",
@@ -9980,7 +10189,7 @@
 "hash": "408cb52a8b36961b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -10016,7 +10225,7 @@
 "hash": "e1ef320fb9abbdf2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -10043,7 +10252,7 @@
 "hash": "ee393818fc9ff257",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -10074,7 +10283,7 @@
 "hash": "7f17a1cd60e89424",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -10104,7 +10313,7 @@
 "hash": "9456505caa97b9e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -10128,7 +10337,7 @@
 "hash": "81967a5acf054bce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -10152,7 +10361,7 @@
 "hash": "1bcd96f855296226",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -10176,7 +10385,7 @@
 "hash": "991dc4030ab8688b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -10200,7 +10409,7 @@
 "hash": "ab518c9169ce8ac0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10228,7 +10437,7 @@
 "hash": "21330847249bc960",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -10253,7 +10462,7 @@
 "hash": "50d8a185d129ea4d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -10286,7 +10495,7 @@
 "hash": "316d7903f7796fb1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10316,7 +10525,7 @@
 "hash": "e788b911b48e6fa9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10347,7 +10556,7 @@
 "hash": "1fa94daab65bfdfe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10380,7 +10589,7 @@
 "hash": "a98245e327037482",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10412,7 +10621,7 @@
 "hash": "730d365d38140816",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10442,7 +10651,7 @@
 "hash": "29caa67dd23f1995",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10474,7 +10683,7 @@
 "hash": "56a53bdc1e826ed2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10505,7 +10714,7 @@
 "hash": "75a699a07c7e9bdd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10761,7 +10970,7 @@
 "hash": "733eff37ba3ea5d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -10843,7 +11052,7 @@
 "hash": "466077ca1007fb62",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -10987,7 +11196,7 @@
 "hash": "2ace21bebcdf5f98",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11017,7 +11226,7 @@
 "hash": "c048401ce450392e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11046,7 +11255,7 @@
 "hash": "839c33d1b4561338",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11078,7 +11287,7 @@
 "hash": "3f7a22bfb367d0ce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11109,7 +11318,7 @@
 "hash": "d5a6623c9306030f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11141,7 +11350,7 @@
 "hash": "5261ad94dfcebeb4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11172,7 +11381,7 @@
 "hash": "f77ee42d032040e4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11204,7 +11413,7 @@
 "hash": "c034efe9cc5c252f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11258,7 +11467,7 @@
 "hash": "ba70236467f218d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -11313,6 +11522,38 @@
 "last_changed": "2026-12-23T02:36:31+00:00"
 },
 {
+"id": "f122b9484ec1",
+"url": "https://www.rcp.ac.uk/membership/commentary/commentary-news-round-up-january-2027",
+"title": "Commentary news round-up: January 2027",
+"uni": "I4339842",
+"uni_name": "Royal College of Physicians",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"public-health"
+],
+"intake_2027": true,
+"snippets": [
+"Access CPD-accredited clinical learning on demand until 28 February 2027.",
+"Commentary news round-up: January 2027",
+"Shape the future of the RCP: nominations now open for 2027 leadership roles",
+"Nominations are now open for the 2027 elections to the role of academic vice president and four seats on RCP Council."
+],
+"summary": "Since our last edition of Commentary, the RCP has been working to represent our members and support the work of physicians.",
+"facts": {
+"duration": "RCP Council supports an uncontested presidential election in 2027 and recommends that Professor Mumtaz Patel be nominated to continue as president for a 4-year term running until September 2029."
+},
+"hash": "e429776e6dc5657b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
 "id": "0612a24db8fc",
 "url": "https://www.southampton.ac.uk/courses/2027-28/modules/artd3100",
 "title": "Final Project 2 – ARTD3100",
@@ -11339,7 +11580,7 @@
 "hash": "c8362c478b4b073e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -11369,7 +11610,7 @@
 "hash": "da030fc5f3d82d14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -11399,7 +11640,7 @@
 "hash": "0b579ff42119628c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -11429,7 +11670,7 @@
 "hash": "81466e85c5bae78a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -11459,7 +11700,7 @@
 "hash": "52ddb518745bf986",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -11489,7 +11730,7 @@
 "hash": "66808df2f192214e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -11518,7 +11759,7 @@
 "hash": "65db74c2717677ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -11550,7 +11791,7 @@
 "hash": "abcd16e6fecebcf1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -11574,7 +11815,7 @@
 "hash": "d9101ea61f2b1fc5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -12470,7 +12711,7 @@
 "hash": "2b7c8ed86aea4b04",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12500,7 +12741,7 @@
 "hash": "d8cd53742ab2387a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12528,7 +12769,7 @@
 "hash": "176fe9ce97c1ea6c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12550,7 +12791,7 @@
 "hash": "88005f3c55d3b12d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12578,7 +12819,7 @@
 "hash": "d8818267cfab9274",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12600,7 +12841,7 @@
 "hash": "8702c70267c297b8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12630,7 +12871,7 @@
 "hash": "267a123d9003aaec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12652,7 +12893,7 @@
 "hash": "46064163dbcbf9f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12772,7 +13013,7 @@
 "hash": "0f7b0ce28e290440",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -12800,7 +13041,7 @@
 "hash": "64a7f460746060af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -12832,7 +13073,7 @@
 "hash": "4763d176a1cb4ce9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -12860,7 +13101,7 @@
 "hash": "2b73487c50aba97c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -12882,7 +13123,7 @@
 "hash": "d1ab361c38ca5c04",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -12908,7 +13149,7 @@
 "hash": "4854fba11a7b1a28",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -12931,11 +13172,11 @@
 "facts": {
 "duration": "In the 12-month course, you will learn to apply your learning directly to industry-focused challenges through a major research dissertation, honing your ability to articulate strategic solutions confidently."
 },
-"hash": "ee62f0dded661c24",
+"hash": "c630be0b19dbad96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "87277035e9bb",
@@ -12957,11 +13198,11 @@
 "facts": {
 "duration": "Applicants who do not hold a degree or have a degree over 5 years old:"
 },
-"hash": "5798427e63db9485",
+"hash": "b4ca01de39f89b8c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-19T05:31:29+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "a547442aed5e",
@@ -12983,11 +13224,11 @@
 "facts": {
 "duration": "In the 12-month course, you will learn to apply your learning directly to industry-focused challenges through a major research dissertation, honing your ability to articulate strategic solutions confidently."
 },
-"hash": "870db7b1e11bf38d",
+"hash": "f2d4a6a16d0b708a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "37cd8dc89dbe",
@@ -13509,7 +13750,7 @@
 "hash": "9515745e642428e4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -13533,7 +13774,7 @@
 "hash": "39e21c7d76a3b264",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -16245,7 +16486,7 @@
 "hash": "f90b5fd586683c62",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -17164,7 +17405,7 @@
 "hash": "de17c48ae2fe4d8b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -17196,7 +17437,7 @@
 "hash": "536ab7ab30558457",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -17223,7 +17464,7 @@
 "hash": "1df39572de115381",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -17240,18 +17481,18 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
-"Please be assured that students will not be disadvantaged by this temporary closure, and there will be sufficient time after the system reopens to submit an application before the relevant scholarship deadline.",
+"There will be sufficient time after the system reopens to submit an application before the relevant scholarship deadline.",
 "A tuition fee discount for eligible self-funded alumni starting a postgraduate taught (PGT) Masters or postgraduate research (PGR) programme in the 2027/28 academic year."
 ],
 "summary": "The website cannot function properly without these cookies, and can only be disabled by changing your browser preferences.",
 "facts": {
 "funding": "Scholarships & funding"
 },
-"hash": "0e3f1f152821e461",
+"hash": "d4fab6cac68d6e3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-21T15:47:23+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
 "id": "846ee5474674",
@@ -17718,7 +17959,7 @@
 "hash": "fa613395bd680377",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -17912,7 +18153,7 @@
 "hash": "fe2c413f1b89a354",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -17936,7 +18177,7 @@
 "hash": "b0ce707a7a2c1244",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -18237,7 +18478,7 @@
 "hash": "9bef7caf2c3def73",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -18269,7 +18510,7 @@
 "hash": "c36d2562718b99c6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -18300,7 +18541,7 @@
 "hash": "b9681a820dd18e8d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -18331,7 +18572,7 @@
 "hash": "19a0362ac8e76e32",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -18362,7 +18603,7 @@
 "hash": "f2253ecacca5a3fe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -18652,11 +18893,11 @@
 "facts": {
 "funding": "What Scholarships and Bursaries are available?"
 },
-"hash": "dced9f3795b7e128",
+"hash": "aa48a149530a39db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "e51ccfb431d8",
@@ -18684,8 +18925,40 @@
 "hash": "ae864b3e37cf7a55",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "ad25afa5235f",
+"url": "https://www.bathspa.ac.uk/students/student-finance/funding/undergraduate-funding/lifelong-learning-entitlement",
+"title": "Lifelong Learning Entitlement",
+"uni": "I91047523",
+"uni_name": "Bath Spa University",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"From January 2027, funding for study in England is changing.",
+"\"learners who already have funding in place through the current HE student finance system for a course they started before 1 January 2027, will continue to get funding for that course through the current system.\"",
+"Learners with less than £1,587.50 (based on academic year 2026 to 2027 fee rates) left of their tuition fee loan entitlement balance will only be entitled to maintenance loans if they use their remaining balance to pay for a course they are seeking maintenance loan support for.",
+"In circumstances where a student has less than £1,587.50 (based on the 2026 to 2027 fee rates) left of their tuition fee loan entitlement, they may have to self-fund the tuition fee costs of the course year that exceed their remaining balance."
+],
+"summary": "The LLE is a new funding system replacing student finance loans and advanced learner loans.",
+"facts": {
+"duration": "Tuition Fee Loans to pay for course fees that cover up to 4 years of full-time study",
+"funding": "Scholarships and bursaries"
+},
+"hash": "bc0f4e5640c18555",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "3fac22c5eeb0",
@@ -18710,7 +18983,7 @@
 "hash": "2601d8906779b482",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -19025,7 +19298,7 @@
 "hash": "ff5d23a98c485f63",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -19060,7 +19333,7 @@
 "hash": "3cafb60b68a188b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -19094,11 +19367,88 @@
 "language": "Mike also teaches Contact Improvisation and is co-director of Contact Improvisation at Goldsmiths University and has taught in schools such as The Place, Royal Ballet School, London Studio Centre, Urdang Academy.",
 "funding": "Recipient of Lisa Ullman Travel Scholarship to attend."
 },
-"hash": "bc506209ed4b413b",
+"hash": "da4f5b7a321b5395",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-24T17:33:08+00:00"
+},
+{
+"id": "de89222f5873",
+"url": "https://www.buckingham.ac.uk/admissions/applyonline",
+"title": "How to apply",
+"uni": "I92864154",
+"uni_name": "University of Buckingham",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Our UCAS code is B90. UCAS applications open in May the year prior, with late applications allowed until July.",
+"January 2027 entry: Application deadlines",
+"*January 2027 Medicine MB ChB application deadline TBC",
+"Our accelerated degrees mean you can start in January or September and get out into the workforce faster."
+],
+"summary": "Whether you are an a-level student, a mature student, or looking at pursuing further study, here is how to apply for university.",
+"facts": {
+"duration": "In the meantime, we invite you to explore our Virtual Open Day to discover our campus, accommodation options and two-year degrees, and to learn more about why students from all around the world choose Buckingham.",
+"funding": "Scholarships and bursaries"
+},
+"hash": "63928cae8fed3505",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "55c0db72295c",
+"url": "https://www.buckingham.ac.uk/admissions/applyonline/how-to-apply-postgraduate-study",
+"title": "How to apply – postgraduate study",
+"uni": "I92864154",
+"uni_name": "University of Buckingham",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"January 2027 entry: Application deadlines",
+"*January 2027 Medicine MB ChB application deadline TBC"
+],
+"summary": "If you are interested in postgraduate study, you can apply directly through our website. Find out more information here.",
+"facts": {},
+"hash": "fff9f9e48925d8fc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "fc53851ffbad",
+"url": "https://www.buckingham.ac.uk/admissions/applyonline/info",
+"title": "Online application form essential information",
+"uni": "I92864154",
+"uni_name": "University of Buckingham",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Take a look at our Online Application Form Essential Information page when applying to The University of Buckingham.",
+"facts": {},
+"hash": "115a1d21d01306f2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "ddf1854ff3a0",
@@ -19122,8 +19472,59 @@
 "hash": "5f9a2f9eecb2d4b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "60cb85b268b6",
+"url": "https://www.buckingham.ac.uk/admissions/fees/postgraduate",
+"title": "Postgraduate Tuition Fees",
+"uni": "I92864154",
+"uni_name": "University of Buckingham",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "For a clear guide on how much you would have to pay for the course you are interested in visit the course page of the relevant subject.",
+"facts": {},
+"hash": "21ac9690c1856eac",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "620b3270835a",
+"url": "https://www.buckingham.ac.uk/study/fees-and-funding/scholarships",
+"title": "Scholarships and Bursaries",
+"uni": "I92864154",
+"uni_name": "University of Buckingham",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Ensure your course application is submitted before applying for a bursary or scholarship."
+],
+"summary": "Funded scholarships and bursaries available for both UK and international students at undergraduate and postgraduate level.",
+"facts": {
+"funding": "Scholarships and Bursaries",
+"duration": "UK students with a financial need wishing to study a two-year undergraduate degree could benefit from this bursary, worth up to £9,500."
+},
+"hash": "9ea857f3e16b7d1b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "36105b42d56f",
@@ -19146,7 +19547,7 @@
 "hash": "9d55009b24194040",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -19172,7 +19573,7 @@
 "hash": "84823dbaf54a110b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -19198,7 +19599,7 @@
 "hash": "2ec36e7a6b738d12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -19224,7 +19625,7 @@
 "hash": "6985580dfcd1d569",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -19250,7 +19651,7 @@
 "hash": "433ed1dade238db2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -19277,7 +19678,7 @@
 "hash": "e026bc9531497569",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -19476,7 +19877,7 @@
 "hash": "cba374ef8adb7f40",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {

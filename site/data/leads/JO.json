@@ -96,7 +96,7 @@
 "hash": "0692938167eb7276",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -374,6 +374,31 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "059815bc4225",
+"url": "https://psut.edu.jo/en/adminstration/deanship-of-admission-and-registration",
+"title": "Deanship of Admissions and Registration",
+"uni": "I158749337",
+"uni_name": "Princess Sumaya University for Technology",
+"country": "JO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Course Registration for 2nd Semester Begins 2026/2027",
+"Beginning of Receiving Applications to Join PSUT for the 2nd Semester 2026/2027"
+],
+"summary": "The Deanship of Admissions and Registration (DAR) at Princess Sumaya University for Technology is essential in supporting the university's mission of teaching and learning.",
+"facts": {},
+"hash": "e29042dbcd2dc154",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
 "id": "f96460a4a561",
 "url": "https://psut.edu.jo/en/announcement-graduate-school",
 "title": "Announcement – Graduate School",
@@ -400,15 +425,15 @@
 "facts": {
 "funding": "Applicants may apply for Graduate Scholarships in accordance with the conditions at the link."
 },
-"hash": "38b1d4b6b915637c",
+"hash": "72f5503312623052",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-19T18:44:58+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
-"id": "24ac5c11bec0",
-"url": "https://www.psut.edu.jo/en/school/School_of_Graduate_Studies_Scientific_Research",
+"id": "b4c6b834346d",
+"url": "https://psut.edu.jo/en/school/School_of_Graduate_Studies_Scientific_Research",
 "title": "School of Graduate Studies",
 "uni": "I158749337",
 "uni_name": "Princess Sumaya University for Technology",
@@ -433,11 +458,11 @@
 "facts": {
 "funding": "Graduate Scholarships"
 },
-"hash": "3901b2492f8e3391",
+"hash": "0657192ac8420984",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-19T18:44:58+00:00"
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "53df674e3f75",
@@ -573,34 +598,6 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
-"id": "f23bcb553b46",
-"url": "https://www.gju.edu.jo/content/apply-now-16845",
-"title": "Apply Now",
-"uni": "I230091363",
-"uni_name": "German Jordanian University",
-"country": "JO",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Enrolling in any of the Engineering majors requires a minimum high school grade of 80%.",
-"facts": {
-"funding": "THWS Hosted Programmes scholarships"
-},
-"hash": "dbe173ffc59235b0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
 "id": "fee057d7ab83",
 "url": "https://admissions.bau.edu.jo/Master_Welcome",
 "title": "بوابة القبولات – جامعة البلقاء التطبيقية",
@@ -621,6 +618,99 @@
 "first_seen": "2026-12-15T07:55:36+00:00",
 "last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "4d006b5aa256",
+"url": "https://www.meu.edu.jo/admission/admission",
+"title": "Admission and Registration",
+"uni": "I91633459",
+"uni_name": "Middle East University",
+"country": "JO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Academic year 2026–2027"
+],
+"summary": "Apply to Middle East University step by step: check eligibility, choose a programme, review fees and scholarships, and submit your application.",
+"facts": {
+"duration": "For bridging, the University credits courses taken at the intermediate-diploma level in or outside Jordan, up to 48 hours for the two-year system and 64 hours for the three-year system, provided the content matches by at least 80%.",
+"funding": "Academic Scholarships"
+},
+"hash": "9a515f3187a617dc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "26a9445caa7b",
+"url": "https://www.meu.edu.jo/admission/admission?level=idip",
+"title": "Admission and Registration",
+"uni": "I91633459",
+"uni_name": "Middle East University",
+"country": "JO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Academic year 2026–2027"
+],
+"summary": "Apply to Middle East University step by step: check eligibility, choose a programme, review fees and scholarships, and submit your application.",
+"facts": {
+"duration": "For bridging, the University credits courses taken at the intermediate-diploma level in or outside Jordan, up to 48 hours for the two-year system and 64 hours for the three-year system, provided the content matches by at least 80%.",
+"funding": "Academic Scholarships"
+},
+"hash": "9a515f3187a617dc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "8ed09fdfcf93",
+"url": "https://www.meu.edu.jo/admission/admission?level=pg",
+"title": "Admission and Registration",
+"uni": "I91633459",
+"uni_name": "Middle East University",
+"country": "JO",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Academic year 2026–2027"
+],
+"summary": "Apply to Middle East University step by step: check eligibility, choose a programme, review fees and scholarships, and submit your application.",
+"facts": {
+"duration": "For bridging, the University credits courses taken at the intermediate-diploma level in or outside Jordan, up to 48 hours for the two-year system and 64 hours for the three-year system, provided the content matches by at least 80%.",
+"funding": "Academic Scholarships"
+},
+"hash": "9a515f3187a617dc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "5e007d1c57e2",

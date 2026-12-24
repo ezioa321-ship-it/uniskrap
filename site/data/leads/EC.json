@@ -105,7 +105,7 @@
 "hash": "e5b8accafc18de4c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -130,7 +130,7 @@
 "hash": "2dcfea1e0d00cbd3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -160,7 +160,7 @@
 "hash": "8344cd6771cb414d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -230,7 +230,7 @@
 "hash": "66d9b2171c4dc0e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -256,13 +256,13 @@
 "hash": "0e478609c83cd207",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
-"id": "af8afd12743c",
-"url": "https://uees.edu.ec/postgrado/doctorado/administracion/gracias",
-"title": "Gracias",
+"id": "4a9f6022b10b",
+"url": "https://uees.edu.ec/postgrado/doctorado/administracion/conferenciarie",
+"title": "Conferencia RIE",
 "uni": "I3132284232",
 "uni_name": "Universidad Espíritu Santo",
 "country": "EC",
@@ -273,13 +273,15 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [],
-"summary": "",
-"facts": {},
-"hash": "8923c7a7139642d2",
+"summary": "La Red de Economía de la Innovación y el Emprendimiento RIE invita a participar en la 7ma Conferencia que se realizará los días 13 y 14 Octubre de 2023 en la UEES, Guayaquil-Ecuador",
+"facts": {
+"duration": "Aquellos interesados en enviar trabajos a la sesión especial de jóvenes investigadores (menores de 35 años) deben poner el siguiente asunto: 7ma Conferencia RIE Jóvenes."
+},
+"hash": "cd38bad23aa656fb",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "18ef44f85394",
@@ -302,29 +304,7 @@
 "hash": "836d5bcb1ef851e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
-},
-{
-"id": "34cb7de62b2b",
-"url": "https://uees.edu.ec/postgrado/doctorado/doctorado-en-educacion/gracias",
-"title": "Gracias",
-"uni": "I3132284232",
-"uni_name": "Universidad Espíritu Santo",
-"country": "EC",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "8923c7a7139642d2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -349,8 +329,34 @@
 "hash": "ec5d93cac08c27e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
+},
+{
+"id": "f0145869dab0",
+"url": "https://uees.edu.ec/postgrado/postgrado-derecho/derecho-de-empresa",
+"title": "Maestría en Derecho con Mención en Derecho de Empresa",
+"uni": "I3132284232",
+"uni_name": "Universidad Espíritu Santo",
+"country": "EC",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"12 meses de duraciónFecha de inauguración: 6 MAR / 2027"
+],
+"summary": "Formar profesionales de cuarto nivel que posean una sólida formación jurídica en áreas del Derecho relativas al campo empresarial, que promueve la investigación científica, lo que les permitirá resolver problemas jurídicos en entornos nuevos caracterizados por la globalización, aplicando las normas ",
+"facts": {},
+"hash": "c2973af03ce1bbf3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "cc2f7137b8a3",
@@ -378,7 +384,7 @@
 "hash": "3f7bc4087b825243",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {

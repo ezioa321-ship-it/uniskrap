@@ -175,7 +175,7 @@
 "hash": "8294bb043703bbe9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -206,31 +206,7 @@
 "hash": "bacc64099791bf36",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "f6b3be52a4d0",
-"url": "https://www.acibadem.edu.tr/en/academic/undergraduate-programs/school-of-medicine/md-phd/admissions",
-"title": "MD-PhD – Acibadem University",
-"uni": "I322491407",
-"uni_name": "Acıbadem University",
-"country": "TR",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Scope The aim of the integrated MD-PhD program at Acıbadem Mehmet Ali Aydınlar University is to train medical doctors as scientists who have the capacity to",
-"facts": {},
-"hash": "4636a7a7c7337909",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -264,7 +240,7 @@
 "hash": "ab74bf98b9088b8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -278,19 +254,20 @@
 "degrees": [
 "masters"
 ],
-"subjects": [],
+"subjects": [
+"business"
+],
 "intake_2027": false,
 "snippets": [],
 "summary": "Scholarship opportunity for postgraduate students from IGU",
 "facts": {
-"funding": "Scholarship opportunity for postgraduate students from IGU",
-"duration": "A Strong Step Towards Higher Education Cooperation in the Turkic World: IGU Hosts the TÜRKÜNİB President for the 2025–2026 Term"
+"funding": "Scholarship opportunity for postgraduate students from IGU"
 },
-"hash": "381c8a28728a59f8",
+"hash": "bb1d0a94c4e496ba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "67443d7c8ed1",
@@ -481,7 +458,7 @@
 "hash": "0cbe55ac3deefd18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -510,7 +487,7 @@
 "hash": "5469bb9524ca35a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -539,8 +516,34 @@
 "hash": "608a8b0513d79a84",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "51ed5a4516c2",
+"url": "https://gsu.edu.tr/en/student/student-admission",
+"title": "Student Admission and Application",
+"uni": "I94294566",
+"uni_name": "Galatasaray University",
+"country": "TR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Galatasaray Üniversitesi, Türkiye Cumhuriyeti Hükümeti ve Fransa Cumhuriyeti Hükümeti arasında 14 Nisan 1992 tarihinde imzalanan uluslararası anlaşmaya dayanan bir devlet üniversitesidir.",
+"facts": {
+"duration": "8 months from last use"
+},
+"hash": "4ccb7f19e73fb748",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "b30b66d40362",

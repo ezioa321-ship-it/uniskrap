@@ -1457,7 +1457,7 @@
 "hash": "fdf9a8ccb35cda4f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1482,7 +1482,7 @@
 "hash": "7a4fbb4765aea179",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2165,7 +2165,7 @@
 "hash": "2fac1863c3ccc1ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-21T15:44:25+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -2246,6 +2246,225 @@
 "first_seen": "2026-12-17T13:28:20+00:00",
 "last_checked": "2026-12-22T07:03:47+00:00",
 "last_changed": "2026-12-22T07:03:47+00:00"
+},
+{
+"id": "b1363c36f10a",
+"url": "https://en.liuc.it/campus-and-opportunities/career-service/undergraduate-and-graduate-services",
+"title": "Trovare lavoro dopo la laurea o il master: placement Università LIUC",
+"uni": "I2802304065",
+"uni_name": "University Carlo Cattaneo",
+"country": "IT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"The Opening Ceremony of the 2026–2027..."
+],
+"summary": "Il nostro ufficio placement aiuta a trovare lavoro dopo la laurea o il master per una rapida inserimento lavorativo con colloquio pre-laurea",
+"facts": {
+"funding": "Scholarships Financial Aid"
+},
+"hash": "964bb9ffd7774387",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "e56918602486",
+"url": "https://en.liuc.it/campus-and-opportunities/career-service/undergraduate-and-graduate-services/foreign-internships",
+"title": "Foreign internships – Cattaneo University",
+"uni": "I2802304065",
+"uni_name": "University Carlo Cattaneo",
+"country": "IT",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"The Opening Ceremony of the 2026–2027..."
+],
+"summary": "Industrial Heritage Turns into a Digital Adventure: “Industrial Quest” Connects 46 Sites Across Europe",
+"facts": {
+"funding": "Scholarships Financial Aid",
+"duration": "This project allows university students to complete an internship lasting at least two months in a European company, institution or organisation while receiving an EU contribution."
+},
+"hash": "c8e8beaf793045ae",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "d631e1ee9b87",
+"url": "https://en.liuc.it/courses-of-study/2-year-degree-master",
+"title": "2-year Degree/Master – Cattaneo University",
+"uni": "I2802304065",
+"uni_name": "University Carlo Cattaneo",
+"country": "IT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"The Opening Ceremony of the 2026–2027 Academic Year will take..."
+],
+"summary": "Industrial Heritage Turns into a Digital Adventure: “Industrial Quest” Connects 46 Sites Across Europe",
+"facts": {
+"funding": "Scholarships Financial Aid",
+"duration": "2-year Degree/Master"
+},
+"hash": "a626c1dfd2b4e393",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "f10af12499d2",
+"url": "https://en.liuc.it/courses-of-study/2-year-degree-master/industrial-engineering",
+"title": "Master's Degree in Industrial Engineering – LIUC Cattaneo University",
+"uni": "I2802304065",
+"uni_name": "University Carlo Cattaneo",
+"country": "IT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"humanities",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"The Opening Ceremony of the 2026–2027..."
+],
+"summary": "The master's degree in Management Engineering at LIUC includes different types of courses: data science, consulting, healthcare and manufacturing.",
+"facts": {
+"funding": "Scholarships Financial Aid",
+"duration": "2 year Master’s Degree",
+"language": "This programme is taught in Italian and features live classroom-based teaching that can be attended either on campus or remotely."
+},
+"hash": "d3dd4821d7e47dd2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "1bcf668cd789",
+"url": "https://en.liuc.it/courses-of-study/phd-program",
+"title": "PhD in Management, Finance and Accounting – LIUC Cattaneo University",
+"uni": "I2802304065",
+"uni_name": "University Carlo Cattaneo",
+"country": "IT",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"The Opening Ceremony of the 2026–2027 Academic Year will take..."
+],
+"summary": "PhD program of LIUC University in Management, Finance and Accounting is designed to students for research-oriented careers.",
+"facts": {
+"funding": "Scholarships Financial Aid"
+},
+"hash": "cd02d477b8bc8ead",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "aefbb928333c",
+"url": "https://en.liuc.it/courses-of-study/phd-program/previous-years",
+"title": "Previous years – Cattaneo University",
+"uni": "I2802304065",
+"uni_name": "University Carlo Cattaneo",
+"country": "IT",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"humanities",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"Closing date: 3 June 2025 (5 p.m.",
+"We inform all applicants that it is not possible to add any document on the site after the deadline.",
+"Closing date: 23 August 2024 (5 p.m.",
+"Closing date: 22 May 2024 (5 p.m."
+],
+"summary": "Industrial Heritage Turns into a Digital Adventure: “Industrial Quest” Connects 46 Sites Across Europe",
+"facts": {
+"funding": "Scholarships Financial Aid"
+},
+"hash": "605236c4657d3da6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "edd70de4cad0",
+"url": "https://en.liuc.it/join-liuc/master-degree",
+"title": "Master's Degree Orientation – University LIUC",
+"uni": "I2802304065",
+"uni_name": "University Carlo Cattaneo",
+"country": "IT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Fees and Contributions for the Academic Year 2026/2027",
+"2026/2027 amounts to:",
+"The Opening Ceremony of the 2026–2027..."
+],
+"summary": "Industrial Heritage Turns into a Digital Adventure: “Industrial Quest” Connects 46 Sites Across Europe",
+"facts": {
+"funding": "Scholarships Financial Aid",
+"tuition": "In addition to the enrollment fee, there is a regional tax for the Right to University Education of €190 and a €16 stamp duty."
+},
+"hash": "1de7067cc46e0658",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-24T17:29:40+00:00",
+"last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
 "id": "b45c33819964",
