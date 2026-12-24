@@ -97,7 +97,7 @@
 "hash": "38cffff7815c23f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -287,7 +287,7 @@
 "hash": "54506492c6bc4c88",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -313,7 +313,7 @@
 "hash": "28b090efaee8e014",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -337,7 +337,7 @@
 "hash": "9cadcf425ca28040",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -365,7 +365,7 @@
 "hash": "873b05258b41aac9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -428,7 +428,7 @@
 "hash": "efb8bf592470b3e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -458,7 +458,7 @@
 "hash": "adb7a4566120b591",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -961,11 +961,11 @@
 "facts": {
 "funding": "These documents may be used to demonstrate academic activity and achievements, particularly in university scholarship procedures."
 },
-"hash": "5b5e7b5d9dc110d1",
+"hash": "e34051b500ab43fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "d1d44c22f489",
@@ -1413,9 +1413,9 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "adf0277a95fe",
-"url": "https://www.ur.edu.pl/en/university/the-doctoral-school-",
-"title": "Doctoral School",
+"id": "ee866a6345c7",
+"url": "https://www.ur.edu.pl/en/university/the-doctoral-school-/rzeszow-university-doctoral-school-recruitment/recruitment-2026-2027-on-general-terms/admission-limits",
+"title": "Enrollment limit",
 "uni": "I98559091",
 "uni_name": "University of Rzeszów",
 "country": "PL",
@@ -1423,21 +1423,82 @@
 "degrees": [
 "doctoral"
 ],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "adfdab2b2d6c1239",
+"subjects": [
+"humanities",
+"medicine",
+"agriculture"
+],
+"intake_2027": true,
+"snippets": [
+"Admission limits to the UR Doctoral School for the academic year 2026/2027",
+"Admission limits are determined depending on the number of grants submitted by the Grant Managers.",
+"Admission limits are determined depending on the number of projects submitted by the Project Managers.",
+"*the recruitment procedure takes place in accordance with the general principles specified in the recruitment resolution for the academic year 2026/2027"
+],
+"summary": "Candidates may be admitted to the UR Doctoral School for individual disciplines within the following admission limits specified for the fields of science and art:",
+"facts": {
+"funding": "(the doctoral scholarship is financed from the project's funds)"
+},
+"hash": "1df4aa4170000983",
 "status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
-"id": "7d896d997ad7",
-"url": "https://www.ur.edu.pl/en/university/the-doctoral-school-/rzeszow-university-doctoral-school-recruitment",
-"title": "Rzeszów University Doctoral School Admissions",
+"id": "b409b8dd1d8b",
+"url": "https://www.ur.edu.pl/en/university/the-doctoral-school-/rzeszow-university-doctoral-school-recruitment/recruitment-2026-2027-on-general-terms/admissions-commitees",
+"title": "Admissions commitees",
+"uni": "I98559091",
+"uni_name": "University of Rzeszów",
+"country": "PL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities",
+"medicine",
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Recruitment to the Doctoral School is conducted by Recruitment Committees appointed by the Director of the Doctoral School.",
+"facts": {},
+"hash": "2fffc71cef646d40",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "189127886218",
+"url": "https://www.ur.edu.pl/en/university/the-doctoral-school-/rzeszow-university-doctoral-school-recruitment/recruitment-2026-2027-on-general-terms/admissions-schedule",
+"title": "Admissions schedule",
+"uni": "I98559091",
+"uni_name": "University of Rzeszów",
+"country": "PL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Schedule of the recruitment procedure to Rzeszów University Doctoral School for the academic year 2026/2027"
+],
+"summary": "The procedure of admissions to the UR Doctoral School consists of the following stages:",
+"facts": {},
+"hash": "dc65b1aed0d30d48",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "5883317e997c",
+"url": "https://www.ur.edu.pl/en/university/the-doctoral-school-/rzeszow-university-doctoral-school-recruitment/recruitment-2026-2027-on-general-terms/registration-in-admissions-procedure",
+"title": "Registration in admissions procedure",
 "uni": "I98559091",
 "uni_name": "University of Rzeszów",
 "country": "PL",
@@ -1448,12 +1509,123 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"summary": "",
+"summary": "A person applying for admission to the Doctoral School is obliged to make a complete registration in the university's admissions system, including the electronic attachment of all required documents and additional documents as well as any materials confirming the candidate's scientific and/or artist",
 "facts": {},
-"hash": "5e362cbb7a6dbf9b",
+"hash": "54b01185cd9b8451",
 "status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "9ff918f83f1a",
+"url": "https://www.ur.edu.pl/en/university/the-doctoral-school-/rzeszow-university-doctoral-school-recruitment/recruitment-2027-2028-on-general-terms/admission-limits",
+"title": "Enrollment limit",
+"uni": "I98559091",
+"uni_name": "University of Rzeszów",
+"country": "PL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities",
+"medicine",
+"agriculture"
+],
+"intake_2027": true,
+"snippets": [
+"Admission limits to the UR Doctoral School for the academic year 2027/2028",
+"The Rector’s Order regarding admission limits will be issued by March 31, 2027",
+"Admission limits are determined depending on the number of grants submitted by the Grant Managers.",
+"Admission limits are determined depending on the number of projects submitted by the Project Managers."
+],
+"summary": "Candidates may be admitted to the UR Doctoral School for individual disciplines within the following admission limits specified for the fields of science and art:",
+"facts": {
+"funding": "(the doctoral scholarship is financed from the project's funds)"
+},
+"hash": "4320341aecc8612f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "96ab15b09fdc",
+"url": "https://www.ur.edu.pl/en/university/the-doctoral-school-/rzeszow-university-doctoral-school-recruitment/recruitment-2027-2028-on-general-terms/admissions-commitees",
+"title": "Admissions commitees",
+"uni": "I98559091",
+"uni_name": "University of Rzeszów",
+"country": "PL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities",
+"medicine",
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Recruitment to the Doctoral School is conducted by Recruitment Committees appointed by the Director of the Doctoral School.",
+"facts": {},
+"hash": "69f9e3eb84267123",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "b11fa7a3daec",
+"url": "https://www.ur.edu.pl/en/university/the-doctoral-school-/rzeszow-university-doctoral-school-recruitment/recruitment-2027-2028-on-general-terms/admissions-schedule",
+"title": "Admissions schedule",
+"uni": "I98559091",
+"uni_name": "University of Rzeszów",
+"country": "PL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Schedule of the recruitment procedure to Rzeszów University Doctoral School for the academic year 2027/2028",
+"01.06.2027 8:00 a.m.",
+"(Polish time) - 27.08.2027 3:00 p.m.",
+"30.08.2027 – 03.09.2027"
+],
+"summary": "The procedure of admissions to the UR Doctoral School consists of the following stages:",
+"facts": {},
+"hash": "c1f8537362b05cd2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "bc3d457aa39b",
+"url": "https://www.ur.edu.pl/en/university/the-doctoral-school-/rzeszow-university-doctoral-school-recruitment/recruitment-2027-2028-on-general-terms/registration-in-admissions-procedure",
+"title": "Registration in admissions procedure",
+"uni": "I98559091",
+"uni_name": "University of Rzeszów",
+"country": "PL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The system will be open from June 1, 2027, 8:00 a.m.",
+"(Polish time) to August 27, 2027, 3:00 p.m."
+],
+"summary": "A person applying for admission to the Doctoral School is obliged to make a complete registration in the university's admissions system, including the electronic attachment of all required documents and additional documents as well as any materials confirming the candidate's scientific and/or artist",
+"facts": {},
+"hash": "e8cb3f3ae3e70958",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 }
 ]

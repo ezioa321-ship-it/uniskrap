@@ -98,7 +98,7 @@
 "hash": "24658bd67f1aa114",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-19T18:44:58+00:00"
 },
 {
@@ -130,7 +130,7 @@
 "hash": "beb476446267c2b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -164,7 +164,7 @@
 "hash": "d6b2d85b45cfb194",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -198,13 +198,13 @@
 "hash": "4d5382e4a60cceeb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "af3d92bf6034",
-"url": "https://www.ku.ac.ke/schools/school-graduate",
-"title": "Graduate School",
+"id": "8b572c3da4f8",
+"url": "https://www.ku.ac.ke/services/svc-admissions",
+"title": "Student Admissions Office",
 "uni": "I153975220",
 "uni_name": "Kenyatta University",
 "country": "KE",
@@ -212,22 +212,18 @@
 "degrees": [
 "masters"
 ],
-"subjects": [
-"humanities"
-],
+"subjects": [],
 "intake_2027": false,
 "snippets": [
-"If written material is submitted by the candidate for consideration by the supervisors, the supervisors must respond within a period of at most two weeks."
+"Authentication of academic documents submitted by applicants."
 ],
-"summary": "Kenyatta University Graduate School — programmes, patterns and regulations, and forms and guidelines for postgraduate students.",
-"facts": {
-"duration": "Under special circumstances, a period of study may be extended for no longer than 6 months and 12 months for full-time and part-time candidates respectively."
-},
-"hash": "4e6621d3e8ac6768",
+"summary": "KU Student Admissions — processing undergraduate and postgraduate admissions for all programmes.",
+"facts": {},
+"hash": "dd2b3e365f6e7a26",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "168395e2c5f9",
@@ -320,6 +316,28 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "721ca1d5884d",
+"url": "https://www.egerton.ac.ke/admissions/graduate",
+"title": "Graduate Admissions",
+"uni": "I195931504",
+"uni_name": "Egerton University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Application forms may be obtained from the Director, Board of Postgraduate studies upon payment of a prescribed Non-refundable fee and returned duly completed.",
+"facts": {},
+"hash": "97674e8a068309fa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
 "id": "38e87cb43468",
 "url": "https://www.egerton.ac.ke/admissions/phd",
 "title": "PhD Programmes",
@@ -338,7 +356,7 @@
 "hash": "598196d83d463e30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -365,7 +383,7 @@
 "hash": "97dcd06d4bbecae7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -392,7 +410,7 @@
 "hash": "2e19f20798864d39",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -635,7 +653,7 @@
 "hash": "5eb5d2d7e1968d4d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -661,7 +679,7 @@
 "hash": "ceae35af4167a035",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -690,7 +708,7 @@
 "hash": "12c00af3fc4161d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -722,7 +740,7 @@
 "hash": "0fed339447d756bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -753,7 +771,7 @@
 "hash": "6adb6ee4c1b87fa3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1279,7 +1297,7 @@
 "hash": "593eff6156dc51dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1539,7 +1557,7 @@
 "hash": "fca2eb53c764f258",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-19T18:44:58+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2032,7 +2050,7 @@
 "hash": "f659aab9fddc84ef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -2422,7 +2440,7 @@
 "hash": "034217dcf166b3db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -2451,7 +2469,7 @@
 "hash": "c9113de90c861519",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -2480,7 +2498,7 @@
 "hash": "1b71f13d67b98cc9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -2509,7 +2527,7 @@
 "hash": "ee35129508a26538",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -2539,7 +2557,7 @@
 "hash": "bd2f0c4ece71ea3d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -2568,7 +2586,7 @@
 "hash": "ea48c91bd4c71a06",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -2824,7 +2842,7 @@
 "hash": "4f9347f010fd011e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2850,7 +2868,7 @@
 "hash": "201e01842dbfce85",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2880,7 +2898,7 @@
 "hash": "eedabad849a08d14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {

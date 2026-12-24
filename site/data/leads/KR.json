@@ -371,6 +371,28 @@
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
+"id": "2cc1159008c3",
+"url": "https://hanbat.ac.kr/postgraduate/sub04_0101.do",
+"title": "국문 > 모집요강 > 입학안내 > 대학원",
+"uni": "I145808223",
+"uni_name": "Hanbat National University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "b19ae0a5ea2d06a3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
 "id": "84bd49c2a186",
 "url": "http://www.kaist.ac.kr//kr/html/admission/02.html",
 "title": "< KAIST",
@@ -643,6 +665,106 @@
 "first_seen": "2026-12-23T19:15:13+00:00",
 "last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "864c70e6570b",
+"url": "https://e.sookmyung.ac.kr/en/admission/admission-guide.do",
+"title": "Admission information",
+"uni": "I31766871",
+"uni_name": "Sookmyung Women's University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Sookmyung Women’s University admission guide undergraduate and graduate programs, international student support. Application process, eligibility, contact.",
+"facts": {
+"funding": "Scholarship Program"
+},
+"hash": "0a0899cda2c59fdd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "c8114c3a152f",
+"url": "https://e.sookmyung.ac.kr/en/admission/graduate-school.do",
+"title": "Graduate School",
+"uni": "I31766871",
+"uni_name": "Sookmyung Women's University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027 Spring Semester for International Students （2027年春季学期 · 2027年3月入学 国际学生招生 ）"
+],
+"summary": "Centennial Hall #106 Office of International Admissions, Sookmyung Women's University, 99 Cheongpa-ro 47-gil, Yongsan-gu, South Korea, 04310",
+"facts": {
+"funding": "Korean Government Scholarship Program"
+},
+"hash": "004caa03a2329183",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "989c692955b7",
+"url": "https://e.sookmyung.ac.kr/en/admission/korean-scholarship.do",
+"title": "Korean Government Scholarship Program",
+"uni": "I31766871",
+"uni_name": "Sookmyung Women's University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "GKS program Guidelines - Reference Only *Caution: Please make sure to submit Self check list for SMU!",
+"facts": {
+"funding": "Korean Government Scholarship Program"
+},
+"hash": "be8b29403c4dbe5f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "887cbd9db2e7",
+"url": "https://e.sookmyung.ac.kr/en/admission/professional-graduate.do",
+"title": "Graduate School of Professional Studies",
+"uni": "I31766871",
+"uni_name": "Sookmyung Women's University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027 Spring Semester for International Students"
+],
+"summary": "Complete Applications (http://e.sookmyung.ac.kr > Admission > Graduate School of Professional Studies)",
+"facts": {
+"funding": "Korean Government Scholarship Program"
+},
+"hash": "e456a2bff3f9833f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "61d53fe30eb2",
@@ -1209,7 +1331,7 @@
 "hash": "374b0b64828da072",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {

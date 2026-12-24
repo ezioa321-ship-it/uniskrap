@@ -856,11 +856,11 @@
 "snippets": [],
 "summary": "Explore the Postgraduate courses offered by MANCOSA. Get a Postgraduate Diploma, Master’s, Honours, Doctorate, or Postgraduate Certificate. Register online.",
 "facts": {},
-"hash": "d70c4a3fa2dbfe32",
+"hash": "574693edeb82eeb6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "485adee74997",
@@ -885,7 +885,7 @@
 "hash": "a772986735a9e604",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -912,7 +912,7 @@
 "hash": "a71b365371a04117",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -939,7 +939,7 @@
 "hash": "d67891788d0a707c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -966,7 +966,7 @@
 "hash": "baf103d6111c4d76",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2844,5 +2844,60 @@
 "first_seen": "2026-12-20T18:40:59+00:00",
 "last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
+},
+{
+"id": "2ebafc285e88",
+"url": "https://staging.ul.ac.za/admissions/postgraduate-studies",
+"title": "Postgraduate Studies",
+"uni": "I90546491",
+"uni_name": "University of Limpopo",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027 Postgraduate Prospectus (5.55MB)"
+],
+"summary": "Join the illustrious community of our postgraduate students",
+"facts": {
+"duration": "Guardian/Parent’s ID or Passport if you are younger than 18 years"
+},
+"hash": "7afcab9124b10ea7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "679e5099a1fd",
+"url": "https://staging.ul.ac.za/study-with-us-university-of-limpopo-2027-application-now-open",
+"title": "Study with us: University of Limpopo 2027 Applications Now Open",
+"uni": "I90546491",
+"uni_name": "University of Limpopo",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Study with us: University of Limpopo 2027 Applications Now Open",
+"The University of Limpopo has officially opened its online academic applications for the year 2027, welcoming prospective students to submit their applications for both undergraduate and postgraduate programmes.",
+"This application period began on April 1st, and interested individuals are encouraged to engage with the different academic offerings available.",
+"For Undergraduate Applicants: Before selecting a qualification, please refer to the 2027 Undergraduate Prospectus to ensure you meet all necessary requirements."
+],
+"summary": "Requirements for Studying at the University of Limpopo",
+"facts": {
+"duration": "Your guardian’s or parent’s ID or passport if you are under 18 years old."
+},
+"hash": "d159b11a8e747184",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 }
 ]

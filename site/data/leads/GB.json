@@ -1857,7 +1857,7 @@
 "hash": "73c43e3a739f9105",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1883,7 +1883,7 @@
 "hash": "9927b17794aba621",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1912,7 +1912,7 @@
 "hash": "1ae627639aee2fab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1943,7 +1943,7 @@
 "hash": "5a57759f91ec7ee7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2978,14 +2978,13 @@
 {
 "id": "1b2ab7c82643",
 "url": "https://greatermanchester.ac.uk/student-life/fees-and-funding/government-funding/postgraduate-funding",
-"title": "Postgraduate Funding | University of Greater Manchester",
+"title": "Postgraduate Funding",
 "uni": "I165678365",
 "uni_name": "University of Greater Manchester",
 "country": "GB",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "business",
@@ -2997,16 +2996,20 @@
 "snippets": [
 "Bursaries 2027/28"
 ],
+"summary": "We use cookies to personalise content and ads, to provide social media features and to analyse our traffic.",
+"facts": {
+"funding": "Scholarships and"
+},
 "hash": "fdbb9e71f8587815",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "f999b89c5291",
 "url": "https://greatermanchester.ac.uk/student-life/fees-and-funding/scholarships-and-bursaries/bolton-masters-bursary-2021",
-"title": "The Bolton Master’s Bursary 2021 | University of Greater Manchester",
+"title": "The Bolton Master’s Bursary 2021",
 "uni": "I165678365",
 "uni_name": "University of Greater Manchester",
 "country": "GB",
@@ -3024,16 +3027,20 @@
 "snippets": [
 "Bolton as graduates from a different university on a Master’s programme starting in September 2021 or January 2022."
 ],
+"summary": "The Bolton Master’s Bursary 2021 is designed to reward those students who join the University of<br /> Greater Manchester as graduates from a different university on a Master’s programme starting in September 2021 or January 2022.",
+"facts": {
+"funding": "This award is not available for International students, however, The International Excellence Scholarship Programme is available"
+},
 "hash": "8d71ad81d9ef33d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "17bf040c28b3",
 "url": "https://greatermanchester.ac.uk/student-life/fees-and-funding/scholarships-and-bursaries/northern-powerhouse-scholarships/northern-powerhouse-kingfisher-stem-scholarship-npkss",
-"title": "Northern Powerhouse Kingfisher STEM Scholarship | University of Greater Manchester",
+"title": "Northern Powerhouse Kingfisher STEM Scholarship",
 "uni": "I165678365",
 "uni_name": "University of Greater Manchester",
 "country": "GB",
@@ -3051,16 +3058,22 @@
 "snippets": [
 "• Students who apply by advanced/direct entry"
 ],
+"summary": "The Northern Powerhouse Scholarships Bursary may be awarded to full-time UK undergraduate students starting their course at the University of Bolton in the academic year 2021/22.",
+"facts": {
+"funding": "Northern Powerhouse Kingfisher STEM Scholarship (NPKSS)",
+"duration": "A three-year tuition fee waiver scholarship award, with a three-year sponsorship on accommodation costs and subsistence allowance.",
+"tuition": "scholarship aims to attract the most able student via a fee waiver for their three-year degree along with an £8,000 cash bursary."
+},
 "hash": "41973c7391a69c4d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "e44333efb037",
 "url": "https://greatermanchester.ac.uk/student-life/fees-and-funding/scholarships-and-bursaries/northern-powerhouse-scholarships/northern-powerhouse-rokit-scholarship-nprokitss",
-"title": "Northern Powerhouse Scholarships | University of Greater Manchester",
+"title": "Northern Powerhouse Scholarships",
 "uni": "I165678365",
 "uni_name": "University of Greater Manchester",
 "country": "GB",
@@ -3078,10 +3091,16 @@
 "snippets": [
 "• Students who apply by advanced/direct entry"
 ],
+"summary": "The Northern Powerhouse Scholarships Bursary may be awarded to full-time UK undergraduate students starting their course at the University of Bolton in the academic year 2021/22.",
+"facts": {
+"funding": "Northern Powerhouse ROKiT Scholarship (NPROKiTSS)",
+"duration": "A three-year tuition fee waiver scholarship award, with a three-year sponsorship on accommodation costs and subsistence allowance.",
+"tuition": "The scholarship aims to attract the most able student via a fee waiver for their three-year degree along with an £8,000 cash bursary."
+},
 "hash": "101f82f50170ab44",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -3106,10 +3125,14 @@
 "Please note the deadline for applications for courses commencing September 2018 is 31 October 2018.",
 "Please note the deadline for applications for courses commencing January 2019 is 28 February 2019."
 ],
+"summary": "Find out about The Masters (Taught) Excellence Scholarship at the University of Bolton. Three awards are available to full-time Masters students worldwide.",
+"facts": {
+"funding": "The Masters (Taught) Excellence Scholarship 2018/2019"
+},
 "hash": "30fc928f340b939a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -3134,10 +3157,14 @@
 "٭Please note the deadline for applications for courses commencing September 2019 is 31 October 2019.",
 "٭Please note the deadline for applications for courses commencing January 2020 is 28 February 2020."
 ],
+"summary": "Our Masters (Taught) Excellence Scholarship is open worldwide for Masters students who progress to a University of Bolton Taught Masters Course.",
+"facts": {
+"funding": "The Masters (Taught) Excellence Scholarship 2019/2020"
+},
 "hash": "002ff9f5bc3c081b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -3162,16 +3189,20 @@
 "٭Please note the deadline for applications for courses commencing September 2020 is 30 October 2020.",
 "٭Please note the deadline for applications for courses commencing January 2021 is 26 February 2021."
 ],
+"summary": "Our Masters (Taught) Excellence Scholarship is open worldwide for Masters students who progress to a University of Greater Manchester Taught Masters Course.",
+"facts": {
+"funding": "The Masters (Taught) Excellence Scholarship 2020/2021"
+},
 "hash": "317bfb08fb6dcc74",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
 "id": "4b80284a10cf",
 "url": "https://greatermanchester.ac.uk/student-life/fees-and-funding/scholarships-and-bursaries/the-masters-taught-excellence-scholarship-20232024",
-"title": "The Masters (Taught) Excellence Scholarship 2023-2024 | University of Greater Manchester",
+"title": "The Masters (Taught) Excellence Scholarship 2023-2024",
 "uni": "I165678365",
 "uni_name": "University of Greater Manchester",
 "country": "GB",
@@ -3187,10 +3218,14 @@
 ],
 "intake_2027": false,
 "snippets": [],
+"summary": "We use cookies to personalise content and ads, to provide social media features and to analyse our traffic.",
+"facts": {
+"funding": "The Masters (Taught) Excellence Scholarship 2023/2024"
+},
 "hash": "a486391de969f1fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-15T07:55:36+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -3421,6 +3456,34 @@
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
+"id": "2b8ab9c6ea16",
+"url": "https://www.uwl.ac.uk/study/postgraduate/funding-bursaries-and-scholarships/postgraduate-tuition-fees",
+"title": "Postgraduate tuition fees",
+"uni": "I177463362",
+"uni_name": "University of West London",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Discover UWL’s postgraduate tuition fees, instalment options and fee status guidance for UK and International students. You can also find contact details for advice.",
+"facts": {
+"funding": "Only one discount/scholarship will be applied per year",
+"tuition": "a course with a tuition fee of £250 or less",
+"duration": "The remaining balance can be paid in 3 equal instalments across the first 3 months of study."
+},
+"hash": "ef2153e087bf8b56",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
 "id": "433d7f3dbd99",
 "url": "https://www.uwl.ac.uk/study/postgraduate/how-apply-postgraduates",
 "title": "How to apply",
@@ -3444,8 +3507,40 @@
 "hash": "92948cdceb00c0b5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "07d4c86acd41",
+"url": "https://www.uwl.ac.uk/study/scholarships-and-bursaries/postgraduate/british-council-postgraduate-scholarships",
+"title": "British Council Postgraduate Scholarships – South African Women in STEM",
+"uni": "I177463362",
+"uni_name": "University of West London",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"The University of West London is proud to partner with the British Council to offer five fully funded postgraduate scholarships for the 2027/28 academic year, supporting talented women from South Africa as they pursue their ambitions in STEM.",
+"Five scholarships are available for the 2027/28 academic year.",
+"Paid from September 2027 to August 2028.",
+"Application for this scholarship for the 2027/28 academic year will open soon."
+],
+"summary": "Explore five fully funded British Council Women in STEM Scholarships for South African women studying eligible postgraduate courses at UWL in 2027/28.",
+"facts": {
+"funding": "British Council Postgraduate Scholarships - South African Women in STEM"
+},
+"hash": "b655514e1b8cba65",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "6fb4a0abdc86",
@@ -3924,7 +4019,7 @@
 "hash": "cf3886eae3826eb8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -3956,7 +4051,7 @@
 "hash": "9e0bfc2a57f05a83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -3991,7 +4086,7 @@
 "hash": "7accb361e28819c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4024,7 +4119,7 @@
 "hash": "c94b03d5a07a1af9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4054,7 +4149,7 @@
 "hash": "d8b0162d3688ee83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4088,7 +4183,7 @@
 "hash": "1ee6ce679d0beabb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4119,7 +4214,7 @@
 "hash": "c5ebecef1656dee6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4154,7 +4249,7 @@
 "hash": "ae6d77f5aacb8ec8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4519,8 +4614,34 @@
 "hash": "6326423e2a1cddce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "071221420eb7",
+"url": "https://wrexham.ac.uk/fees-and-funding/postgraduate-funding/alternative-funding",
+"title": "Alternative Funding",
+"uni": "I184856343",
+"uni_name": "Wrexham University",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Applications often take some time to process, so it’s wise to apply for support well in advance of the course start date"
+],
+"summary": "Educational charities and trusts often have specific and unusual terms of reference.",
+"facts": {
+"funding": "Scholarships for Study in the USA and Canada, Peterson’s"
+},
+"hash": "766bc1cfe632ed8e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "c7b1f3404e6a",
@@ -4549,7 +4670,7 @@
 "hash": "dfd2c5f3af30bcc4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -7729,7 +7850,7 @@
 "hash": "7477d1649d3bc4e8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7906,11 +8027,11 @@
 "facts": {
 "duration": "Duration:10 months intensive"
 },
-"hash": "1ef33cec01d3e6d2",
+"hash": "43df162209c3121b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
-"last_changed": "2026-12-21T05:57:41+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "5a999795ac12",
@@ -7938,7 +8059,7 @@
 "hash": "c9d5ae9e6fdc1458",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7964,11 +8085,11 @@
 "funding": "This strong national network allows your work to extend beyond our campus, connecting scholarship with real-world practice.",
 "duration": "We have begun a 99-year residency at the historic Old Library in Cardiff city centre."
 },
-"hash": "1025877c7239c063",
+"hash": "f5319fcc6d9b309b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
-"last_changed": "2026-12-21T05:57:41+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "f7833aff3e2e",
@@ -8511,7 +8632,7 @@
 "hash": "58b392bc2f764604",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -8568,7 +8689,7 @@
 "hash": "6a243993e0a08f2c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -9549,7 +9670,7 @@
 "hash": "52a64ab68d3619b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -9584,7 +9705,7 @@
 "hash": "c78f4272061407a7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -9613,7 +9734,7 @@
 "hash": "144607bb534514a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -9643,7 +9764,7 @@
 "hash": "8222181f904c597b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -9667,7 +9788,7 @@
 "hash": "67db4290d4ecd649",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -10691,7 +10812,7 @@
 "hash": "29bea146c228f93c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -11478,7 +11599,7 @@
 "hash": "3de4b163833bcb96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -11500,7 +11621,7 @@
 "hash": "667c84c85d40d2af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -11527,7 +11648,7 @@
 "hash": "2e5373d3412e2533",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -11552,7 +11673,7 @@
 "hash": "f1a38b3b53d04b90",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -13446,7 +13567,7 @@
 "hash": "36e72d57dd4d153b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -13478,7 +13599,7 @@
 "hash": "12ca7556759559e1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -13510,7 +13631,7 @@
 "hash": "ff2ee7b7f6ac3a71",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -13538,7 +13659,7 @@
 "hash": "731b297da89f10f2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -13563,7 +13684,7 @@
 "hash": "c60ee30db187386b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -13622,7 +13743,7 @@
 "hash": "8575a605de90ef20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -13644,7 +13765,7 @@
 "hash": "86a25598bf81a043",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -15296,6 +15417,32 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "eaa9aa55c1cf",
+"url": "https://www.uhi.ac.uk/en/studying-at-uhi/interested-in-applying/january",
+"title": "Start in January",
+"uni": "I5857645",
+"uni_name": "University of the Highlands and Islands",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Start in January"
+],
+"summary": "Whether you've recently left school, are returning to education or want to learn a new skill, start your student journey with UHI in January.",
+"facts": {
+"funding": "Find out how to fund your studies, including scholarships and bursaries you can apply for throughout the year."
+},
+"hash": "e1942ae94432014e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
 "id": "6838ed1db823",
 "url": "https://www.brunel.ac.uk/research/research-degrees/phd-studentships/funding-for-the-executive-deans-phd-studentship-lineage-tracing-of-blood-stem-cell-development-in-embryo-like-gastruloids",
 "title": "Funding for the Executive Dean’s PhD Studentship: Lineage tracing of blood stem cell development in embryo-like gastruloids",
@@ -16064,7 +16211,7 @@
 "hash": "8c5b255fe5c2183a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -17958,7 +18105,7 @@
 "hash": "133e66d7a38126bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -17980,7 +18127,7 @@
 "hash": "2988a748a8865872",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -18009,7 +18156,7 @@
 "hash": "b5b6cbd22f8fc655",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -18035,7 +18182,7 @@
 "hash": "0917b0760d19c961",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -18061,7 +18208,7 @@
 "hash": "864a26da1068d55d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -18384,7 +18531,7 @@
 "hash": "dc3d75c133ead9e4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -18409,7 +18556,7 @@
 "hash": "84fe7200338bb28e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -18781,7 +18928,7 @@
 "hash": "9b05cedf211d26db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -18814,7 +18961,7 @@
 "hash": "3c19fd865b6fd70a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -18845,7 +18992,7 @@
 "hash": "06f30fe15ee8d494",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {

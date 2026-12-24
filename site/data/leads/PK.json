@@ -337,7 +337,7 @@
 "hash": "c933d1f46db6e159",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -842,7 +842,7 @@
 "hash": "d02bdb5fa541326f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1831,7 +1831,7 @@
 "hash": "8420d0c2eecefeba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1865,7 +1865,7 @@
 "hash": "5aa8786e183f8e49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1887,7 +1887,7 @@
 "hash": "7ec4ca479d9977dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1911,7 +1911,7 @@
 "hash": "040ce9af7109274f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1967,32 +1967,35 @@
 "hash": "316404e68427f3e6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
-"id": "51df88af3f7e",
-"url": "https://ucp.edu.pk/faculty-of-management-sciences/ucp-business-school/programmes/doctoral/phd-business-administration/admission-criteria",
-"title": "PhD Business Administration Admission Criteria",
+"id": "8a05a009de88",
+"url": "https://ucp.edu.pk/faculty-of-information-technology-and-computer-science/programmes/postgraduate/mscs/admission-criteria",
+"title": "MS(CS) Admission Criteria",
 "uni": "I192392021",
 "uni_name": "University of Central Punjab",
 "country": "PK",
 "kind": "admission",
 "degrees": [
-"doctoral"
+"masters"
 ],
 "subjects": [
-"business"
+"computer-science",
+"engineering"
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": "[vc_row][vc_column][vc_column_text]● For admission in the PhD program a minimum CGPA 3.00 (out of 4.00 in the semester system) or First Division (in the Annual System) in MS or equivalent degree in a relevant for admission into the PhD degree program a minimum CGPA 3.00 (out of 4.00 in the Semester ",
-"facts": {},
-"hash": "6def522d73ceed0d",
+"summary": "[vc_row][vc_column][vc_column_text][php snippet=7] At least 2.0 CGPA or 60% marks in BS Computer Science /BS Software Engineering/ Information Technology Students must pass the NTS GAT-General or the UCP Admissions Test Candidate must qualify interview to be eligible for admission Minimum Duration: ",
+"facts": {
+"duration": "Minimum Duration: 02 years"
+},
+"hash": "63a051f1e9b8a8fa",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "6c2d92e4c2f7",
@@ -2017,7 +2020,7 @@
 "hash": "04ef1bd87af1cb21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2043,8 +2046,33 @@
 "hash": "4a398286765ee649",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "2c3077abea9c",
+"url": "https://ucp.edu.pk/scholarships/ucp-post-graduate-fellowship-program",
+"title": "UCP Post-Graduate Fellowship Program",
+"uni": "I192392021",
+"uni_name": "University of Central Punjab",
+"country": "PK",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Post-graduate Fellowship Program Eligibility Scholarship Continuation / Duration Position Full-time MS and PhD Scholars of the Faculty of Information Technology & Computer Science 100% Fee Waiver MS: 4 Semesters | PhD: 6 Semesters Lab Instructor or Lecturer MS Students Rs. 50,000 Stipend Maximum 2 Y",
+"facts": {
+"funding": "Home » Scholarships » UCP Post-Graduate Fellowship Program",
+"duration": "MS: 4 Semesters | PhD: 6 Semesters"
+},
+"hash": "e743f03c10465f5c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "e81707767637",
@@ -2194,7 +2222,7 @@
 "hash": "4fff8ad201abc6a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2220,11 +2248,11 @@
 ],
 "summary": "Find the most up-to-date merit lists for all degree programs offered by our Riphah International University",
 "facts": {},
-"hash": "d9650795937415a4",
+"hash": "3687cdc03eb8c78b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "5701295e2d19",
@@ -2257,8 +2285,37 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
-"id": "bee9cfbb3bf3",
-"url": "http://uaar.edu.pk/admissions",
+"id": "7aae7f559058",
+"url": "https://uaar.edu.pk/admission-2",
+"title": "Admission sample 2 – PMAS-Arid Agriculture University",
+"uni": "I200749728",
+"uni_name": "Pir Mehr Ali Shah Arid Agriculture University",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Fee Schedule of Continuing Students for Spring 2027"
+],
+"summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+"facts": {
+"funding": "Fees, funding and scholarship search"
+},
+"hash": "e69aed45eea56b38",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "18f0b4555267",
+"url": "https://uaar.edu.pk/admissions",
 "title": "PMAS-Arid Agriculture University",
 "uni": "I200749728",
 "uni_name": "Pir Mehr Ali Shah Arid Agriculture University",
@@ -2287,9 +2344,9 @@
 },
 "hash": "37a0c800e61a265b",
 "status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "76f82b54ee2c",
@@ -2319,8 +2376,30 @@
 "hash": "54e586caf7230cff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "c97f65246bb5",
+"url": "https://www.nu.edu.pk/Admissions/HowToApply",
+"title": "How To Apply",
+"uni": "I201384688",
+"uni_name": "National University of Computer and Emerging Sciences",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The online system assigns a unique Application Reference Number (ARN) to each applicant, which must be noted for later use.",
+"facts": {},
+"hash": "1eb687219bf54234",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "33f3de06d22f",
@@ -2344,7 +2423,7 @@
 "hash": "0c09299a63205d23",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2370,31 +2449,7 @@
 "hash": "e65e693b63c33b63",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "4a801027cdb1",
-"url": "https://www.nu.edu.pk/Program/PhD(CS)",
-"title": "PhD(CS) – Program Details",
-"uni": "I201384688",
-"uni_name": "National University of Computer and Emerging Sciences",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "The PhD program requires candidates to undertake a number of graduate level courses, pass a qualifying",
-"facts": {
-"duration": "a minimum CGPA of 3.0. This exam must be passed within two years of admission, failing which the"
-},
-"hash": "59590ddb81dab65b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2418,8 +2473,60 @@
 "hash": "eb69eb2434e30503",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "f7c598646abf",
+"url": "https://www.nu.edu.pk/Program/PhD(EE)",
+"title": "PhD(EE) – Program Details",
+"uni": "I201384688",
+"uni_name": "National University of Computer and Emerging Sciences",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The PhD program requires candidates to undertake a number of graduate level courses, pass a qualifying",
+"facts": {
+"duration": "a minimum CGPA of 3.0. This exam must be passed within two years of admission, failing which the"
+},
+"hash": "984eb656a19fb6b3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "873518e93ebc",
+"url": "https://admission.lums.edu.pk/",
+"title": "Welcome to Admission",
+"uni": "I207789805",
+"uni_name": "Lahore University of Management Sciences",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"engineering",
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "LUMS is committed to actively seeking out and developing brilliant students from diverse socio-economic backgrounds.",
+"facts": {},
+"hash": "4e77ca529aac7d08",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "87dbbef7c5fd",
@@ -2451,11 +2558,11 @@
 "duration": "No, applicants who have created their accounts with the LUMS Online Admission portal within the last two years, do not need to create a new account this year.",
 "funding": "LUMS provides funding to PhD students in terms of scholarship and research assistantship."
 },
-"hash": "d466e091602764a7",
+"hash": "eb75daac049ad85e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-19T23:20:54+00:00"
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "19d7a9dad7c2",
@@ -2484,7 +2591,7 @@
 "hash": "7b3440325b7cc645",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2514,7 +2621,7 @@
 "hash": "c1516be74d00c49b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2676,8 +2783,8 @@
 "last_changed": "2026-12-22T21:42:43+00:00"
 },
 {
-"id": "2af9d698a657",
-"url": "https://aup.edu.pk/a/post-graduate-admissions/detail/373",
+"id": "52f17428fef3",
+"url": "https://aup.edu.pk/a/post-graduate-admissions/detail/434",
 "title": "Post-Graduate Admissions",
 "uni": "I246743127",
 "uni_name": "The University of Agriculture, Peshawar",
@@ -2689,15 +2796,115 @@
 "subjects": [
 "business"
 ],
+"intake_2027": true,
+"snippets": [
+"MBA and PhD Degree Programs Spring Semester 2027",
+"Last Date: 01 January 2027",
+"Spring Semester 2027"
+],
+"summary": "",
+"facts": {},
+"hash": "e299853b268752db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "2d5e2a39ca9b",
+"url": "https://aup.edu.pk/a/scholarships/detail/419",
+"title": "Scholarships",
+"uni": "I246743127",
+"uni_name": "The University of Agriculture, Peshawar",
+"country": "PK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "PEF & SWEF Scholarship Program Fall 2026 (For newly admitted Undergraduate & Postgraduate Students)",
+"facts": {
+"funding": "PEF & SWEF Scholarship Program Fall 2026 (For newly admitted Undergraduate & Postgraduate Students)"
+},
+"hash": "9bedc2719f390da3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "821bf1308924",
+"url": "https://www.aup.edu.pk/a/post-graduate-admissions",
+"title": "Post-Graduate Admissions",
+"uni": "I246743127",
+"uni_name": "The University of Agriculture, Peshawar",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"MBA and PhD Degree Programs Spring Semester 2027"
+],
+"summary": "",
+"facts": {},
+"hash": "bd51c5a1bcbdf91b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "cd23448f624a",
+"url": "https://www.aup.edu.pk/a/scholarships",
+"title": "Scholarships",
+"uni": "I246743127",
+"uni_name": "The University of Agriculture, Peshawar",
+"country": "PK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2. KP Education Foundation Scholarship Scheme 2026-2027"
+],
+"summary": "",
+"facts": {
+"funding": "Current Scholarships"
+},
+"hash": "4963225a38d04138",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "2c78c323726e",
+"url": "https://www.aup.edu.pk/a/undergraduate-admissions",
+"title": "Under-Graduate Admissions",
+"uni": "I246743127",
+"uni_name": "The University of Agriculture, Peshawar",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
 "intake_2027": false,
 "snippets": [],
 "summary": "",
 "facts": {},
-"hash": "d9f073f97e0cd025",
+"hash": "9c7c91fe9a061cbd",
 "status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "08f8ac33db37",
@@ -3195,7 +3402,7 @@
 "hash": "8766beaabc1a07a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -4619,8 +4826,32 @@
 "hash": "31492b38d94bcd3b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "9fbc10a6808b",
+"url": "https://kfueit.edu.pk/graduate-admissions",
+"title": "Graduate Admissions",
+"uni": "I4210102737",
+"uni_name": "Khwaja Fareed University of Engineering and Information Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Admissions open · apply by 30 Dec 2026"
+],
+"summary": "Explore programs, discover opportunities and begin your journey at KFUEIT, Rahim Yar Khan.",
+"facts": {},
+"hash": "7d8468556154f783",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "ccfe95bdb43a",
@@ -5311,11 +5542,11 @@
 "duration": "Over the next two years, I will be studying International Master in South European Studies (EUROSUD) at University of Glasgow, Autonomous University of Madrid, and National and Kapodistrian University of Athens through Erasmus Mundus Scholarship.",
 "funding": "Over the next two years, I will be studying International Master in South European Studies (EUROSUD) at University of Glasgow, Autonomous University of Madrid, and National and Kapodistrian University of Athens through Erasmus Mundus Scholarship."
 },
-"hash": "e7705348d58b6b1d",
+"hash": "717ea0162b32700c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "999046b25cd5",
@@ -7290,7 +7521,7 @@
 "hash": "224e854e526ded93",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -7320,7 +7551,7 @@
 "hash": "2bc066aa099441e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -7349,7 +7580,7 @@
 "hash": "5414ba772980727e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -7382,7 +7613,7 @@
 "hash": "535ba76d29cb4060",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -7639,7 +7870,7 @@
 "hash": "d4298aef5c4b3126",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7938,57 +8169,6 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-22T21:42:43+00:00",
 "last_changed": "2026-12-22T21:42:43+00:00"
-},
-{
-"id": "04c4ddd72173",
-"url": "https://ue.edu.pk/admissions/2022/instructions.php",
-"title": "Admission 2022",
-"uni": "I5100685",
-"uni_name": "University of Education",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "less than 45% aggregate marks under annual system or less than 2.00 CGPA under semester system or less than 60% marks under semester system (where CGPA is not available/mentioned)) in the terminal degree are not eligible for admission in any program.",
-"facts": {
-"duration": "1st year passed students of FA / FSc or equivalent are eligible to apply for admission in BS (4 years) programs."
-},
-"hash": "73f538facfb15ea6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "5927bac46f8d",
-"url": "https://ue.edu.pk/fao/scholarships.php",
-"title": "Financial Aid Office",
-"uni": "I5100685",
-"uni_name": "University of Education",
-"country": "PK",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Due to COVID-19, many students are unable to pay their educational expenditures.",
-"facts": {
-"funding": "List of Scholarships"
-},
-"hash": "fa28cec67e214a50",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "d156cd911c65",
@@ -8527,7 +8707,7 @@
 "hash": "e7b9d517a9f3e8d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -8557,7 +8737,7 @@
 "hash": "4eefe29298f7a166",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -8587,7 +8767,7 @@
 "hash": "69dd4916b20814d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -8616,7 +8796,7 @@
 "hash": "f94d6e1fb1dd0457",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -8638,7 +8818,7 @@
 "hash": "792d04cc0756c725",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -8660,7 +8840,7 @@
 "hash": "ea8e9f30450c347f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -8682,7 +8862,7 @@
 "hash": "b1a4a2a34e1760b8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -8953,7 +9133,7 @@
 "hash": "e343d447ef25490d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -8983,7 +9163,7 @@
 "hash": "376ae68c81c7fd66",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -9013,8 +9193,78 @@
 "hash": "9694fc615206eb53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "7db578bb1d63",
+"url": "https://uog.edu.pk/en/admission/admission-policy",
+"title": "Get to Know!",
+"uni": "I99165933",
+"uni_name": "University of Gujrat",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "According to General Cunningham and Captain H Mackenzie, the construction of present walled city of Gujrat on the ruins of Udanagri is attributed to Ali Khan, a Gujjar, whose name is strangely like that of Alahana",
+"facts": {},
+"hash": "7a67d29189a3f28a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "318fd5a89a52",
+"url": "https://uog.edu.pk/en/admission/admission-schedule",
+"title": "Get to Know!",
+"uni": "I99165933",
+"uni_name": "University of Gujrat",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Deadline for the submission of Online application Forms",
+"Deadline for Fee submission for first merit list",
+"Deadline for Fee submission for second merit list"
+],
+"summary": "According to General Cunningham and Captain H Mackenzie, the construction of present walled city of Gujrat on the ruins of Udanagri is attributed to Ali Khan, a Gujjar, whose name is strangely like that of Alahana",
+"facts": {},
+"hash": "e5724b550ca0d979",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "28478c5252fa",
+"url": "https://uog.edu.pk/en/admission/migration",
+"title": "Get to Know!",
+"uni": "I99165933",
+"uni_name": "University of Gujrat",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "According to General Cunningham and Captain H Mackenzie, the construction of present walled city of Gujrat on the ruins of Udanagri is attributed to Ali Khan, a Gujjar, whose name is strangely like that of Alahana",
+"facts": {},
+"hash": "2d279c392a002fcb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "3ed17d5852da",
@@ -9037,7 +9287,7 @@
 "hash": "06336cfffeb38f6a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 }
 ]

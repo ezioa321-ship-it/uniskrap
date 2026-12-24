@@ -23,11 +23,11 @@
 "funding": "Sinai University > Scholarships",
 "duration": "Scholarships and previous discounts shall be for two semesters: autumn and spring, and they do not include the summer semester (Summer)."
 },
-"hash": "0bc717f76e300f4c",
+"hash": "ab2eedc9706e4174",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "b00fa36cb3a4",
@@ -68,7 +68,7 @@
 {
 "id": "b52ec6b80005",
 "url": "https://www.bue.edu.eg/masters-degree-programmes",
-"title": "Masters Programmes",
+"title": "Master’s Degrees in Egypt",
 "uni": "I154023281",
 "uni_name": "British University in Egypt",
 "country": "EG",
@@ -82,19 +82,17 @@
 "medicine"
 ],
 "intake_2027": false,
-"snippets": [
-"To accommodate the high volume of applications in the Clinical MSc Programme, the registration deadline is Thursday, 16 July 2026."
-],
-"summary": "Earn a master’s degree with postgraduate programmes in engineering, energy, dentistry, business, law, pharmacy and more at the British University in Egypt.",
+"snippets": [],
+"summary": "BUE master’s programmes in engineering, business, law, pharmacy, dentistry, TESOL, clinical psychology and more. See entry steps and deadlines.",
 "facts": {
 "duration": "Duration: 2 Years",
 "funding": "4. PG Scholarship Scheme: https://www.bue.edu.eg/postgraduate-scholarships"
 },
-"hash": "d6f30cebb5e1f153",
+"hash": "ddb55a9bf3526022",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "a13a4e299919",
@@ -117,13 +115,13 @@
 "(Within the deadline)",
 "(within the deadline)"
 ],
-"summary": "The programme aims to create academic and specialist endodontists who are knowledgeable in endodontic literature and evidence-based studies, who are able to manage clinically complex endodontic cases, and who can solve different clinical problems using the most recent technologies and sophisticated ",
+"summary": "PhD study at The British University in Egypt: available programmes, general requirements, fees and how to apply.",
 "facts": {},
-"hash": "70b353122e6d1212",
+"hash": "cf5294d901898865",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "76de59b48fc7",
@@ -147,8 +145,33 @@
 "hash": "4c733b62612a5738",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "a9ff9672ef47",
+"url": "https://services.fue.edu.eg/ApplyOnlinePostGraduate/ApplyOnLine.aspx",
+"title": "Apply online",
+"uni": "I186217134",
+"uni_name": "Future University in Egypt",
+"country": "EG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Second Term 2026/2027",
+"First Term 2027/2028"
+],
+"summary": "FUE offers over 50 postgraduate programs to graduates in various fields. Your future begins here; apply now!",
+"facts": {},
+"hash": "900d0f554926c019",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "1446cdb50827",
@@ -261,6 +284,168 @@
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
+"id": "61b611ad56c9",
+"url": "https://www.ejust.edu.eg/ug-AnD-Scholarship-Financial-Aid",
+"title": "برنامج المنح الدراسية",
+"uni": "I32619867",
+"uni_name": "Egypt-Japan University of Science and Technology",
+"country": "EG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"العام الأكاديمي 2027 -2026",
+" تطبق القواعد المعمول بها في هذه الوثيقة علي طلاب الثانوية العامة الجدد الملتحقين بالجامعة في العام الاكاديمي 2027-2026 اما الطلاب القدامي فتطبق عليهم قواعد المنح التي تم اعتمادها في العام الاكاديمي لالتحاقهم بالجامعة."
+],
+"summary": "تسعي الجامعة المصرية اليابانية للعلوم والتكنولوجيا لاجتذاب أفضل العناصر الطلابية ذو التفوق: العلمي، الاخلاقي، الرياضي، والتربوي؛ ليكون قدوة وقادة للمجتمع في المستقبل.",
+"facts": {
+"funding": "Scholarship & Financial Aid"
+},
+"hash": "ed2678c2c378ec00",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "2a4cada07a33",
+"url": "https://www.ejust.edu.eg/ug-BAS-Scholarship-Financial-Aid",
+"title": "برنامج المنح الدراسية",
+"uni": "I32619867",
+"uni_name": "Egypt-Japan University of Science and Technology",
+"country": "EG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"العام الأكاديمي 2027 -2026",
+" تطبق القواعد المعمول بها في هذه الوثيقة علي طلاب الثانوية العامة الجدد الملتحقين بالجامعة في العام الاكاديمي 2027-2026 اما الطلاب القدامي فتطبق عليهم قواعد المنح التي تم اعتمادها في العام الاكاديمي لالتحاقهم بالجامعة."
+],
+"summary": "تسعي الجامعة المصرية اليابانية للعلوم والتكنولوجيا لاجتذاب أفضل العناصر الطلابية ذو التفوق: العلمي، الاخلاقي، الرياضي، والتربوي؛ ليكون قدوة وقادة للمجتمع في المستقبل.",
+"facts": {
+"funding": "Scholarship & Financial Aid"
+},
+"hash": "ed2678c2c378ec00",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "580423befcee",
+"url": "https://www.ejust.edu.eg/ug-CSIT-Scholarship-Financial-Aid",
+"title": "برنامج المنح الدراسية",
+"uni": "I32619867",
+"uni_name": "Egypt-Japan University of Science and Technology",
+"country": "EG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"العام الأكاديمي 2027 -2026",
+" تطبق القواعد المعمول بها في هذه الوثيقة علي طلاب الثانوية العامة الجدد الملتحقين بالجامعة في العام الاكاديمي 2027-2026 اما الطلاب القدامي فتطبق عليهم قواعد المنح التي تم اعتمادها في العام الاكاديمي لالتحاقهم بالجامعة."
+],
+"summary": "تسعي الجامعة المصرية اليابانية للعلوم والتكنولوجيا لاجتذاب أفضل العناصر الطلابية ذو التفوق: العلمي، الاخلاقي، الرياضي، والتربوي؛ ليكون قدوة وقادة للمجتمع في المستقبل.",
+"facts": {
+"funding": "Scholarship & Financial Aid"
+},
+"hash": "ed2678c2c378ec00",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "7fc696a3791e",
+"url": "https://www.ejust.edu.eg/ug-FIBH-Scholarship-Financial-Aid",
+"title": "برنامج المنح الدراسية",
+"uni": "I32619867",
+"uni_name": "Egypt-Japan University of Science and Technology",
+"country": "EG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"العام الأكاديمي 2027 -2026",
+" تطبق القواعد المعمول بها في هذه الوثيقة علي طلاب الثانوية العامة الجدد الملتحقين بالجامعة في العام الاكاديمي 2027-2026 اما الطلاب القدامي فتطبق عليهم قواعد المنح التي تم اعتمادها في العام الاكاديمي لالتحاقهم بالجامعة."
+],
+"summary": "تسعي الجامعة المصرية اليابانية للعلوم والتكنولوجيا لاجتذاب أفضل العناصر الطلابية ذو التفوق: العلمي، الاخلاقي، الرياضي، والتربوي؛ ليكون قدوة وقادة للمجتمع في المستقبل.",
+"facts": {
+"funding": "Scholarship & Financial Aid"
+},
+"hash": "ed2678c2c378ec00",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "04c205737096",
+"url": "https://www.ejust.edu.eg/ug-FOE-Scholarship-Financial-Aid",
+"title": "برنامج المنح الدراسية",
+"uni": "I32619867",
+"uni_name": "Egypt-Japan University of Science and Technology",
+"country": "EG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"العام الأكاديمي 2027 -2026",
+" تطبق القواعد المعمول بها في هذه الوثيقة علي طلاب الثانوية العامة الجدد الملتحقين بالجامعة في العام الاكاديمي 2027-2026 اما الطلاب القدامي فتطبق عليهم قواعد المنح التي تم اعتمادها في العام الاكاديمي لالتحاقهم بالجامعة."
+],
+"summary": "تسعي الجامعة المصرية اليابانية للعلوم والتكنولوجيا لاجتذاب أفضل العناصر الطلابية ذو التفوق: العلمي، الاخلاقي، الرياضي، والتربوي؛ ليكون قدوة وقادة للمجتمع في المستقبل.",
+"facts": {
+"funding": "Scholarship & Financial Aid"
+},
+"hash": "ed2678c2c378ec00",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "ab0b6ce576fc",
+"url": "https://www.ejust.edu.eg/ug-SA-Scholarship-Financial-Aid",
+"title": "برنامج المنح الدراسية",
+"uni": "I32619867",
+"uni_name": "Egypt-Japan University of Science and Technology",
+"country": "EG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"العام الأكاديمي 2027 -2026",
+" تطبق القواعد المعمول بها في هذه الوثيقة علي طلاب الثانوية العامة الجدد الملتحقين بالجامعة في العام الاكاديمي 2027-2026 اما الطلاب القدامي فتطبق عليهم قواعد المنح التي تم اعتمادها في العام الاكاديمي لالتحاقهم بالجامعة."
+],
+"summary": "تسعي الجامعة المصرية اليابانية للعلوم والتكنولوجيا لاجتذاب أفضل العناصر الطلابية ذو التفوق: العلمي، الاخلاقي، الرياضي، والتربوي؛ ليكون قدوة وقادة للمجتمع في المستقبل.",
+"facts": {
+"funding": "Scholarship & Financial Aid"
+},
+"hash": "ed2678c2c378ec00",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
 "id": "11960ce4caab",
 "url": "https://aiu.edu.eg/academics/graduate-programs/master-of-science-in-computer-engineering",
 "title": "Master of Science in Computer Engineering",
@@ -286,7 +471,7 @@
 "hash": "adc59ab46bf3384e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -314,7 +499,7 @@
 "hash": "4d7725d1611c3cc0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -343,7 +528,7 @@
 "hash": "816326c790691cd4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -372,8 +557,30 @@
 "hash": "989c2335893217f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "08401dc4f9aa",
+"url": "https://www.zewailcity.edu.eg/admission-and-scholarships/graduate-admission/graduate-school-admission",
+"title": "Graduate School Admission – Zewail City of Science, Technology and Innovation",
+"uni": "I4210150948",
+"uni_name": "Zewail City of Science and Technology",
+"country": "EG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Graduate School Admission at Zewail City of Science, Technology and Innovation.",
+"facts": {},
+"hash": "dc380888c4e2c776",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "d14c0ad8e2ed",
@@ -397,11 +604,11 @@
 "facts": {
 "funding": "Postgraduate Scholarship"
 },
-"hash": "f52cec97d9b2c2ed",
+"hash": "48b1946a6889c9ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-20T23:52:46+00:00"
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "63f4061fb6a7",
@@ -429,7 +636,7 @@
 "hash": "ce9af5f0183b9bcc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -455,7 +662,7 @@
 "hash": "4590c9753e088550",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -479,11 +686,11 @@
 "snippets": [],
 "summary": "Galala University received its first batch of applicants to take admission tests—either at the GU Admission Tests Center or online under electronic monitoring—highlighting advances in inclusive access, digital admissions, and quality education.",
 "facts": {},
-"hash": "a403b8e6becef7ad",
+"hash": "e5e6f93327b8bf99",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "ce064b2e1751",
@@ -512,7 +719,7 @@
 "hash": "89b3c8332952b2ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -540,11 +747,11 @@
 "facts": {
 "funding": "The scholarships will be available to Egyptian high school students with disabilities, and outstanding Egyptian students to obtain their undergraduate degree."
 },
-"hash": "8458511a2df400c0",
+"hash": "b21ad04c38251b35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "7b59199c1b4f",
@@ -571,11 +778,11 @@
 ],
 "summary": "Galala University becomes the Official Academic Partner of the 2027 Darts World Cup in Sharm El-Sheikh, supporting student engagement, innovation, and sports tourism.",
 "facts": {},
-"hash": "66dab2b2c35c03a3",
+"hash": "624c2f10e6333f92",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "92595d41f68f",
@@ -603,11 +810,11 @@
 ],
 "summary": "Galala University enters the Times Higher Education World University Rankings 2027 in the 1,001–1,200 global band, ranking 13th among Egyptian universities and highlighting its growing international presence.",
 "facts": {},
-"hash": "21dedb6850b7c034",
+"hash": "735ab8247e17a384",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "a07de7d128f8",
@@ -633,7 +840,7 @@
 "hash": "832ccc76c618fb01",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -660,7 +867,7 @@
 "hash": "b85cafcb879d7870",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -687,7 +894,7 @@
 "hash": "b41ba9ce5b1f6c20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -711,7 +918,7 @@
 "hash": "3cf4007c20b41b08",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -732,11 +939,11 @@
 "snippets": [],
 "summary": "To apply, candidates must hold an accredited bachelor’s degree, demonstrate a satisfactory academic record, and pass all mandatory admission examinations.",
 "facts": {},
-"hash": "616561dede531cdf",
+"hash": "48cad4ecdd5d4fef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "f220b0ab3577",
@@ -769,7 +976,7 @@
 "hash": "83217bb60b6a817d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -793,7 +1000,7 @@
 "hash": "24e161735b1b5072",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -822,7 +1029,7 @@
 "hash": "3f2f2f1056fcae8c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -852,7 +1059,7 @@
 "hash": "22f38d36f28769f0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -881,7 +1088,7 @@
 "hash": "3d93ec781a75198e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -911,7 +1118,7 @@
 "hash": "3aea70d764a54db3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -938,7 +1145,7 @@
 "hash": "dd3fbef211ea387a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1094,6 +1301,72 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "0be26c0c1e09",
+"url": "https://aswu.edu.eg/join-the-university/postgraduate-admissions/admission-to-institutes",
+"title": "الالتحاق بالمعاهد -",
+"uni": "I86310350",
+"uni_name": "Aswan University",
+"country": "EG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "درجة الدبلوم العام ومدته عام واحد وهي دبلوم تطبيقي غير مؤهل لدرجتي الماجستير أو الدكتوراه.",
+"facts": {},
+"hash": "4eb724688f683a4a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "ccb17ed271c3",
+"url": "https://aswu.edu.eg/join-the-university/postgraduate-admissions/admission-to-literary-colleges",
+"title": "الالتحاق بالكليات الأدبية -",
+"uni": "I86310350",
+"uni_name": "Aswan University",
+"country": "EG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "اجتياز الدارس بنجاح عدد (12) ساعة معتمدة مقررات تأهيلية في فصل دراسي تمهيدي وهي:-",
+"facts": {},
+"hash": "cf1bff922f08f5e8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "24e0b14895e5",
+"url": "https://aswu.edu.eg/join-the-university/postgraduate-admissions/admission-to-science-colleges",
+"title": "الالتحاق بالكليات العلمية -",
+"uni": "I86310350",
+"uni_name": "Aswan University",
+"country": "EG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "يفتح باب التقدم للأطباء للقيد بدرجتى الماجستير والدكتوراه بالدراسات العليا بكلية الطب جامعة أسوان فى شهرى أبريل وأكتوبر من كل عام، مع مراعاة الشروط الاتية:",
+"facts": {},
+"hash": "087b54ea5faa72a0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
 "id": "795db23034fe",
 "url": "https://msa.edu.eg/msauniversity/admission-guide/scholarships-programs",
 "title": "Scholarships Programs – برامج المنح الدراسية",
@@ -1119,11 +1392,11 @@
 "facts": {
 "funding": "Scholarships Programs - برامج المنح الدراسية"
 },
-"hash": "f7d7b9a2c3f4f211",
+"hash": "3f2821e8f0cde484",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "1dd4b806f360",
@@ -1152,7 +1425,7 @@
 "hash": "96f049d011ed6383",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1178,11 +1451,11 @@
 "duration": "Omar El Kady was MSA Pharmacy graduate of class 2011. He achieved his one year Master of Science at University of Greenwich and his programme was MSc Formulation Science Now.",
 "funding": "Nourhan, a top graduate from MSA, was awarded an MSc scholarship for her excellence."
 },
-"hash": "b82d264cea7ec613",
+"hash": "da1a3a175517d6ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "acc07f33bc89",

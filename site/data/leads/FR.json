@@ -21,7 +21,7 @@
 "hash": "4cfa7df7eee53969",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -49,7 +49,7 @@
 "hash": "dfcb7b8747ccd0aa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -613,7 +613,7 @@
 "hash": "9001235fb5f85420",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -640,7 +640,7 @@
 "hash": "b4e88028663377a4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -668,7 +668,7 @@
 "hash": "8426aa89e5b0c247",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -696,7 +696,7 @@
 "hash": "8426aa89e5b0c247",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -749,7 +749,7 @@
 "hash": "7610cb0d368f190b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -771,7 +771,7 @@
 "hash": "e9f6de82995ea679",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -788,20 +788,51 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
+"The Georgia Institute of Technology, including Georgia Tech-Europe, will be closed beginning Friday, December 25, 2026, and will reopen on Monday, January 4, 2027. We wish everyone a happy winter break and holiday season!",
 "Deadline to apply for Spring is November 15; decision made by the end of November.",
 "Deadline to apply for Fall is June 15; decision made by the end of July.",
 "Review of GTE Challenge Fellowship Application - Fall 2026 or GTE Challenge Fellowship Application - Spring 2027"
 ],
-"summary": "For more information, please contact Bertrand Boussert, Deputy Director of Academics.",
+"summary": "The Georgia Institute of Technology, including Georgia Tech-Europe, will be closed beginning Friday, December 25, 2026, and will reopen on Monday, January 4, 2027. We wish everyone a happy winter break and holiday season!",
 "facts": {
 "duration": "This fellowship is only available to students who have already completed two semesters of study at the European instructional site, and who will be coming to the Atlanta campus in their third semester.",
 "funding": "Campus France: Scholarships and Fellowships offered through Campus France apply only to students enrolled in the French higher education system."
 },
-"hash": "eee8d86edf8f07e5",
+"hash": "908e9f287141dd61",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
+},
+{
+"id": "6aa2e7244eda",
+"url": "https://neoma-bs.com/programmes/mastere-specialise-ms-masternova",
+"title": "Masters in Entrepreneurship and Innovation – MS Masternova Programme",
+"uni": "I1289910757",
+"uni_name": "NEOMA Business School",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Join the programme in September 2027 I Applications are now open."
+],
+"summary": "Discover NEOMA’s Master of Science in Finance and develop international skills in corporate finance, markets, and risk management to succeed in global financial careers.",
+"facts": {
+"duration": "For nearly 30 years, the programme Masternova has provided a dual skill set in life sciences and managerial disciplines that can be applied to innovative projects in the fields of agri-food, health, biotechnologies, cosmetics, bio-based chemistry and more.",
+"language": "Language of instruction:"
+},
+"hash": "c0e5aa3a8cd74bce",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "0ea2d7094870",
@@ -824,7 +855,7 @@
 "hash": "9dd4c72e75638cc6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -855,7 +886,7 @@
 "hash": "015f8f9a51ee2c8d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -884,7 +915,7 @@
 "hash": "be835bba1e42e9d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -911,7 +942,7 @@
 "hash": "b0b671bf7e65b3b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -940,7 +971,7 @@
 "hash": "c9c19840f54ef283",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -966,8 +997,41 @@
 "hash": "3168965e7500f98a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "c2c23ac90e25",
+"url": "https://www.tbs-education.com/responsibility-and-ethics-in-management-education-for-future-challenges-12-16-april-2027",
+"title": "Responsibility and Ethics in Management Education for Future Challenges, 12–16 April 2027",
+"uni": "I129162050",
+"uni_name": "TBS Education",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"April 2027 | TBS Education, Paris",
+"12–16 April 2027",
+"Applications open",
+"Applications deadline"
+],
+"summary": "Responsibility and Ethics in Management Education for Future Challenges, 12–16 April 2027",
+"facts": {
+"duration": "Before joining academia, he worked for 15 years in international companies as an HR manager, following an earlier career as a pastor, editor and teacher."
+},
+"hash": "7c10d34badeaf9d0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "e3b8e5ec1ad4",
@@ -990,7 +1054,7 @@
 "hash": "8d5e9abca0aceb36",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1012,7 +1076,7 @@
 "hash": "944211f63e0f4c65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -1034,7 +1098,7 @@
 "hash": "48974edc75ba5ae3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -1056,7 +1120,7 @@
 "hash": "623b9e2f3d2a20d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -1078,7 +1142,7 @@
 "hash": "83a89bddf970f2b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1103,7 +1167,7 @@
 "hash": "702eb556be6ea474",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1127,7 +1191,7 @@
 "hash": "d6cf545684812a9f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1151,7 +1215,7 @@
 "hash": "9145ceb9d6847470",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1178,7 +1242,7 @@
 "hash": "a4ed93c81318b443",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1205,7 +1269,7 @@
 "hash": "7fab9aa446052d38",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1653,35 +1717,38 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "ef5a1dad931b",
-"url": "https://www.audencia.com/les-formations/msc/msc-in-business-strategy-consulting/admission",
-"title": "MSc in Business Strategy & Consulting",
+"id": "7b6632b898d1",
+"url": "https://www.audencia.com/actualites/rentree-decalee-audencia-propose-2-parcours-en-france-ou-en-australie-des-janvier-2027",
+"title": "Rentrée décalée : Audencia propose 2 parcours en France ou en Australie dès janvier 2027",
 "uni": "I161463649",
 "uni_name": "Audencia Business School",
 "country": "FR",
 "kind": "admission",
 "degrees": [
-"masters"
+"doctoral"
 ],
 "subjects": [
 "business"
 ],
 "intake_2027": true,
-"snippets": [],
-"summary": "I➨Découvrez la page MSc in Business Strategy & Consulting du site Audencia.com",
-"facts": {
-"funding": "Gratuité pour les boursiers sous réserve de fournir une copie de la notification définitive de bourse pour l'année en cours."
-},
-"hash": "b0d631e16747b40d",
+"snippets": [
+"Rentrée décalée : Audencia propose 2 parcours en France ou en Australie dès janvier 2027",
+"Afin de répondre aux attentes des bacheliers qui n’ont pas rejoint de formation à la rentrée ou à ceux qui souhaiteraient faire évoluer leur projet d’orientation après quelques semaines dans l’enseignement supérieur, Audencia propose deux parcours pour commencer une nouvelle formation dès début 2027",
+"Pour accompagner les étudiants dans leurs nouvelles aspirations Audencia propose deux alternatives concrètes, permettant de donner une nouvelle direction à leurs études, sans attendre septembre 2027.",
+"Dès janvier 2027, les bacheliers peuvent rejoindre la première année du Bachelor in Management d’Audencia, dans son parcours francophone en management des entreprises."
+],
+"summary": "I➨Découvrez l'article \"Rentrée décalée : Audencia propose 2 parcours en France ou en Australie dès janvier 2027\" du site Audencia.com",
+"facts": {},
+"hash": "b96eba1306dc8353",
 "status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
-"id": "c2621424bc8b",
-"url": "https://www.audencia.com/les-formations/msc/msc-in-cultural-arts-management/admission",
-"title": "MSc in Cultural & Arts Management",
+"id": "eb330b97c962",
+"url": "https://www.audencia.com/oral-admission/Master-grande-ecole",
+"title": "Programme Grande Ecole sur Audencia.com",
 "uni": "I161463649",
 "uni_name": "Audencia Business School",
 "country": "FR",
@@ -1689,179 +1756,16 @@
 "degrees": [
 "masters"
 ],
-"subjects": [
-"business"
-],
-"intake_2027": true,
+"subjects": [],
+"intake_2027": false,
 "snippets": [],
-"summary": "I➨Découvrez la page MSc in Cultural & Arts Management du site Audencia.com",
-"facts": {
-"funding": "Gratuité pour les boursiers sous réserve de fournir une copie de la notification définitive de bourse pour l'année en cours."
-},
-"hash": "17d7170f6149a872",
+"summary": "I➨Découvrez la page Programme Grande Ecole du site Audencia.com",
+"facts": {},
+"hash": "0616ee9a34e52981",
 "status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "20bf781a93e1",
-"url": "https://www.audencia.com/les-formations/msc/msc-in-digital-business-data-management/admission",
-"title": "MSc in Digital Business & Data Management",
-"uni": "I161463649",
-"uni_name": "Audencia Business School",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [],
-"summary": "I➨Découvrez la page MSc in Digital Business & Data Management du site Audencia.com",
-"facts": {
-"funding": "Gratuité pour les boursiers sous réserve de fournir une copie de la notification définitive de bourse pour l'année en cours."
-},
-"hash": "b087f7ea6c07a938",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "87bc88026520",
-"url": "https://www.audencia.com/les-formations/msc/msc-in-digital-marketing-and-strategy/admission",
-"title": "MSc in Digital Marketing and Strategy",
-"uni": "I161463649",
-"uni_name": "Audencia Business School",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [],
-"summary": "I➨Découvrez la page MSc in Digital Marketing and Strategy du site Audencia.com",
-"facts": {
-"funding": "Gratuité pour les boursiers sous réserve de fournir une copie de la notification définitive de bourse pour l'année en cours."
-},
-"hash": "86260d88131d4374",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "da703fc57599",
-"url": "https://www.audencia.com/les-formations/msc/msc-in-food-agribusiness-management/admission",
-"title": "MSc in Food & Agribusiness Management",
-"uni": "I161463649",
-"uni_name": "Audencia Business School",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"agriculture"
-],
-"intake_2027": true,
-"snippets": [],
-"summary": "I➨Découvrez la page MSc in Food & Agribusiness Management du site Audencia.com",
-"facts": {
-"funding": "Gratuité pour les boursiers sous réserve de fournir une copie de la notification définitive de bourse pour l'année en cours."
-},
-"hash": "a3f251b609d024bd",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "83b6c51e4dfc",
-"url": "https://www.audencia.com/les-formations/msc/msc-in-international-management-business/admission",
-"title": "MSc in International Management & Business",
-"uni": "I161463649",
-"uni_name": "Audencia Business School",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [],
-"summary": "I➨Découvrez la page MSc in International Management & Business du site Audencia.com",
-"facts": {
-"funding": "Gratuité pour les boursiers sous réserve de fournir une copie de la notification définitive de bourse pour l'année en cours."
-},
-"hash": "6290a867c7ba0c8c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "5dd1d20f7aef",
-"url": "https://www.audencia.com/les-formations/msc/msc-in-sustainable-luxury-management/admission",
-"title": "MSc in Sustainable Luxury Management",
-"uni": "I161463649",
-"uni_name": "Audencia Business School",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"humanities"
-],
-"intake_2027": true,
-"snippets": [],
-"summary": "I➨Découvrez la page MSc in Sustainable Luxury Management du site Audencia.com",
-"facts": {
-"funding": "Gratuité pour les boursiers sous réserve de fournir une copie de la notification définitive de bourse pour l'année en cours."
-},
-"hash": "45758f59fab2cb03",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "535682d38509",
-"url": "https://www.audencia.com/les-formations/msc/msc-in-visual-arts-management/admission",
-"title": "MSc in Visual Arts Management",
-"uni": "I161463649",
-"uni_name": "Audencia Business School",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [],
-"summary": "I➨Découvrez la page MSc in Visual Arts Management du site Audencia.com",
-"facts": {
-"duration": "Un semestre d'automne à Paris (30 ECTS / 240h), porté par Audencia et en partenariat avec l'École du Louvre : management culturel, histoire de l'art, muséologie",
-"funding": "Gratuité pour les boursiers sous réserve de fournir une copie de la notification définitive de bourse pour l'année en cours."
-},
-"hash": "5481af0c8156f8e9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "57e116898a93",
@@ -1890,7 +1794,7 @@
 "hash": "dc2ddf26e87de9e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2062,8 +1966,63 @@
 "hash": "9d9ec715482510d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "ff6770a09494",
+"url": "https://www.skema.edu/en/programmes/mscmaster-2-research-management-and-innovation",
+"title": "MSc/Master 2 Research in Management and Innovation",
+"uni": "I181418319",
+"uni_name": "SKEMA Business School",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Earn a triple degree on three continents with the Global MBA (Loyola, SKEMA, LMU Munich) to fast-track your international career.",
+"facts": {
+"duration": "1 year (September to July)",
+"funding": "A limited number of one-year scholarships are available for this programme for outstanding candidates.",
+"language": "All courses are taught in English."
+},
+"hash": "3a4ec32af3fb8da9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "fb4e929977fd",
+"url": "https://www.skema.edu/fr/master-commerce-international-msc-international-business",
+"title": "Master Commerce International : MSc International Business",
+"uni": "I181418319",
+"uni_name": "SKEMA Business School",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Préparez une carrière internationale avec le Master Commerce International (MSc) de SKEMA : programme bac+5 enseigné en anglais, expérience multi-campus en France, USA, Chine, Brésil ou Dubaï, forte employabilité.",
+"facts": {
+"duration": "• MSc en 2 ans : accessible après une licence, un bachelor ou un diplôme équivalent à bac+3 (180 ECTS) ;"
+},
+"hash": "10fd196dd9cff5e6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "d8833a80847a",
@@ -2087,7 +2046,7 @@
 "hash": "8ee509b2cd08e29c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2114,7 +2073,7 @@
 "hash": "3f1f28e6c61cb4f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2576,189 +2535,6 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
-"id": "bf8975098d76",
-"url": "https://www.isae-supaero.fr/elementor_library/duplication-mastere-specialise-admissions",
-"title": "L’ISAE-SUPAERO, une école d’ingénieur de référence, à la pointe mondiale de l’enseignement supérieur et de la recherche en ingénierie aérospatiale",
-"uni": "I193033237",
-"uni_name": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO)",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Nous serons à Infosup Toulouse du 7 au 9 janvier 2027 au MEETT : ouverture tout public le samedi 9 janvier de 9h à 17h !",
-"Changement de date pour la Journée Portes Ouvertes de l’ISAE-SUPAERO : 6 février 2027",
-"Des étudiants de l’ISAE-SUPAERO présenteront leurs travaux à l’IEEE Aerospace Conference 2027",
-"Une équipe de six étudiants de l’ISAE-SUPAERO vient de franchir une nouvelle étape dans son parcours scientifique : leur article de recherche a été accepté pour la IEEE Aerospace Conference 2027, qui se tiendra à Big Sky, dans le Montana (États-Unis)."
-],
-"summary": "L'ISAE-SUPAERO est à la pointe mondiale de l'enseignement supérieur dans le domaine de l'ingénierie aérospatiale.",
-"facts": {},
-"hash": "a38592c4d0659bae",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "fa44493ec17a",
-"url": "https://www.isae-supaero.fr/isae-supaero-6/notre-newsroom/toutes-nos-actualites/appel-a-candidatures-pour-le-prix-lopez-loreta-2027",
-"title": "Appel à candidatures pour le Prix Lopez-Loreta 2027",
-"uni": "I193033237",
-"uni_name": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO)",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Appel à candidatures pour le Prix Lopez-Loreta 2027",
-"L’ISAE-SUPAERO a le plaisir de lancer l’appel à candidatures pour le Prix Lopez-Loreta 2027, un prix d’excellence de 1 million d’euros* destiné à soutenir des projets innovants et à fort impact portés par nos diplômés dans les domaines de la recherche académique ou de l’entrepreneuriat.",
-"Prix Lopez-Loreta 2027",
-"Réception des projets définitifs : au plus tard le 15 janvier 2027"
-],
-"summary": "L’ISAE-SUPAERO a le plaisir de lancer l’appel à candidatures pour le Prix Lopez-Loreta 2027, un prix d’excellence de 1 million d’euros* destiné à soutenir d ...",
-"facts": {
-"funding": "Rencontre avec Joseph Risson, élève ingénieur, lauréat d’une bourse pour son projet Viraj H2"
-},
-"hash": "4b0b4655f0b5434e",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
-},
-{
-"id": "00acf41e5ebd",
-"url": "https://www.isae-supaero.fr/isae-supaero-6/notre-newsroom/toutes-nos-actualites/cop-2027-2031-donner-la-parole-a-celles-et-ceux-qui-construisent-lisae-supaero-de-demain",
-"title": "COP 2027-2031 : donner la parole à celles et ceux qui construisent l’ISAE-SUPAERO de demain",
-"uni": "I193033237",
-"uni_name": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO)",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"engineering",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"COP 2027-2031 : donner la parole à celles et ceux qui construisent l’ISAE-SUPAERO de demain",
-"Le Contrat d’objectifs et de performances (COP) 2027-2031 fixe les grandes orientations stratégiques de l’Institut pour les cinq prochaines années.",
-"Découvrez ce nouvel épisode de notre série et plongez au cœur des réflexions qui construisent le futur COP 2027-2031 de l’ISAE-SUPAERO.",
-"Appel à candidatures pour le Prix Lopez-Loreta 2027"
-],
-"summary": "Après une première vidéo consacrée à l’expérience étudiante au service de l’ingénieur de demain, notre série se poursuit avec un nouvel entretien croisé aut ....",
-"facts": {},
-"hash": "28e0ac024b8983b9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
-},
-{
-"id": "5ef309bf463d",
-"url": "https://www.isae-supaero.fr/isae-supaero-6/notre-newsroom/toutes-nos-actualites/espace-thomas-pesquet-et-arnaud-prost-senvoleront-pour-deux-missions-spatiales-inedites-en-2027",
-"title": "Espace : Thomas Pesquet et Arnaud Prost s’envoleront pour deux missions spatiales inédites en 2027",
-"uni": "I193033237",
-"uni_name": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO)",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"engineering",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Espace : Thomas Pesquet et Arnaud Prost s’envoleront pour deux missions spatiales inédites en 2027",
-"À l’occasion du sommet Choose France, le président de la République a annoncé que les astronautes français Thomas Pesquet et Arnaud Prost participeront à deux missions spatiales commerciales en 2027, dans le cadre d’un accord conclu entre la France et l’entreprise américaine Vast.",
-"Créé en 2017 et renouvellé jusqu’en 2027, ce partenariat de mécénat associe Airbus Defense & Space et Ariane Group.",
-"Le 9 juin 2026, la NASA a dévoilé l’équipage d’Artemis III, mission clé du programme lunaire américain prévue pour 2027."
-],
-"summary": "La France renforce son ambition spatiale. À l’occasion du sommet Choose France, le président de la République a annoncé que les astronautes français Thomas ...",
-"facts": {
-"funding": "Une bourse exceptionnelle pour un projet novateur"
-},
-"hash": "01cc4fba9d86b3aa",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
-},
-{
-"id": "81c5b9ecb022",
-"url": "https://www.isae-supaero.fr/isae-supaero-6/notre-newsroom/toutes-nos-actualites/les-assises-du-new-space-actualisation-du-rapport-ambition-newspace-2027",
-"title": "Les Assises du New Space : actualisation du rapport – Ambition NewSpace 2027",
-"uni": "I193033237",
-"uni_name": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO)",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"engineering",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Les Assises du New Space : actualisation du rapport « Ambition NewSpace 2027 »",
-"En 2022, le collectif des Assises du NewSpace - un groupe d’acteurs représentatifs du spatial français - publie le rapport « Ambition NewSpace 2027 ».",
-"Le rapport « Ambition NewSpace 2027 »",
-"Le rapport « Ambition NewSpace 2027 » est le fruit d’une démarche inédite rédigé sous la coordination du professeur Lucien Rapp de l’Université de Toulouse pour présenter une définition du NewSpace, une photographie de l’actuel NewSpace français et des propositions pour adresser 6 grandes priorités "
-],
-"summary": "En 2022, le collectif des Assises du NewSpace - un groupe d’acteurs représentatifs du spatial français - publie le rapport « Ambition NewSpace 2027 ». Six g ...",
-"facts": {
-"funding": "Une bourse exceptionnelle pour un projet novateur"
-},
-"hash": "01a5946948e6141d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
-},
-{
-"id": "7f312981b9f0",
-"url": "https://www.isae-supaero.fr/isae-supaero-6/notre-newsroom/toutes-nos-actualites/mon-apprentissage-en-180-secondes-les-inscriptions-pour-ledition-2026-2027-sont-encore-ouvertes",
-"title": "Mon Apprentissage en 180 secondes : les inscriptions pour l'édition 2026/2027 sont encore ouvertes !",
-"uni": "I193033237",
-"uni_name": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO)",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Mon Apprentissage en 180 secondes : les inscriptions pour l’édition 2026/2027 sont encore ouvertes !",
-"Les inscriptions à la phase de pré-sélection sont ouvertes du 16 septembre 2026 au 18 janvier 2027 à 14h00.",
-"Attention : ton dossier doit être complet avant le 18 janvier 2027 à 14h00."
-],
-"summary": "Et si tu faisais briller ton parcours d'alternant en 3 minutes chrono ? Tu es apprenti dans une formation dont le CFA est Midisup ? Le concours Mon App ...",
-"facts": {},
-"hash": "b6b0c38263b13302",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
-},
-{
 "id": "7589d411a609",
 "url": "https://www.schiller.edu/admissions/how-to-apply",
 "title": "How to Apply",
@@ -2780,7 +2556,7 @@
 "hash": "ec66a133a61741e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2807,7 +2583,7 @@
 "hash": "ccbe33920b767543",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2833,7 +2609,7 @@
 "hash": "8edd8ae15237dfa5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2869,7 +2645,7 @@
 "hash": "dd82ea69e636577e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -3036,7 +2812,7 @@
 "hash": "f7c220eaaa35c753",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -3320,7 +3096,7 @@
 "hash": "6c3bcf85f02bcf07",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -3346,7 +3122,7 @@
 "hash": "b6e2b28d37f03e6c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -3370,7 +3146,7 @@
 "hash": "499c30c90f20ecd2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -3396,7 +3172,7 @@
 "hash": "782660acf15abe78",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -3425,7 +3201,7 @@
 "hash": "0b23fe239cf5597f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -3454,7 +3230,7 @@
 "hash": "5f90e932ad007ec4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -3483,7 +3259,7 @@
 "hash": "35a9001a74428c47",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -3513,7 +3289,7 @@
 "hash": "fab1fd42d5a77b3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -3798,7 +3574,7 @@
 "hash": "3fa80fb6f02e514d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -3909,7 +3685,7 @@
 "hash": "28a065971789dd2c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -3931,7 +3707,7 @@
 "hash": "28bbdf468f5ca405",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -3960,7 +3736,7 @@
 "hash": "2cc53cadedb4f1be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -3986,7 +3762,7 @@
 "hash": "7ef0f48cd9df8be1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4012,7 +3788,7 @@
 "hash": "163e235c89d6a10e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4036,7 +3812,7 @@
 "hash": "b7838260f3754322",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4060,7 +3836,7 @@
 "hash": "33acb2cc8ec9a8d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4086,7 +3862,7 @@
 "hash": "2dd1494d3e4bf124",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4115,7 +3891,7 @@
 "hash": "54b4354a7414a4a6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4142,7 +3918,7 @@
 "hash": "1acf73343c248a89",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4168,7 +3944,7 @@
 "hash": "f3db5ef6f164a2fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4192,7 +3968,7 @@
 "hash": "8fe19ea2cc097a51",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4216,7 +3992,7 @@
 "hash": "df1e4b2c9a885fe2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4240,7 +4016,7 @@
 "hash": "92968f143653c828",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4264,7 +4040,7 @@
 "hash": "e9a9cdd36489a93a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4291,7 +4067,7 @@
 "hash": "2990ea524ba13d40",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4318,7 +4094,7 @@
 "hash": "b17ca2d2c2424bd3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4347,7 +4123,7 @@
 "hash": "6aedf54c51d7c9fb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4374,7 +4150,7 @@
 "hash": "063d5c06d6ef86f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4398,7 +4174,7 @@
 "hash": "9642988ba5be3b97",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4453,7 +4229,7 @@
 "hash": "269483202479c369",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -4479,7 +4255,7 @@
 "hash": "e43d9f4fed492812",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -4506,7 +4282,7 @@
 "hash": "2b5e641e58c719d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -4533,36 +4309,61 @@
 "hash": "5874346e0d216a18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
-"id": "af92c8ff49d7",
-"url": "https://www.utbm.fr/formation/masters/master-entrepreneuriat-technologique-et-innovation",
-"title": "Master entrepreneuriat technologique et innovation",
+"id": "b91188141457",
+"url": "https://www.utbm.fr/formation/doctorat",
+"title": "Doctorat",
 "uni": "I37553959",
 "uni_name": "Université de technologie de belfort-montbéliard",
 "country": "FR",
 "kind": "admission",
 "degrees": [
-"masters"
+"doctoral"
 ],
 "subjects": [
 "business"
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": "Master · bac+5 Alternance possibleLe master Entrepreneuriat technologique et innovation apporte les compétences nécessaires à la réussite d’un projet innovant (création, reprise, intrapreneuriat) dans un contexte industriel ou technologique : informatique, mobilité, environnement, énergie, matériaux",
+"summary": "Le doctorat, plus haut diplôme universitaire, est une expérience professionnelle de trois ans qui forme aux compétences scientifiques de haut niveau et ouvre à des métiers à responsabilité dans tous les secteurs. La formation Admission S'inscrire Charte de thèse Financement Sujets de thèse Écoles do",
 "facts": {},
-"hash": "4bad0b2dca28fe13",
+"hash": "63168c31cc4055ed",
 "status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-19T00:00:19+00:00"
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
-"id": "e20e767e8dd5",
-"url": "https://www.utbm.fr/formation/masters/mastere-specialise-hydrogene-energie",
+"id": "b4d1c5f3715f",
+"url": "https://www.utbm.fr/formation/inscriptions-admissions",
+"title": "Candidater",
+"uni": "I37553959",
+"uni_name": "Université de technologie de belfort-montbéliard",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Cursus ingénieur, masters, doctorat, formation continue : choisissez votre formation et retrouvez les conditions d’admission, le calendrier et les modalités de candidature. devenir ingénieur·e Trois voies d’accès au diplôme d’ingénieur de l’UTBM, selon votre niveau d’études et le statut que vous sou",
+"facts": {},
+"hash": "1920399fbea12a28",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "d47456e266f2",
+"url": "https://www.utbm.fr/formation/mastere-specialise-hydrogene-energie",
 "title": "Mastère spécialisé hydrogène énergie",
 "uni": "I37553959",
 "uni_name": "Université de technologie de belfort-montbéliard",
@@ -4585,9 +4386,9 @@
 "facts": {},
 "hash": "ae2ed027bd73f57f",
 "status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-19T00:00:19+00:00"
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "1e8659684b00",
@@ -4614,7 +4415,7 @@
 "hash": "0d65428cb7b73183",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -4642,7 +4443,7 @@
 "hash": "f53d40323ddf57c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -4666,7 +4467,7 @@
 "hash": "1466f2a4ff179b4c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -4688,7 +4489,7 @@
 "hash": "60d03d08fd1f4bbb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -4820,7 +4621,7 @@
 "hash": "260e96ec7dd011b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4842,7 +4643,7 @@
 "hash": "2da0b6c50c6e86a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -4867,7 +4668,7 @@
 "hash": "76cf45d01162c27d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -4891,7 +4692,7 @@
 "hash": "f88bcc5f91a3f9d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -4913,7 +4714,7 @@
 "hash": "fa666737dea0d38c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -4940,7 +4741,7 @@
 "hash": "e834931a59beb199",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -4971,7 +4772,7 @@
 "hash": "d8e797e87da6a632",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -4993,7 +4794,7 @@
 "hash": "d149d22cfc114406",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -5017,7 +4818,7 @@
 "hash": "74bcfc659a6b5f5d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -5040,11 +4841,11 @@
 "facts": {
 "funding": "Les doctorant·es bénéficient d’une bourse de recherche annuelle de 15 000 euros pendant trois ans."
 },
-"hash": "23f4db8cf51434e0",
+"hash": "57cf73d7d14fc004",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "7a7e6f1cbc9d",
@@ -5074,30 +4875,6 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "b859ec762b5b",
-"url": "https://www.institutoptique.fr/en/education/doctorate/enrolment-and-re-enrolment-phd-programs-laboratoire-charles-fabry",
-"title": "Enrolment And Re-enrolment To PhD Programs At The Laboratoire Charles Fabry",
-"uni": "I4210091746",
-"uni_name": "Institut d’Optique Graduate School",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"The first enrolment in a doctoral programme takes place between 1st September and 30th November of each academic year, in line with the signing of the employment contract or the start date of the financing."
-],
-"summary": "ADMINISTRATIVE ENROLMENT in PhD programs ACADEMIC YEAR 2024-2025 from the 1st September 2024 to 30th November 2024",
-"facts": {},
-"hash": "fe45969af91d5a98",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
 "id": "d9bffcb34eec",
 "url": "https://www.imt-mines-albi.fr/fr/actualite/candidatures-formations-master-mastere-specialise-ouvertes",
 "title": "📣 Les candidatures pour les formations de Mastère Spécialisé® et Executive Master à IMT Mines Albi sont ouvertes",
@@ -5118,7 +4895,7 @@
 "hash": "1ef9acc4797be79b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -5143,7 +4920,7 @@
 "hash": "1af2f056a6a0f18e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5639,7 +5416,7 @@
 "hash": "8bdff180c37b911d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -5690,7 +5467,7 @@
 "hash": "206e10740a54fd1a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5712,7 +5489,7 @@
 "hash": "5aae33e03bc7cba6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5736,7 +5513,7 @@
 "hash": "23293296e26914d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -5760,7 +5537,7 @@
 "hash": "6bea4d2c60c0c64f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -5784,7 +5561,7 @@
 "hash": "8ce7a1c7896eecb0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -5808,7 +5585,7 @@
 "hash": "1951ff214a36adb1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -5831,7 +5608,7 @@
 "hash": "83543a4c8597b715",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -5986,7 +5763,7 @@
 "hash": "62bec573cbc1c7a7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -6017,7 +5794,7 @@
 "hash": "09b523237a35263d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -6046,7 +5823,7 @@
 "hash": "4d445b655397d1c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -6682,7 +6459,7 @@
 "hash": "86e467089bfcaba3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -6809,7 +6586,7 @@
 "hash": "1c53eb8441a011cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -6838,7 +6615,7 @@
 "hash": "846fb55b19bdeb93",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -6867,7 +6644,7 @@
 "hash": "a9621525dfba6c7a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -6886,11 +6663,11 @@
 "snippets": [],
 "summary": "Découvrez comment candidater chez JUNIA selon votre profil : bac, prépa, licence, international... Toutes les étapes du processus d'admission",
 "facts": {},
-"hash": "dd7b43c2a9a2f1cb",
+"hash": "27c57f82e1ab1c0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "7e211641f2c9",
@@ -6917,7 +6694,7 @@
 "hash": "ceaaf9844978d0f2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6942,7 +6719,7 @@
 "hash": "9b8e233a564c9639",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6969,7 +6746,7 @@
 "hash": "084a7524f9be14a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6999,7 +6776,7 @@
 "hash": "5b5093ef58df12fe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -7026,7 +6803,7 @@
 "hash": "97805df11b2170b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -7055,7 +6832,7 @@
 "hash": "bf240f78e337b0fe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -7079,7 +6856,7 @@
 "hash": "7358eb600e92f54b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -7099,10 +6876,8 @@
 "engineering",
 "humanities"
 ],
-"intake_2027": true,
+"intake_2027": false,
 "snippets": [
-"Journée Portes Ouvertes – Campus Bordeaux – samedi 16 Janvier 2027 de 10h00 à 16h00",
-"JPO – ECE – Paris – 16/01/2027",
 "The one-year format of the first and the staggered start in March of the second allow for entering training at different times of the academic year, adapting to each candidate’s constraints."
 ],
 "summary": "Discover ECE's Master of Science in AI and Data in Paris, a CGE-labelled Bac+5 program with three MSc specializations in AI and data.",
@@ -7110,11 +6885,11 @@
 "duration": "In one year, you will develop a dual professional skill set combining technical expertise in AI and management skills.",
 "language": "Eight cutting-edge specializations, taught in English, to build your expertise where the world needs it most."
 },
-"hash": "5b023d835bda5029",
+"hash": "fbb820ce1052c774",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "4ff806da8168",
@@ -7132,22 +6907,19 @@
 "engineering",
 "humanities"
 ],
-"intake_2027": true,
-"snippets": [
-"Journée Portes Ouvertes – Campus Bordeaux – samedi 16 Janvier 2027 de 10h00 à 16h00",
-"JPO – ECE – Paris – 16/01/2027"
-],
+"intake_2027": false,
+"snippets": [],
 "summary": "Discover ECE's Master of Science in Cybersecurity in Paris, a Bac+5 MSc in Cybersecurity Management awarded the CGE label.",
 "facts": {
 "language": "Eight cutting-edge specializations, taught in English, to build your expertise where the world needs it most.",
 "duration": "The MSc in Cybersecurity Management is a 2-year program, accessible after Bac +3 or Bac +4. It trains leaders capable of designing and overseeing global cybersecurity strategies for information systems.",
 "tuition": "The tuition fees for the MSc Cybersecurity at ECE amount to €12,290 per year for European students."
 },
-"hash": "68fc91e31a5a8746",
+"hash": "2bb503673ad23cf6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "cb45c5d7ea89",
@@ -7171,11 +6943,11 @@
 "funding": "Scholarships, discounts, and financial aid at ECE",
 "duration": "Starting from the 2026 academic year, the ECE is authorized to welcome CROUS scholarship students on its campuses in Paris, Lyon, and Bordeaux for the 5-year Engineering program."
 },
-"hash": "e3e6e79f613cc516",
+"hash": "f703ea3337798699",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "3cd484585706",
@@ -7194,16 +6966,15 @@
 ],
 "intake_2027": true,
 "snippets": [
-"We are delighted to announce the official start dates for the 2026–2027 academic year at ECE!",
-"230,000 recruitments are forecasted by 2027 in the sector."
+"We are delighted to announce the official start dates for the 2026–2027 academic year at ECE!"
 ],
 "summary": "Find out the start dates for the 2026 academic year at ECE on the Paris, Lyon, Bordeaux, Rennes, and Marseille campuses for the Bachelor’s, MSc, and Engineering programs.",
 "facts": {},
-"hash": "c08bcdd456306716",
+"hash": "15143bb7ff659833",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "711ae1aa4f87",
@@ -7225,11 +6996,11 @@
 "facts": {
 "duration": "Pour intégrer le MSc-Master of Science CGE Management de la Cybersécurité en 1ʳᵉ année, vous devez justifier d’un Bac +3 validé (180 ECTS) et d’un niveau TOEIC B2 en anglais."
 },
-"hash": "9a469719663aa35b",
+"hash": "5da5009a68ae988e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "afbdefe40a7d",
@@ -7250,11 +7021,11 @@
 "snippets": [],
 "summary": "Découvrez les MSc-Master of Science CGE IA & Data de l'ECE à Paris : Artificial Intelligence, AI for Business Transformation, Data Management & IA et Embedded AI ce programme n’existe plus. Bac +5 CGE.",
 "facts": {},
-"hash": "439e8c20da6bbba0",
+"hash": "10d3ec9c6f3ffd36",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "5e8f62f215ab",
@@ -7275,11 +7046,11 @@
 "snippets": [],
 "summary": "Découvrez les MSc-Master of Science CGE à l’International de l'ECE à Paris : IA, Cybersécurité, Data Management, Transformation digitale. Bac +5 labellisé CGE.",
 "facts": {},
-"hash": "972e74696186b0c1",
+"hash": "a6284179b29ffab7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "ee1dd01600f3",
@@ -7301,11 +7072,11 @@
 ],
 "summary": "Découvrez les dates de rentrée 2026 de l'ECE sur les campus de Paris, Lyon, Bordeaux, Rennes et Marseille, pour le Bachelor, MSc et Programme Ingénieur.",
 "facts": {},
-"hash": "e4f272cb028ba6c2",
+"hash": "3f0960be8cb7ad7c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "ccb475551900",
@@ -7781,7 +7552,7 @@
 "hash": "5d4a84e9f1ff1400",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -7810,7 +7581,7 @@
 "hash": "e2a47b2075f8c8d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -7839,7 +7610,7 @@
 "hash": "eb0d974e4c68b920",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -7868,7 +7639,7 @@
 "hash": "e08940850ed5a6a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -7897,7 +7668,7 @@
 "hash": "3fead86da2093379",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -7980,7 +7751,7 @@
 "hash": "e1c4941b8cb3e468",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -8015,7 +7786,7 @@
 "hash": "d084bb3305e41f37",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -8032,17 +7803,15 @@
 "subjects": [
 "business"
 ],
-"intake_2027": true,
-"snippets": [
-"Portée par l’ESILV, la Cordée Mona Lisa s’installe à Montpellier pour l’année scolaire 2026-2027. Ce dispositif accompagne 28 élèves du collège Rabelais et du lycée professionnel Léonard de Vinci."
-],
+"intake_2027": false,
+"snippets": [],
 "summary": "La 12ème édition du salon Studyrama des Masters 2, Mastères Spécialisés & MBA est le rendez-vous à ne pas manquer pour les étudiants de niveau Bac+4/+5 pour bien choisir son Master 2, MS ou MBA parmi + de 1 000 formations ! Retrouvez les écoles du Pôle Léonard de Vinci et leurs étudiants sur le stan",
 "facts": {},
-"hash": "a17b7f3d75f805c0",
+"hash": "6470abc63b9ddd90",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "1d2d66a0a25e",
@@ -8058,17 +7827,15 @@
 "subjects": [
 "business"
 ],
-"intake_2027": true,
-"snippets": [
-"Portée par l’ESILV, la Cordée Mona Lisa s’installe à Montpellier pour l’année scolaire 2026-2027. Ce dispositif accompagne 28 élèves du collège Rabelais et du lycée professionnel Léonard de Vinci."
-],
+"intake_2027": false,
+"snippets": [],
 "summary": "Il est possible d’intégrer l’EMLV en 2ème, 3ème et 4ème années, sur dossier de candidature et entretien de motivation. Au-delà de l’intérêt d’intégrer une école visée Bac+5 grade de Master en constante progression dans les classements, les principaux atouts de l’école de commerce de Paris-La-Défense",
 "facts": {},
-"hash": "3138a53a46dae7dd",
+"hash": "96fa5477fff03dbc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "b36dc3876541",
@@ -8093,11 +7860,11 @@
 ],
 "summary": "De Vinci Higher Education et AXA renforcent leur collaboration à travers un partenariat stratégique de long terme.",
 "facts": {},
-"hash": "ad8613e0ed83ed3b",
+"hash": "4598b0e94efae419",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "f5ae6a5a8bae",
@@ -8116,17 +7883,15 @@
 "humanities",
 "computer-science"
 ],
-"intake_2027": true,
-"snippets": [
-"Portée par l’ESILV, la Cordée Mona Lisa s’installe à Montpellier pour l’année scolaire 2026-2027. Ce dispositif accompagne 28 élèves du collège Rabelais et du lycée professionnel Léonard de Vinci."
-],
+"intake_2027": false,
+"snippets": [],
 "summary": "Titre RNCP niveau 7. Deux années pour combiner expertise stratégique et personnalisation de son parcours. En fonction de son projet professionnel, il est possible de choisir parmi un large choix de Mastères correspondant chacun à une famille de métiers du digital. Les étudiants en Mastère à l’IIM Di",
 "facts": {},
-"hash": "ebec87e0fe870b1d",
+"hash": "382ccbf99f8386f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "ef3f9ab85357",
@@ -8143,17 +7908,15 @@
 "computer-science",
 "business"
 ],
-"intake_2027": true,
-"snippets": [
-"Portée par l’ESILV, la Cordée Mona Lisa s’installe à Montpellier pour l’année scolaire 2026-2027. Ce dispositif accompagne 28 élèves du collège Rabelais et du lycée professionnel Léonard de Vinci."
-],
+"intake_2027": false,
+"snippets": [],
 "summary": "MSc Computer Science & Data Science Devenez un digital maker au cœur de la digitalisation de l’économie Le MSc Computer Science & Data Science est une formation internationale destinée à former des professionnels de l’informatique et du développement dans un monde en mutation. Les étudiants titulair",
 "facts": {},
-"hash": "333a76d69652c501",
+"hash": "340dee3b64f03ff3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "b476d34a00a5",
@@ -8171,17 +7934,15 @@
 "business",
 "computer-science"
 ],
-"intake_2027": true,
-"snippets": [
-"Portée par l’ESILV, la Cordée Mona Lisa s’installe à Montpellier pour l’année scolaire 2026-2027. Ce dispositif accompagne 28 élèves du collège Rabelais et du lycée professionnel Léonard de Vinci."
-],
+"intake_2027": false,
+"snippets": [],
 "summary": "MSc Computer Graphics & Game Engineering Maîtrisez les compétences en programmation et l’expertise technique nécessaires pour façonner l’avenir de l’industrie des jeux vidéo. Ce programme de maîtrise est conçu pour les étudiants qui aspirent à jouer un rôle de premier plan dans le secteur des jeux v",
 "facts": {},
-"hash": "345cde6635b6d659",
+"hash": "872c5c9128f4078c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "3f065ed71723",
@@ -8202,7 +7963,7 @@
 "hash": "f11bbf461d7bab90",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -8226,7 +7987,7 @@
 "hash": "85c6e0a0790dcc1e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -8248,7 +8009,7 @@
 "hash": "81f550a7a9ae78de",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -8283,7 +8044,7 @@
 "hash": "9d51a6a1c983717f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -8307,7 +8068,7 @@
 "hash": "ed55644f228512b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -8336,7 +8097,7 @@
 "hash": "b595bdc6f6ccb92f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -8366,7 +8127,7 @@
 "hash": "4cf8eebf385f00b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -8555,7 +8316,7 @@
 "hash": "b584af95c84a96b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -8581,11 +8342,11 @@
 "facts": {
 "funding": "Demander une bourse"
 },
-"hash": "0aa96e1b33e0f32d",
+"hash": "96366fcff68f94cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "d8eaed96784a",
@@ -8604,16 +8365,17 @@
 ],
 "intake_2027": true,
 "snippets": [
+"Online interview (suspended until January 4, 2027)",
 "Applications for the September 2027 intake will be reviewed across 4 recruitment rounds.",
 "The second application round is now open and will run until January 7, 2027."
 ],
 "summary": "APPLY - MSc Information technology / track Next-generation Networks for Agentic systems and IoT",
 "facts": {},
-"hash": "7433f71255f5503b",
+"hash": "7709f29ebd2251e6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "48c9aa3db7a4",
@@ -8637,7 +8399,7 @@
 "hash": "16b0a015170e63ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -8659,6 +8421,7 @@
 ],
 "intake_2027": true,
 "snippets": [
+"Online interview (suspended until January 4, 2027)",
 "Applications for the September 2027 intake will be reviewed across 4 recruitment rounds.",
 "The second application round is now open and will run until January 7, 2027."
 ],
@@ -8666,11 +8429,11 @@
 "facts": {
 "duration": "Beyond computer science and mathematics, we also accept students with a bachelor's degree (minimum 3 years) from other quantitative fields, such as physics, statistics, engineering, economics, bio-informatics, bio-statistics, medicine, or information science."
 },
-"hash": "ef4a85bff4728fbb",
+"hash": "0307cfaff4380116",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "389baeb25865",
@@ -8699,7 +8462,7 @@
 "hash": "f92f029f85f9169b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -8730,7 +8493,7 @@
 "hash": "50d683386950e97d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -8760,7 +8523,7 @@
 "hash": "c1a2cef17bd0f9db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -8791,7 +8554,7 @@
 "hash": "f75eca7b2a51b83b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -8820,7 +8583,7 @@
 "hash": "bb37b65abe485c11",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -8842,7 +8605,7 @@
 "hash": "7e6a12ff7af9244d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -8868,7 +8631,7 @@
 "hash": "205626291b22d542",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -8890,7 +8653,7 @@
 "hash": "45cb0489c077d9fe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -8914,7 +8677,7 @@
 "hash": "b6658db84ae9c1a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -8941,7 +8704,7 @@
 "hash": "81081eaede94b802",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -8966,7 +8729,7 @@
 "hash": "fe7bfe0fbd7cec47",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -8988,7 +8751,7 @@
 "hash": "9a6aaf6d2ca62447",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -9009,11 +8772,11 @@
 ],
 "summary": "Avenir Plus / Avenir+ : une procédure d'admission pour les étudiants des filières scientifiques (DUT, L1, L2, L3, M1, M2) voulant intégrer l'EIGSI",
 "facts": {},
-"hash": "35a91567322fecfc",
+"hash": "3b5c757bcbbe5805",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "48ffd2e8b6a2",
@@ -9035,11 +8798,11 @@
 ],
 "summary": "Le MSc Ingénieur d'Affaires (Programme MIND - Management industriel) est une formation en double-diplôme offerte en partenariat avec La Rochelle Business School",
 "facts": {},
-"hash": "572c8eb8feb151dc",
+"hash": "ceb4019732a8ee8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "2baf6d204933",
@@ -9060,7 +8823,7 @@
 "hash": "3c78e8391ce67b6f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -9317,7 +9080,7 @@
 "hash": "121697a51cfcedbf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -9346,7 +9109,7 @@
 "hash": "0862ecea9132fbea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -9368,7 +9131,7 @@
 "hash": "497b9a6b48643ba7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -9397,7 +9160,7 @@
 "hash": "df7e2607aaff6921",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -9419,7 +9182,7 @@
 "hash": "e2a1d414a316f414",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -9443,7 +9206,7 @@
 "hash": "5d20f03cafb74a77",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -9470,7 +9233,7 @@
 "hash": "d053f86b0f105ce0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -9496,7 +9259,7 @@
 "hash": "fbfbeb83b2e00dc3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -9520,7 +9283,7 @@
 "hash": "de6d744bacc26b24",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -9544,7 +9307,7 @@
 "hash": "538cf96ce6735f29",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -9570,7 +9333,7 @@
 "hash": "6d7c26e45209ebbd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -9595,7 +9358,7 @@
 "hash": "a4ed502ea717bc6d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -9619,7 +9382,7 @@
 "hash": "f1fabdc9c00c55a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -9643,7 +9406,7 @@
 "hash": "dd08bb7f9c547fbb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -9668,15 +9431,15 @@
 "Pour la rentrée 2026-2027, l’ESILV renforce son corps professoral sur ses campus de Paris, Nantes et Montpellier.",
 "Le ministère de l'Enseignement supérieur, de la recherche et de l'innovation a publié le calendrier Parcoursup 2027.",
 "Date4 janvier 2027 · 09h",
-"Date12 janvier 2027 · 17h - 23h59"
+"Date5 janvier 2027 · 18h - 19h30"
 ],
 "summary": "Pour la rentrée 2026-2027, l’ESILV renforce son corps professoral sur ses campus de Paris, Nantes et Montpellier.",
 "facts": {},
-"hash": "fa326f176f2f5165",
+"hash": "073346a8498cbd53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T17:41:00+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "89c6484c37b4",
@@ -9697,7 +9460,7 @@
 "hash": "b9f4073c839f9fdc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -9721,7 +9484,7 @@
 "hash": "3deef369727c8817",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -9743,7 +9506,7 @@
 "hash": "53927b9947b98acf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -9771,7 +9534,7 @@
 "hash": "d0cf5c114e5d2382",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9805,7 +9568,7 @@
 "hash": "d691880b832db1c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9830,7 +9593,7 @@
 "hash": "bec7c994477eab55",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9881,7 +9644,7 @@
 "hash": "6918e91756d09ea9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -9908,7 +9671,7 @@
 "hash": "f58728ee5321788a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -9935,30 +9698,8 @@
 "hash": "6918e91756d09ea9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "78241eddb5a6",
-"url": "https://esbs.unistra.fr/acces-directs/actualites/calendrier-des-admissions-2026",
-"title": "Calendrier des admissions – 2026",
-"uni": "I4210143948",
-"uni_name": "École Supérieure de Biotechnologie de Strasbourg",
-"country": "FR",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Les dates à inscrire dans vos agendas pour ne pas manquer vos opportunités d'avenir à l'ESBS !",
-"facts": {},
-"hash": "ee09bc282132e88b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "72eda47a4fab",
@@ -9981,7 +9722,7 @@
 "hash": "4550d14689282809",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -10006,7 +9747,7 @@
 "hash": "e31f8c8a9679618d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -10037,7 +9778,7 @@
 "hash": "49df25d77cf451e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -10064,7 +9805,7 @@
 "hash": "b93c1c23573c4206",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -10174,7 +9915,7 @@
 "hash": "55a78f93cef0c8bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -10203,7 +9944,7 @@
 "hash": "d653ada2d0e1006c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -10429,7 +10170,7 @@
 "hash": "6201ab4582f29581",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -10459,7 +10200,7 @@
 "hash": "3102e888da1b1bf8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -10483,7 +10224,7 @@
 "hash": "c66476a560f65dd1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -10509,7 +10250,7 @@
 "hash": "5795fb8435f40e05",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -10555,7 +10296,7 @@
 "hash": "592a2ca60df3c42f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -10580,7 +10321,7 @@
 "hash": "52ec7fdcd860d7bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -10608,6 +10349,36 @@
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
+"id": "6c38b1894e33",
+"url": "https://www.ieseg.fr/en/programs/mba/executive-mba-old/admission-requirements-tuition-financial-aid",
+"title": "Global MBA – IÉSEG",
+"uni": "I4210148300",
+"uni_name": "Institut d'Economie Scientifique Et de Gestion",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"> Figaro Ranking 2027: IÉSEG is ranked 8th among MBA programs in France.",
+"The publication of the 2027 rankings by Challenges and Le Figaro Étudiant once again confirms..."
+],
+"summary": "Overview More than a GLOBAL MBA. A transformational journey. Today's leaders face unprecedented challenges. Artificial intelligence, sustainability,",
+"facts": {
+"duration": "I studied Management Information Systems and worked in the Armenian branch of the Orange Group, a French company, for 7 years before joining IÉSEG."
+},
+"hash": "de6ebdee4ce291b3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
 "id": "8d1e6f637a6c",
 "url": "https://www.ieseg.fr/en/programs/phd-programs/phd-program-university-lille/admission",
 "title": "PhD program with the University of Lille – IÉSEG",
@@ -10628,40 +10399,7 @@
 "hash": "b6918b0e6d8500de",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "e481e5063d9f",
-"url": "https://www.ieseg.fr/en/programs/specialized-masters/master-cybersecurity-management/admission-fees",
-"title": "Master in Cybersecurity Management Admission & Scholarships – IÉSEG",
-"uni": "I4210148300",
-"uni_name": "Institut d'Economie Scientifique Et de Gestion",
-"country": "FR",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"A rolling admission is offered to qualified candidates starting in October 2026.",
-"Application deadline",
-"January 1st, 2027",
-"January 15th, 2027"
-],
-"summary": "Admission Requirements The Master in Cybersecurity Management program caters to students who already hold a Bachelor’s Degree in any field and wish to",
-"facts": {
-"funding": "IÉSEG > Programs > Specialized Masters > Master in Cybersecurity Management > Master in Cybersecurity Management Admission & Scholarships",
-"duration": "3 Terms + Capstone Project",
-"language": "Native English speakers or candidates who have had two years of courses taught in English are exempt."
-},
-"hash": "7f68ecc8dca49c05",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -10694,7 +10432,7 @@
 "hash": "c5ceafecb28ec56f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -10722,7 +10460,7 @@
 "hash": "6a0c11119c639c45",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -10755,7 +10493,7 @@
 "hash": "9735c08f582a4629",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -10788,7 +10526,7 @@
 "hash": "576af348784e4957",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -10819,7 +10557,7 @@
 "hash": "2e090b7650bf87f2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -10843,7 +10581,7 @@
 "hash": "c20d07352c8fa2b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -10932,7 +10670,7 @@
 "hash": "81f14c3523801fd8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -11104,7 +10842,7 @@
 "hash": "d16a5cae928576d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -11130,7 +10868,7 @@
 "hash": "a02c55436a68a5af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -11155,7 +10893,7 @@
 "hash": "7604e28f6380d1f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -11238,7 +10976,7 @@
 "hash": "61e915cd0d7c7668",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -11262,7 +11000,7 @@
 "hash": "b95f5e493b1b68fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -11289,7 +11027,7 @@
 "hash": "e80eff0c6dd9c154",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -11313,7 +11051,7 @@
 "hash": "fe54460cebe73a2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -11337,7 +11075,7 @@
 "hash": "dd21af250c6fb9f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -11359,7 +11097,7 @@
 "hash": "7c89f187621e3500",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -11381,7 +11119,7 @@
 "hash": "906877efdecd7e41",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -11408,7 +11146,7 @@
 "hash": "54adb942389b6aeb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -11434,7 +11172,7 @@
 "hash": "7644e0e03b1ee276",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -11456,7 +11194,7 @@
 "hash": "21fbab78625f58f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -11487,7 +11225,7 @@
 "hash": "24cee1a2e4a9c964",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -11518,7 +11256,7 @@
 "hash": "45dbc506f67bfca2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -11540,7 +11278,7 @@
 "hash": "e11cdb6a2915e7d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -11562,7 +11300,7 @@
 "hash": "182fc9987b018e55",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -11584,7 +11322,7 @@
 "hash": "8bea07ff4f8b1fa2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -11608,7 +11346,7 @@
 "hash": "8328a96b1ca502ce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -11635,7 +11373,7 @@
 "hash": "40275c14a9bcca2b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -11664,7 +11402,7 @@
 "hash": "7aa0306f41be099b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -11694,7 +11432,7 @@
 "hash": "3bacd34d9c24c42a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -11724,7 +11462,7 @@
 "hash": "597b2fcd19f7c596",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -11900,7 +11638,7 @@
 "hash": "5a1cae93284d6f7b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -11926,7 +11664,7 @@
 "hash": "e3792d1aa26d567d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -11951,7 +11689,7 @@
 "hash": "4f9c1bb223d50dda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -11976,7 +11714,7 @@
 "hash": "e8e01bd5905df5f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -12001,7 +11739,7 @@
 "hash": "3b908147d4b5298d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -12140,7 +11878,7 @@
 "hash": "b05dd254544139bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -12169,7 +11907,7 @@
 "hash": "35270f4f0a2f4155",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -12202,7 +11940,7 @@
 "hash": "4c84698ec2551fa4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -12234,7 +11972,7 @@
 "hash": "c82ea64ae1296606",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -12266,7 +12004,7 @@
 "hash": "34da6924e2d268fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -12297,7 +12035,7 @@
 "hash": "022ced0a4361639a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -12324,7 +12062,7 @@
 "hash": "a5850c5cf6ecc65d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -12354,7 +12092,7 @@
 "hash": "115d32202a2c7d9e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -12381,7 +12119,7 @@
 "hash": "7437597ce046e819",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -12409,7 +12147,7 @@
 "hash": "a64d85a2c4cfce99",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -12436,7 +12174,7 @@
 "hash": "8bc2a5b209b9e24c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -12459,7 +12197,7 @@
 "hash": "fafa95ec63e53e67",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12486,7 +12224,7 @@
 "hash": "66c1ecd351a4308f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12513,7 +12251,7 @@
 "hash": "e078643be4b2ceae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12535,7 +12273,7 @@
 "hash": "e8d3fc0918ed5876",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12557,7 +12295,7 @@
 "hash": "cc11b57bd2dcc816",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12579,7 +12317,7 @@
 "hash": "884c2ba60b327822",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -12606,7 +12344,7 @@
 "hash": "eeb296a183bd4d76",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -12628,7 +12366,7 @@
 "hash": "3e25a1ebf7abbfee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -12650,7 +12388,7 @@
 "hash": "668ec9c1050bc5cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -12672,7 +12410,7 @@
 "hash": "1b553108e4e994a7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -12694,7 +12432,7 @@
 "hash": "7b0d3352c423f0ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -12718,7 +12456,7 @@
 "hash": "d76cd987d0f15aa0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -12739,15 +12477,16 @@
 "snippets": [
 "Prochaine rentrée : septembre 2027",
 "Date limite d'inscription : 15 juin 2027 à 12h",
-"Prochaine rentrée : février 2027"
+"Prochaine rentrée : novembre 2027",
+"Date limite d'inscription : 18 avril 2027 à 22h"
 ],
 "summary": "Démarrez votre inscription à IMT-BS. La délivrance d’un diplôme est un argument de poids pour témoigner de vos compétences et faire évoluer votre carrière professionnelle. L'ensemble de nos programmes Mastère Spécialisé et Executive Master sont enregistrés au RNCP. Rejoignez également nos programmes",
 "facts": {},
-"hash": "c1c3bf62103d73f6",
+"hash": "bca54eda0c7500b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "c1010308f1a4",
@@ -12771,7 +12510,7 @@
 "hash": "902e470107075e66",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -12800,7 +12539,7 @@
 "hash": "e9da320fdefb8290",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -12832,7 +12571,7 @@
 "hash": "05746372abd7d6e8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -12933,7 +12672,7 @@
 "hash": "a34e00374144031b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -12959,7 +12698,7 @@
 "hash": "a34e00374144031b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -13286,7 +13025,7 @@
 "hash": "57a8c5e4b99fbff7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -13311,7 +13050,7 @@
 "hash": "224f75056e6a3434",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -13333,7 +13072,7 @@
 "hash": "f9f789c883856faf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -13696,7 +13435,7 @@
 "hash": "b5b776f77bedd1e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -13720,7 +13459,7 @@
 "hash": "45f07fc71dbfad17",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -13748,7 +13487,7 @@
 "hash": "4b3ea75deb9023c8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -13774,7 +13513,7 @@
 "hash": "723ad1831e11934d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -13801,7 +13540,7 @@
 "hash": "472740c8101b1dd6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -13823,7 +13562,7 @@
 "hash": "eba695bd91100dfe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -13847,7 +13586,7 @@
 "hash": "533cf66c15bf04ee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -13869,7 +13608,7 @@
 "hash": "14601d9c265aa7cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -13896,7 +13635,7 @@
 "hash": "2447f324fcca95af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -13923,7 +13662,7 @@
 "hash": "6c9238b6674785d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -13950,7 +13689,7 @@
 "hash": "d554eb62a53b4315",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -13983,7 +13722,7 @@
 "hash": "29911867c1479c4f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -14005,7 +13744,7 @@
 "hash": "e0fb08003f6ca5d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -14027,7 +13766,7 @@
 "hash": "dc8a10ee66a597c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -14049,7 +13788,7 @@
 "hash": "8b293cfb41d9e237",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -14100,7 +13839,7 @@
 "hash": "3bd9f2a99126c298",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -14128,7 +13867,7 @@
 "hash": "272ad6671fc85bab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -14152,7 +13891,7 @@
 "hash": "639743d4954e7851",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -14448,7 +14187,7 @@
 "hash": "61c374c4e9b4fa31",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -14474,7 +14213,7 @@
 "hash": "1281af8a7b999352",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -14527,7 +14266,7 @@
 "hash": "46e3cecfd6b140e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -14554,7 +14293,7 @@
 "hash": "a89eafc30a4d0610",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -14580,7 +14319,7 @@
 "hash": "4c085e825c66e230",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -14836,7 +14575,7 @@
 "hash": "1b4d7b322049b000",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -14860,7 +14599,7 @@
 "hash": "a6e5ef5bc65a5358",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -14884,7 +14623,7 @@
 "hash": "87b3af1e7a2891b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -14908,7 +14647,7 @@
 "hash": "8ec6e3c9f52f9c55",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -14932,7 +14671,7 @@
 "hash": "0bc223f1eb36c610",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -14956,7 +14695,7 @@
 "hash": "01c7914672fd7c2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -15208,7 +14947,7 @@
 "hash": "840ea018e2e07962",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -15235,7 +14974,7 @@
 "hash": "2c6beb5f4536c087",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -15262,7 +15001,7 @@
 "hash": "5161bde52a34c958",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -15289,7 +15028,7 @@
 "hash": "ce51fe24a30c4221",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -15316,7 +15055,7 @@
 "hash": "8966a707ffe2b87e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -15343,7 +15082,7 @@
 "hash": "0157fd9eeeedad10",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -15365,11 +15104,11 @@
 ],
 "summary": "Ce vendredi 24 mai avait lieu la 𝗰𝗲́𝗿𝗲́𝗺𝗼𝗻𝗶𝗲 𝗱𝗲 𝗿𝗲𝗺𝗶𝘀𝗲 𝗱𝗲 𝗗𝗶𝗽𝗹𝗼̂𝗺𝗲𝘀 de nos 𝗲́𝘁𝘂𝗱𝗶𝗮𝗻𝘁(𝗲)𝘀 INSEEC MSc 2023.",
 "facts": {},
-"hash": "cdd432da53e1002f",
+"hash": "0427174bb3e66602",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "e0f7a2b38d81",
@@ -15391,11 +15130,11 @@
 ],
 "summary": "Mercredi dernier, nos étudiants du MSc2 Communication, Marketing d’Influence & Relations Publiques ont brillamment...",
 "facts": {},
-"hash": "a47acb20385f8b18",
+"hash": "45ea7536f74c462e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "7a3dc19746b3",
@@ -15415,11 +15154,11 @@
 ],
 "summary": "La promotion 2021/2022 du MSc2 Gestion de Patrimoine et Marchés Immobiliers Inseec Chambéry a eu l’honneur d’accueillir Maître BALLALOUD-LEVANTI, notaire",
 "facts": {},
-"hash": "e59ef8d1bcd1a832",
+"hash": "e839e8119d1f1039",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "772d4435153f",
@@ -15442,11 +15181,11 @@
 "funding": "Scholarships and tuitions reductions",
 "duration": "In France, work placements lasting more than two months must be remunerated at a minimum rate of €4.50 per hour, or €693 per month (2026 pay scale)."
 },
-"hash": "9f39ee8c85b13757",
+"hash": "68c964199bb9023b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "b2b4b6a6de15",
@@ -15466,11 +15205,11 @@
 "snippets": [],
 "summary": "The class of 2021/2022 of the MSc2 Wealth Management and Real Estate Markets Inseec Chambéry had the honor to welcome Maître BALLALOUD-LEVANTI, notary in",
 "facts": {},
-"hash": "a8f01c1f10efbb14",
+"hash": "bede339214084246",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "cb5c82c0740f",
@@ -15493,11 +15232,11 @@
 "facts": {
 "duration": "At 22 years old, the future ex-student reveals his career path and draws some perspectives."
 },
-"hash": "533979eed61c4ec0",
+"hash": "65a279b35a005bc4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "0f06cb332b0e",
@@ -15522,11 +15261,11 @@
 ],
 "summary": "L’INSEEC se distingue à l’international ! L’école figure parmi les 15 établissements français représentés dans le classement mondial QS 2027 des meilleurs L'INSEEC est classé dans le top 15 mondial des écoles françaises spécialisées en supply chain management dans le dernier classement QS.",
 "facts": {},
-"hash": "4ad67ec243bbaa32",
+"hash": "67217099c4d2f1fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "442c90274bfd",
@@ -15551,11 +15290,11 @@
 ],
 "summary": "L'INSEEC, école leader de l'alternance en France, devient le seul fournisseur officiel du Toulouse Football Club dans le domaine de l'enseignement",
 "facts": {},
-"hash": "aafd69b73f043739",
+"hash": "4f5671a30b5d5a35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "a80c7d52a4d7",
@@ -16009,7 +15748,7 @@
 "hash": "d2e2d0c2b588d8c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -16038,7 +15777,7 @@
 "hash": "92839f6df52fa370",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -16067,7 +15806,7 @@
 "hash": "3b6cf143409abbd0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -16117,7 +15856,7 @@
 "hash": "96a1ad8ed34e3799",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -17068,7 +16807,8 @@
 "subjects": [
 "business",
 "humanities",
-"social-sciences"
+"social-sciences",
+"engineering"
 ],
 "intake_2027": false,
 "snippets": [],
@@ -17076,11 +16816,11 @@
 "facts": {
 "duration": "Minimum 5 years in mid to senior roles; more than 8 years preferred."
 },
-"hash": "8376bd5b63e297fd",
+"hash": "a0b836764df79bc1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "1d0cd082fc3d",
@@ -17104,7 +16844,7 @@
 "hash": "d598422a0c2e4c49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -17131,7 +16871,7 @@
 "hash": "3469d843c470069e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -17158,7 +16898,7 @@
 "hash": "31c83c6f808cf9d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -17185,7 +16925,7 @@
 "hash": "633d20ef5f8dfc84",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -17201,7 +16941,9 @@
 ],
 "subjects": [
 "humanities",
-"business"
+"business",
+"social-sciences",
+"engineering"
 ],
 "intake_2027": false,
 "snippets": [],
@@ -17211,11 +16953,11 @@
 "tuition": "EIU-Paris recommends the regular research PhD for most applicants: 240 ECTS, a thesis of at least 60,000 words, a viva voce, duration 36-48 months, and tuition of EUR 15,000 if paid in one instalment, or EUR 15,300 if paid at EUR 5,100 a year for 3 years.",
 "funding": "4Professionals aiming to contribute to theory and academic scholarship"
 },
-"hash": "7b52140ff2cba707",
+"hash": "2d7b402f802e36a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "f8a6ee86c3c7",
@@ -17230,7 +16972,9 @@
 ],
 "subjects": [
 "business",
-"humanities"
+"humanities",
+"social-sciences",
+"engineering"
 ],
 "intake_2027": false,
 "snippets": [],
@@ -17239,11 +16983,11 @@
 "duration": "Installment planEUR 5,100 per year for 3 years (EUR 15,300 total)",
 "tuition": "For the PhD, that review is intensive, so the PhD VAE fee is EUR 30,000."
 },
-"hash": "b929bec9ff364c36",
+"hash": "f7ebe7fe1ae082d6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "86605b4a5132",
@@ -17315,7 +17059,7 @@
 "hash": "19ff7e0cdbaca3b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -17345,7 +17089,7 @@
 "hash": "d9a271fe3baec585",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -17369,7 +17113,7 @@
 "hash": "286d77aae8256709",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -17398,7 +17142,7 @@
 "hash": "fdede2353c16a64e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -17430,7 +17174,7 @@
 "hash": "14a13ec3e65aaaa3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -17466,7 +17210,7 @@
 "hash": "25493e7c1671e0bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -17491,7 +17235,7 @@
 "hash": "aa2af6ef30eda642",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -17517,7 +17261,7 @@
 "hash": "183ed41f8e173d21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -17843,6 +17587,28 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "3e850c7d99a3",
+"url": "https://kedge.edu/rentree-2020-nouvelles-modalites-d-admission",
+"title": "Les modalités d'admission pour la rentrée 2020",
+"uni": "I51205905",
+"uni_name": "Kedge Business School",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "En 2020-2021, les modalités d'admission chez KEDGE ont changé en raison du covid 19. Admission sur dossier ou sur concours, toutes les informations ici.",
+"facts": {},
+"hash": "cb31eb63f5cc41c4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
 "id": "2d327928bae1",
 "url": "https://www.supmicrotech.fr/fr/ensmm?month=2027-01",
 "title": "SUPMICROTECH | École Nationale Supérieure de Mécanique et des Microtechniques",
@@ -18073,7 +17839,7 @@
 "hash": "53b3d98ab45c8dfb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -18098,7 +17864,7 @@
 "hash": "a43a7e54d8724167",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -18128,7 +17894,7 @@
 "hash": "0c312b7e2c9a72bc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -18159,7 +17925,7 @@
 "hash": "309223eba0333dd1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -18187,7 +17953,7 @@
 "hash": "f22b2fa3e69a7be6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -18211,7 +17977,7 @@
 "hash": "6f5beae2459e7658",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -18242,7 +18008,7 @@
 "hash": "e20887078bc82059",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -18276,7 +18042,7 @@
 "hash": "a1da52213ce183c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -18298,7 +18064,7 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -18346,6 +18112,34 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "08ea2e942fd3",
+"url": "https://www.grenoble-em.com/portfolio/msc-master-of-science",
+"title": "MSc – Master of Science",
+"uni": "I68666633",
+"uni_name": "Grenoble Ecole de Management",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"environment"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Reconnu en France et dans le monde, le diplôme MSc est idéal pour les étudiants souhaitant intégrer le marché de l’emploi international et développer leurs compétences sur un domaine d’expertise spécifique. Nos masters of science sont accessibles en 1 an ou 2 ans sur nos campus de Grenoble et Paris,",
+"facts": {
+"duration": "Les MSc sont ouverts aux candidats titulaires d’un diplôme de licence (180 ECTS ou équivalent) ayant un bon dossier académique, une solide maîtrise de l’anglais et un réel intérêt pour une spécialisation en management."
+},
+"hash": "45435996b18af764",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "b23efb5576bf",
@@ -18506,7 +18300,7 @@
 "hash": "6e92d3d088331da5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -18535,7 +18329,7 @@
 "hash": "0f0220e12cb0442b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -18731,7 +18525,7 @@
 "hash": "0c95cd1271cc4c46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -18762,7 +18556,7 @@
 "hash": "814de12fabf9813c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -18795,7 +18589,7 @@
 "hash": "795c4231e50aa118",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -18823,7 +18617,7 @@
 "hash": "659dd933e3ff5004",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -18854,7 +18648,7 @@
 "hash": "b5f1e1f56343d170",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -18884,7 +18678,7 @@
 "hash": "4ca244f37e0e006b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -18906,7 +18700,7 @@
 "hash": "dbf94f31997239d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -18930,7 +18724,7 @@
 "hash": "d30b87c2100efcbb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -18954,7 +18748,7 @@
 "hash": "2e6601a8c223429c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -18978,7 +18772,7 @@
 "hash": "50f5a37fa2f83c67",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -19117,7 +18911,7 @@
 "hash": "21a81660db3b64b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -19151,7 +18945,7 @@
 "hash": "a82f6db9b3d327a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -19185,7 +18979,7 @@
 "hash": "77b3adfbc7733451",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -19219,7 +19013,7 @@
 "hash": "ccc89c12a6942658",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -19253,7 +19047,7 @@
 "hash": "d8a0a984c558efd3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -19287,7 +19081,7 @@
 "hash": "387794ad05b3d53b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -19321,7 +19115,7 @@
 "hash": "caba43415e5b966e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -19406,7 +19200,7 @@
 "hash": "8f5776a10e2f8458",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -19434,7 +19228,7 @@
 "hash": "aed129504e68be7e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -19456,7 +19250,7 @@
 "hash": "632a9c88637fc2fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -19487,11 +19281,11 @@
 "facts": {
 "duration": "3 days of cyber warfare, after 1 year of preparation;"
 },
-"hash": "f0c4c701f32a6b8f",
+"hash": "441c0f9eaa35e2b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-21T06:01:27+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "705f1021a2ca",
@@ -19519,11 +19313,11 @@
 ],
 "summary": "On Thursday 14 January 2027, climate scientist Corinne Le Quéré, former chair of France's High Council on Climate, will give a talk followed by a debate",
 "facts": {},
-"hash": "f1633d6812065576",
+"hash": "4830e38208087371",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
-"last_changed": "2026-12-19T05:34:39+00:00"
+"last_checked": "2026-12-24T09:13:35+00:00",
+"last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
 "id": "2e6c79b3f19d",

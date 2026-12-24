@@ -448,7 +448,7 @@
 "hash": "22b10cc299da37ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1762,7 +1762,7 @@
 "hash": "9db810d87c3816f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1795,8 +1795,37 @@
 "hash": "8697584329465d49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
+},
+{
+"id": "3c6157a8d1d6",
+"url": "https://www.xmu.edu.my/admissions/faq",
+"title": "Frequently Asked Questions (FAQ)",
+"uni": "I4210134189",
+"uni_name": "Xiamen University Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"According to the \"2026–2027 Best Global Universities Rankings,” XMU is ranked 176th globally."
+],
+"summary": "Upon the invitation of the Malaysian Ministry of Higher Education, Xiamen University (XMU) accepted the offer and thus, XMUM was established.",
+"facts": {
+"duration": "There are three semesters per academic year for all programmes.",
+"funding": "ABOUT FEES, SCHOLARSHIP & FINANCIAL AID"
+},
+"hash": "7d537ff5c1182c87",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "7eabcb437f24",
@@ -1824,36 +1853,7 @@
 "hash": "63138c7be6483bc1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "a73e6fc2a759",
-"url": "https://www.xmu.edu.my/postgraduate-programmes",
-"title": "Postgraduate Programmes",
-"uni": "I4210134189",
-"uni_name": "Xiamen University Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"engineering",
-"business",
-"physical-sciences",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "At Xiamen University Malaysia (XMUM), students can advance their academic and professional journey through a wide range of thoughtfully designed postgraduate programmes, including Master’s and PhD degrees across a broad range of disciplines.",
-"facts": {
-"funding": "Scholarship & Grant Form (if applicable)"
-},
-"hash": "b8d98cd89af45750",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -3520,7 +3520,7 @@
 "hash": "16d8969f7992f062",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4757,7 +4757,7 @@
 "hash": "3831a2f17f46d31d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4785,7 +4785,7 @@
 "hash": "1142537da6d9fc79",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4814,7 +4814,7 @@
 "hash": "911dff71f76fd7e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4844,7 +4844,7 @@
 "hash": "a730a14e92a1de87",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4871,7 +4871,7 @@
 "hash": "4359f3e7738b3453",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4898,7 +4898,7 @@
 "hash": "b62660bf541e61c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4925,7 +4925,7 @@
 "hash": "3dbfd5100eab28cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-21T05:57:41+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5250,7 +5250,7 @@
 "hash": "1058aedbe9bc629f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -5275,8 +5275,104 @@
 "hash": "3670785c707995db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "d2f0243f5b24",
+"url": "https://www.unikl.edu.my/category/postgraduate/aerospace-postgraduate",
+"title": "Aerospace – Universiti Kuala Lumpur",
+"uni": "I4528857",
+"uni_name": "University of Kuala Lumpur",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Everything that I learned at UniKL really helped put me above the competition in the field of business management.",
+"facts": {},
+"hash": "3670785c707995db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "4aaa2c21c87e",
+"url": "https://www.unikl.edu.my/category/postgraduate/business-postgraduate",
+"title": "Business – Universiti Kuala Lumpur",
+"uni": "I4528857",
+"uni_name": "University of Kuala Lumpur",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Everything that I learned at UniKL really helped put me above the competition in the field of business management.",
+"facts": {},
+"hash": "3670785c707995db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "348f41b4b30a",
+"url": "https://www.unikl.edu.my/category/postgraduate/computing-it-postgraduate",
+"title": "Computing (IT) – Universiti Kuala Lumpur",
+"uni": "I4528857",
+"uni_name": "University of Kuala Lumpur",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Everything that I learned at UniKL really helped put me above the competition in the field of business management.",
+"facts": {},
+"hash": "3670785c707995db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "d3b10fed4038",
+"url": "https://www.unikl.edu.my/category/postgraduate/research-postgraduate",
+"title": "By Research – Universiti Kuala Lumpur",
+"uni": "I4528857",
+"uni_name": "University of Kuala Lumpur",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Everything that I learned at UniKL really helped put me above the competition in the field of business management.",
+"facts": {},
+"hash": "3670785c707995db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "b8375fe5e7cb",
@@ -5302,8 +5398,76 @@
 "hash": "93512a7ed750fbe8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-19T18:44:58+00:00"
+},
+{
+"id": "a193b42fcbb1",
+"url": "https://www.unisza.edu.my/admission",
+"title": "UniSZA",
+"uni": "I51569856",
+"uni_name": "Sultan Zainal Abidin University",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "At UniSZA you’ll learn from academics who are leaders in their field and explore areas that interest you in a course of your choice.",
+"facts": {
+"funding": "In order to obtain a study loan/scholarship/education financing facility, it is the responsibility of the student to make a direct application with the agency that offers loan/scholarship/education financing."
+},
+"hash": "bc325e7c114186f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "78a98a39ec8c",
+"url": "https://www.unisza.edu.my/admission/accomodation",
+"title": "Accomodation – UniSZA",
+"uni": "I51569856",
+"uni_name": "Sultan Zainal Abidin University",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "First year undergraduate students who have received offer letters will be provided on-campus accommodation at UniSZA Residential Colleges.",
+"facts": {},
+"hash": "22c5129cebbc253b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "0400bed5eadd",
+"url": "https://www.unisza.edu.my/student-international/postgraduate-admission",
+"title": "Postgraduate Admission – UniSZA",
+"uni": "I51569856",
+"uni_name": "Sultan Zainal Abidin University",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "UniSZA offers a wide range of postgraduate courses from 11 faculties and 2 centres of excellence for the students to choose from in both research and mixed mode.",
+"facts": {},
+"hash": "612e08734b22f096",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "407f98216809",

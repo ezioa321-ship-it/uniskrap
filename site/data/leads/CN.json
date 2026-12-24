@@ -102,6 +102,29 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "32ab53e03854",
+"url": "https://graduate.cqnu.edu.cn/",
+"title": "重庆师范大学研究生院",
+"uni": "I126924076",
+"uni_name": "Chongqing Normal University",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "bfe655c54519bb4a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
 "id": "2a8b431e09a4",
 "url": "https://graduate.cqnu.edu.cn/yjszs.htm",
 "title": "研究生招生-重庆师范大学研究生院",
@@ -121,7 +144,7 @@
 "hash": "c7d17dbdce79c468",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -613,7 +636,7 @@
 "hash": "3ad6aed83704b3a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -709,7 +732,7 @@
 "hash": "baf9b63d904e51ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -755,6 +778,94 @@
 "first_seen": "2026-12-23T19:15:13+00:00",
 "last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
+},
+{
+"id": "e79d62c238f0",
+"url": "https://shanghai.nyu.edu/admissions",
+"title": "NYU Shanghai",
+"uni": "I258800397",
+"uni_name": "New York University Shanghai",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Jointly established by New York University and East China Normal University, NYU Shanghai is the third degree-granting campus in NYU’s global network, joining NYU Abu Dhabi and NYU's campus in New York City.",
+"facts": {
+"duration": "Undergraduates pursue a four-year program rooted in the liberal arts and sciences while numerous postgraduate offerings span a variety of disciplines."
+},
+"hash": "2dafa82806426653",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "78900dca894d",
+"url": "https://shanghai.nyu.edu/graduate-admissions",
+"title": "Graduate Admissions – NYU Shanghai",
+"uni": "I258800397",
+"uni_name": "New York University Shanghai",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Deadline: December 15, 2025",
+"Priority Deadline: Friday, January 9, 2026 | Regular Deadline: Friday, February 6, 2026",
+"Deadline: December 1",
+"Deadline: January 6"
+],
+"summary": "Jointly established by New York University and East China Normal University, NYU Shanghai is the third degree-granting campus in NYU’s global network, joining NYU Abu Dhabi and NYU's campus in New York City.",
+"facts": {},
+"hash": "a87632e3c8e0aad3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "43b75efe70b2",
+"url": "https://shanghai.nyu.edu/page/graduate-admissions",
+"title": "Graduate Admissions – NYU Shanghai",
+"uni": "I258800397",
+"uni_name": "New York University Shanghai",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Deadline: December 15, 2025",
+"Priority Deadline: Friday, January 9, 2026 | Regular Deadline: Friday, February 6, 2026",
+"Deadline: December 1",
+"Deadline: January 6"
+],
+"summary": "Jointly established by New York University and East China Normal University, NYU Shanghai is the third degree-granting campus in NYU’s global network, joining NYU Abu Dhabi and NYU's campus in New York City.",
+"facts": {},
+"hash": "a87632e3c8e0aad3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
+"last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
 "id": "fa2a5c0bb379",
@@ -1694,7 +1805,7 @@
 "hash": "0fa6da4db021b635",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-21T06:01:27+00:00",
+"last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1925,7 +2036,7 @@
 "hash": "613b1ba44ab3d107",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2140,7 +2251,7 @@
 "hash": "e760a89133b37d07",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2172,7 +2283,7 @@
 "hash": "f0680d60254bed68",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2197,7 +2308,7 @@
 "hash": "236c8b646fd055f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
