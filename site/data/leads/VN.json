@@ -28,7 +28,7 @@
 "hash": "644d12ab032989b5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -56,7 +56,7 @@
 "hash": "e2ff562a4e41c9bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -88,7 +88,7 @@
 "hash": "bd8064c6e86ebe83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -119,7 +119,7 @@
 "hash": "12187f0c357ccf9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -148,7 +148,7 @@
 "hash": "2d32567b783e10e1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -175,7 +175,7 @@
 "hash": "28b4381109f23a77",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -694,7 +694,7 @@
 "hash": "ccf4357b994b0610",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -989,6 +989,55 @@
 "last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
+"id": "26fe51bf4d1e",
+"url": "https://hcmute.edu.vn/en/post/hcm-ute-begins-external-assessment-site-visit-for-10-masters-programs",
+"title": "HCM-UTE Begins External Assessment Site Visit for 10 Master’s Programs – HCM-UTE",
+"uni": "I4210148201",
+"uni_name": "Ho Chi Minh City University of Technology and Engineering",
+"country": "VN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "HCM-UTE and CEA-SAIGON opened a four-day external assessment site visit covering 10 master’s programs, scheduled for November 16–19, 2026.",
+"facts": {},
+"hash": "88f3c8b202b77627",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "d42c724e7cac",
+"url": "https://hcmute.edu.vn/en/post/hcm-ute-concludes-external-assessment-visit-for-10-masters-programs",
+"title": "HCM-UTE Concludes External Assessment Visit for 10 Master’s Programs – HCM-UTE",
+"uni": "I4210148201",
+"uni_name": "Ho Chi Minh City University of Technology and Engineering",
+"country": "VN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "HCM-UTE and CEA-SAIGON closed the official site visit for the external assessment of 10 master’s programs, with findings on Standards 1–8.",
+"facts": {},
+"hash": "95e7e8dd3e11b1e7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
 "id": "301d0d199099",
 "url": "https://www.siu.edu.vn/en/tuition-fee-for-2023-2024-school-year-school-of-computer-science-and-engineering-course-16",
 "title": "Tuition Fee For 2023-2024 School Year – School Of Computer Science And Engineering",
@@ -1015,35 +1064,6 @@
 "first_seen": "2026-12-19T05:31:29+00:00",
 "last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
-},
-{
-"id": "a3a0b3e7890c",
-"url": "https://auv.edu.vn/admission",
-"title": "Admission",
-"uni": "I4210164853",
-"uni_name": "The American University of Vietnam",
-"country": "VN",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "During your visit, you can explore our spectacular facilities, including academic buildings and the student center.",
-"facts": {
-"tuition": "However, high quality often comes with a hefty price tag, with tuition fees at private universities in the US frequently exceeding $50,000 (approximately 1.2 billion dong) per year.",
-"duration": "At AUV, motivated students can complete their degree within an American-style university in as little as three years.",
-"funding": "The American University in Vietnam recognizes the importance of education and offers generous scholarships to all new students who meet the qualifications for their first year of study."
-},
-"hash": "78eed911f925624b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
 "id": "55162003c009",

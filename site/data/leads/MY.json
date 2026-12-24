@@ -1017,34 +1017,6 @@
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
-"id": "33b779ab45ec",
-"url": "https://www.ncl.ac.uk/postgraduate",
-"title": "Postgraduate Study – Master's & PhD Degrees",
-"uni": "I84884186",
-"uni_name": "Newcastle University",
-"country": "GB",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Join us on Wednesday 10 February 2027 between 16:00 and 19:00 and start your journey towards postgraduate study.",
-"Our global scholarships for 2027"
-],
-"summary": "Discover world-class postgraduate degrees at Newcastle University. Explore our strengths, research excellence, and how to apply for Master's and PhD programmes.",
-"facts": {
-"funding": "Our global scholarships for 2027"
-},
-"hash": "fa613395bd680377",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
-},
-{
 "id": "e359edd00117",
 "url": "https://raffles-university.edu.my/postgraduate",
 "title": "Institute of Postgraduate Studies and Research Excellence (IPSRE)",
@@ -1828,67 +1800,6 @@
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
-"id": "bcdf8d6ce942",
-"url": "https://www.southampton.ac.uk/research/projects/doctoral-training-grant-dtg-to-provide-funding-for-10-phd-studentships",
-"title": "Doctoral Training Grant (DTG) to provide funding for 10 PhD studentship(s)",
-"uni": "I43439940",
-"uni_name": "University of Southampton",
-"country": "GB",
-"kind": "research_position",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"business",
-"engineering",
-"environment",
-"computer-science"
-],
-"intake_2027": true,
-"snippets": [],
-"summary": "Doctoral Training Grant (DTG) to provide funding for 10 PhD studentship(s).",
-"facts": {
-"funding": "Tuition fees, funding and scholarships"
-},
-"hash": "65db74c2717677ab",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
-},
-{
-"id": "86153c52d7ec",
-"url": "https://www.southampton.ac.uk/study/fees-funding/postgraduate/scholarships/southampton-philosophy-ma-scholarship",
-"title": "Southampton Philosophy MA Scholarship",
-"uni": "I43439940",
-"uni_name": "University of Southampton",
-"country": "GB",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities",
-"business",
-"engineering",
-"environment"
-],
-"intake_2027": true,
-"snippets": [
-"Deadline to apply: 15 July 2025",
-"The deadline is to apply for an eligible course, you do not need to apply for the scholarship separately."
-],
-"summary": "This covers the full UK tuition fees for a student studying a postgraduate master's degree in Philosophy or Global Business Ethics and the Philosophy of Management.",
-"facts": {
-"funding": "Tuition fees, funding and scholarships"
-},
-"hash": "abcd16e6fecebcf1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
-},
-{
 "id": "d53a7e2d0326",
 "url": "https://university.taylors.edu.my/en/study/explore-all-programmes/biosciences/master-research/master-of-science.html",
 "title": "Master of Science",
@@ -2144,6 +2055,67 @@
 "first_seen": "2026-12-17T23:53:25+00:00",
 "last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "bcdf8d6ce942",
+"url": "https://www.southampton.ac.uk/research/projects/doctoral-training-grant-dtg-to-provide-funding-for-10-phd-studentships",
+"title": "Doctoral Training Grant (DTG) to provide funding for 10 PhD studentship(s)",
+"uni": "I43439940",
+"uni_name": "University of Southampton",
+"country": "GB",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"environment",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Doctoral Training Grant (DTG) to provide funding for 10 PhD studentship(s).",
+"facts": {
+"funding": "Tuition fees, funding and scholarships"
+},
+"hash": "65db74c2717677ab",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "86153c52d7ec",
+"url": "https://www.southampton.ac.uk/study/fees-funding/postgraduate/scholarships/southampton-philosophy-ma-scholarship",
+"title": "Southampton Philosophy MA Scholarship",
+"uni": "I43439940",
+"uni_name": "University of Southampton",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business",
+"engineering",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"Deadline to apply: 15 July 2025",
+"The deadline is to apply for an eligible course, you do not need to apply for the scholarship separately."
+],
+"summary": "This covers the full UK tuition fees for a student studying a postgraduate master's degree in Philosophy or Global Business Ethics and the Philosophy of Management.",
+"facts": {
+"funding": "Tuition fees, funding and scholarships"
+},
+"hash": "abcd16e6fecebcf1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "774f067be97b",
@@ -2915,7 +2887,7 @@
 "hash": "bd7983319ff6fc35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4014,7 +3986,7 @@
 "hash": "aaf5a88744265683",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4044,7 +4016,7 @@
 "hash": "f77a27d42d1d4860",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4071,7 +4043,7 @@
 "hash": "2563eb6a0a340056",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4098,7 +4070,7 @@
 "hash": "2c2c8720031244cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4125,7 +4097,7 @@
 "hash": "a79ef47a16114f0f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4924,7 +4896,7 @@
 "hash": "f5aa934c6cecb274",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4952,7 +4924,7 @@
 "hash": "d1ba142b5b4deb1e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4976,7 +4948,7 @@
 "hash": "1af4f511a1d9ae5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5000,7 +4972,7 @@
 "hash": "1af4f511a1d9ae5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5024,7 +4996,7 @@
 "hash": "6ac82e7143da3e1d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5048,7 +5020,7 @@
 "hash": "38003e4931fb0fef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5072,7 +5044,7 @@
 "hash": "b0c6be3831336c34",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -6664,6 +6636,34 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "33b779ab45ec",
+"url": "https://www.ncl.ac.uk/postgraduate",
+"title": "Postgraduate Study – Master's & PhD Degrees",
+"uni": "I84884186",
+"uni_name": "Newcastle University",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Join us on Wednesday 10 February 2027 between 16:00 and 19:00 and start your journey towards postgraduate study.",
+"Our global scholarships for 2027"
+],
+"summary": "Discover world-class postgraduate degrees at Newcastle University. Explore our strengths, research excellence, and how to apply for Master's and PhD programmes.",
+"facts": {
+"funding": "Our global scholarships for 2027"
+},
+"hash": "fa613395bd680377",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "d29b192045cb",

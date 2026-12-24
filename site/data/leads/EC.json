@@ -23,7 +23,7 @@
 "hash": "1926d9e76b2dea26",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -56,8 +56,32 @@
 "hash": "d40914bb14975346",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
+},
+{
+"id": "56e95a6c7e18",
+"url": "https://www.espe.edu.ec/en/apply-now",
+"title": "Apply Now - ESPE",
+"uni": "I118946981",
+"uni_name": "Universidad de las Fuerzas Armadas ESPE",
+"country": "EC",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Your future begins in the ESPE Explore our academic opportunities and find the ideal pathto boost your professional, scientif",
+"facts": {},
+"hash": "271f65df641c603b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "5b4b8e4f8c02",
@@ -80,7 +104,7 @@
 "hash": "1aeeb00ac0425f3c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -210,6 +234,83 @@
 "first_seen": "2026-12-16T03:57:48+00:00",
 "last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "63ed65e2de1e",
+"url": "https://yachaytech.edu.ec/doctorado-en-matematicas",
+"title": "Doctorado en Matemáticas – Universidad YachayTech",
+"uni": "I3130401523",
+"uni_name": "Universidad Yachay Tech",
+"country": "EC",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "El Doctorado en Matemáticas de Yachay Tech busca formar investigadores capaces de desarrollar investigación original, rigurosa y de alto impacto en matemáticas, ciencias computacionales y áreas relacionadas.",
+"facts": {},
+"hash": "ce0ddce6efff50a9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "ccfa64d4e002",
+"url": "https://yachaytech.edu.ec/doctorado-en-materiales",
+"title": "Doctorado en Materiales – Universidad YachayTech",
+"uni": "I3130401523",
+"uni_name": "Universidad Yachay Tech",
+"country": "EC",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "El Doctorado en Ciencia de los Materiales tiene como propósito formar investigadores altamente especializados, capaces de generar conocimiento original e innovador en el estudio, diseño, desarrollo y caracterización de materiales avanzados.",
+"facts": {
+"funding": "El programa podrá contemplar mecanismos de apoyo a los doctorandos, incluyendo becas, ayudas económicas, contratos ocasionales o residencias universitarias, según disponibilidad presupuestaria y normativa institucional aplicable."
+},
+"hash": "227027dd59464da1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "c41b8e86fe9a",
+"url": "https://yachaytech.edu.ec/doctorados",
+"title": "Doctorados – Universidad YachayTech",
+"uni": "I3130401523",
+"uni_name": "Universidad Yachay Tech",
+"country": "EC",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Reglamento para regular el cobro de matrículas y aranceles por concepto de programas de posgrado",
+"facts": {
+"funding": "Reglamento de Becas"
+},
+"hash": "e8aed22a56acf44b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "6ca5f69cd303",
@@ -413,7 +514,7 @@
 "hash": "dc77dc723470ce66",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -442,7 +543,7 @@
 "hash": "4ee9fb79e28c6598",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -470,7 +571,7 @@
 "hash": "4d69f3566e8c8f9a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -501,7 +602,7 @@
 "hash": "d42427881698bbaa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -529,7 +630,7 @@
 "hash": "c8f72fe36f493454",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -601,7 +702,7 @@
 "hash": "e403337be9fd88c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-21T23:19:08+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {

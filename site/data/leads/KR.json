@@ -23,7 +23,7 @@
 "hash": "136edad43fa9fb19",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -50,7 +50,7 @@
 "hash": "5a7b1fbd01271e9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -229,7 +229,7 @@
 "hash": "8c262c94ff719db4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -265,8 +265,168 @@
 "hash": "8c262c94ff719db4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "ea74827a9c68",
+"url": "https://www.handong.edu/eng/admission/undergraduate",
+"title": "Handong Global University",
+"uni": "I113825674",
+"uni_name": "Handong Global University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Dates for 2027 Undergraduate Admissions"
+],
+"summary": "All applications must be submitted through the online application system on the University's English website.",
+"facts": {},
+"hash": "2ba45b979447da71",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "fe4469a2c4e4",
+"url": "https://www.handong.edu/eng/admission/undergraduate/apply",
+"title": "Handong Global University",
+"uni": "I113825674",
+"uni_name": "Handong Global University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "c72047d7451cbc1e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "cf6a72f42031",
+"url": "https://www.handong.edu/eng/admission/undergraduate/scholarship",
+"title": "Handong Global University",
+"uni": "I113825674",
+"uni_name": "Handong Global University",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"• Students with a valid Korean Language Proficiency (TOPIK) Score (at the time of Application Deadline)​",
+"• Score must be valid at the deadline date of the Admission Application Period",
+"• Students with a valid English Language Score (at the time of Application Deadline)​"
+],
+"summary": "• Both the applicant and his/her parent(s) must be foreigners (non-Korean citizens)",
+"facts": {
+"funding": "Scholarship for New Students",
+"duration": "If a Cornerstone student does not move back to the dormitory after living off campus for one semester, or is evicted again a second time, he/she will be disqualified from the scholarship"
+},
+"hash": "ab683005ab9fccb8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "bd230e4687d7",
+"url": "https://www.handong.edu/eng/admission/undergraduate/scholarship/new",
+"title": "Handong Global University",
+"uni": "I113825674",
+"uni_name": "Handong Global University",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"• Students with a valid Korean Language Proficiency (TOPIK) Score (at the time of Application Deadline)​",
+"• Score must be valid at the deadline date of the Admission Application Period",
+"• Students with a valid English Language Score (at the time of Application Deadline)​"
+],
+"summary": "• Both the applicant and his/her parent(s) must be foreigners (non-Korean citizens)",
+"facts": {
+"funding": "Scholarship for New Students",
+"duration": "If a Cornerstone student does not move back to the dormitory after living off campus for one semester, or is evicted again a second time, he/she will be disqualified from the scholarship"
+},
+"hash": "ab683005ab9fccb8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "42fdd1c1f92d",
+"url": "https://www.handong.edu/eng/admission/undergraduate/talk-to-admissions",
+"title": "Handong Global University",
+"uni": "I113825674",
+"uni_name": "Handong Global University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Book a 20-minute online consultation and ask us anything about studying and living at Handong.",
+"facts": {},
+"hash": "1eac51b1c46df02d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "2f4641db426f",
+"url": "https://www.handong.edu/eng/admission/undergraduate/tuition",
+"title": "Handong Global University",
+"uni": "I113825674",
+"uni_name": "Handong Global University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Every year, in January, the tuition fees will be decided, thus, it is subject to change.",
+"facts": {},
+"hash": "0a24f3bb92a6cabb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "138a98b47136",
@@ -289,7 +449,7 @@
 "hash": "08ee99ba989b906a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -1010,6 +1170,28 @@
 "first_seen": "2026-12-21T15:44:25+00:00",
 "last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "aee65038193d",
+"url": "https://en.silla.ac.kr/en?pCode=graduate",
+"title": "Graduate>Academics",
+"uni": "I4210123920",
+"uni_name": "Silla University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "85ce28bc4f378bc6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "233e0438c7ec",

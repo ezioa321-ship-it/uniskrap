@@ -289,70 +289,40 @@
 "hash": "3af5641695f5538d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
-"id": "6687fa784422",
-"url": "https://www.udom.ac.tz/en/admission/important-dates",
-"title": "Important Dates",
-"uni": "I28285804",
-"uni_name": "The University of Dodoma",
+"id": "fa67172e683b",
+"url": "https://osim.bugando.ac.tz/apply",
+"title": "Students Admission System -",
+"uni": "I273065767",
+"uni_name": "Catholic University of Health and Allied Sciences",
 "country": "TZ",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Applications must be submitted by 11:59 PM on the specified deadline date.Apply on OAS"
-],
-"summary": "Application windows for Masters, Post Graduate Diploma and PhD.",
-"facts": {},
-"hash": "4fdabfd89abbb427",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "044d36ea4b76",
-"url": "https://www.udom.ac.tz/en/admissions/apply",
-"title": "Admission Information – UDOM Online Admission System",
-"uni": "I28285804",
-"uni_name": "The University of Dodoma",
-"country": "TZ",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
-"physical-sciences",
-"business",
-"engineering",
-"humanities"
+"medicine"
 ],
 "intake_2027": true,
 "snippets": [
-"Closes Jul 8, 2027",
-"Window: Dec 08, 2026 to Jul 08, 2027",
-"Applications must be submitted by 11:59 PM on the specified deadline date."
+"Catholic University of Health and Allied Sciences - CUHAS OSIM-SAS - 2026/2027",
+"September Intake - Round 1 Deadline: 31-Dec-2026"
 ],
-"summary": "University of Dodoma (UDOM) Online Admission System",
+"summary": "",
 "facts": {},
-"hash": "18fbdf0c8a8f6211",
+"hash": "6dc46db936cd1ab9",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
-"last_changed": "2026-12-18T18:28:51+00:00"
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
-"id": "bad439e3e40e",
-"url": "https://www.udom.ac.tz/en/announcements/call-for-applications-one-phd-scholarship-for-the-new-research-project-market-po",
-"title": "Call for Applications: One PhD scholarship for the new research project ‘Market Power, Climate Change and Vulnerability in Tanzania’s Food Value Chains’ (MAPOCAVU)",
+"id": "f8bbf6af00f9",
+"url": "https://www.udom.ac.tz/en/announcements/call-for-phd-scholarship-application",
+"title": "Call for PhD Scholarship Application",
 "uni": "I28285804",
 "uni_name": "The University of Dodoma",
 "country": "TZ",
@@ -360,51 +330,48 @@
 "degrees": [
 "doctoral"
 ],
-"subjects": [
-"environment"
-],
+"subjects": [],
 "intake_2027": true,
 "snippets": [
-"Dec232026GeneralHas a documentTHE UNIVERSITY OF DODOMA ALMANAC ACADEMIC YEAR 2025/2026 - 2027/2028",
-"Dec232026GeneralNORHED-III Call for proposals: African-led academic partnerships to strengthen higher education (2027-2032)The Norwegian Agency for Development Cooperation (Norad) hereby announces the Call for Proposals for the third phase of the Norwegian Programme for Capacity Dev..."
+"Dec252026GeneralHas a documentTHE UNIVERSITY OF DODOMA ALMANAC ACADEMIC YEAR 2025/2026 - 2027/2028",
+"Dec252026GeneralNORHED-III Call for proposals: African-led academic partnerships to strengthen higher education (2027-2032)The Norwegian Agency for Development Cooperation (Norad) hereby announces the Call for Proposals for the third phase of the Norwegian Programme for Capacity Dev..."
 ],
-"summary": "Call for Applications: One PhD scholarship for the new research project ‘Market Power, Climate Change and Vulnerability in Tanzania’s Food Value Chains’…",
+"summary": "Call for PhD Scholarship Application. General notice from the University of Dodoma.",
 "facts": {
-"funding": "Call for Applications: One PhD scholarship for the new research project ‘Market Power, Climate Change and Vulnerability in Tanzania’s Food Value Chains’ (MAPOCAVU)"
+"funding": "Call for PhD Scholarship Application"
 },
-"hash": "209fd44f294d14f0",
+"hash": "d8d13961a277610b",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
-"id": "8066540c8dec",
-"url": "https://www.udom.ac.tz/en/programmes?level=postgraduate",
-"title": "Academic Programmes",
+"id": "aab8dfc8ce7f",
+"url": "https://www.udom.ac.tz/sw/announcements/call-for-phd-scholarship-application",
+"title": "Call for PhD Scholarship Application – Chuo Kikuu cha Dodoma",
 "uni": "I28285804",
 "uni_name": "The University of Dodoma",
 "country": "TZ",
-"kind": "admission",
+"kind": "scholarship",
 "degrees": [
-"masters",
 "doctoral"
 ],
-"subjects": [
-"humanities",
-"business",
-"engineering",
-"computer-science"
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Des252026Ya jumlaLina kiambatishoTHE UNIVERSITY OF DODOMA ALMANAC ACADEMIC YEAR 2025/2026 - 2027/2028",
+"Des252026Ya jumlaNORHED-III Call for proposals: African-led academic partnerships to strengthen higher education (2027-2032)The Norwegian Agency for Development Cooperation (Norad) hereby announces the Call for Proposals for the third phase of the Norwegian Programme for Capacity Dev..."
 ],
-"intake_2027": false,
-"snippets": [],
-"summary": "The University of Dodoma offers a wide range of undergraduate, postgraduate and diploma programmes designed to equip students with knowledge, skills and values for national development and global competitiveness.",
-"facts": {},
-"hash": "5d891b31e876f337",
+"summary": "Call for PhD Scholarship Application. General notice from the University of Dodoma.",
+"facts": {
+"funding": "Call for PhD Scholarship Application"
+},
+"hash": "db5879e03c982e11",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "74b663acb635",

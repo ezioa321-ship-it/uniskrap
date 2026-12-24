@@ -130,7 +130,7 @@
 "hash": "995ed580eee2d6f7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -152,7 +152,7 @@
 "hash": "08dadaf06d89cd30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -174,7 +174,7 @@
 "hash": "670420becf2d6ec3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -199,7 +199,7 @@
 "hash": "dce610181b80598a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -313,7 +313,7 @@
 "hash": "08528c27c0c90e4d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -572,7 +572,7 @@
 "hash": "08566590d12f4bf5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1399,8 +1399,54 @@
 "hash": "e90aa79c403fe911",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "43b258656f6b",
+"url": "https://www.fukui-ut.ac.jp/expense/scholarship/foreigner",
+"title": "外国人留学生奨学金 – 在学生向け奨学金",
+"uni": "I125590103",
+"uni_name": "Fukui University of Technology",
+"country": "JP",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"funding": "Scholarships for Current Students"
+},
+"hash": "6cbb9580437ae2f6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "2a2dde519329",
+"url": "https://www.fukui-ut.ac.jp/expense/tuition",
+"title": "学費等納⼊⾦ – 学納金・奨学金",
+"uni": "I125590103",
+"uni_name": "Fukui University of Technology",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "2fb5f591d5cdaa43",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "48883bc47794",
@@ -1842,16 +1888,15 @@
 "intake_2027": true,
 "snippets": [
 "令和9（2027）年度入学者選抜より大学院獣医生命科学研究科では、全専攻で英語外部試験を導入します。",
-"令和9(2027)年度大学院入学者選抜要項・出願書類を更新しました",
-"令和9(2027)年度 ポスト・ドクター募集のお知らせ"
+"令和9(2027)年度大学院入学者選抜要項・出願書類を更新しました"
 ],
 "summary": "獣医学専攻、獣医保健看護学専攻、応用生命科学専攻の3つを設けています。論文セレクトや研究動画が充実しています。",
 "facts": {},
-"hash": "018b785be0bef02c",
+"hash": "680bdf2ca7936e32",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "2bc45c1a6395",
@@ -1872,7 +1917,7 @@
 "hash": "a0b0f7d29169c5f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1895,7 +1940,7 @@
 "hash": "95f980ea3b0beea6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1917,8 +1962,30 @@
 "hash": "d410e94069ce5df7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "c8fdb62b42fa",
+"url": "https://www.nvlu.ac.jp/graduate/news_20261218-01.html",
+"title": "2027年度 大学院聴講生の募集について(オンデマンド講義) – 大学院",
+"uni": "I130126513",
+"uni_name": "Nippon Veterinary and Life Science University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "0a849d21f078868f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "02139e2e3aec",
@@ -1939,7 +2006,7 @@
 "hash": "5d5fc329e99fdc97",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -4260,7 +4327,7 @@
 "hash": "45bc233f3f697452",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -4282,7 +4349,7 @@
 "hash": "c23d2722d112e12f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -4304,7 +4371,7 @@
 "hash": "6a8e6d650a36fc46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -4326,7 +4393,7 @@
 "hash": "7bf73eea600a4623",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -5109,7 +5176,7 @@
 "hash": "136602a1a0534573",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5131,7 +5198,7 @@
 "hash": "3500abd231849620",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5399,7 +5466,7 @@
 "hash": "77624e2b85b0e1f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5422,7 +5489,7 @@
 "hash": "d643b88f8255ef9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5444,7 +5511,7 @@
 "hash": "f4db21727664c774",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -5466,7 +5533,7 @@
 "hash": "20d2aa234dcb36ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -5534,7 +5601,7 @@
 "hash": "6870a66c655ad37b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5556,7 +5623,7 @@
 "hash": "725d7b02da86fa4b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5578,7 +5645,7 @@
 "hash": "15af43badd422b18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5600,7 +5667,7 @@
 "hash": "2720bbf26637f2e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5622,7 +5689,7 @@
 "hash": "f3d2304d1a03a112",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5644,7 +5711,7 @@
 "hash": "90db869a0a7431f7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5663,11 +5730,11 @@
 "snippets": [],
 "summary": "卒業生の方に向けた情報をまとめたページです。証明書発行などについてご案内しています。",
 "facts": {},
-"hash": "a893ede112060c74",
+"hash": "7596618dcc9d7888",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-22T07:03:47+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "1f911ee27c89",
@@ -6183,7 +6250,7 @@
 "hash": "e62dcc2356e82b4a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -6230,7 +6297,7 @@
 "hash": "b60a2486f4736d99",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -6647,48 +6714,28 @@
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
-"id": "1221595b9ff4",
-"url": "https://www.u-kochi.ac.jp/site/gradnyushi/admission-nursingdoctor.html",
-"title": "アドミッション・ポリシー/看護学研究科看護学専攻（博士後期課程） – 大学院入試情報",
-"uni": "I201954162",
-"uni_name": "University of Kochi",
+"id": "995a4626209b",
+"url": "https://www.pu-kumamoto.ac.jp/examination-graduate",
+"title": "入試情報（大学院）｜公立大学法人 熊本県立大学",
+"uni": "I203042511",
+"uni_name": "Prefectural University of Kumamoto",
 "country": "JP",
 "kind": "admission",
 "degrees": [
-"doctoral"
+"masters"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"summary": "高知県立大学大学院です。高知県高知市池、高知市永国寺町の２キャンパスがあります。",
-"facts": {},
-"hash": "f1f56cfe2d747d8d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"summary": "大学院入試についての情報を掲載しております。各研究科の募集概要、入試日程等の情報についてはこちらから。",
+"facts": {
+"funding": "(Graduate School of Environmental & Symbiotic Sciences (Admission in Fall 2026) (Special Selection for International Students (Special Admission Quota for International Postgraduate Scholarship for Research on Mercury))"
 },
-{
-"id": "6dc9d0d871ed",
-"url": "https://www.u-kochi.ac.jp/site/gradnyushi/admission-nursingmaster.html",
-"title": "アドミッション・ポリシー/看護学研究科看護学専攻（博士前期課程） – 大学院入試情報",
-"uni": "I201954162",
-"uni_name": "University of Kochi",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "高知県立大学大学院です。高知県高知市池、高知市永国寺町の２キャンパスがあります。",
-"facts": {},
-"hash": "1bb6efaa310ef9ee",
+"hash": "5042f50a16554be9",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "39c3f48f4b18",
@@ -6709,7 +6756,7 @@
 "hash": "114a788b9ac1977d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6731,7 +6778,7 @@
 "hash": "ac5e1a2404510233",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6753,7 +6800,7 @@
 "hash": "914a7126e498a43d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6775,7 +6822,7 @@
 "hash": "f0062e1ca63d7e3d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -8068,7 +8115,7 @@
 "hash": "f971fd38c1284ca7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -8090,7 +8137,7 @@
 "hash": "1a4541d7713af2e1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -8113,7 +8160,7 @@
 "hash": "3033d168b408b53b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -8673,7 +8720,7 @@
 "hash": "24a6f8d35e9b1d13",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -8829,7 +8876,7 @@
 "hash": "b0e7323d414246fe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -8851,7 +8898,7 @@
 "hash": "df7721ea74f40cbe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -8940,7 +8987,7 @@
 "hash": "73b31ee123019fbb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -8963,7 +9010,7 @@
 "hash": "bef4e5c1571136c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -8985,7 +9032,7 @@
 "hash": "b077a1a685aa5b72",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -9007,7 +9054,7 @@
 "hash": "e8b45d777fa1f0ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -9029,7 +9076,7 @@
 "hash": "696859d4714d1b0d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -9051,7 +9098,7 @@
 "hash": "e0ab33af36bc47e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -9073,7 +9120,7 @@
 "hash": "6299cdcced5e9431",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -9095,7 +9142,7 @@
 "hash": "215fae9c981053cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -9686,11 +9733,11 @@
 "snippets": [],
 "summary": "対話ロボット 音声生成 発話タイミング最適化 独居高齢者支援 傾聴エージェント 表情生成 情報提供エージェント",
 "facts": {},
-"hash": "c071a474f4a3ce1c",
+"hash": "31a26547fa73431d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-24T23:15:10+00:00",
+"last_changed": "2026-12-24T23:15:10+00:00"
 },
 {
 "id": "9653b2eac42a",
@@ -9711,7 +9758,7 @@
 "hash": "75a64ddc773a03c6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9733,7 +9780,7 @@
 "hash": "aac4e4b637550051",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9776,11 +9823,11 @@
 ],
 "summary": "",
 "facts": {},
-"hash": "ae75f1abc308f01f",
+"hash": "7cf7d6bfe7f178a6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-24T23:15:10+00:00",
+"last_changed": "2026-12-24T23:15:10+00:00"
 },
 {
 "id": "6b3b357df1dc",
@@ -9803,7 +9850,7 @@
 "hash": "c11d0ade158d2564",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9827,7 +9874,7 @@
 "hash": "c3eebd862f249f2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9851,7 +9898,7 @@
 "hash": "0af306de3dd93c55",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9872,11 +9919,11 @@
 ],
 "summary": "",
 "facts": {},
-"hash": "1430872638d6a2a8",
+"hash": "90274a458d2503bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-24T23:15:10+00:00",
+"last_changed": "2026-12-24T23:15:10+00:00"
 },
 {
 "id": "4d583c02d9f8",
@@ -10261,7 +10308,7 @@
 "hash": "7f9da5e4a197f7b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -10283,7 +10330,7 @@
 "hash": "8b6c12a0577b7080",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -10328,7 +10375,7 @@
 "hash": "a40529ea47ed6438",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -10498,7 +10545,7 @@
 "hash": "006fd2ea6225fc6a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -10521,7 +10568,7 @@
 "hash": "4cda7d845b6f79be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -10544,7 +10591,7 @@
 "hash": "006fd2ea6225fc6a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -10567,7 +10614,7 @@
 "hash": "4cda7d845b6f79be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -11327,7 +11374,7 @@
 "hash": "f1236c404d278763",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -11822,7 +11869,7 @@
 "hash": "7a742d8bde0ae75d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -11844,7 +11891,7 @@
 "hash": "916f7a58ee38756b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -11866,7 +11913,7 @@
 "hash": "636de1b780b1eb87",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -11888,7 +11935,7 @@
 "hash": "a07d3ab018f26507",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -13114,7 +13161,7 @@
 "hash": "3fc0a9fe2bc85480",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -13274,7 +13321,7 @@
 "hash": "244cf32fd47e1a58",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -13296,7 +13343,7 @@
 "hash": "8165d498a614fa3b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -14991,7 +15038,7 @@
 "hash": "f5a584d80be33cca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -16184,6 +16231,28 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "3092870d75fe",
+"url": "https://www.peace.hiroshima-cu.ac.jp/others/online-briefing-session-on-admission-october-2024",
+"title": "平和学研究科オンライン進学説明会（2024年10月4日） / Graduate School of Peace Studies: Online Briefing Session on Admission (October 4th, 2024) – 広島平和研究所 / HIROSHIMA PEACE INSTITUTE",
+"uni": "I57930482",
+"uni_name": "Hiroshima City University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "English Below 2024年10月4日18時30分から、平和学研究科進学説明会がオンラインで開催されました。 当日は、まず大芝研究科長が平和学研究科の概要を、続いて入試担当が入学試験の概要を",
+"facts": {},
+"hash": "deda603c24676435",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
 "id": "d567067dc60f",
 "url": "https://www.fukushima-u.ac.jp/undergraduate/policy/undergraduate.html",
 "title": "学部・学類・大学院における3つのポリシー｜福島大学",
@@ -16203,7 +16272,7 @@
 "hash": "939564fc130c0699",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -16772,11 +16841,11 @@
 "snippets": [],
 "summary": "",
 "facts": {},
-"hash": "d005210a1fd73429",
+"hash": "dfb21d4880112ca6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
-"last_changed": "2026-12-19T12:31:17+00:00"
+"last_checked": "2026-12-24T23:15:10+00:00",
+"last_changed": "2026-12-24T23:15:10+00:00"
 },
 {
 "id": "87d9532c1eda",
@@ -17793,7 +17862,7 @@
 "hash": "2d5cf81762d1cd27",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -17815,7 +17884,7 @@
 "hash": "a6d0ff09f15649bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -17838,7 +17907,7 @@
 "hash": "9a7fe958f96c69d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -18808,15 +18877,17 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"2027(令和9)年度「総合型選抜」等 9/1(火)から出願期間スタート！"
+],
 "summary": "大阪歯科大学では歯学部・医療保健学部・大学院への入学者を募集しております。募集人員、出願資格、出願期間、出願方法などにつきましては募集要項をご覧ください。",
 "facts": {},
-"hash": "f445f350bbf2a6b0",
+"hash": "fd389ffa61734919",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "4e61b6a227f0",
@@ -19117,6 +19188,30 @@
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
+"id": "62c1ea5a350a",
+"url": "https://www.chukyo-u.ac.jp/english",
+"title": "CHUKYO UNIVERSITY",
+"uni": "I98940699",
+"uni_name": "Chukyo University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "中京大学の公式サイトです。名古屋・豊田の2キャンパスを拠点に、学部・大学院、入試情報、学生支援、最新ニュースなどを掲載しています。",
+"facts": {},
+"hash": "08d03ed2748f3781",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
 "id": "bd7652043c0c",
 "url": "https://www.chukyo-u.ac.jp/english/admissions/a1.html",
 "title": "Graduate School entrance examination – English",
@@ -19141,8 +19236,32 @@
 "hash": "44b03b366822aeeb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
+},
+{
+"id": "d0ae961b8923",
+"url": "https://www.chukyo-u.ac.jp/english/admissions/index.html",
+"title": "English",
+"uni": "I98940699",
+"uni_name": "Chukyo University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "中京大学の公式サイトです。名古屋・豊田の2キャンパスを拠点に、学部・大学院、入試情報、学生支援、最新ニュースなどを掲載しています。",
+"facts": {},
+"hash": "62d6600021147853",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "cff6a060a5ea",
@@ -19171,7 +19290,7 @@
 "hash": "755ad57f87782017",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {

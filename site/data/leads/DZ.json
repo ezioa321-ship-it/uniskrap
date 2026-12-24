@@ -52,7 +52,7 @@
 "hash": "55953bc7c8cf9091",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -79,7 +79,7 @@
 "hash": "015691ceb139a7d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-20T23:52:46+00:00"
 },
 {
@@ -105,7 +105,7 @@
 "hash": "d7c8d7a9651f66a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-20T23:52:46+00:00"
 },
 {
@@ -130,11 +130,11 @@
 "facts": {
 "funding": "Appel à candidature à la bourse hongroise Stipendium Hungaricum 2026-2027 -"
 },
-"hash": "22a929131f8b3a9c",
+"hash": "3630055232065eea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "32cd52b80733",
@@ -160,11 +160,11 @@
 "facts": {
 "funding": "CIAT Master's and PhD Scholarship Programme for the 2027 Academic Year -"
 },
-"hash": "05f1403fc75804e4",
+"hash": "58735c43cf6b6f9d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "09700abc7a17",
@@ -190,11 +190,11 @@
 "facts": {
 "funding": "Master’s and PhD Scholarship Programme in Azerbaijan for the 2026–2027 academic year -"
 },
-"hash": "d2735b71a39a4b2a",
+"hash": "0ed4a69d84b28f04",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "8890babc8ac4",
@@ -220,11 +220,11 @@
 "facts": {
 "funding": "Master’s and PhD Scholarship Programme – Moulana Ibrahim State Islamic University, Indonesia 2026–2027 -"
 },
-"hash": "91dcacf956d34b45",
+"hash": "e361bde91526cfb9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "544b8ccb3762",
@@ -250,11 +250,39 @@
 "funding": "Partial Master’s Scholarship Programme at the Indonesian University UMPWR for the 2026–2027 academic year -",
 "duration": "Successful applicants will be exempt from 50% of tuition fees for 3 semesters."
 },
-"hash": "026bc121983c8601",
+"hash": "b2e87d3ba79404a4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "37d2c33219f4",
+"url": "https://www.univ-mosta.dz/postgraduate-scholarship-in-the-islamic-republic-of-pakistan-for-the-2026-2027-academic-year",
+"title": "Postgraduate Scholarship in the Islamic Republic of Pakistan for the 2026–2027 academic year -",
+"uni": "I177657909",
+"uni_name": "Université de Mostaganem",
+"country": "DZ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Postgraduate Scholarship in the Islamic Republic of Pakistan for the 2026–2027 academic year -",
+"Application deadline: May 31, 2026",
+"MGIMO Scholarship Programme for the 2026–2027 academic year"
+],
+"summary": "The Ministry of Higher Education and Scientific Research has received a scholarship offer from the Organisation of Islamic Cooperation for enrolment in a postgraduate programme in Islamabad. Students are exempt from tuition fees only. To apply, please visit the following link: CUI International Admi",
+"facts": {
+"funding": "Postgraduate Scholarship in the Islamic Republic of Pakistan for the 2026–2027 academic year -"
+},
+"hash": "f6c3f2d8e9d4591e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "2f0611189872",
@@ -277,11 +305,11 @@
 "facts": {
 "funding": "Programme de bourses de master en Roumanie 2026-2027 -"
 },
-"hash": "2a9e59b5295c4578",
+"hash": "b22fb18898796d22",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "1dba1bdb8ab8",
@@ -307,11 +335,11 @@
 "facts": {
 "funding": "Programme de bourses de master et de doctorat – Université islamique publique Maulana Ibrahim d'Indonésie 2026-2027 -"
 },
-"hash": "97132983fbdffe75",
+"hash": "09b2eeed11ad867b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "32d07d034468",
@@ -941,148 +969,6 @@
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
-"id": "1a41bbab15fb",
-"url": "https://www.univ-msila.dz/site/announcement-of-masters-and-phd-scholarships-in-azerbaijan-for-the-academic-year-2026-2027",
-"title": "Announcement of Master's and PhD scholarships in Azerbaijan for the academic year 2026/2027 – جامعة محمد بوضياف بالمسيلة",
-"uni": "I4210145508",
-"uni_name": "University Mohamed Boudiaf of M'sila",
-"country": "DZ",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Applications must be submitted by June 30, 2026, by sending the complete application file to the following email address: admissions@khazar.org",
-"Applications must be submitted by August 31, 2026.",
-"Announcement of the Study in Saudi Arabia Scholarship for the academic year 2026-2027",
-"Opening ceremony for the university year 2026-2027"
-],
-"summary": "The Ministry of Higher Education and Scientific Research has received offers for two scholarships for Master's and PhD programs, as follows:",
-"facts": {
-"funding": "The Ministry of Higher Education and Scientific Research has received offers for two scholarships for Master’s and PhD programs, as follows:"
-},
-"hash": "bdf1729e827a4684",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
-},
-{
-"id": "fffa50fedb69",
-"url": "https://www.univ-msila.dz/site/announcement-regarding-the-masters-scholarship-program-in-romania-for-the-academic-year-2026-2027",
-"title": "Announcement regarding the Master's scholarship program in Romania for the academic year 2026-2027 – جامعة محمد بوضياف بالمسيلة",
-"uni": "I4210145508",
-"uni_name": "University Mohamed Boudiaf of M'sila",
-"country": "DZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Correspondence from the Director of Cooperation and University Exchange regarding the Master’s scholarship program in Romania for the 2026-2027 academic year in the following fields:",
-"Opening ceremony for the university year 2026-2027"
-],
-"summary": "Correspondence from the Director of Cooperation and University Exchange regarding the Master's scholarship program in Romania for the 2026-2027 academic year",
-"facts": {
-"funding": "Correspondence from the Director of Cooperation and University Exchange regarding the Master’s scholarship program in Romania for the 2026-2027 academic year in the following fields:",
-"duration": "3- Pages 1 and 2 of a passport valid for at least 6 months"
-},
-"hash": "b358ee14fe307ed7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
-},
-{
-"id": "3a10865b96a6",
-"url": "https://www.univ-msila.dz/site/phd-scholarship-at-the-university-of-nouakchott-al-asriya-in-mauritania-for-the-academic-year-2026-2027",
-"title": "PhD scholarship at the University of Nouakchott Al-Asriya in Mauritania for the academic year 2026-2027 – جامعة محمد بوضياف بالمسيلة",
-"uni": "I4210145508",
-"uni_name": "University Mohamed Boudiaf of M'sila",
-"country": "DZ",
-"kind": "scholarship",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"physical-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"In accordance with the cooperation agreement in higher education and scientific research between the People’s Democratic Republic of Algeria and the Islamic Republic of Mauritania, we are pleased to offer you a scholarship at the University of Nouakchott Al-Asriya in Mauritania for doctoral studies ",
-"Opening ceremony for the university year 2026-2027"
-],
-"summary": "You are requested to nominate one student in each specialization, currently enrolled in the second year of a Master's program for the 2025-2026 academic year,",
-"facts": {
-"funding": "Regarding the benefits provided by the university to scholarship recipients, these vary depending on the specialization and level, ranging between $30 and $50 per month.",
-"duration": "Copies of transcripts for the first four years-"
-},
-"hash": "73412440c8314644",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
-},
-{
-"id": "1fd5c4f4c0bb",
-"url": "https://www.univ-msila.dz/site/regarding-the-chinese-governments-masters-scholarship-program-for-the-2026-2027-academic-year",
-"title": "Regarding the Chinese government's Master's scholarship program for the 2026-2027 academic year – جامعة محمد بوضياف بالمسيلة",
-"uni": "I4210145508",
-"uni_name": "University Mohamed Boudiaf of M'sila",
-"country": "DZ",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Correspondence to the Director of Cooperation and University Exchange regarding the Chinese Government’s Master’s Scholarship Program for the 2026-2027 academic year in the following fields:",
-"Opening ceremony for the university year 2026-2027"
-],
-"summary": "Correspondence to the Director of Cooperation and University Exchange regarding the Chinese Government's Master's Scholarship Program for the 2026-2027",
-"facts": {
-"funding": "Correspondence to the Director of Cooperation and University Exchange regarding the Chinese Government’s Master’s Scholarship Program for the 2026-2027 academic year in the following fields:",
-"duration": "– Pages 1 and 2 of a passport valid for at least 6 months"
-},
-"hash": "4026b4ec61c9c5be",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
-},
-{
-"id": "94b8a5486f77",
-"url": "https://www.univ-msila.dz/site/the-upcoming-msca-glopol-online-event-about-msca-phd-scholarships",
-"title": "The upcoming MSCA Glopol online event about MSCA PhD scholarships – جامعة محمد بوضياف بالمسيلة",
-"uni": "I4210145508",
-"uni_name": "University Mohamed Boudiaf of M'sila",
-"country": "DZ",
-"kind": "scholarship",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Opening ceremony for the university year 2026-2027"
-],
-"summary": "I am pleased to share with you the details of the upcoming MSCA Glopol webinar on MSCA doctoral scholarships, which will be held on May 6, 2026, from 11:00 AM",
-"facts": {
-"funding": "I am pleased to share with you the details of the upcoming MSCA Glopol webinar on MSCA doctoral scholarships, which will be held on May 6, 2026, from 11:00 AM to 1:45 PM (Algerian time)."
-},
-"hash": "fdcb85d582af4c58",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
-},
-{
 "id": "9178b624ae0b",
 "url": "https://www.univ-saida.dz/en/research-phd-sciences",
 "title": "Doctorate in Sciences – University of Saida",
@@ -1137,6 +1023,37 @@
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
+"id": "936a9a3846a8",
+"url": "https://www.univ-eloued.dz/ar/estonia_phd",
+"title": "Erasmus+ International Credit Mobility (ICM) Opportunity From University of El Oued to Tallinn University of Technology, Estonia For Master and PhD Students – جامعة الشهيد حمه لخضر بالوادي",
+"uni": "I4210157185",
+"uni_name": "University of Eloued",
+"country": "DZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Deadline for Nomination: November 04, 2024",
+"Deadline for Application: November 15, 2024",
+"إعلان عن فتح باب الترشح لبرنامج المنح الدراسية المشترك بين اليونسكو والصين 2027-2028",
+"إعلان عن فتح باب الترشح لبرنامج المنح الدراسية المشترك بين اليونسكو والصين 2027-2028 تلقت وزارة التعليم العالي والبحث العلمي، اعلانا عن بفتح باب الترشح لبرنامج المنح الدراسية المموّل بشكل مشترك من طرف منظمة الأمم المتحدة للتربية والعلم والثقافة (اليونسكو) وجمهورية الصين الشعبية، لكافة الأسرة الجامعي"
+],
+"summary": "Erasmus+ International Credit Mobility (ICM) Opportunity From University of El Oued to Tallinn University of Technology, Estonia For Master and PhD Students",
+"facts": {
+"duration": "Student Mobility for Studies (SMS): 3 students, 5 months each",
+"funding": "Note: Students will receive 80% of their scholarship at the start of the mobility and the remaining 20% after completing their study period"
+},
+"hash": "3b1b52abc5e3f763",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
 "id": "65756359391b",
 "url": "https://www.univ-eloued.dz/ar/phd-scholarships-modern-university",
 "title": "تخصيص منح دراسية لتحضير الدكتوراه بجامعة نواكشوط العصرية – موريتانيا",
@@ -1151,19 +1068,15 @@
 "intake_2027": true,
 "snippets": [
 "إعلان عن فتح باب الترشح لبرنامج المنح الدراسية المشترك بين اليونسكو والصين 2027-2028",
-"إعلان عن فتح باب الترشح لبرنامج المنح الدراسية المشترك بين اليونسكو والصين 2027-2028 تلقت وزارة التعليم العالي والبحث العلمي، اعلانا عن بفتح باب الترشح لبرنامج المنح الدراسية المموّل بشكل مشترك من طرف منظمة الأمم المتحدة للتربية والعلم والثقافة (اليونسكو) وجمهورية الصين الشعبية، لكافة الأسرة الجامعي",
-"فتح باب الترشح لبرنامج المنح الدراسية للحكومة المجرية (Stipendium Hungaricum) للسنة الجامعية 2027-2028",
-"فتح باب الترشح لبرنامج المنح الدراسية للحكومة المجرية (Stipendium Hungaricum) للسنة الجامعية 2027-2028 تلقت وزارة التعليم العالي والبحث العلمي، اعلانا عن فتح باب الترشح لبرنامج المنح الدراسية للحكومة المجرية (Stipendium Hungaricum) للسنة الجامعية 2027-2028 لكافة الطلبة الأوائل على الدفعات (Majors de"
+"إعلان عن فتح باب الترشح لبرنامج المنح الدراسية المشترك بين اليونسكو والصين 2027-2028 تلقت وزارة التعليم العالي والبحث العلمي، اعلانا عن بفتح باب الترشح لبرنامج المنح الدراسية المموّل بشكل مشترك من طرف منظمة الأمم المتحدة للتربية والعلم والثقافة (اليونسكو) وجمهورية الصين الشعبية، لكافة الأسرة الجامعي"
 ],
 "summary": "تخصيص منح دراسية لتحضير الدكتوراه بجامعة نواكشوط العصرية – موريتانيا في إطار اتفاقية التعاون بين الجمهورية الجزائرية الديمقراطية الشعبية والجمهورية الإسلامية",
-"facts": {
-"funding": "فتح باب الترشح لبرنامج المنح الدراسية للحكومة المجرية (Stipendium Hungaricum) للسنة الجامعية 2027-2028"
-},
-"hash": "521d2703a722c483",
+"facts": {},
+"hash": "eaf834caa8064cbc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "116d6cff294a",
@@ -1180,19 +1093,17 @@
 "intake_2027": true,
 "snippets": [
 "إعلان عن فتح باب الترشح لبرنامج المنح الدراسية المشترك بين اليونسكو والصين 2027-2028",
-"إعلان عن فتح باب الترشح لبرنامج المنح الدراسية المشترك بين اليونسكو والصين 2027-2028 تلقت وزارة التعليم العالي والبحث العلمي، اعلانا عن بفتح باب الترشح لبرنامج المنح الدراسية المموّل بشكل مشترك من طرف منظمة الأمم المتحدة للتربية والعلم والثقافة (اليونسكو) وجمهورية الصين الشعبية، لكافة الأسرة الجامعي",
-"فتح باب الترشح لبرنامج المنح الدراسية للحكومة المجرية (Stipendium Hungaricum) للسنة الجامعية 2027-2028",
-"فتح باب الترشح لبرنامج المنح الدراسية للحكومة المجرية (Stipendium Hungaricum) للسنة الجامعية 2027-2028 تلقت وزارة التعليم العالي والبحث العلمي، اعلانا عن فتح باب الترشح لبرنامج المنح الدراسية للحكومة المجرية (Stipendium Hungaricum) للسنة الجامعية 2027-2028 لكافة الطلبة الأوائل على الدفعات (Majors de"
+"إعلان عن فتح باب الترشح لبرنامج المنح الدراسية المشترك بين اليونسكو والصين 2027-2028 تلقت وزارة التعليم العالي والبحث العلمي، اعلانا عن بفتح باب الترشح لبرنامج المنح الدراسية المموّل بشكل مشترك من طرف منظمة الأمم المتحدة للتربية والعلم والثقافة (اليونسكو) وجمهورية الصين الشعبية، لكافة الأسرة الجامعي"
 ],
 "summary": "تخصيص منح دراسية لتحضير الدكتوراه بجامعة نواكشوط العصرية – موريتانيا في إطار اتفاقية التعاون بين الجمهورية الجزائرية الديمقراطية الشعبية والجمهورية الإسلامية",
 "facts": {
 "funding": "Allocating scholarships to prepare for a doctorate at the University of Nouakchott - Mauritania"
 },
-"hash": "d026754266a02de7",
+"hash": "c89230b84b628676",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "e60eb8286229",
@@ -1208,20 +1119,20 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
+"Appel à candidatures au programme de bourses du gouvernement hongrois, année universitaire 2027-2028 Suite à la correspondance de la Direction de la Coopération et des Échanges...",
 "Appel à candidature: Bourse Great Wall Of China 2027-2028",
-"Appel à candidatures : Bourses de doctorat en Syrie 2026–2027",
-"APPEL À CANDIDATURES Bourses d'études offertes par le gouvernement syrien Année universitaire 2026-2027 – Préparation d'un doctorat les étudiants sont informés de l’ouverture des...",
-"Institutes for Scholars – 2027"
+"Appel à candidatures au programme de la bourse Great Wall Of China 2027-2028 L’université Mouloud Mammeri de Tizi-Ouzou informe que l’UNESCO et la République populaire de Chine...",
+"Appel à candidatures : Bourses de doctorat en Syrie 2026–2027"
 ],
 "summary": "يوفر برنامج المنح الدراسية للفريق الحكومي الدولي المعني بتغير المناخ منحا لطلاب الدكتوراه من البلدان النامية للبحث خاص بتعزيز فهم الأساس العلمي لمخاطر تغير المناخ والتأثيرات المحتملة وخيارات التكيف والتخفيف.",
 "facts": {
 "funding": "Bourse Doctorants GIEC"
 },
-"hash": "eafc6ef95ea812ef",
+"hash": "e80f79f4088f0657",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "3ce04179e491",
@@ -1237,20 +1148,20 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
+"Appel à candidatures au programme de bourses du gouvernement hongrois, année universitaire 2027-2028 Suite à la correspondance de la Direction de la Coopération et des Échanges...",
 "Appel à candidature: Bourse Great Wall Of China 2027-2028",
-"Appel à candidatures : Bourses de doctorat en Syrie 2026–2027",
-"APPEL À CANDIDATURES Bourses d'études offertes par le gouvernement syrien Année universitaire 2026-2027 – Préparation d'un doctorat les étudiants sont informés de l’ouverture des...",
-"Institutes for Scholars – 2027"
+"Appel à candidatures au programme de la bourse Great Wall Of China 2027-2028 L’université Mouloud Mammeri de Tizi-Ouzou informe que l’UNESCO et la République populaire de Chine...",
+"Appel à candidatures : Bourses de doctorat en Syrie 2026–2027"
 ],
 "summary": "Bourses d’études « France Excellence IFA –Doctorat » 2024",
 "facts": {
 "funding": "Bourses d’études « France Excellence IFA –Doctorat » 2024"
 },
-"hash": "5499de802ceb3a9e",
+"hash": "bcc190bb273f4a21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "6bf050e8c03e",
@@ -1267,16 +1178,17 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
+"L’UMMTO organise un concours national de doctorat 2026-2027 dans le cadre de l’école doctorale Émir Abdelkader",
 "Concours d’accès au doctorat 2026-2027: École doctorale «Émir Abdelkader»",
 "Prix du Président de la République du chercheur innovant – Édition 2027"
 ],
 "summary": "doctorat 2019/2020 des Masters retardataires promotion 2019.",
 "facts": {},
-"hash": "e53c076bb385b1ab",
+"hash": "da0caf6799636bae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "b2a2f81833d6",
@@ -1292,20 +1204,20 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
+"Appel à candidatures au programme de bourses du gouvernement hongrois, année universitaire 2027-2028 Suite à la correspondance de la Direction de la Coopération et des Échanges...",
 "Appel à candidature: Bourse Great Wall Of China 2027-2028",
-"Appel à candidatures : Bourses de doctorat en Syrie 2026–2027",
-"APPEL À CANDIDATURES Bourses d'études offertes par le gouvernement syrien Année universitaire 2026-2027 – Préparation d'un doctorat les étudiants sont informés de l’ouverture des...",
-"Institutes for Scholars – 2027"
+"Appel à candidatures au programme de la bourse Great Wall Of China 2027-2028 L’université Mouloud Mammeri de Tizi-Ouzou informe que l’UNESCO et la République populaire de Chine...",
+"Appel à candidatures : Bourses de doctorat en Syrie 2026–2027"
 ],
 "summary": "Offre de bourses d’études de MENA Scholarship Programme(MSP) Offre de bourses d’études de MENA Scholarship Programme(MSP)",
 "facts": {
 "funding": "Offre de bourses d’études de MENA Scholarship Programme(MSP)"
 },
-"hash": "e89dde2619cd98da",
+"hash": "406cbb38d4a95b8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "92068d78f1e5",
@@ -1321,20 +1233,20 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
+"Appel à candidatures au programme de bourses du gouvernement hongrois, année universitaire 2027-2028 Suite à la correspondance de la Direction de la Coopération et des Échanges...",
 "Appel à candidature: Bourse Great Wall Of China 2027-2028",
-"Appel à candidatures : Bourses de doctorat en Syrie 2026–2027",
-"APPEL À CANDIDATURES Bourses d'études offertes par le gouvernement syrien Année universitaire 2026-2027 – Préparation d'un doctorat les étudiants sont informés de l’ouverture des...",
-"Institutes for Scholars – 2027"
+"Appel à candidatures au programme de la bourse Great Wall Of China 2027-2028 L’université Mouloud Mammeri de Tizi-Ouzou informe que l’UNESCO et la République populaire de Chine...",
+"Appel à candidatures : Bourses de doctorat en Syrie 2026–2027"
 ],
 "summary": "Offre de bourses d’études doctorales en Afrique du Sud",
 "facts": {
 "funding": "Offre de bourses d’études doctorales en Afrique du Sud"
 },
-"hash": "cb0defb61143c065",
+"hash": "dd1bddbccb1dc69e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "b57aa8f7fd46",
@@ -1350,20 +1262,20 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
+"Appel à candidatures au programme de bourses du gouvernement hongrois, année universitaire 2027-2028 Suite à la correspondance de la Direction de la Coopération et des Échanges...",
 "Appel à candidature: Bourse Great Wall Of China 2027-2028",
-"Appel à candidatures : Bourses de doctorat en Syrie 2026–2027",
-"APPEL À CANDIDATURES Bourses d'études offertes par le gouvernement syrien Année universitaire 2026-2027 – Préparation d'un doctorat les étudiants sont informés de l’ouverture des...",
-"Institutes for Scholars – 2027"
+"Appel à candidatures au programme de la bourse Great Wall Of China 2027-2028 L’université Mouloud Mammeri de Tizi-Ouzou informe que l’UNESCO et la République populaire de Chine...",
+"Appel à candidatures : Bourses de doctorat en Syrie 2026–2027"
 ],
 "summary": "Mise en œuvre du programme PROFAS + B, dédié aux doctorants non salariés préparant une thèse de doctorat en co-encadrement ou en co tutelle",
 "facts": {
 "funding": "Programme Algéro-Français de bourses en Doctorat Profas B+"
 },
-"hash": "55a88f82bca2bd18",
+"hash": "8bdee53e34b462b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "f7e076877f8f",
@@ -1411,8 +1323,70 @@
 "hash": "972ebeff4b99fe96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "642be529c9e8",
+"url": "https://univ-batna2.dz/language/en/call-for-applications-hungarian-government-scholarships-2027-2028",
+"title": "Call for Applications: Hungarian Government Scholarships 2027–2028",
+"uni": "I4387153399",
+"uni_name": "University of Batna 2",
+"country": "DZ",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Following a communication from the Directorate of Cooperation and University Exchanges (DCEU) of the Ministry of Higher Education and Scientific Research, the University of Batna 2 – Mostefa Ben Boulaid is pleased to announce the opening of applications for the Hungarian Government Scholarship Progr",
+"The programme is open to top-ranking students enrolled during the 2026–2027 academic year, as follows:",
+"The deadline for online registration through the Stipendium Hungaricum platform is 15 January 2027.",
+"Applicants who have completed the online registration process must report to the Vice-Dean’s Office for Scientific Research and External Relations at their respective faculties or institutes to complete their application files before 23 January 2027."
+],
+"summary": "Following a communication from the Directorate of Cooperation and University Exchanges (DCEU) of the Ministry of Higher Education and Scientific Research, the University of Batna 2 – Mostefa Ben Boulaid is pleased to announce the opening of applications for the Hungarian Government Scholarship Progr",
+"facts": {
+"funding": "The deadline for online registration through the Stipendium Hungaricum platform is 15 January 2027.",
+"duration": "Doctoral applicants: certificates covering all five years of university study."
+},
+"hash": "a3ade78515433b08",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "64f3915c8b1a",
+"url": "https://univ-batna2.dz/language/en/call-for-applications-unesco-china-great-wall-co-sponsored-fellowships-programme-2027-2028",
+"title": "Call for Applications: UNESCO–China Great Wall Co-Sponsored Fellowships Programme 2027–2028",
+"uni": "I4387153399",
+"uni_name": "University of Batna 2",
+"country": "DZ",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The University of Batna 2 – Mostefa Ben Boulaïd, in accordance with the communication received from the Directorate of Cooperation and University Exchanges at the Ministry of Higher Education and Scientific Research, is pleased to announce the call for applications for the UNESCO–China Great Wall Co",
+"A criminal record certificate issued within six (6) months of the application deadline.",
+"University submission deadline: 8 January 2027."
+],
+"summary": "The University of Batna 2 – Mostefa Ben Boulaïd, in accordance with the communication received from the Directorate of Cooperation and University Exchanges at the Ministry of Higher Education and Scientific Research, is pleased to announce the call for applications for the UNESCO–China Great Wall Co",
+"facts": {
+"duration": "One-year research fellowships for visiting scholars.",
+"funding": "A completed Chinese Government Scholarship Application Form in English, to be downloaded upon confirmation of the online application.",
+"language": "Applicants for programmes taught in Chinese must provide a valid HSK certificate."
+},
+"hash": "bf5a2f683c3945d5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "14d58d07121a",
@@ -1441,7 +1415,7 @@
 "hash": "fa8ef45e5d615d4f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1901,11 +1875,11 @@
 "facts": {
 "funding": "Scholarships and Training Opportunities"
 },
-"hash": "686ede6195adc79a",
+"hash": "3a5282570de3d294",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
+"last_checked": "2026-12-24T23:15:10+00:00",
+"last_changed": "2026-12-24T23:15:10+00:00"
 },
 {
 "id": "c67dd6f5e957",
@@ -1926,10 +1900,10 @@
 "facts": {
 "funding": "Bourses et offres de formation"
 },
-"hash": "5ae9e99e0a6bb93e",
+"hash": "f28a3a959cb0ff3a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
+"last_checked": "2026-12-24T23:15:10+00:00",
+"last_changed": "2026-12-24T23:15:10+00:00"
 }
 ]

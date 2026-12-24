@@ -13,18 +13,18 @@
 "subjects": [
 "engineering",
 "medicine",
-"computer-science",
+"business",
 "social-sciences"
 ],
 "intake_2027": false,
 "snippets": [],
 "summary": "Cihan university - Erbil is a private English-speaking institution, one of the first and finest universities established in Erbil, Kurdistan, Iraq.",
 "facts": {},
-"hash": "8a11b8330d42f2d5",
+"hash": "30878f9b135b0293",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-22T07:03:47+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "b6397a13b6bf",
@@ -40,18 +40,18 @@
 "subjects": [
 "engineering",
 "medicine",
-"computer-science",
+"business",
 "social-sciences"
 ],
 "intake_2027": false,
 "snippets": [],
 "summary": "Cihan university - Erbil is a private English-speaking institution, one of the first and finest universities established in Erbil, Kurdistan, Iraq.",
 "facts": {},
-"hash": "71b191998649b63c",
+"hash": "5783496769c004b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-22T07:03:47+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "47fcde95369e",
@@ -159,6 +159,30 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "006d0e5dc5ae",
+"url": "https://spu.edu.iq/en/scholarship",
+"title": "Scholarship – Sulaimani Polytechnic University",
+"uni": "I3133014862",
+"uni_name": "Sulaimani Polytechnic University",
+"country": "IQ",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "/*! elementor - v3.19.0 - 29-01-2024 */ .elementor-widget-image{text-align:center}.elementor-widget-",
+"facts": {
+"funding": "Sulaimani Polytechnic University (SPU), in collaboration with the Ministry of Higher Education, offers a range of scholarships to both undergraduate and postgraduate studies as follows:"
+},
+"hash": "800353900fb3785a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
 "id": "2ab87d26c6b7",
 "url": "https://main.soran.edu.iq/admission/graduate-courses",
 "title": "Graduate Courses",
@@ -185,8 +209,62 @@
 "hash": "b85aaa7e1e741ff9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "44283d7cbd59",
+"url": "https://www.mtu.edu.iq/Postgraduate-Studies",
+"title": "Postgraduate Studies",
+"uni": "I4210115078",
+"uni_name": "Middle Technical University",
+"country": "IQ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "يخضع قبول الطلبة العراقيين في الدراسات العليا بالجامعات العراقية للتغيير في كل عام، وفقاً للتعليمات السنوية الصادرة عن دائرة البحث والتطوير في وزارة التعليم العالي والبحث العلمي.",
+"facts": {
+"funding": "Study in Iraq (Scholarships)"
+},
+"hash": "4283ff4535c1d45e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "c58918fb5d6b",
+"url": "https://www.mtu.edu.iq/Postgraduate-studies-plan",
+"title": "Postgraduate Studies Plan",
+"uni": "I4210115078",
+"uni_name": "Middle Technical University",
+"country": "IQ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"funding": "Study in Iraq (Scholarships)"
+},
+"hash": "8dfe8d726b829702",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "a742fc51795f",

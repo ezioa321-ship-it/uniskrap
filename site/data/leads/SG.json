@@ -1057,32 +1057,6 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
-"id": "c28051ddf55e",
-"url": "https://www.gla.ac.uk/postgraduate",
-"title": "Postgraduate study",
-"uni": "I7882870",
-"uni_name": "University of Glasgow",
-"country": "GB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Our next events are: online in March 2027 and on-campus in May 2027. Registration will be available soon."
-],
-"summary": "Find out more about studying a Postgraduate Taught degree at University of Glasgow. With over 300 courses, we are sure to have one to suit you",
-"facts": {
-"funding": "Search our scholarships database"
-},
-"hash": "de17c48ae2fe4d8b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
-},
-{
 "id": "c09a86d5e339",
 "url": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships",
 "title": "Diplomas & Degrees Scholarship",
@@ -1569,7 +1543,7 @@
 "hash": "ca397900463b921b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -2190,7 +2164,7 @@
 "hash": "71fc395b9eeb86da",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -3490,6 +3464,32 @@
 "first_seen": "2026-12-20T18:40:59+00:00",
 "last_checked": "2026-12-23T19:18:42+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "c28051ddf55e",
+"url": "https://www.gla.ac.uk/postgraduate",
+"title": "Postgraduate study",
+"uni": "I7882870",
+"uni_name": "University of Glasgow",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Our next events are: online in March 2027 and on-campus in May 2027. Registration will be available soon."
+],
+"summary": "Find out more about studying a Postgraduate Taught degree at University of Glasgow. With over 300 courses, we are sure to have one to suit you",
+"facts": {
+"funding": "Search our scholarships database"
+},
+"hash": "de17c48ae2fe4d8b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-24T17:33:08+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "54dc99049528",

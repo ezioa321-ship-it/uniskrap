@@ -610,7 +610,7 @@
 "hash": "d0071c7a5e342605",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -637,7 +637,7 @@
 "hash": "d336c83cc28aad88",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -663,7 +663,7 @@
 "hash": "b66e33d42c8927e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -687,7 +687,7 @@
 "hash": "94baa77c5b65572d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -714,7 +714,7 @@
 "hash": "a24f1711beeca5ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1706,6 +1706,35 @@
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
+"id": "1e0397be5209",
+"url": "https://www.abuad.edu.ng/2442-students-gain-admission-into-abuad-for-2026-2027-session",
+"title": "2,442 STUDENTS GAIN ADMISSION INTO ABUAD FOR 2026/2027 SESSION",
+"uni": "I29787537",
+"uni_name": "Afe Babalola University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"A total of 2,442 students have been admitted into various academic programmes of Afe Babalola University, Ado-Ekiti (ABUAD), for the 2026/2027 academic session."
+],
+"summary": "A total of 2,442 students have been admitted into various academic programmes of Afe Babalola University, Ado-Ekiti (ABUAD), for the 2026/2027 academic session.",
+"facts": {
+"funding": "According to her, digital technologies should complement independent thinking, genuine scholarship and personal research rather than serve as substitutes for intellectual effort."
+},
+"hash": "c919915465ce3414",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
 "id": "b4b1592f59a8",
 "url": "https://www.abuad.edu.ng/admission-exercise-2026-2027",
 "title": "ADMISSION EXERCISE 2026/2027",
@@ -1736,7 +1765,7 @@
 "hash": "075c9659717296c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1765,7 +1794,7 @@
 "hash": "4ef78c825eb1f7c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1815,6 +1844,113 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
+"id": "36e17c030090",
+"url": "https://babcock.edu.ng/admission/financial-aid",
+"title": "Financial Aid and Scholarship",
+"uni": "I30887324",
+"uni_name": "Babcock University",
+"country": "NG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "This is available for students who have lost either of the parents or their major sponsor while already a Babcock student.",
+"facts": {
+"funding": "Financial Aid and Scholarship"
+},
+"hash": "fd11ecaa47152394",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "5ac91350969c",
+"url": "https://babcock.edu.ng/admission/financial-aid/indigenes-scholarship",
+"title": "Ilishan Indigenes Scholarship",
+"uni": "I30887324",
+"uni_name": "Babcock University",
+"country": "NG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The applicant shall be a bonifide student of Babcock University and must have spent at least one year of study at Babcock University.",
+"facts": {
+"funding": "Financial Aid and Scholarship",
+"duration": "The applicant shall be a bonifide student of Babcock University and must have spent at least one year of study at Babcock University."
+},
+"hash": "bd65221f911280b4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "ca5f7618b08d",
+"url": "https://babcock.edu.ng/admission/financial-aid/student-scholarship-scheme",
+"title": "Adopt “A” Student scholarship Scheme",
+"uni": "I30887324",
+"uni_name": "Babcock University",
+"country": "NG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"funding": "Financial Aid and Scholarship"
+},
+"hash": "7b06e3773bdee82f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "c95ad5dcc4ca",
+"url": "https://babcock.edu.ng/admission/how-to-apply",
+"title": "How to Apply",
+"uni": "I30887324",
+"uni_name": "Babcock University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Minimum qualification for the First Degree Programme: 5 credits at the GCE/SSCE/NECO Examinations or their equivalent (in not more than 2 sittings), one sitting only for Medicine, and 2026/2027 UTME Aggregate Score NOT lower than 170. Only candidates from 16years of age and above are eligible to app"
+],
+"summary": "This is to inform the candidates who chose Babcock University as first choice in the 2026 Joint Admissions and Matriculation Board (JAMB) that they can now apply for the Post Unified Tertiary Matriculation Examination (Post-UTME) by visiting; https://admissions.babcock.edu.ng",
+"facts": {
+"funding": "Financial Aid and Scholarship"
+},
+"hash": "5ea2ddbdaba8b35d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
 "id": "e101e395f8d1",
 "url": "https://babcock.edu.ng/admission/postgraduate",
 "title": "Postgraduate - Babcock University",
@@ -1839,7 +1975,7 @@
 "hash": "c8c474000653e486",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1866,7 +2002,7 @@
 "hash": "2c382ea9622b9407",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1897,7 +2033,7 @@
 "hash": "d46dbca141ab4ac5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2654,7 +2790,7 @@
 "hash": "4e10d5a56dc8b5f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -5298,7 +5434,7 @@
 "hash": "23ff07bcce56ca29",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5322,7 +5458,7 @@
 "hash": "9dee9fa6025d4b75",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5344,7 +5480,7 @@
 "hash": "feb21840afd09f15",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5366,7 +5502,7 @@
 "hash": "5080088102c957ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5419,7 +5555,7 @@
 "hash": "2b8afbec88fa573d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5443,7 +5579,7 @@
 "hash": "fae05458008d0ce9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -6163,6 +6299,30 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "26cfba2ffd51",
+"url": "https://uniabuja.edu.ng/admissions",
+"title": "Admission",
+"uni": "I8033065",
+"uni_name": "University of Abuja",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admission requirements for undergraduate courses at the 100 level are credit passes in five (5) subjects, including English Language and Mathematics, which must be obtained by a candidate at no more than two (2) sittings.",
+"facts": {},
+"hash": "759c16b4b7819e8f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
 "id": "cb36dfd3ec3f",
 "url": "https://gsu.edu.ng/home/postgraduate-2",
 "title": "Postgraduate School",
@@ -6466,13 +6626,13 @@
 "hash": "39b0e7dd9fee597c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
-"id": "f9477f6a933c",
-"url": "https://mouau.edu.ng/postgraduate-studies",
-"title": "Postgraduate School",
+"id": "fec9e7830f45",
+"url": "https://mouau.edu.ng/admission-process",
+"title": "Admission Process",
 "uni": "I98220444",
 "uni_name": "Michael Okpara University of Agriculture",
 "country": "NG",
@@ -6481,20 +6641,102 @@
 "masters"
 ],
 "subjects": [
-"business",
-"agriculture",
-"physical-sciences",
-"life-sciences"
+"business"
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": "The philosophy of the Postgraduate School is consistent with that of MOUAU, namely: to contribute to self-sufficiency in food and fibre production in Nigeria through teaching, research and extension.",
+"summary": "We are pleased to announce that registration for the 2025/2026 academic year will commence on the 5th of October 2025. To ensure a smooth registration process, please adhere to the following instructions:",
 "facts": {},
-"hash": "793265901f027b94",
+"hash": "cd27d1c875251538",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "9684f09ad110",
+"url": "https://kwasu.edu.ng/admissions",
+"title": "Admissions",
+"uni": "I98243723",
+"uni_name": "Kwara State University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "In this section, you’ll find everything you need to know about applying to Kwara State University.",
+"facts": {},
+"hash": "4bf5ca62b15f601a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "afc8f0e319db",
+"url": "https://kwasu.edu.ng/admissions-office",
+"title": "Admissions Office",
+"uni": "I98243723",
+"uni_name": "Kwara State University",
+"country": "NG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Post-UTME screening advertisement is made, and admission recommendations commence immediately after the registration deadline."
+],
+"summary": "I wish to welcome the staff, students, and the general public to the website of the Admissions Office.",
+"facts": {},
+"hash": "2cace22690187785",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
+"id": "a3c3dac85a63",
+"url": "https://kwasu.edu.ng/kwasu-first-class-graduate-wins-prestigious-ptdf-scholarship-for-2026-2027-session",
+"title": "KWASU FIRST CLASS GRADUATE WINS PRESTIGIOUS PTDF SCHOLARSHIP FOR 2026/2027 SESSION",
+"uni": "I98243723",
+"uni_name": "Kwara State University",
+"country": "NG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"KWASU FIRST CLASS GRADUATE WINS PRESTIGIOUS PTDF SCHOLARSHIP FOR 2026/2027 SESSION",
+"KWASU FIRST CLASS GRADUATE WINS PRESTIGIOUS PTDF SCHOLARSHIP FOR 2026/2027 SESSION June 11, 2026",
+"A 2019 1st class graduate of Environmental Health Science, Kwara State University, Malete, Adamu Harisu Abdullahi, has won the Petroleum Technology Development Fund PTDF scholarship for the 2026/2027 academic session."
+],
+"summary": "KWASU FIRST CLASS GRADUATE WINS PRESTIGIOUS PTDF SCHOLARSHIP FOR 2026/2027 SESSION",
+"facts": {
+"funding": "KWASU FIRST CLASS GRADUATE WINS PRESTIGIOUS PTDF SCHOLARSHIP FOR 2026/2027 SESSION",
+"duration": "Adamu will spend 1 year in one of PTDF’s partner schools in Germany/France/Malaysia under a full scholarship that covers tuition and allowances for living expenses and accommodation."
+},
+"hash": "2b9151b274dfb8c4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "705c9785f258",
@@ -6513,13 +6755,13 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": "Applicants with Master Degree from any other recognised Universities and is applying to study for a Doctorate Degree must have scored at least 60% or its equivalent in CGPA in the final Master Degree Examination to qualify for the admission to Doctor of Philosophy Programmes.",
+"summary": "We are excited to help you take the next step in your academic and professional journey.",
 "facts": {},
-"hash": "327cbe2051bd7513",
+"hash": "a9dd1bcbedb79404",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "76d3de9c5c11",
@@ -6543,11 +6785,11 @@
 "snippets": [],
 "summary": ".elementor-accordion{text-align:left}.elementor-accordion .elementor-accordion-item{border:1px solid #d5d8dc}.elementor-accordion .elementor-accordion-item+.elementor-accordion-item{border-top:none}.elementor-accordion .elementor-tab-title{margin:0;padding:15px 20px;font-weight:700;line-height:1;cur",
 "facts": {},
-"hash": "69fdd08de5e413ac",
+"hash": "066d3954033c7f81",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "3e5f25a99f63",
@@ -6571,10 +6813,10 @@
 "snippets": [],
 "summary": "The National Universities Commission NUC has approved 13 new undergraduate and postgraduate programmes to be run by Kwara State University, Malete.",
 "facts": {},
-"hash": "55a51da55a9e34a5",
+"hash": "cd8e8b1444fdc090",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 }
 ]

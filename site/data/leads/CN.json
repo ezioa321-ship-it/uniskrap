@@ -16,11 +16,11 @@
 "snippets": [],
 "summary": "",
 "facts": {},
-"hash": "d651ed9aef9d6f4d",
+"hash": "89d369eb6c8952e4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-24T00:44:52+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "d051e544a59e",
@@ -42,7 +42,7 @@
 "hash": "4752f43a2163bd8e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -98,7 +98,7 @@
 "hash": "c0468743ebbe440b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -548,11 +548,11 @@
 "snippets": [],
 "summary": "",
 "facts": {},
-"hash": "a8d7f164ec188275",
+"hash": "beb9ed97a76d9d7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-24T00:44:52+00:00"
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "bf7607580fbe",
@@ -754,7 +754,7 @@
 "hash": "c60c9b6e8fccfe9e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -868,6 +868,33 @@
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
+"id": "1f741c94e509",
+"url": "https://english.ckgsb.edu.cn/admissions",
+"title": "Admissions - CKGSB",
+"uni": "I2592186",
+"uni_name": "Cheung Kong Graduate School of Business",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "CKGSB Global MBA looks for highly motivated, ambitious individuals looking to succeed in a global business environment.",
+"facts": {
+"duration": "Preferably two years or"
+},
+"hash": "b4db0150dc5e4705",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
 "id": "fa2a5c0bb379",
 "url": "https://english.ckgsb.edu.cn/new/apply-for-the-ckgsb-jang-bogo-scholarship-2",
 "title": "Apply for the CKGSB Jang BoGo Scholarship",
@@ -891,7 +918,7 @@
 "hash": "3821c269ef8cd6c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -924,8 +951,35 @@
 "hash": "20206fe52595c898",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "4938a421b9a5",
+"url": "https://english.ckgsb.edu.cn/new/ckgsb-mba-scholarship-and-admission-session-in-taiwan",
+"title": "CKGSB MBA Scholarship and Admission Session in Taiwan",
+"uni": "I2592186",
+"uni_name": "Cheung Kong Graduate School of Business",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "CKGSB held an MBA scholarship and admissions session in Taipei on March 17, explaining financial aid and application steps for Taiwanese applicants.",
+"facts": {
+"funding": "CKGSB MBA Scholarship and Admission Session in Taiwan"
+},
+"hash": "fcc5d99b65088caa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "65bab9a189ff",
@@ -953,8 +1007,36 @@
 "hash": "8806a44da2477fcb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "b9c0d5cdb8fc",
+"url": "https://english.ckgsb.edu.cn/new/ckgsb-partners-on-china-fellowship-program-seeing-60-leading-young-professionals-graduate",
+"title": "CKGSB Partners on China Fellowship Program Seeing 60 Leading Young Professionals Graduate",
+"uni": "I2592186",
+"uni_name": "Cheung Kong Graduate School of Business",
+"country": "CN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"environment"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "CKGSB helped the British Chamber of Commerce in China graduate 60 young professionals from its 2019 Young Professionals Development Program in Beijing.",
+"facts": {
+"duration": "Topics covered over the three-month program included self-management, leadership, communication, strategic thinking and entrepreneurship to equip fellows with a well-rounded skill-set, critical to their professional and personal development."
+},
+"hash": "55dadbe347f00518",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "0d6c4a0faa32",
@@ -1838,7 +1920,7 @@
 "hash": "977326f0838b285c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2135,7 +2217,7 @@
 "hash": "691b10ac76e154f0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2389,6 +2471,31 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "fb0ffae9a52d",
+"url": "https://postgraduate-admission.hksyu.edu/en",
+"title": "PG Online Application",
+"uni": "I64427410",
+"uni_name": "Hong Kong Shue Yan University",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Please refer to the application period for individual postgraduate programme at: https://gs.hksyu.edu/en/Prospective-Students/Application.",
+"Applications for the 2027/28 cohort will open on 16 November 2026."
+],
+"summary": "Please refer to the application period for individual postgraduate programme at: https://gs.hksyu.edu/en/Prospective-Students/Application.",
+"facts": {},
+"hash": "98727c2b6ff2a1f9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
+},
+{
 "id": "e4b3d24d8390",
 "url": "https://www.hksyu.edu/en/admissions/postgraduate-studies",
 "title": "Postgraduate Studies",
@@ -2411,8 +2518,32 @@
 "hash": "9c6fce78d3a2ad41",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "076d22aff8d9",
+"url": "https://www.hksyu.edu/en/admissions/scholarships",
+"title": "Scholarships and Awards",
+"uni": "I64427410",
+"uni_name": "Hong Kong Shue Yan University",
+"country": "CN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Hong Kong Shue Yan University strives to nurture its students to becoming successful individuals, by combining professional and practical knowledge with societal needs that allow young graduates to flourish and adapt to the sociey quickly after taking higher education.",
+"facts": {
+"funding": "Scholarships and Awards"
+},
+"hash": "fc26dca9e2bef74a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "1635ab903c86",
@@ -2685,57 +2816,6 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "f7d5e1982431",
-"url": "https://en.bsu.edu.cn/Admissions/Graduate/index.htm",
-"title": "Beijing Sport University",
-"uni": "I87710204",
-"uni_name": "Beijing Sport University",
-"country": "CN",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "BSU began offering postgraduate education since 1953. It is the first and highest institution of higher learning in China to cultivate postgraduates in sports, the first university in China’s sport system to confer the doctoral degrees and among the first universities to confer master degrees, as we",
-"facts": {},
-"hash": "feda2c9311705d85",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "dc183907e938",
-"url": "https://en.bsu.edu.cn/Admissions/Undergraduate/index.htm",
-"title": "Beijing Sport University",
-"uni": "I87710204",
-"uni_name": "Beijing Sport University",
-"country": "CN",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business",
-"engineering",
-"humanities",
-"medicine"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "BSU was founded in 1953 as the Central Institute of Physical Education, and was renamed the Beijing Institute of Physical Education in 1956 then Beijing Sport University (BSU) in 1993. It is one of the National Key Universities and also a “Project 211” University under direct leadership of the Gener",
-"facts": {},
-"hash": "613302b29629429f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
 "id": "420dc43ac2e6",

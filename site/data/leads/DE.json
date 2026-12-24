@@ -203,7 +203,7 @@
 "hash": "c21f717bd98539be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -230,7 +230,7 @@
 "hash": "b78c917050a9ed94",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -252,7 +252,7 @@
 "hash": "2d45a237231422ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -277,7 +277,7 @@
 "hash": "29f5ecbf875f6035",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -383,7 +383,7 @@
 "hash": "07ac223437501078",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -405,7 +405,7 @@
 "hash": "9080933a94d43da0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -431,7 +431,7 @@
 "hash": "87504cf402b52d2b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -746,8 +746,33 @@
 "hash": "9205237bf8b6449e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "20b8b0524d33",
+"url": "https://www.htw-berlin.de/studium/bewerbung/freie-studienplaetze",
+"title": "Freie Studienplätze",
+"uni": "I122228004",
+"uni_name": "HTW Berlin - University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Die Bewerbung für die Bachelor-Studienplätze zum Sommersemester 2027 läuft derzeit.",
+"Bis 8. Januar 2027:"
+],
+"summary": "Freie Studienplätze und aktuelle Nachrückmöglichkeiten für Bachelor- und Master-Studiengänge an der HTW Berlin",
+"facts": {},
+"hash": "21f2bd33ce6d29a4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "66f719a814c8",
@@ -771,7 +796,7 @@
 "hash": "b98be313187165fb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -892,7 +917,7 @@
 "hash": "535a55d475366294",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -917,7 +942,7 @@
 "hash": "defe4891e7a27177",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1646,7 +1671,7 @@
 "hash": "5700059bad6f8298",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2469,7 +2494,7 @@
 "hash": "271e6389a5bfdf11",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2494,7 +2519,7 @@
 "hash": "7b1a5a374b9f7496",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2523,7 +2548,7 @@
 "hash": "861230d16d842d9d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -2547,7 +2572,7 @@
 "hash": "d83a906dd674dac0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -3230,7 +3255,7 @@
 "hash": "583ba0ba9c0988f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -3254,7 +3279,7 @@
 "hash": "6612a1c19e210085",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -3276,35 +3301,7 @@
 "hash": "7c62057f7c9362d6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "b1cac118e7a3",
-"url": "https://www.klu.org/faculty-research/phd-program/phd-students/hanh-vo",
-"title": "Hanh Vo · KLU",
-"uni": "I186044516",
-"uni_name": "Kühne Logistics University",
-"country": "DE",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"engineering",
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Hanh Vo is a PhD Candidate at Kühne Logistics University. See the profile page now.",
-"facts": {
-"funding": "She earned her bachelor's degree in Industrial Systems Engineering from Ho Chi Minh City University of Technology (VNU-HCM), where she received several merit-based scholarships, including the AMCHAM Scholarship and the AMCHAM Women in Engineering Scholarship."
-},
-"hash": "31228d6cc8e9e718",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -3338,8 +3335,38 @@
 "hash": "5b7a5f7280057833",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "a8b32e5c5bca",
+"url": "https://www.klu.org/student-life/student-services/scholarships-financial-aid/africa-scholarships",
+"title": "Africa Scholarships · KLU",
+"uni": "I186044516",
+"uni_name": "Kühne Logistics University",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Submit a complete application by the deadline.",
+"Submit the scholarship application by the deadline below.",
+"Application deadline: 31 July 2027 for degree programs starting in 2027."
+],
+"summary": "KLU supports exceptional students from South Africa, Zimbabwe, Mozambique, Zambia, Botswana, Tanzania and Namibia who are ready for the next step in their academic or professional journey.",
+"facts": {
+"funding": "KLU supports exceptional students from Africa by offering different scholarships."
+},
+"hash": "9a78c02a9fa9506e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "be8bfc4b3e3a",
@@ -4350,7 +4377,7 @@
 "hash": "80ad9f8847c7262d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -4375,7 +4402,7 @@
 "hash": "a2d5531938e55997",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -5284,7 +5311,7 @@
 "hash": "c588004131f4ef08",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -5319,7 +5346,7 @@
 "hash": "1d69ef813e301186",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5349,7 +5376,7 @@
 "hash": "659e523d00119041",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5380,7 +5407,7 @@
 "hash": "b021086d0dbfd1ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5411,7 +5438,7 @@
 "hash": "a4e29cb445b1d1f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5442,7 +5469,7 @@
 "hash": "5fb98121ae945030",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5473,7 +5500,7 @@
 "hash": "48c4b42b88c68265",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5501,7 +5528,7 @@
 "hash": "a239248825f6a9a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -6198,7 +6225,7 @@
 "hash": "c123c43ec26b662f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -6224,7 +6251,7 @@
 "hash": "d54739a0a79ee6f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -6979,7 +7006,7 @@
 "hash": "0ee9fc3b9b951726",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7006,7 +7033,7 @@
 "hash": "60ffbcf0a0a22d73",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7034,7 +7061,7 @@
 "hash": "388c6ca858565a72",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7058,7 +7085,7 @@
 "hash": "9a85919f6eb684d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7087,7 +7114,7 @@
 "hash": "d6d021cc9a85c657",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7221,7 +7248,7 @@
 "hash": "b4799c9d90ce51b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7243,7 +7270,7 @@
 "hash": "6446a89bd7e57761",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7267,7 +7294,7 @@
 "hash": "44bc75ff2c161df5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7291,7 +7318,7 @@
 "hash": "53862f0e511bba30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7316,7 +7343,7 @@
 "hash": "d699ad0d05c32150",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7338,7 +7365,7 @@
 "hash": "5c21d5d2b5b2ba3d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7370,7 +7397,7 @@
 "hash": "32b259e6d7d12d2c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -7392,7 +7419,7 @@
 "hash": "e4b74469717454cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -7414,8 +7441,30 @@
 "hash": "3563992556920f78",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "a3041589cf4d",
+"url": "https://www.hswt.de/newsroom/veranstaltungskalender/detail/online-studieninfotalk-master-lebensmittelqualitaet-5",
+"title": "Online-StudienInfoTalk – Master Lebensmittelqualität",
+"uni": "I309496635",
+"uni_name": "Weihenstephan-Triesdorf University of Applied Sciences",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Du interessierst Dich für unseren Master-Studiengang Lebensmittelqualität und überlegst an der HSWT zu studieren?",
+"facts": {},
+"hash": "061e7218abce1084",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "7ab2683d42d1",
@@ -7436,29 +7485,7 @@
 "hash": "ae7f05726e476726",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "90d2f7a2be0a",
-"url": "https://www.hswt.de/newsroom/veranstaltungskalender/detail/online-studieninfotalk-master-umweltingenieurwesen-7",
-"title": "Online-StudienInfoTalk – Master Umweltingenieurwesen",
-"uni": "I309496635",
-"uni_name": "Weihenstephan-Triesdorf University of Applied Sciences",
-"country": "DE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Du möchtest deine Karriere im Bereich Umweltingenieurwesen auf das nächste Level heben?",
-"facts": {},
-"hash": "499819a6687524d4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -7482,7 +7509,7 @@
 "hash": "fd9f8e8fcaf774cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -7504,7 +7531,7 @@
 "hash": "6081876013d9d57c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -7537,7 +7564,7 @@
 "hash": "4a148fa0379a646b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -7691,7 +7718,7 @@
 "hash": "ca167452894f388d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7715,7 +7742,7 @@
 "hash": "2844a1e11283d59e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7740,7 +7767,7 @@
 "hash": "984d063a931287fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7764,7 +7791,7 @@
 "hash": "9635b94fe87a3c3b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7788,7 +7815,7 @@
 "hash": "a05bfa8f8367609f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7812,7 +7839,7 @@
 "hash": "1eaa0a3dfed2d118",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7838,7 +7865,7 @@
 "hash": "7ab110b5990e54eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -7866,7 +7893,7 @@
 "hash": "73a8c7e69720ee93",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -9841,41 +9868,30 @@
 "hash": "3b7a1e353f470125",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
-"id": "9f957a9e8c7d",
-"url": "https://www.medicalschool-hamburg.de/ueber-uns/international/stipendien_erasmus/scholarships-erasmus",
-"title": "MSH Scholarships International Office – Medicalschool Hamburg",
+"id": "bfd72e320d9c",
+"url": "https://www.medicalschool-hamburg.de/service-bewerbung/faq",
+"title": "Antworten auf häufige Fragen – Medicalschool Hamburg",
 "uni": "I4210088462",
 "uni_name": "MSH Medical School Hamburg – University of Applied Sciences and Medical University",
 "country": "DE",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
-"subjects": [
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"Erasmus+ is the EU program for the promotion of general and vocational education, youth, and sports in Europe (2021-2027) – Erasmus+ (europa.eu)",
-"The EU Commission has awarded MSH Medical School Hamburg the Erasmus Charter for the new program generation 2021–2027. The international strategy of MSH regarding Erasmus+ for the period 2021-2027 is outlined in the Erasmus Policy Statement 2021-2027.",
-"The host university will contact you after the nomination deadline and may request you to apply, for example, through an online portal.",
-"Application Deadline: December 1st (for a stay between Jan-June) or June 1st (for a stay between July-Dec.)"
-],
-"summary": "The MSH supports dedicated students who wish to complete a semester or internship abroad in the EU or worldwide.",
-"facts": {
-"funding": "Scholarships / Erasmus",
-"duration": "The duration of a single Erasmus study stay must be at least 2 months and can last up to a maximum of 12 months"
-},
-"hash": "e95fa89fb2728e17",
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Antworten auf die häufig gestellten Fragen rund um das Studium an der MSH Medical School Hamburg",
+"facts": {},
+"hash": "778d510710229003",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "6d6ec1fc5873",
@@ -11520,7 +11536,7 @@
 "hash": "654854c88685ca36",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -11544,7 +11560,7 @@
 "hash": "6949daf3e3f255a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -11949,7 +11965,7 @@
 "hash": "38aa4362c8b31a4b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -11971,8 +11987,36 @@
 "hash": "f274fb818b261514",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
+},
+{
+"id": "4badaa96cecb",
+"url": "https://www.hnee.de/studium/master/sustainable-entrepreneurship-social-innovation",
+"title": "HNE Eberswalde: Sustainable Entrepreneurship & Social Innovation (M. A.)",
+"uni": "I4210114884",
+"uni_name": "Eberswalde University for Sustainable Development",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Geänderte Zugangsregelungen über den Jahreswechsel – Informationen für Studierende und Studieninteressierte",
+"facts": {
+"duration": "Dieser erste berufsqualifizierende Hochschulabschluss umfasst mindestens 180 ECTS-Leistungspunkte und ist auf dem Gebiet der Wirtschaftswissenschaften oder in einem Studiengang mit wirtschaftswissenschaftlichem Anteil (z.B.",
+"funding": "Wo finde ich Informationen zum Thema Stipendium?"
+},
+"hash": "cb6d33b92929c1c1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
+"last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
 "id": "1810e7f871f5",
@@ -11993,7 +12037,7 @@
 "hash": "0a7fd175f2cb752d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -12275,7 +12319,7 @@
 "hash": "4e4d26ea4feac0fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T23:19:08+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -12628,7 +12672,7 @@
 "hash": "dd75bc289df3f6a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -12650,7 +12694,7 @@
 "hash": "e31c35f27d816e8b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -12672,7 +12716,7 @@
 "hash": "bd68943057ad891d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -12694,7 +12738,7 @@
 "hash": "9d39e15bb00d0cb6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -12718,7 +12762,7 @@
 "hash": "75d2e2b2cd0e81da",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -12740,7 +12784,7 @@
 "hash": "e31c35f27d816e8b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -12762,7 +12806,7 @@
 "hash": "5ba66f06554cc0f9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -15641,7 +15685,7 @@
 "hash": "28f29a5fd06e46c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -15666,7 +15710,7 @@
 "hash": "31a82f2549fb3252",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -17519,7 +17563,7 @@
 "hash": "66a489968d8289e1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -17543,7 +17587,7 @@
 "hash": "cb9a7a1eeef5f0b5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -19715,7 +19759,7 @@
 "hash": "be13787d5e57e9aa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -19741,7 +19785,7 @@
 "hash": "518af9352f436aaa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -19774,7 +19818,7 @@
 "hash": "45636819b0163033",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -19800,7 +19844,7 @@
 "hash": "5bbefefdf4e7df77",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -19826,7 +19870,7 @@
 "hash": "0534c66a8a35c856",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -19853,7 +19897,7 @@
 "hash": "1c5cba13c054e81d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -19881,7 +19925,7 @@
 "hash": "0dc3d6b45fa4ba2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -21242,7 +21286,7 @@
 "hash": "74701867c94ac47c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -21267,7 +21311,7 @@
 "hash": "16ef85908795c7b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -21985,7 +22029,7 @@
 "hash": "12f96d775a110827",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -22007,7 +22051,7 @@
 "hash": "905e82c01c070b49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -22567,7 +22611,7 @@
 "hash": "af073682098f375f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -22598,7 +22642,7 @@
 "hash": "1c6d7bdc4e9879f7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -22622,7 +22666,7 @@
 "hash": "77239785fde2da03",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -22646,7 +22690,7 @@
 "hash": "6cb20b7f88e53fba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -22675,7 +22719,7 @@
 "hash": "46d490c708a03a5e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -22775,7 +22819,7 @@
 "hash": "db21e0afb8072b13",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -22799,7 +22843,7 @@
 "hash": "2e11d2d1f54ceef5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-21T23:15:57+00:00",
+"last_checked": "2026-12-24T23:15:10+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -24404,7 +24448,7 @@
 "hash": "8675bab527ab5ff1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -24432,7 +24476,7 @@
 "hash": "fccfe53e256eb435",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -24464,7 +24508,7 @@
 "hash": "06a632c3cd27fdb8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -24762,7 +24806,7 @@
 "hash": "1b17444f6784aa41",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -24789,7 +24833,7 @@
 "hash": "04ce3bf546229107",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
