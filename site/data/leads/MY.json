@@ -1,5 +1,51 @@
 [
 {
+"id": "3ead8ed85ad8",
+"url": "https://admission.umpsa.edu.my/semakan",
+"title": "UMPSA Admission – UMPSEMAKAN",
+"uni": "I102913810",
+"uni_name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"SESI AKADEMIK 2026/2027"
+],
+"summary": "Sila klik button di bawah untuk membuat semakan keputusan dan pengesahan setuju terima tawaran",
+"facts": {},
+"hash": "59e43440c44fd3ef",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "5ffaebd0d96a",
+"url": "https://ips.umpsa.edu.my/index.php/en/admission-ips",
+"title": "UMPSA - Admission",
+"uni": "I102913810",
+"uni_name": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Patched PHP for CentOS 7 by GetPageSpeed - free for personal and evaluation use.",
+"facts": {},
+"hash": "bae5bb6e6bc655bd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
 "id": "c5abd034e179",
 "url": "https://www.usim.edu.my/jameel-education-foundation-commits-to-funding-master-and-phd-students-for-2021-intake",
 "title": "Jameel Education Foundation commits to funding Master and PhD students for 2021 intake",
@@ -493,6 +539,28 @@
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
+"id": "6ce236c4a0d5",
+"url": "https://www.utp.edu.my/admissions/general-admission",
+"title": "General Admission",
+"uni": "I203899302",
+"uni_name": "Universiti Teknologi Petronas",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "General Admission Universiti Teknologi PETRONAS (UTP) undergraduate admission requires recognised national or international pre-university qualifications (including STPM, A-Levels, IB, Matriculation, or Diploma), certified English language proficiency (via MUET, IELTS, or TOEFL), and successful comp",
+"facts": {},
+"hash": "e498168b3042259b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
 "id": "98e5d19eedbe",
 "url": "https://www.utp.edu.my/admissions/postgraduate",
 "title": "Overview",
@@ -518,7 +586,7 @@
 "hash": "66289de36ebb67dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -545,7 +613,7 @@
 "hash": "0fc3a11dc40c99eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -571,8 +639,32 @@
 "hash": "6d2469792c795e8c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "8b55dfbd88ef",
+"url": "https://www.utp.edu.my/admissions/postgraduate/local/how-to-apply",
+"title": "Local – How to Apply",
+"uni": "I203899302",
+"uni_name": "Universiti Teknologi Petronas",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"1 September 2027"
+],
+"summary": "Local – How to Apply Step 1: Before You Apply Please prepare scanned copies of the following documents in PDF format for upload during the online application process: Identity Card (MyKad) for Malaysian applicants (for MyKad, please provide a crossed copy marked “For UTP Use Only”). Recent passport-",
+"facts": {},
+"hash": "bee939bf4c8ad831",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "43006e9ebb04",
@@ -1084,6 +1176,54 @@
 "first_seen": "2026-12-18T13:05:09+00:00",
 "last_checked": "2026-12-22T16:08:46+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "375abf37fa09",
+"url": "https://www.unimas.my/admission",
+"title": "UNIMAS Official Website",
+"uni": "I41461413",
+"uni_name": "Universiti Malaysia Sarawak",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Universiti Malaysia Sarawak (UNIMAS) Official Website.",
+"facts": {},
+"hash": "2192b5526a7924e9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "46751c44ffa9",
+"url": "https://www.iium.edu.my/admissions",
+"title": "Admissions – International Islamic University Malaysia",
+"uni": "I4164984",
+"uni_name": "International Islamic University Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The IIUM Foundation Programme is a programme offered to SPM graduates, to educate students to qualify for further studies at the Bachelor’s level at IIUM.",
+"facts": {
+"duration": "The period of programme may range between 3 to 5 years."
+},
+"hash": "65d994bbf97b672c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "33b779ab45ec",
@@ -1984,7 +2124,7 @@
 "hash": "3b789e8a3e355512",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -2014,7 +2154,7 @@
 "hash": "6dd44c6f29eb1db2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -2043,7 +2183,7 @@
 "hash": "80169d2cdea96edc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -2074,7 +2214,7 @@
 "hash": "36fd6bb9236af07c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2108,7 +2248,7 @@
 "hash": "8bfe2e32563926dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2139,7 +2279,7 @@
 "hash": "8519326007f1069e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5411,7 +5551,7 @@
 "hash": "3ca5fe70281259d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5437,7 +5577,7 @@
 "hash": "a6eb44b8ce5d895f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5471,7 +5611,7 @@
 "hash": "dd49afb8f1f1ff1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5497,7 +5637,7 @@
 "hash": "5bf62ad6737024c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5531,7 +5671,7 @@
 "hash": "a9271c994e6c66d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5563,7 +5703,7 @@
 "hash": "ef91e4129e619230",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5596,7 +5736,7 @@
 "hash": "0c084b4a96a77dd0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5628,7 +5768,7 @@
 "hash": "da4eed1864906a20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5661,7 +5801,7 @@
 "hash": "fcd5d5f9e3a9fda6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5695,7 +5835,7 @@
 "hash": "c6592b9db6244b64",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5731,7 +5871,7 @@
 "hash": "cfff359c96caf37d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5767,7 +5907,7 @@
 "hash": "cc991e6aca57e5cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5999,6 +6139,37 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
+"id": "74ad3d574506",
+"url": "http://www.uniten.edu.my/admission",
+"title": "Admission | UNITEN",
+"uni": "I79156528",
+"uni_name": "Universiti Tenaga Nasional",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"January 2027 Intake",
+"Application Open",
+"Application Close",
+"14 December 2026 – 10 January 2027"
+],
+"summary": "UNITEN drives innovation in sustainable energy, engineering, and technology, preparing students to become industry leaders and experts in the energy sector.",
+"facts": {
+"duration": "The deadline to pay for tuition fees is at least one month before final examinations or online assessments."
+},
+"hash": "d5eab67296ede8f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
 "id": "27827d0b8712",
 "url": "https://apply.uniten.edu.my/myuniten",
 "title": "UNITEN Online Application System",
@@ -6019,7 +6190,7 @@
 "hash": "bf9588c861c3669d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -6141,6 +6312,80 @@
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
+"id": "7d299d65033c",
+"url": "https://sunwayuniversity.edu.my/admissions/orientation//postgraduate-research/roles-and-responsibilities",
+"title": "Roles and Responsibilities",
+"uni": "I84339108",
+"uni_name": "Sunway University",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"environment"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "This outlines the obligations associated with postgraduate by research at Sunway University, as well as the roles and responsibilities within the framework of postgraduate research.",
+"facts": {},
+"hash": "c3219c5fa47f4ecb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "94030afe46cb",
+"url": "https://sunwayuniversity.edu.my/admissions/orientation/postgraduate-research/milestone-journey",
+"title": "Milestones",
+"uni": "I84339108",
+"uni_name": "Sunway University",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"environment"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"duration": "Full-time (Minimum: 2 years, Maximum: 4 years)"
+},
+"hash": "9cd97d003d7b6c10",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "7070cba55307",
+"url": "https://sunwayuniversity.edu.my/admissions/orientation/postgraduate-research/research-ethics-workshop",
+"title": "Research Ethics Workshop",
+"uni": "I84339108",
+"uni_name": "Sunway University",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"environment"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Research Ethics Workshop Sunway University recognises its community obligation to ensure that all research activities are done in compliance with the required ethical standards and that staff and students are regarded as positive role models among their peers and in the larger community.",
+"facts": {},
+"hash": "c92db17e83337c1e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
 "id": "08ab77758307",
 "url": "https://sunwayuniversity.edu.my/explore/alumni/how-vei-thong-masters-phd-journey-marketing",
 "title": "How Vei Thong: From Master’s to PhD – A Journey in Marketing",
@@ -6165,7 +6410,7 @@
 "hash": "870af6cb628d0ddb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -6196,7 +6441,7 @@
 "hash": "072f4d968202dfe1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -6224,7 +6469,7 @@
 "hash": "b1e9cbf39ccb1462",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -6251,7 +6496,7 @@
 "hash": "9428ed71fdd235f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -6281,7 +6526,7 @@
 "hash": "86217320fa1018ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -6360,7 +6605,7 @@
 "hash": "391c5fc8c55869d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6386,7 +6631,7 @@
 "hash": "99d6a44c6ed4e2a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6413,7 +6658,7 @@
 "hash": "2e9a0a85e0a101d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6437,7 +6682,7 @@
 "hash": "391c5fc8c55869d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6463,7 +6708,7 @@
 "hash": "99d6a44c6ed4e2a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6487,7 +6732,7 @@
 "hash": "2e63374e27da3a88",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 }
 ]

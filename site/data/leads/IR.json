@@ -108,11 +108,11 @@
 "snippets": [],
 "summary": "HIV/STI Surveillance Research Center, and WHO Collaborating Center for HIV Surveillance",
 "facts": {},
-"hash": "5132477f26a62b39",
+"hash": "ba6240f1d14ccaa7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "fad75f4331da",
@@ -136,11 +136,11 @@
 "snippets": [],
 "summary": "HIV/STI Surveillance Research Center, and WHO Collaborating Center for HIV Surveillance",
 "facts": {},
-"hash": "ebf82ad0e4805ad1",
+"hash": "a97d9233dc384765",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "9e7b69f3ef94",
@@ -164,11 +164,11 @@
 "snippets": [],
 "summary": "HIV/STI Surveillance Research Center, and WHO Collaborating Center for HIV Surveillance",
 "facts": {},
-"hash": "094b9f33a99ad12e",
+"hash": "c2fb50444758ca5e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "b5de693ad540",
@@ -192,11 +192,11 @@
 "snippets": [],
 "summary": "HIV/STI Surveillance Research Center, and WHO Collaborating Center for HIV Surveillance",
 "facts": {},
-"hash": "b57d3b0e8c2b697e",
+"hash": "35c4047ba0c1fa48",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "f491d6e3e0ba",
@@ -220,11 +220,93 @@
 "snippets": [],
 "summary": "HIV/STI Surveillance Research Center, and WHO Collaborating Center for HIV Surveillance",
 "facts": {},
-"hash": "6a4350dfc2f6cc54",
+"hash": "7a5730125f5d4c8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "5950766cd776",
+"url": "https://urmia.ac.ir/en/page/333/admission-guide",
+"title": "Admission Guide",
+"uni": "I38476204",
+"uni_name": "Urmia University",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": ".apply-now-container { text-align: center; margin: 40px 0; } .apply-now-btn { display: inline-block; padding: 15px 40px; background: linear-gradient(135deg, #0b0f60, #1c3faa); color: #ffffff; text-decoration: none; font-size: 18px;...",
+"facts": {},
+"hash": "3791d5911b6d694d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "d93bc430ea89",
+"url": "https://urmia.ac.ir/en/page/334/admission-and-academic-calendars",
+"title": "Admission and Academic Calendars",
+"uni": "I38476204",
+"uni_name": "Urmia University",
+"country": "IR",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Considering that academic semesters in Urmia University start in the second half of September and the first half of February, it is recommended to speed up the admission process and to submit your documents no later than June 15th or November 15th in the online student admission system to be admitte",
+"The deadline for registering the grades for the summer semester 2023",
+"Leave of absence request deadline",
+"The deadline for registering the grades of the independent study courses"
+],
+"summary": "table, td, th { border: 1px solid; padding: 10px; } table { border-collapse: collapse; } Admission Calendar of Urmia University &nbsp; Urmia University operates on...",
+"facts": {},
+"hash": "423ec0042c748e52",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "c69be824b45d",
+"url": "https://urmia.ac.ir/en/page/336/tuition-fees-and-scholarships",
+"title": "Tuition Fees and Scholarships",
+"uni": "I38476204",
+"uni_name": "Urmia University",
+"country": "IR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"physical-sciences",
+"medicine",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "table { width: 100%; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; color: #555; } th { background-color: #add8e6; /* Light blue header */ color: #333;...",
+"facts": {
+"funding": "Tuition Fees and Scholarships",
+"duration": "Until the end of the 5th year $ 650 and in the final two years $ 750"
+},
+"hash": "7418ae2d1c87628b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "3e16a96e6a0f",
@@ -245,7 +327,7 @@
 "hash": "5472fbee1f09c6af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {

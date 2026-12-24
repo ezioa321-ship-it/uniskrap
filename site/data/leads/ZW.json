@@ -348,6 +348,30 @@
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
+"id": "033b52fe2f72",
+"url": "https://www.uz.ac.zw/index.php/admissions/admissions-forms",
+"title": "Admissions forms",
+"uni": "I153455119",
+"uni_name": "University of Zimbabwe",
+"country": "ZW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "93e8a7d9e1f96ef8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
 "id": "a7487f6df990",
 "url": "https://www.uz.ac.zw/index.php/admissions/how-to-apply",
 "title": "How to apply",
@@ -368,8 +392,83 @@
 "hash": "47c682d7812d7bdd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "3904c1a793f3",
+"url": "https://www.uz.ac.zw/index.php/admissions/international-students/admission-requirements",
+"title": "Admission Requirements",
+"uni": "I153455119",
+"uni_name": "University of Zimbabwe",
+"country": "ZW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Generally, non-Zimbabwean students can join the University as non-degree or occasional students for which they can enroll for one semester or seek admission for full degree studies.",
+"facts": {
+"duration": "Generally, non-Zimbabwean students can join the University as non-degree or occasional students for which they can enroll for one semester or seek admission for full degree studies.",
+"tuition": "Application forms are normally dispatched after receipt of a non-refundable application fee which is currently US$70. The application form and detailed information about admission requirements are available on the University website at www.uz.ac.zw."
+},
+"hash": "c5b9a28c5889ed1e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "a8c2701254bd",
+"url": "https://www.uz.ac.zw/index.php/admissions/international-students/how-to-apply",
+"title": "How to Apply",
+"uni": "I153455119",
+"uni_name": "University of Zimbabwe",
+"country": "ZW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Information on application procedures for undergraduates and postgraduates is available from the University of Zimbabwe website at www.uz.ac.zw.",
+"facts": {},
+"hash": "b7a718914ccd0479",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "b3a9c8e0b6ba",
+"url": "https://www.uz.ac.zw/index.php/admissions/international-students/tuition-fees",
+"title": "Tuition Fees",
+"uni": "I153455119",
+"uni_name": "University of Zimbabwe",
+"country": "ZW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "All programmes are delivered in English, and international qualifications are evaluated for equivalency.",
+"facts": {},
+"hash": "2214d3d006652ea4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "f444ecbec97a",
@@ -395,7 +494,7 @@
 "hash": "9731d6d17a3eb8c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -421,7 +520,7 @@
 "hash": "e1598b399a67156d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -658,7 +757,7 @@
 "hash": "ded1cf8fea7ca18e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {

@@ -591,7 +591,7 @@
 "hash": "54433bf2477802e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -623,8 +623,101 @@
 "hash": "7e06561cfbe1276e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-21T15:47:23+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:28:51+00:00"
+},
+{
+"id": "6beaa519e9b5",
+"url": "https://www.knust.edu.gh/announcements/general/call-admission-graduate-entry-doctor-pharmacy-programme",
+"title": "Call for Admission: Graduate Entry Doctor of Pharmacy Programme",
+"uni": "I28046988",
+"uni_name": "Kwame Nkrumah University of Science and Technology",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"life-sciences",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Kwame Nkrumah University of Science and Technology, Kumasi, Faculty of Pharmacy and Pharmaceutical Sciences (FPPS-KNUST) invites applications from qualified applicants for the Graduate Entry Doctor of Pharmacy (GE-PharmD) Programme for the 2026/2027 Academic Year.",
+"Application Deadline: Monday, February 08, 2027.",
+"5. Dates for the Graduate Entry Doctor of Pharmacy 2027/2028 Academic Year",
+"Application Period: December 10, 2026 to February 08, 2027"
+],
+"summary": "Kwame Nkrumah University of Science and Technology, Kumasi, Faculty of Pharmacy and Pharmaceutical Sciences (FPPS-KNUST) invites applications from qualified applicants for the Graduate Entry Doctor of Pharmacy (GE-PharmD) Programme for the 2026/2027 Academic Year.",
+"facts": {
+"duration": "Applicants from French speaking countries must in addition, provide a minimum of One-Year English Proficiency Certificate.",
+"funding": "Call for Applications for Scholarships - PhD Opportunities in Climate Change, Health and Policy"
+},
+"hash": "6b9976a324f7b00d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "7d09a672dc7b",
+"url": "https://www.knust.edu.gh/announcements/general/call-admission-graduate-entry-medical-programme",
+"title": "Call for Admission: Graduate Entry Medical Programme",
+"uni": "I28046988",
+"uni_name": "Kwame Nkrumah University of Science and Technology",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"life-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Kwame Nkrumah University of Science and Technology School of Medical Sciences (KNUST-SMS) invites applications for the Graduate Entry Medical Programme (GEMP) for the 2027/2028 academic year.",
+"Important Dates for GEMP 2027/2028 Academic Year",
+"Application Period: 10th December 2026 - 8th February 2027",
+"Shortlisted Applicants: 11th February 2027"
+],
+"summary": "Kwame Nkrumah University of Science and Technology School of Medical Sciences (KNUST-SMS) invites applications for the Graduate Entry Medical Programme (GEMP) for the 2027/2028 academic year.",
+"facts": {
+"duration": "Pre-Clinical Component: 3 semesters of 16 weeks each.",
+"funding": "Call for Applications for Scholarships - PhD Opportunities in Climate Change, Health and Policy"
+},
+"hash": "af4a3bf254c969d3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "a2913f6dc081",
+"url": "https://www.knust.edu.gh/index.php/admissions/prospective/applying",
+"title": "How to apply",
+"uni": "I28046988",
+"uni_name": "Kwame Nkrumah University of Science and Technology",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"It is announced for the information of prospective applicants and the general public that application e-vouchers to Undergraduate Degree/Top-Up programmes of study at the University for the 2026/2027 Academic Year are closed.",
+"Applications for admission to Postgraduate degree programmes of the University through Regular and Distance Learning Mode (Institute of Distance Learning) (MSc/MEd/MArch/MFA/MA/MComm/MBA/MPA/MPH/LLM/MPhil/ PhD/EdD) for the 2026/2027 Academic Year are closed.",
+"The Institute of Distance Learning (IDL), KNUST wishes to inform prospective applicants and the general public that Application Forms for Admission to Undergraduate (Top-Up) and Diploma Programmes of the University through the Distance Learning Mode for the 2026/2027 Academic Year are on sale."
+],
+"summary": "It is announced for the information of prospective applicants and the general public that application e-vouchers to Undergraduate Degree/Top-Up programmes of study at the University for the 2026/2027 Academic Year are closed.",
+"facts": {},
+"hash": "54433bf2477802e0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "bc1a4f494df6",
@@ -2740,7 +2833,7 @@
 "hash": "12b2d8bec81a82d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -3186,22 +3279,19 @@
 "medicine",
 "public-health"
 ],
-"intake_2027": true,
+"intake_2027": false,
 "snippets": [
-"Applications Open for 2026/2027",
-"Admissions for all programmes for 2026/2027 Academic Year are now open!",
-"Free to Apply • Rolling Admissions • 2026/2027 Intake Open",
-"Opens in Google Forms • No application fee • 2026/2027 admissions"
+"Applications Open"
 ],
-"summary": "Apply to Klintaps University College of Health and Allied Sciences. Admissions for all programmes for 2026/2027 academic year are now open.",
+"summary": "Apply to Klintaps University College of Health and Allied Sciences. Admissions for all programmes are open all year round.",
 "facts": {
 "funding": "Explore our entry requirements, fees, and scholarship opportunities before applying."
 },
-"hash": "2189c965b17f0321",
+"hash": "c358a934972ca5c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
-"last_changed": "2026-12-20T23:49:36+00:00"
+"last_checked": "2026-12-24T00:44:52+00:00",
+"last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
 "id": "184a3252ade9",
@@ -3231,7 +3321,7 @@
 "hash": "c1221ca107e8654c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -3266,7 +3356,7 @@
 "hash": "0b07f5ccc90cf267",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {

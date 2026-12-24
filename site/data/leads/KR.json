@@ -79,8 +79,36 @@
 "hash": "cdb1b8e33664fe3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "1542c08ac8f0",
+"url": "https://english.kookmin.ac.kr/academics/undergraduates/law",
+"title": "College of Law – Academics",
+"uni": "I110273157",
+"uni_name": "Kookmin University",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The College of Law has gained a national reputation for its professional legal training and major legal research.",
+"facts": {
+"funding": "Korean Government Scholarship"
+},
+"hash": "8dada7df6952dc43",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "dd4554208efe",
@@ -110,7 +138,7 @@
 "hash": "ed125717e8eaa5ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -137,7 +165,7 @@
 "hash": "2d466447c21a3b73",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -617,6 +645,92 @@
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
+"id": "61d53fe30eb2",
+"url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-for-doctorate-and-doctoral-training-programme.htm/tuitiondoctorate20262027",
+"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2026-2027",
+"uni": "I32597200",
+"uni_name": "Ghent University",
+"country": "BE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2026-2027"
+],
+"summary": "The EEA includes all EU countries plus Iceland, Norway and Liechtenstein (EEA-country)",
+"facts": {
+"tuition": "Non-EEA students from following categories pay tuition fee as EEA students (€ 591) :",
+"funding": "VLIR-UOS scholarship holders - UGent document needed upon enrolment"
+},
+"hash": "00470ea1535af539",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "0da844c7fcef",
+"url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-for-doctorate-and-doctoral-training-programme.htm/tuitiondoctorate20272028",
+"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2027-2028",
+"uni": "I32597200",
+"uni_name": "Ghent University",
+"country": "BE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2027-2028"
+],
+"summary": "The EEA includes all EU countries plus Iceland, Norway and Liechtenstein (EEA-country)",
+"facts": {
+"tuition": "Non-EEA students from following categories pay tuition fee as EEA students (€ 614.60) :",
+"funding": "VLIR-UOS scholarship holders - UGent document needed upon enrolment"
+},
+"hash": "80d64787294cc88b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "92ec8ba4bd5b",
+"url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-master-programme-not-advanced-and-masters-programme-in-teaching.htm/tuitionmasterteacher20272028.htm",
+"title": "Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028",
+"uni": "I32597200",
+"uni_name": "Ghent University",
+"country": "BE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028",
+"Non-EEA students are required to pay the new tuition fee as from academic year 2027-2028.",
+"Non-EEA students who were already enrolled in academic year 2026-2027 can continue to pay the tuition fee as it was calculated in AY 2026-2027 (subject to indexation adjustments) until the completion of their studies.",
+"For all new enrolments in the AY 2027-2028"
+],
+"summary": "Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028",
+"facts": {
+"duration": "For 60 credits: € 12557.70",
+"funding": "Non-EEA students enrolled in the Faculty of Political and Social Sciences in the 2026-2027 academic year who received a tuition waiver will continue to benefit from this waiver until they complete the programme for which the waiver was granted."
+},
+"hash": "63ecf669b48f5539",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-23T19:18:42+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
 "id": "a81c20ae89a5",
 "url": "https://www.seojeong.ac.kr/main/campus-life/scholarship-guide.do",
 "title": "장학 안내 – 서정대학교",
@@ -752,92 +866,6 @@
 "first_seen": "2026-12-21T15:44:25+00:00",
 "last_checked": "2026-12-21T15:44:25+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
-},
-{
-"id": "61d53fe30eb2",
-"url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-for-doctorate-and-doctoral-training-programme.htm/tuitiondoctorate20262027",
-"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2026-2027",
-"uni": "I32597200",
-"uni_name": "Ghent University",
-"country": "BE",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2026-2027"
-],
-"summary": "The EEA includes all EU countries plus Iceland, Norway and Liechtenstein (EEA-country)",
-"facts": {
-"tuition": "Non-EEA students from following categories pay tuition fee as EEA students (€ 591) :",
-"funding": "VLIR-UOS scholarship holders - UGent document needed upon enrolment"
-},
-"hash": "00470ea1535af539",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
-},
-{
-"id": "0da844c7fcef",
-"url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-for-doctorate-and-doctoral-training-programme.htm/tuitiondoctorate20272028",
-"title": "Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2027-2028",
-"uni": "I32597200",
-"uni_name": "Ghent University",
-"country": "BE",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Tuition Fee Doctorate, Doctoral Training Programme and Joint PhD 2027-2028"
-],
-"summary": "The EEA includes all EU countries plus Iceland, Norway and Liechtenstein (EEA-country)",
-"facts": {
-"tuition": "Non-EEA students from following categories pay tuition fee as EEA students (€ 614.60) :",
-"funding": "VLIR-UOS scholarship holders - UGent document needed upon enrolment"
-},
-"hash": "80d64787294cc88b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
-},
-{
-"id": "92ec8ba4bd5b",
-"url": "https://www.ugent.be/student/en/administration/tuition/tuition-fee-master-programme-not-advanced-and-masters-programme-in-teaching.htm/tuitionmasterteacher20272028.htm",
-"title": "Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028",
-"uni": "I32597200",
-"uni_name": "Ghent University",
-"country": "BE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028",
-"Non-EEA students are required to pay the new tuition fee as from academic year 2027-2028.",
-"Non-EEA students who were already enrolled in academic year 2026-2027 can continue to pay the tuition fee as it was calculated in AY 2026-2027 (subject to indexation adjustments) until the completion of their studies.",
-"For all new enrolments in the AY 2027-2028"
-],
-"summary": "Tuition Fee Master Programme (not Advanced) and Master's Programme in Teaching 2027-2028",
-"facts": {
-"duration": "For 60 credits: € 12557.70",
-"funding": "Non-EEA students enrolled in the Faculty of Political and Social Sciences in the 2026-2027 academic year who received a tuition waiver will continue to benefit from this waiver until they complete the programme for which the waiver was granted."
-},
-"hash": "63ecf669b48f5539",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "233e0438c7ec",
@@ -1049,6 +1077,118 @@
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
+"id": "58532316b227",
+"url": "https://www.donga.ac.kr/admissions/graduate",
+"title": "대학원 입학 – 동아대학교",
+"uni": "I51226738",
+"uni_name": "Dong-A University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "d388c6a24e3737b0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "c186a2f054ba",
+"url": "https://www.donga.ac.kr/graduate",
+"title": "대학원 – 동아대학교",
+"uni": "I51226738",
+"uni_name": "Dong-A University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "242c2d205450a3bb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "b546e8af3121",
+"url": "https://www.donga.ac.kr/graduate/education-grad",
+"title": "교육대학원 – 동아대학교",
+"uni": "I51226738",
+"uni_name": "Dong-A University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "56226f2227a4ff53",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "9d2bf84e1fec",
+"url": "https://www.donga.ac.kr/graduate/general-graduate",
+"title": "대학원 – 동아대학교",
+"uni": "I51226738",
+"uni_name": "Dong-A University",
+"country": "KR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "242c2d205450a3bb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "151918667ceb",
+"url": "https://www.dankook.ac.kr/web/kor/graduate_school",
+"title": "단국대학교",
+"uni": "I89015989",
+"uni_name": "Dankook University",
+"country": "KR",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "\"80년의 자부심, 100년을 향한 도약\" 변화와 혁신으로 채운 2026 단국 \"80년의 자부심, 100년을 향한 도약\" 변화와 혁신으로 채운 2026 단국",
+"facts": {
+"duration": "연구 결과는 면역학 분야 세계적 학술지 「네이처 이뮤놀로지(Nature Immunology, 5-year IF: 29.1)」 11월 20일 자 온라인판에 게재됐으며, 주요 연구 성과를 소개하는 ‘리서치 브리핑(Research..."
+},
+"hash": "34febf56724d56fc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
 "id": "94bc1415f6f9",
 "url": "https://www.hongik.ac.kr/en/admissions/apply.do",
 "title": "Graduate Program",
@@ -1103,7 +1243,7 @@
 "hash": "a35e62f013fb6886",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1137,7 +1277,7 @@
 "hash": "a35e62f013fb6886",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1171,7 +1311,7 @@
 "hash": "a35e62f013fb6886",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1205,7 +1345,7 @@
 "hash": "a35e62f013fb6886",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1239,7 +1379,7 @@
 "hash": "a35e62f013fb6886",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1273,7 +1413,7 @@
 "hash": "a35e62f013fb6886",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1307,7 +1447,7 @@
 "hash": "a35e62f013fb6886",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1341,7 +1481,7 @@
 "hash": "a35e62f013fb6886",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 }
 ]

@@ -835,6 +835,62 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "730abc6d970f",
+"url": "https://cmb.ac.lk/admissions",
+"title": "Admissions",
+"uni": "I90678064",
+"uni_name": "University of Colombo",
+"country": "LK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"life-sciences",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Selecting of students for admission to Universities in Sri Lanka is being done by University Grants Commission on the basis of an admission policy laid down from time to time by them with the concurrence of the Government.",
+"facts": {},
+"hash": "31c12ca6c4d1fa0d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "50454017dac1",
+"url": "https://cmb.ac.lk/student-staff-affairs",
+"title": "Student & Staff Affairs Division",
+"uni": "I90678064",
+"uni_name": "University of Colombo",
+"country": "LK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Student & Staff Welfare office is responsible for the welfare of all students enrolled at University of Colombo.",
+"facts": {
+"funding": "In addition to these, financial assistance is provided to the needy students in the form of Mahapola Scholarships, Bursary and other scholarships.",
+"duration": "According to the Tender conditions, an eligible Organization /Person will be awarded the contract for a period of One Year with a probationary period of 3 months."
+},
+"hash": "28d1c05e4206836b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
 "id": "e0c35dcba23e",
 "url": "https://cmb.ac.lk/u_course_cat/postgraduate-courses",
 "title": "Postgraduate Courses – U-Course Categories",
@@ -864,7 +920,7 @@
 "hash": "c2c78602b257e9c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 }
 ]

@@ -505,7 +505,7 @@
 "hash": "8d10549a4627e812",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -537,7 +537,7 @@
 "hash": "ea869d9cdbd822cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -568,7 +568,7 @@
 "hash": "6782fddc208757da",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -595,7 +595,7 @@
 "hash": "22a5d571af555e8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1055,6 +1055,92 @@
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
+"id": "64e2583558d3",
+"url": "https://www.federation.edu.au/study/scholarships/details/international/2027-accommodation-bursary",
+"title": "Accommodation Bursary",
+"uni": "I149672521",
+"uni_name": "Federation University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027 Accommodation Bursary",
+"Close date07/11/2027",
+"*The full price (weekly) and corresponding bursary rate (weekly) are based on 2027 pricing and subject to change.",
+"be a new international student who will begin their studies with Federation University in Australia in 2027"
+],
+"summary": "Get financial support for your accommodation. Apply now for the Accommodation Bursary and ease your living costs.",
+"facts": {
+"funding": "How do I apply for this scholarship?",
+"duration": "To receive the bursary, a recipient must enter into a rental contract for two semesters."
+},
+"hash": "25e2d3f35b785e1f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "3a030b23c003",
+"url": "https://www.federation.edu.au/study/scholarships/details/international/2027-global-achiever-scholarship",
+"title": "Global Achiever Scholarship",
+"uni": "I149672521",
+"uni_name": "Federation University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027 Global Achiever Scholarship",
+"Close date07/11/2027",
+"be enrolling as a commencing student in 2027."
+],
+"summary": "Supporting international students. Apply for the Global Achiever Scholarship and reduce your tuition costs.",
+"facts": {
+"funding": "2027 Global Achiever Scholarship"
+},
+"hash": "3671ee0029be5ac0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "c64271cd7d25",
+"url": "https://www.federation.edu.au/study/scholarships/details/international/2027-global-merit-scholarship",
+"title": "Federation Merit Scholarship",
+"uni": "I149672521",
+"uni_name": "Federation University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027 Global Merit Scholarship",
+"Close date07/11/2027",
+"be enrolling as a commencing student in 2027."
+],
+"summary": "Rewarding high-achieving international students. Apply for the Federation Merit Scholarship and reduce your tuition costs.",
+"facts": {
+"funding": "2027 Global Merit Scholarship"
+},
+"hash": "a81dd5f6a9aba98c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
 "id": "a3bfcd2fafae",
 "url": "https://www.federation.edu.au/study/scholarships/details/international/2027-international-research-scholarship",
 "title": "Federation International Research Scholarship",
@@ -1081,8 +1167,35 @@
 "hash": "0d84b81845474d5c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "8dcbf275b0f9",
+"url": "https://www.federation.edu.au/study/scholarships/details/international/2027-partner-scholarship",
+"title": "Partner Scholarship",
+"uni": "I149672521",
+"uni_name": "Federation University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027 Partner Scholarship",
+"Close date07/11/2027"
+],
+"summary": "If you're transferring from one of our partner institutions, apply for the Partner Scholarship and enjoy reduced tuition fees.",
+"facts": {
+"funding": "2027 Partner Scholarship"
+},
+"hash": "f95c9432bf68f866",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "5e4cde3febf0",
@@ -1112,8 +1225,68 @@
 "hash": "fd1345db19af3ece",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "5bef98534c02",
+"url": "https://www.federation.edu.au/study/scholarships/details/international/vice-chancellors-award-semester-1-2027",
+"title": "Vice-Chancellor’s Award (Semester 1 2027)",
+"uni": "I149672521",
+"uni_name": "Federation University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Vice-Chancellor's Award (Semester 1 2027)",
+"Must be commencing in Semester 1 2027",
+"be enrolling into a bachelor or masters course in 2027",
+"A separate scholarship application is required and must be submitted by the published deadline."
+],
+"summary": "Achieve academic excellence and earn the Vice-Chancellor’s Award. Apply today and be recognised for your outstanding achievements.",
+"facts": {
+"funding": "Must be an international applicant who is residing outside Australia when applying for the course and scholarship",
+"duration": "The Vice-Chancellor's Award covers 50% of the tuition fees and is initially awarded for a period of two semesters."
+},
+"hash": "eeb98232f70cae30",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "834681634931",
+"url": "https://www.federation.edu.au/study/scholarships/details/international/vice-chancellors-award-semester-2-2027",
+"title": "Vice-Chancellor’s Award (Semester 1 2027)",
+"uni": "I149672521",
+"uni_name": "Federation University",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Vice-Chancellor's Award (Semester 2 2027)",
+"Close date03/05/2027",
+"Must be commencing in Semester 2 2027",
+"You'll be considered for the Semester 1 2027 award instead."
+],
+"summary": "Achieve academic excellence and earn the Vice-Chancellor’s Award. Apply today and be recognised for your outstanding achievements.",
+"facts": {
+"funding": "Must be an international applicant who is residing outside Australia when applying for the course and scholarship",
+"duration": "The Vice-Chancellor's Award covers 50% of the tuition fees and is initially awarded for a period of two semesters."
+},
+"hash": "a67f0cccec04f57e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "823725623947",
@@ -2362,7 +2535,7 @@
 "hash": "fb61b8f138a4a4ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2396,7 +2569,7 @@
 "hash": "3cdea4ebc9ec7b60",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2536,7 +2709,7 @@
 "hash": "10dd25a270c0488e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2564,7 +2737,7 @@
 "hash": "05a0d41cf3918443",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2591,7 +2764,7 @@
 "hash": "7db2f583db8ac5b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2617,7 +2790,7 @@
 "hash": "7799ca2353ed2de1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2644,7 +2817,7 @@
 "hash": "b0478c9473f70640",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -3770,7 +3943,7 @@
 "hash": "e1dfa2da31e9e21b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3796,7 +3969,7 @@
 "hash": "b0f8a5f7d2d35243",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3823,7 +3996,7 @@
 "hash": "0d11af3f185ab358",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3849,7 +4022,7 @@
 "hash": "e6746511b0ae880e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3879,7 +4052,7 @@
 "hash": "83afff48d9a2dd9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3906,7 +4079,7 @@
 "hash": "ad4c88d24b63150f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3961,7 +4134,7 @@
 "hash": "4e89ce6770661b85",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -3988,7 +4161,7 @@
 "hash": "0f0c6cf38971fbcb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -4015,7 +4188,7 @@
 "hash": "01e48433669eb26a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -4042,7 +4215,7 @@
 "hash": "cfdc0c3d61b5f23d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -4064,7 +4237,7 @@
 "hash": "2f771808b79e43f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -4514,7 +4687,7 @@
 "hash": "a2ce0f834057eed3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -5638,7 +5811,7 @@
 "hash": "0b53a81e44527d7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5737,7 +5910,7 @@
 "hash": "ebaa74eb66504918",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -5765,7 +5938,7 @@
 "hash": "5d844a0ae90f0d92",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -5791,7 +5964,7 @@
 "hash": "cbfee86abd2d1138",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -6639,7 +6812,7 @@
 "hash": "d82acf6350b4d673",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -6667,7 +6840,7 @@
 "hash": "8050ba02f5a186c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {

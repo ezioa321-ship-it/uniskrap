@@ -505,7 +505,7 @@
 "hash": "3b293b10ec3f6174",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -538,7 +538,7 @@
 "hash": "f94aa02cf21c0da8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -571,7 +571,7 @@
 "hash": "6bdaacb5d9b23af1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -604,7 +604,7 @@
 "hash": "458c2c693126159e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -636,7 +636,7 @@
 "hash": "c00fa42a677d60c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -670,7 +670,7 @@
 "hash": "2a2dc194db97e91b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -699,7 +699,7 @@
 "hash": "2d615aea5cb29e43",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -725,7 +725,7 @@
 "hash": "0019bef09c8dfecd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1000,7 +1000,7 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1022,8 +1022,74 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "6893641f9545",
+"url": "https://kpfu.ru/postgraduate/specialnye-stipendii-aspirantov/stipendianty-specialnoj-gosudarstvennoj-stipendii",
+"title": "Стипендианты Специальной государственной стипендии РТ\\Специальные стипендии аспирантов – Казанский (Приволжский) федеральный университет",
+"uni": "I21203515",
+"uni_name": "Kazan Federal University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Об Университете \\ Структура КФУ \\ Управленческие подразделения \\ Отдел аспирантуры и докторантуры \\ Специальные стипендии аспирантов \\ Стипендианты Сп",
+"facts": {},
+"hash": "e3b0c44298fc1c14",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "2dc0e08685ad",
+"url": "https://www.spbstu.ru/abit/postgraduate/admission",
+"title": "Основная информация",
+"uni": "I212220629",
+"uni_name": "Peter the Great St. Petersburg Polytechnic University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "fce32219c2fd98ff",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "e2876362d392",
+"url": "https://www.spbstu.ru/applicants/admission-of-foreign-citizens/admission-graduate-school-foreign-citizens",
+"title": "Поступление в аспирантуру для иностранных граждан",
+"uni": "I212220629",
+"uni_name": "Peter the Great St. Petersburg Polytechnic University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Санкт-Петербургский Политехнический Университет Петра Великого. Peter the Great St.Petersburg Polytechnic University",
+"facts": {},
+"hash": "f35b379eaaa14f41",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "289788bbb775",
@@ -1213,6 +1279,29 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "1942b75c28cb",
+"url": "https://tpu.ru/student/scholarship",
+"title": "Стипендиальное обеспечение",
+"uni": "I30849647",
+"uni_name": "Tomsk Polytechnic University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Перечень стипендий, выплачиваемых студентам и аспирантам ТПУ. Узнайте размер именных стипендий для слушателей подготовительных отделений.",
+"facts": {},
+"hash": "58d0db9554221d3f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
 "id": "9c1f7225f70b",
 "url": "http://inggu.ru/applicants/admission",
 "title": "Правила приема",
@@ -1255,7 +1344,7 @@
 "hash": "91cdba1f6f14e466",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1277,7 +1366,7 @@
 "hash": "6ff0c2f4c1576168",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2182,7 +2271,7 @@
 "hash": "78f7c85fd141ab21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2207,7 +2296,7 @@
 "hash": "a4f7559fa0a3a83e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2233,7 +2322,7 @@
 "hash": "d6788a018c837900",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2303,11 +2392,11 @@
 ],
 "summary": "ГлавнаяАкадемияНовостиСтуденты и выпускники Академии Штиглица стали победителями конкурсов грантов и стипендиатами Правительства Санкт-Петербурга",
 "facts": {},
-"hash": "eccb9c414ac40094",
+"hash": "d33004926d096e74",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
-"last_changed": "2026-12-20T23:49:36+00:00"
+"last_checked": "2026-12-24T00:44:52+00:00",
+"last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
 "id": "42494821afb8",
@@ -2334,11 +2423,11 @@
 "facts": {
 "duration": "The academic year consists of two semesters which begin in September and February respectively."
 },
-"hash": "55349246d410d7ec",
+"hash": "c76ca7a6f867807b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
-"last_changed": "2026-12-20T23:49:36+00:00"
+"last_checked": "2026-12-24T00:44:52+00:00",
+"last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
 "id": "5eae97e044d2",
@@ -2360,11 +2449,11 @@
 "facts": {
 "funding": "http://a2ascholarships.iccr.gov.in/home/scheme - Indian Council for Cultural Relations Scholarship Schemes"
 },
-"hash": "0c143eb18dd7bf5d",
+"hash": "88b431452fe0dee6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
-"last_changed": "2026-12-20T23:49:36+00:00"
+"last_checked": "2026-12-24T00:44:52+00:00",
+"last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
 "id": "84be5085f988",

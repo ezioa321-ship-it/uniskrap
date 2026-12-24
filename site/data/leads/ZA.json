@@ -81,7 +81,7 @@
 "hash": "014cae6330b8a8f2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -383,7 +383,7 @@
 "hash": "80b4d6c286491d51",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -443,8 +443,59 @@
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
-"id": "b7a117938210",
-"url": "https://www.ufs.ac.za/templates/news-archive-item/campus-news/2026/december/ufs-phd-student-awarded-fellowship-to-advance-parasite-research-at-oxford",
+"id": "9b4a77c41ad6",
+"url": "https://apply.ufs.ac.za/Application/Start",
+"title": "UFS Online Applications",
+"uni": "I26999989",
+"uni_name": "University of the Free State",
+"country": "ZA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"2027 UFS Application Procedure",
+"Applications open on Wednesday, 1 April 2026. Application to the UFS is free.",
+"Undergraduate applicants: If you require further information before applying, consult the 2027 Undergraduate Prospectus.",
+"For postgraduate programmes, consult the 2027 Postgraduate Prospectus."
+],
+"summary": "Undergraduate applicants: If you require further information before applying, consult the 2027 Undergraduate Prospectus.",
+"facts": {},
+"hash": "b8014a0b5303870f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "6bac0f39a52b",
+"url": "https://www.ufs.ac.za/centreforgraduatesupport",
+"title": "Centre for Graduate Support Home",
+"uni": "I26999989",
+"uni_name": "University of the Free State",
+"country": "ZA",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Centre for Graduate Support previously known as the Postgraduate School, aims to create an enabling environment for postgraduate students to successfully complete their studies.",
+"facts": {},
+"hash": "c5d2cd043b0e70ad",
+"status": "unverified_discovery",
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
+},
+{
+"id": "1218c86d85b6",
+"url": "https://www.ufs.ac.za/templates/news-archive-item/campus-news/2026/december/ufs-celebrates-african-scholarship-as-68-doctoral-graduates-advance-research-from-the-free-state",
 "title": "News Archive Item",
 "uni": "I26999989",
 "uni_name": "University of the Free State",
@@ -453,20 +504,18 @@
 "degrees": [
 "doctoral"
 ],
-"subjects": [
-"life-sciences"
-],
+"subjects": [],
 "intake_2027": false,
 "snippets": [],
-"summary": "The parasite is smaller than a single human cell. Yet it causes a disease that affects hundreds of thousands of people across parts of Africa, Asia, the Middle East, and South America every year.For three years, Bernadette Belter has been trying to understand one tiny piece of how that parasite surv",
+"summary": "On 10 December 2026, the University of the Free State (UFS) honoured 68 doctoral graduates at the Chancellor’s Luncheon, held at the Centenary Complex on the Bloemfontein Campus. Among these graduates were 19 UFS staff members whose doctoral achievements further enrich the University's academic and ",
 "facts": {
-"duration": "For three years, Bernadette Belter has been trying to understand one tiny piece of how that parasite survives."
+"funding": "UFS celebrates African scholarship as 68 doctoral graduates advance research from the Free State"
 },
-"hash": "84934ae5ac2f79bf",
+"hash": "c10d1707ce51f5c0",
 "status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-20T18:44:18+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"first_seen": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-24T00:41:05+00:00",
+"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "62693fe9946e",
@@ -2117,7 +2166,7 @@
 "hash": "bea81c4ffe70a512",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2151,7 +2200,7 @@
 "hash": "5ef0cc84f2649009",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2186,7 +2235,7 @@
 "hash": "9b0ca570c59b072a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-20T23:49:36+00:00",
+"last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
