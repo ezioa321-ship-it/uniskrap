@@ -1440,7 +1440,7 @@
 "hash": "2b37b61b7e865a8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-25T20:11:44+00:00",
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
@@ -1469,7 +1469,7 @@
 "hash": "7904d5c2f93b250a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-23T11:44:39+00:00",
+"last_checked": "2026-12-25T20:11:44+00:00",
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
@@ -1497,11 +1497,11 @@
 "facts": {
 "duration": "3 Semesters Full-Time."
 },
-"hash": "707acaa28d990e63",
+"hash": "bf60e4513f73d63a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-23T11:44:39+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
+"last_checked": "2026-12-25T20:11:44+00:00",
+"last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
 "id": "db136e766c3e",
@@ -1530,11 +1530,11 @@
 "facts": {
 "duration": "3 Semesters Full-Time."
 },
-"hash": "9cf7ae390514430c",
+"hash": "c8a338129e5d4560",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-23T11:44:39+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
+"last_checked": "2026-12-25T20:11:44+00:00",
+"last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
 "id": "428bbc6400b1",
@@ -1563,11 +1563,11 @@
 "facts": {
 "duration": "3 Semesters Full-Time."
 },
-"hash": "2f1d4ab9f3e7e857",
+"hash": "ab710e0513791bad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-23T11:44:39+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
+"last_checked": "2026-12-25T20:11:44+00:00",
+"last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
 "id": "808d3a0ed5aa",
@@ -1774,6 +1774,224 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "cc15ecb4dc55",
+"url": "https://tus.ie/admissions/midlands/how-to-apply",
+"title": "How to Apply – Athlone",
+"uni": "I4387152804",
+"uni_name": "Technological University of the Shannon: Midlands Midwest",
+"country": "IE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore how to apply to TUS Midlands through CAO for first-year & mature students, or direct application for advanced entry & international students.",
+"facts": {
+"duration": "Applicants are considered ‘mature’ once they are 23 years or over on 1 January in the year they wish to begin studying."
+},
+"hash": "cc14df41bd587f9f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T20:08:17+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
+"last_changed": "2026-12-25T20:08:17+00:00"
+},
+{
+"id": "3ecca5a7c2c1",
+"url": "https://tus.ie/postgrad/postgrad-student-stories",
+"title": "Postgrad Student Stories",
+"uni": "I4387152804",
+"uni_name": "Technological University of the Shannon: Midlands Midwest",
+"country": "IE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Are you interested in studying a postgraduate course here at the Technological University of the Shannon? Check out our student stories here.",
+"facts": {},
+"hash": "78846e91ed600160",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T20:08:17+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
+"last_changed": "2026-12-25T20:08:17+00:00"
+},
+{
+"id": "1a639e33aea7",
+"url": "https://tus.ie/postgrad/postgrad-student-stories/business",
+"title": "Business Postgraduate Student Stories",
+"uni": "I4387152804",
+"uni_name": "Technological University of the Shannon: Midlands Midwest",
+"country": "IE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Are you interested in pursuing a postgraduate degree in Business at TUS? Check out our past graduates here.",
+"facts": {},
+"hash": "365ad026b79620be",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T20:08:17+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
+"last_changed": "2026-12-25T20:08:17+00:00"
+},
+{
+"id": "920328061eac",
+"url": "https://tus.ie/postgrad/postgrad-student-stories/engineering",
+"title": "Engineering Postgraduate Student Stories",
+"uni": "I4387152804",
+"uni_name": "Technological University of the Shannon: Midlands Midwest",
+"country": "IE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"humanities",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Are you interested in pursuing a postgraduate degree in Engineering at TUS? Check out our past graduates here.",
+"facts": {},
+"hash": "3b559e94f59999ae",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T20:08:17+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
+"last_changed": "2026-12-25T20:08:17+00:00"
+},
+{
+"id": "b4c5e4158fe0",
+"url": "https://tus.ie/postgrad/postgrad-student-stories/science",
+"title": "Science Postgraduate Student Stories",
+"uni": "I4387152804",
+"uni_name": "Technological University of the Shannon: Midlands Midwest",
+"country": "IE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"medicine",
+"humanities",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Are you interested in pursuing a postgraduate degree in Science at TUS? Check out our past graduates here.",
+"facts": {},
+"hash": "c65185078541f11a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T20:08:17+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
+"last_changed": "2026-12-25T20:08:17+00:00"
+},
+{
+"id": "8cbc6de3432d",
+"url": "https://tus.ie/postgrad/postgrad-student-stories/sport",
+"title": "Sport Postgraduate Student Stories",
+"uni": "I4387152804",
+"uni_name": "Technological University of the Shannon: Midlands Midwest",
+"country": "IE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Are you interested in pursuing a postgraduate degree in Sport at TUS? Check out our past graduates here.",
+"facts": {},
+"hash": "0fdd8da6bf1d9e03",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T20:08:17+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
+"last_changed": "2026-12-25T20:08:17+00:00"
+},
+{
+"id": "db5d18ccbc39",
+"url": "https://tus.ie/postgrad/upcoming-postgraduate-webinars",
+"title": "Upcoming Postgraduate Webinars",
+"uni": "I4387152804",
+"uni_name": "Technological University of the Shannon: Midlands Midwest",
+"country": "IE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Join our Postgraduate Webinars to enhance your knowledge and skills in various fields of study. Sign up today!",
+"facts": {},
+"hash": "e483be4d170a4841",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T20:08:17+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
+"last_changed": "2026-12-25T20:08:17+00:00"
+},
+{
+"id": "f9c5c3ddda42",
+"url": "https://tus.ie/rdi/graduate-school/graduate-school-events",
+"title": "Graduate School Events",
+"uni": "I4387152804",
+"uni_name": "Technological University of the Shannon: Midlands Midwest",
+"country": "IE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Technological University of the Shannon Graduate School events page, check out our page to stay up to date with the latest news!",
+"facts": {},
+"hash": "7d262e2e5a84238b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T20:08:17+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
+"last_changed": "2026-12-25T20:08:17+00:00"
 },
 {
 "id": "7aef652be4ed",
@@ -2005,11 +2223,11 @@
 "snippets": [],
 "summary": "Step into the future of education with Hibernia College’s fully online, part‑time master’s — tailored for today’s busy professionals.",
 "facts": {},
-"hash": "2f3d304bc0f34ff6",
+"hash": "3f61a4f44d7ab90e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-20T05:22:17+00:00"
+"last_checked": "2026-12-25T20:11:44+00:00",
+"last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
 "id": "704aaedb486f",

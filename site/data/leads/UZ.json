@@ -1946,11 +1946,11 @@
 "facts": {
 "funding": "7. A copy of a certificate confirming the holder of a state scholarship of the President of the Republic of Uzbekistan (if available);"
 },
-"hash": "a9dddd7c777bdb17",
+"hash": "87c77f6c36c44989",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
-"last_changed": "2026-12-23T02:40:10+00:00"
+"last_checked": "2026-12-25T20:11:44+00:00",
+"last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
 "id": "af9ebdcb9274",
@@ -2170,6 +2170,33 @@
 "last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
+"id": "688925bbb040",
+"url": "https://vacancy.wiut.uz/",
+"title": "Vacancies – HuntFlowWIUT.Web",
+"uni": "I61600748",
+"uni_name": "Westminster International University in Tashkent",
+"country": "UZ",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "",
+"facts": {
+"funding": "SCHOLARSHIP PROGRAMME"
+},
+"hash": "2cb98051390c9096",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T20:08:17+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
+"last_changed": "2026-12-25T20:08:17+00:00"
+},
+{
 "id": "f562461d501c",
 "url": "https://www.wiut.uz/apply",
 "title": "ADMISSIONS",
@@ -2194,7 +2221,7 @@
 "hash": "ae40cac785b79f89",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -2222,7 +2249,7 @@
 "hash": "075537f63893a26b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -2255,7 +2282,7 @@
 "hash": "e390a227567a9f6e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -2286,7 +2313,7 @@
 "hash": "7f4b5eaf89d8000c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -2315,7 +2342,7 @@
 "hash": "18ec086ac5ad93b8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T20:08:17+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 }
 ]
