@@ -541,11 +541,11 @@
 ],
 "summary": "Application forms may be downloaded by clicking here or obtained from the University, Admissions Office. You can also apply online by clicking here. Payment of application fees can be done at […]",
 "facts": {},
-"hash": "a108fe845ed3ba03",
+"hash": "98441cc71888548b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-23T19:18:42+00:00"
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "1ac7f130a251",
@@ -570,11 +570,11 @@
 "facts": {
 "duration": "Postgraduate Diploma in Higher Education (1 year)"
 },
-"hash": "59d69b95ce9a32d4",
+"hash": "265d8e9d8f1e8756",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-23T19:18:42+00:00"
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "f2cd1d1d402f",
@@ -598,11 +598,11 @@
 ],
 "summary": "Bindura University of Science Education (BUSE) is a leading Science Education Institution in Zimbabwe. BUSE is an internationally renowned university producing transformative and innovative graduates.",
 "facts": {},
-"hash": "5762cc9c01245d9f",
+"hash": "40ef9f49bcb0267c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-23T19:18:42+00:00"
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "6cef79608b2f",
@@ -757,7 +757,7 @@
 "hash": "ded1cf8fea7ca18e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -785,8 +785,33 @@
 "hash": "41805e6f501b7089",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "f0ffe9f6a0ca",
+"url": "https://www.nust.ac.zw/index.php/home/registrars-department/sar-admissions.html",
+"title": "SAR Admissions",
+"uni": "I312958679",
+"uni_name": "National University of Science and Technology",
+"country": "ZW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "NUST Zimbabwe is a world-class university in Science, Technology, Innovation, Entrepreneurship, and Business Development. Explore undergraduate & postgraduate admissions, research, and campus life.",
+"facts": {},
+"hash": "c38033c20ed7add9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "415836f211fd",

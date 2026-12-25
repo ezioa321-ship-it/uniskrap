@@ -710,11 +710,11 @@
 "facts": {
 "duration": "They shall also be debarred for admission to the period of three years for future admission in the University."
 },
-"hash": "814e1edf569fbc93",
+"hash": "4b15ecefa9a56ca0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "46646de5d922",
@@ -739,7 +739,7 @@
 "hash": "e306fdc0894ed82c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -765,7 +765,7 @@
 "hash": "ee073e27a7bca267",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1077,37 +1077,7 @@
 "hash": "aab3d67efb7de6bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
-},
-{
-"id": "d9a046fcbcde",
-"url": "https://kinnaird.edu.pk/graduate",
-"title": "Graduate",
-"uni": "I148520331",
-"uni_name": "Kinnaird College for Women University",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"social-sciences",
-"business",
-"life-sciences",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Candidates having completed 16 years of formal education can apply for the MS / M.Phil degree programmes listed below.",
-"facts": {
-"duration": "Candidates having completed 16 years of formal education can apply for the MS / M.Phil degree programmes listed below."
-},
-"hash": "239f01856d685cc7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1136,7 +1106,7 @@
 "hash": "5cbfc12370f4a458",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1158,11 +1128,11 @@
 "facts": {
 "duration": "Rukhsana David, who retired after 14 years of dedicated service as Principal."
 },
-"hash": "4f21804df07f4723",
+"hash": "a63fbc1bd0494f97",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "00e0daf57db4",
@@ -2042,7 +2012,7 @@
 "hash": "0e15d4061f21e43e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2631,6 +2601,54 @@
 "first_seen": "2026-12-24T09:10:14+00:00",
 "last_checked": "2026-12-24T09:10:14+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "47f91b416d57",
+"url": "https://aimc.edu.pk/postgraduate-programs",
+"title": "Postgraduate Programs",
+"uni": "I205173300",
+"uni_name": "Allama Iqbal Medical College",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "d76b543512c1eda7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "6e09b8149174",
+"url": "https://aimc.edu.pk/postgraduate-section",
+"title": "Postgraduate Section",
+"uni": "I205173300",
+"uni_name": "Allama Iqbal Medical College",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Application addressed to Principal, recommended and forwarded by both departments parent and rotational department.",
+"facts": {
+"funding": "How to get No stipend certificate"
+},
+"hash": "28e1ee4608adb894",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "33e9586ac3e1",
@@ -3623,7 +3641,7 @@
 "hash": "23da9b24a2d706cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -3653,7 +3671,7 @@
 "hash": "01eba61d35c09b5e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -4045,7 +4063,7 @@
 "hash": "7c471457ee386375",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
@@ -4407,7 +4425,7 @@
 "hash": "f821d43f48fd630c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -4436,7 +4454,7 @@
 "hash": "efdf974f039579d6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -5442,7 +5460,7 @@
 "hash": "086049440359fce1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -5995,7 +6013,7 @@
 "hash": "96e5d6cfd12ef08b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6022,7 +6040,7 @@
 "hash": "b1a3172d763f024e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6047,7 +6065,7 @@
 "hash": "481840583dca1092",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6069,7 +6087,7 @@
 "hash": "8362ea1e3f3eeaa8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -6094,8 +6112,34 @@
 "hash": "ae8595b17ffeb441",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "d3d8458c9047",
+"url": "https://imsciences.edu.pk/admissions",
+"title": "Admission Open – IMSciences",
+"uni": "I4210127363",
+"uni_name": "Institute of Management Sciences Peshawar",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Advertisement Undergraduate Admissions – Spring 2027",
+"Advertisement Graduate Admissions – Spring 2027",
+"Updated Spring 2027 Admission Schedule"
+],
+"summary": "",
+"facts": {},
+"hash": "b6305bb3a117bf28",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "0fedc2bfdb0b",
@@ -6117,8 +6161,32 @@
 "hash": "0a496962c100a6ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "847b6800d2f8",
+"url": "https://imsciences.edu.pk/scholarships",
+"title": "IMSciences",
+"uni": "I4210127363",
+"uni_name": "Institute of Management Sciences Peshawar",
+"country": "PK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "IMSciences has been continuously working alongside international development organizations, corporate sector and donor agencies to provide equal higher education opportunities to the marginalized communities of Khyber Pakhtunkhwa specifically and the country at large.",
+"facts": {
+"funding": "Scholarship Programs"
+},
+"hash": "470465ddd83a7f62",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "39fa3addb3f6",
@@ -6204,6 +6272,35 @@
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
+"id": "a0c3c203d3e9",
+"url": "https://nutech.edu.pk/admission/diplomas",
+"title": "Leading to Progress and Excellence",
+"uni": "I4210143942",
+"uni_name": "National University of Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Orientation and welcome days are considered part of the class start date."
+],
+"summary": "Admissions - NUTECH | Leading to Progress and Excellence",
+"facts": {
+"funding": "NUTECH Talent Scholarship at the Time of Admission",
+"duration": "16 – 21 Years (Till 1st June 2026)"
+},
+"hash": "edbcdd648e08626c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
 "id": "a0965ccfe77f",
 "url": "https://nutech.edu.pk/admission/postgraduate",
 "title": "Leading to Progress and Excellence",
@@ -6231,8 +6328,147 @@
 "hash": "059db2adc152aee4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "9478d3240415",
+"url": "https://nutech.edu.pk/admission/short-courses",
+"title": "Leading to Progress and Excellence",
+"uni": "I4210143942",
+"uni_name": "National University of Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Admissions - NUTECH | Leading to Progress and Excellence",
+"facts": {},
+"hash": "18e2fec7f180993d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "640d6fb332f4",
+"url": "https://nutech.edu.pk/admission/undergraduate",
+"title": "Leading to Progress and Excellence",
+"uni": "I4210143942",
+"uni_name": "National University of Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"medicine",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"03 Jan 2027 (Sun)",
+"04 Jan 2027 – 16 Mar 2027",
+"21 Mar 2027 (Sun)",
+"22 Mar 2027 – 18 May 2027"
+],
+"summary": "Admissions - NUTECH | Leading to Progress and Excellence",
+"facts": {
+"funding": "NUTECH Talent Scholarship at the Time of Admission"
+},
+"hash": "57f8f2bb02018ae1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "a1e6d5245f10",
+"url": "https://nutech.edu.pk/admissions",
+"title": "Leading to Progress and Excellence",
+"uni": "I4210143942",
+"uni_name": "National University of Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science",
+"medicine",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"03 Jan 2027 (Sun)",
+"04 Jan 2027 – 16 Mar 2027",
+"21 Mar 2027 (Sun)",
+"22 Mar 2027 – 18 May 2027"
+],
+"summary": "Admissions - NUTECH | Leading to Progress and Excellence",
+"facts": {
+"funding": "NUTECH Talent Scholarship at the Time of Admission"
+},
+"hash": "57f8f2bb02018ae1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "c0c8d7a703ea",
+"url": "https://nutech.edu.pk/program/postgraduate",
+"title": "Postgraduate",
+"uni": "I4210143942",
+"uni_name": "National University of Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "NUtech’s postgraduate programs are crafted for individuals seeking to deepen their knowledge, specialize in advanced areas, and contribute meaningfully to research and innovation.",
+"facts": {},
+"hash": "06bede2bc8e909fd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "dc230c8ab0cc",
+"url": "https://nutech.edu.pk/scholarships",
+"title": "Scholarships",
+"uni": "I4210143942",
+"uni_name": "National University of Technology",
+"country": "PK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Click here to check details of Postgraduate Scholarships - NUTECH Talent Scholarship at the Time of Admission",
+"facts": {
+"funding": "Incentive Scholarship"
+},
+"hash": "af2a979c980fb01e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "c68a58e7c4e5",
@@ -6347,7 +6583,7 @@
 "hash": "69b056ca8575dd87",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -6373,7 +6609,7 @@
 "hash": "1f4ebfbc70bff86f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -6395,7 +6631,7 @@
 "hash": "9de6b46acd28d137",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -6618,6 +6854,35 @@
 "last_changed": "2026-12-22T21:42:43+00:00"
 },
 {
+"id": "ec0c6b37fa9a",
+"url": "https://numspak.edu.pk/admissions-details",
+"title": "Admission Announcements",
+"uni": "I4210155929",
+"uni_name": "National University of Medical Sciences",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Fee Structure for New Admissions 2027→",
+"🔥 All Active Admissions Session 2026-2027",
+"Admissions Open- Humanities and Sciences Programs Spring 2027",
+"Admissions Open- Undergraduate Programs Session Spring 2027"
+],
+"summary": "National University of Medical Sciences’ mission acknowledges its responsibility to its students, faculty, patients in its constituent and affiliated hospitals and institutions, its doctors, nurses, vets, supporting staff and to the public at large.Accordingly, the University will endeavour to impro",
+"facts": {},
+"hash": "0c94e23324d7b2d6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
 "id": "1be7c34b331b",
 "url": "https://numspak.edu.pk/news-detail/admission-open-post-graduate-programs-spring-2027",
 "title": "Understanding and Improving Life",
@@ -6647,8 +6912,99 @@
 "hash": "1bc3c1c851158c08",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-19T23:20:54+00:00"
+},
+{
+"id": "b7f839dd4eed",
+"url": "https://numspak.edu.pk/news-detail/admissions-open-humanities-and-sciences-programs-spring-2027",
+"title": "Understanding and Improving Life",
+"uni": "I4210155929",
+"uni_name": "National University of Medical Sciences",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Admissions Open- Humanities and Sciences Programs Spring 2027 | NUMS News",
+"Merit Lists – Post Graduate Admissions Spring 2027",
+"Admissions Open- Humanities and Sciences Programs Spring 2027",
+"Admissions Open- Undergraduate Programs Session Spring 2027"
+],
+"summary": "National University of Medical Sciences’ mission acknowledges its responsibility to its students, faculty, patients in its constituent and affiliated hospitals and institutions, its doctors, nurses, vets, supporting staff and to the public at large.Accordingly, the University will endeavour to impro",
+"facts": {
+"duration": "NAT Conducted by NTS validity is 1 years"
+},
+"hash": "8dd3ec304e820d25",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "d8c4bc7ea7a7",
+"url": "https://numspak.edu.pk/news-detail/centralized-admission-open-for-bachelors-of-science-in-nursing-bsn-session-2027",
+"title": "Understanding and Improving Life",
+"uni": "I4210155929",
+"uni_name": "National University of Medical Sciences",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Centralized Admission Open for Bachelors of Science in Nursing (BSN) Session 2027 | NUMS News",
+"Merit Lists – Post Graduate Admissions Spring 2027",
+"Admissions Open- Humanities and Sciences Programs Spring 2027",
+"Admissions Open- Undergraduate Programs Session Spring 2027"
+],
+"summary": "National University of Medical Sciences’ mission acknowledges its responsibility to its students, faculty, patients in its constituent and affiliated hospitals and institutions, its doctors, nurses, vets, supporting staff and to the public at large.Accordingly, the University will endeavour to impro",
+"facts": {},
+"hash": "22ff7dfe53184f32",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "3b3eb7f78f83",
+"url": "https://numspak.edu.pk/news-detail/merit-lists-post-graduate-admissions-spring-2027",
+"title": "Understanding and Improving Life",
+"uni": "I4210155929",
+"uni_name": "National University of Medical Sciences",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine",
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Merit Lists – Post Graduate Admissions Spring 2027 | NUMS News",
+"Merit Lists – Post Graduate Admissions Spring 2027",
+"Admissions Open- Humanities and Sciences Programs Spring 2027",
+"Admissions Open- Undergraduate Programs Session Spring 2027"
+],
+"summary": "National University of Medical Sciences’ mission acknowledges its responsibility to its students, faculty, patients in its constituent and affiliated hospitals and institutions, its doctors, nurses, vets, supporting staff and to the public at large.Accordingly, the University will endeavour to impro",
+"facts": {},
+"hash": "61fa66240762e1ff",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "8d8f4b699063",
@@ -7061,11 +7417,11 @@
 "facts": {
 "duration": "The minimum Duration to complete this program are 3 years, while"
 },
-"hash": "f3bd67bdf8e35c53",
+"hash": "01ee96ba68b06859",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "17c064559c38",
@@ -7090,7 +7446,7 @@
 "hash": "9c63fa4d25c61914",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -7381,7 +7737,7 @@
 "hash": "464e76555b9b2254",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -8424,7 +8780,7 @@
 "hash": "137209d64b1f3045",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T23:19:08+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {

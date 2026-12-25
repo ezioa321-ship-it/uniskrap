@@ -245,6 +245,28 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "de524ad3aa16",
+"url": "https://www.aud.edu/admissions/graduate",
+"title": "Graduate | American University in Dubai (AUD)",
+"uni": "I122640774",
+"uni_name": "American University in Dubai",
+"country": "AE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "b24b25c8f75c0c5e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
 "id": "62feaae3d2cd",
 "url": "https://www.aud.edu/admissions/graduate-1/graduate-admissions",
 "title": "Graduate Admissions",
@@ -268,8 +290,30 @@
 "hash": "6e58553b4eb8af88",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "7a0d6ded317a",
+"url": "https://www.aud.edu/admissions/graduate-1/graduate-forms",
+"title": "Graduate Forms",
+"uni": "I122640774",
+"uni_name": "American University in Dubai",
+"country": "AE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Graduate Forms for students applying to graduate programs at American University in Dubai.",
+"facts": {},
+"hash": "278b32318d554093",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "7b642a06e68a",
@@ -292,7 +336,7 @@
 "hash": "01cc2eeb8b4322d6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -323,7 +367,7 @@
 "hash": "c2b178c9008f0afa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -1494,9 +1538,9 @@
 "id": "bba2cad4ece4",
 "url": "https://www.bits-pilani.ac.in/academics/doctoral-programmes/phd-mechanical-engineering",
 "title": "Ph.D – Mechanical Engineering",
-"uni": "I4210164135",
-"uni_name": "Birla Institute of Technology and Science, Pilani - Dubai Campus",
-"country": "AE",
+"uni": "I74796645",
+"uni_name": "Birla Institute of Technology and Science, Pilani",
+"country": "IN",
 "kind": "admission",
 "degrees": [
 "doctoral"
@@ -1519,16 +1563,16 @@
 "hash": "abf5955537473753",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "695e897b9842",
 "url": "https://www.bits-pilani.ac.in/admission/admissions-test",
 "title": "Admission-Test – BITS Pilani",
-"uni": "I4210164135",
-"uni_name": "Birla Institute of Technology and Science, Pilani - Dubai Campus",
-"country": "AE",
+"uni": "I74796645",
+"uni_name": "Birla Institute of Technology and Science, Pilani",
+"country": "IN",
 "kind": "admission",
 "degrees": [
 "masters",
@@ -1547,16 +1591,16 @@
 "hash": "af11b8e2685f0784",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "fa4917630311",
 "url": "https://www.bits-pilani.ac.in/goa/academic-graduate-studies-research-division/overview-of-the-phd-program",
 "title": "Overview of the Ph.D. program – BITS Pilani",
-"uni": "I4210164135",
-"uni_name": "Birla Institute of Technology and Science, Pilani - Dubai Campus",
-"country": "AE",
+"uni": "I74796645",
+"uni_name": "Birla Institute of Technology and Science, Pilani",
+"country": "IN",
 "kind": "admission",
 "degrees": [
 "doctoral"
@@ -1579,16 +1623,16 @@
 "hash": "3b48d1759d5c96a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "9b18442ed6e4",
 "url": "https://www.bits-pilani.ac.in/goa/academic-graduate-studies-research-division/phd-aspirant",
 "title": "PhD Aspirant – BITS Pilani",
-"uni": "I4210164135",
-"uni_name": "Birla Institute of Technology and Science, Pilani - Dubai Campus",
-"country": "AE",
+"uni": "I74796645",
+"uni_name": "Birla Institute of Technology and Science, Pilani",
+"country": "IN",
 "kind": "admission",
 "degrees": [
 "doctoral"
@@ -1608,16 +1652,16 @@
 "hash": "7a630c337a2ecb0d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "85682b61f603",
 "url": "https://www.bits-pilani.ac.in/goa/academic-graduate-studies-research-division/phd-faq",
 "title": "PhD FAQ – BITS Pilani",
-"uni": "I4210164135",
-"uni_name": "Birla Institute of Technology and Science, Pilani - Dubai Campus",
-"country": "AE",
+"uni": "I74796645",
+"uni_name": "Birla Institute of Technology and Science, Pilani",
+"country": "IN",
 "kind": "admission",
 "degrees": [
 "doctoral"
@@ -1638,16 +1682,16 @@
 "hash": "fae211f1a3bd1c26",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "51e3b9c792ab",
 "url": "https://www.bits-pilani.ac.in/phd-admission",
 "title": "PhD Admission – BITS Pilani",
-"uni": "I4210164135",
-"uni_name": "Birla Institute of Technology and Science, Pilani - Dubai Campus",
-"country": "AE",
+"uni": "I74796645",
+"uni_name": "Birla Institute of Technology and Science, Pilani",
+"country": "IN",
 "kind": "admission",
 "degrees": [
 "doctoral"
@@ -1665,16 +1709,16 @@
 "hash": "e7e7b3826fe493cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "ca1157108738",
 "url": "https://www.bits-pilani.ac.in/phd-impact",
 "title": "PhD IMPACT – BITS Pilani",
-"uni": "I4210164135",
-"uni_name": "Birla Institute of Technology and Science, Pilani - Dubai Campus",
-"country": "AE",
+"uni": "I74796645",
+"uni_name": "Birla Institute of Technology and Science, Pilani",
+"country": "IN",
 "kind": "admission",
 "degrees": [
 "doctoral"
@@ -1694,16 +1738,16 @@
 "hash": "bb7e129b4acf29f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "a9ee522d8eac",
 "url": "https://www.bits-pilani.ac.in/pilani/chemical-engineering/phd-admissions",
 "title": "PhD Admissions – BITS Pilani",
-"uni": "I4210164135",
-"uni_name": "Birla Institute of Technology and Science, Pilani - Dubai Campus",
-"country": "AE",
+"uni": "I74796645",
+"uni_name": "Birla Institute of Technology and Science, Pilani",
+"country": "IN",
 "kind": "admission",
 "degrees": [
 "doctoral"
@@ -1723,7 +1767,7 @@
 "hash": "82b323849696e4ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -2447,7 +2491,7 @@
 "hash": "d167f44f76804eec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2475,7 +2519,7 @@
 "hash": "b4f6c855ac6e391f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {

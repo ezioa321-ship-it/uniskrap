@@ -563,7 +563,7 @@
 "hash": "5132394f2070ca03",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -589,8 +589,33 @@
 "hash": "d459718230d4d99a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "0459932e870b",
+"url": "http://en.gubkin.ru/admission/tuition-and-fees",
+"title": "Tuition & Fees",
+"uni": "I119694697",
+"uni_name": "Gubkin Russian State University of Oil and Gas",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Tuition and fees are listed by degree/ program in Russian rubles for 2026-2027 academic year.",
+"Tuition fees for academic уear 2026-2027"
+],
+"summary": "National University of Oil and Gas «Gubkin University» is the leading institution in the system of higher oil and gas education in Russia.",
+"facts": {},
+"hash": "d6a70dfba8ae9eab",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "738b3c70e556",
@@ -1148,6 +1173,29 @@
 "last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
+"id": "845c67f7173a",
+"url": "https://www.ssmu.ru/student/scholarships",
+"title": "Стипендии",
+"uni": "I196530094",
+"uni_name": "Siberian State Medical University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Студенческая жизнь сибирского государственного медицинского университета",
+"facts": {},
+"hash": "9ca76706d2129ef3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
 "id": "1ab259f1c5a1",
 "url": "https://www.dvfu.ru/admission/day-graduate/10-reasons-to-enter-the-master-course-of-the-university.php",
 "title": "Поступай в ДВФУ",
@@ -1446,6 +1494,153 @@
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
+"id": "312b031e0836",
+"url": "https://stankin.ru/mezhdunarodnaya-deyatelnost/programmy-mezhdunarodnoy-akademicheskoy-mobilnosti-dlya-studentov/stipendialnaya-programma-vengrii-stipendium-khungarikum-na-2024-2026",
+"title": "Стипендиальная программа Венгрии – Стипендиум Хунгарикум",
+"uni": "I2801681975",
+"uni_name": "Moscow State Technological University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Стипендия Правительства Китая для обучения, стажировки и повышения квалификации в 2027/2028 учебном году",
+"Стипендиальная программа Венгрии «Стипендиум Хунгарикум» на 2027-2028"
+],
+"summary": "Официальный сайт МГТУ СТАНКИН - раздел Международная деятельность. Станкин - машиностроительный вуз, один из девяти системообразующих университетов в России.",
+"facts": {},
+"hash": "67ea5fc2fe7e14fb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "a498f2d4a7ea",
+"url": "https://stankin.ru/mezhdunarodnaya-deyatelnost/programmy-mezhdunarodnoy-akademicheskoy-mobilnosti-dlya-studentov/stipendialnaya-programma-vengrii-stipendium-khungarikum-na-2026",
+"title": "Title",
+"uni": "I2801681975",
+"uni_name": "Moscow State Technological University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Департамент международного сотрудничества Министерства науки и высшего образования Российской Федерации информирует о начале приема заявок на участие в конкурсном отборе на стипендиальную программу Правительства Венгрии «Стипендиум Хунгарикум» для обучения и повышения квалификации в венгерских униве",
+"Стипендия Правительства Китая для обучения, стажировки и повышения квалификации в 2027/2028 учебном году",
+"Стипендиальная программа Венгрии «Стипендиум Хунгарикум» на 2027-2028"
+],
+"summary": "Официальный сайт МГТУ СТАНКИН - раздел Международная деятельность. Станкин - машиностроительный вуз, один из девяти системообразующих университетов в России.",
+"facts": {},
+"hash": "7859e255749eac14",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "de0b567cd51c",
+"url": "https://stankin.ru/mezhdunarodnaya-deyatelnost/programmy-mezhdunarodnoy-akademicheskoy-mobilnosti-dlya-studentov/stipendialnaya-programma-vengrii-stipendium-khungarikum-na-2027-2028",
+"title": "Title",
+"uni": "I2801681975",
+"uni_name": "Moscow State Technological University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Стипендиальная программа Венгрии «Стипендиум Хунгарикум» на 2027-2028",
+"Департамент международного сотрудничества Министерства науки и высшего образования Российской Федерации информирует о начале приема заявок на участие в конкурсном отборе на стипендиальную программу Правительства Венгрии «Стипендиум Хунгарикум» для обучения и повышения квалификации в венгерских униве",
+"Заявки принимаются сторонами до 15 января 2027 года, 16:00 по московскому времени.",
+"Стипендия Правительства Китая для обучения, стажировки и повышения квалификации в 2027/2028 учебном году"
+],
+"summary": "Официальный сайт МГТУ СТАНКИН - раздел Международная деятельность. Станкин - машиностроительный вуз, один из девяти системообразующих университетов в России.",
+"facts": {},
+"hash": "43b4baf00777e084",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "9270ab038838",
+"url": "https://stankin.ru/mezhdunarodnaya-deyatelnost/ucheba-v-serbii-prisoedinyaytes-k-stipendialnoy-programme",
+"title": "Title",
+"uni": "I2801681975",
+"uni_name": "Moscow State Technological University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Официальный сайт МГТУ СТАНКИН - раздел Международная деятельность. Станкин - машиностроительный вуз, один из девяти системообразующих университетов в России.",
+"facts": {},
+"hash": "483d3421b9a81668",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "16751b00ac18",
+"url": "https://stankin.ru/nauka-i-innovatsii/programmy-konkursy-granty/konkurs-na-poluchenie-stipendiy-imeni-yu-a-gagarina",
+"title": "Конкурс на получение стипендий имени Ю.А. Гагарина",
+"uni": "I2801681975",
+"uni_name": "Moscow State Technological University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Официальный сайт МГТУ СТАНКИН - раздел Наука и инновации. Станкин - машиностроительный вуз, один из девяти системообразующих университетов в России.",
+"facts": {},
+"hash": "70b181f1bc184a6b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "fa7bf2652a79",
+"url": "https://stankin.ru/studentam/edinoe-okno/gosudarstvennaya-i-sotsialnaya-stipendiya",
+"title": "Государственная и социальная стипендия",
+"uni": "I2801681975",
+"uni_name": "Moscow State Technological University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Официальный сайт МГТУ СТАНКИН - раздел Студентам. Станкин - машиностроительный вуз, один из девяти системообразующих университетов в России.",
+"facts": {},
+"hash": "f1a6cc0aba26ebf2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
 "id": "fed6314ce70a",
 "url": "https://mrsu.ru/ru/admission/programs/master",
 "title": "Гид по специальностям – Поступающему",
@@ -1555,7 +1750,7 @@
 "hash": "5379b984122331e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-21T23:19:08+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -2059,7 +2254,7 @@
 "hash": "35ec9886af7cad58",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-22T07:03:47+00:00"
 },
 {
@@ -2081,7 +2276,7 @@
 "hash": "313fca0368ee6e67",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-22T07:03:47+00:00"
 },
 {
@@ -2577,8 +2772,121 @@
 "hash": "6732ab856dd31782",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-22T06:58:48+00:00"
+},
+{
+"id": "a10c9e4688d9",
+"url": "https://unitech-mo.ru/eng/science/postgraduate-study/admission-and-transfer",
+"title": "Admission and transfer",
+"uni": "I4210134318",
+"uni_name": "University of Technology",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admission and transfer - University of Technology",
+"facts": {},
+"hash": "f19f02f9b5bcbca5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "396f40243edd",
+"url": "https://unitech-mo.ru/science/postgraduate-study/arrival-transfer/information-submitted-applications-admission-graduate-school",
+"title": "Рекомендация приемной комиссии к зачислению в аспирантуру",
+"uni": "I4210134318",
+"uni_name": "University of Technology",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Рекомендация приемной комиссии к зачислению в аспирантуру",
+"facts": {},
+"hash": "850faed5f84eada5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "b08f9eb1f900",
+"url": "https://unitech-mo.ru/science/postgraduate-study/arrival-transfer/rules-admission-postgraduate-study",
+"title": "Правила приема в аспирантуру",
+"uni": "I4210134318",
+"uni_name": "University of Technology",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"ПРАВИЛА ПРИЕМА НА ОБУЧЕНИЕ ПО ОБРАЗОВАТЕЛЬНЫМ ПРОГРАММАМ ВЫСШЕГО ОБРАЗОВАНИЯ - ПРОГРАММАМ ПОДГОТОВКИ НАУЧНЫХ И НАУЧНО-ПЕДАГОГИЧЕСКИХ КАДРОВ В АСПИРАНТУРЕ В ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ ВЫСШЕГО ОБРАЗОВАНИЯ «МОСКОВСКИЙ ГОСУДАРСТВЕННЫЙ УНИВЕРСИТЕТ ГЕОДЕЗИИ И КАРТОГРА"
+],
+"summary": "ПРАВИЛА ПРИЕМА НА ОБУЧЕНИЕ ПО ОБРАЗОВАТЕЛЬНЫМ ПРОГРАММАМ ВЫСШЕГО ОБРАЗОВАНИЯ - ПРОГРАММАМ ПОДГОТОВКИ НАУЧНЫХ И НАУЧНО-ПЕДАГОГИЧЕСКИХ КАДРОВ В АСПИРАНТУРЕ В ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ БЮДЖЕТНОЕ ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ ВЫСШЕГО ОБРАЗОВАНИЯ «МОСКОВСКИЙ ГОСУДАРСТВЕННЫЙ УНИВЕРСИТЕТ ГЕОДЕЗИИ И КАРТОГРА",
+"facts": {},
+"hash": "66e3cf9e026e76f1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "fa64f0119748",
+"url": "https://unitech-mo.ru/science/postgraduate-study/arrival-transfer/the-order-of-admission-to-the-graduate-school",
+"title": "Поступление и перевод – Технологический университет",
+"uni": "I4210134318",
+"uni_name": "University of Technology",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Поступление и перевод - «Технологический университет»",
+"facts": {},
+"hash": "4674ee68863c9fe5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "abb343c99ca9",
+"url": "https://unitech-mo.ru/science/postgraduate-study/the-order-of-admission-to-the-graduate-school",
+"title": "Аспирантура – Технологический университет",
+"uni": "I4210134318",
+"uni_name": "University of Technology",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Аспирантура - «Технологический университет»",
+"facts": {},
+"hash": "426efceab2ce776b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "48e1ed0813f9",

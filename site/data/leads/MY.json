@@ -243,8 +243,8 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
-"id": "0e1e08a89fb9",
-"url": "http://www.training.apu.edu.my/postgraduate-scholarships",
+"id": "87adb4bbe514",
+"url": "http://training.apu.edu.my/postgraduate-scholarships",
 "title": "Postgraduate Scholarships 2027",
 "uni": "I181397559",
 "uni_name": "Asia Pacific University of Technology & Innovation",
@@ -272,14 +272,14 @@
 },
 "hash": "925c12035a4abef7",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
-"id": "464ebdc83215",
-"url": "http://www.training.apu.edu.my/thank-you-apu-masters-degree-scholarship-merit-award-application",
-"title": "Thank you – APU Masters Degree Scholarship & Merit Award Application",
+"id": "e5053adeeef5",
+"url": "http://training.apu.edu.my/scholarships-financial-aids",
+"title": "Scholarships & Financial Aids",
 "uni": "I181397559",
 "uni_name": "Asia Pacific University of Technology & Innovation",
 "country": "MY",
@@ -288,17 +288,22 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "You've taken your first step towards online application process at Malaysia's Award-Winning University.",
+"intake_2027": true,
+"snippets": [
+"APU Malaysian Scholarships & Merit Awards 2027",
+"SPM Results Scholarships 2027",
+"BIASISWA SPM 2027",
+"UEC Scholarships 2027"
+],
+"summary": "Get rewarded for your excellent results at SPM, STPM, O-Levels, A-Levels, International Baccalaureate (IB) or Bachelor's Degrees with our Merit Scholarships!",
 "facts": {
-"funding": "We will evaluate your scholarship application and you will be notified of the application outcome soon via e-mail."
+"funding": "Discover your scholarship"
 },
-"hash": "3664948e99ddb872",
+"hash": "4148a9dd9805a39d",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-16T23:18:43+00:00"
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "bfbb820b99ab",
@@ -754,8 +759,56 @@
 "hash": "7db285079c7d13c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e0e0d0edb38d",
+"url": "https://www.cyberjaya.edu.my/admission/scholarships/uoc-alumni-postgraduate-scholarship",
+"title": "Scholarship details",
+"uni": "I2802910988",
+"uni_name": "University of Cyberjaya",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Eligibility, value and how to apply for financial aid at the University of Cyberjaya.",
+"facts": {
+"funding": "UOC Alumni Postgraduate Scholarship"
+},
+"hash": "bb53576bbc1c9d29",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "ca6a8442ceca",
+"url": "https://www.cyberjaya.edu.my/admission/scholarships/uoc-postgraduate-research-scholarship-international",
+"title": "Scholarship details",
+"uni": "I2802910988",
+"uni_name": "University of Cyberjaya",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Eligibility, value and how to apply for financial aid at the University of Cyberjaya.",
+"facts": {
+"funding": "UOC Postgraduate-research Scholarship for International Students"
+},
+"hash": "3af409438865c192",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "35ef085c12e9",
@@ -780,7 +833,7 @@
 "hash": "9ea40c0dc1a3dfad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -1039,7 +1092,7 @@
 "hash": "e7f9695c10f7eb54",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -1066,7 +1119,7 @@
 "hash": "4fdf0510429ff8b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -1092,7 +1145,7 @@
 "hash": "d714195394421bfd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -1116,7 +1169,7 @@
 "hash": "bd822acbd86101b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1144,7 +1197,7 @@
 "hash": "bf0e97919ee8aed8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1174,7 +1227,7 @@
 "hash": "e81c6b45ec0903c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1413,7 +1466,7 @@
 "hash": "60524ebb12b4558d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1443,7 +1496,7 @@
 "hash": "6b3d81d9cf03037d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1472,7 +1525,7 @@
 "hash": "73ae6104f1f465d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -1502,7 +1555,7 @@
 "hash": "43a4b049f67cd6bc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -2168,7 +2221,7 @@
 "hash": "b1792efab7124e5e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
@@ -2192,11 +2245,11 @@
 "facts": {
 "duration": "Duration 3 years Part-time: 4 years"
 },
-"hash": "ce822113b6a130a1",
+"hash": "03493c516c7dbe6b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
-"last_changed": "2026-12-22T06:58:48+00:00"
+"last_checked": "2026-12-25T06:27:50+00:00",
+"last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
 "id": "567d26bbf0ad",
@@ -2219,11 +2272,11 @@
 "facts": {
 "duration": "Duration 3 years Part-time: 5 years"
 },
-"hash": "560597c03cf2e7de",
+"hash": "745e0f9872e9bbfd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
-"last_changed": "2026-12-22T06:58:48+00:00"
+"last_checked": "2026-12-25T06:27:50+00:00",
+"last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
 "id": "27263ea1bdab",
@@ -2246,11 +2299,11 @@
 "facts": {
 "duration": "Duration 2 – 3 years Part-time: 3 – 6 years"
 },
-"hash": "73f472c114ae050f",
+"hash": "1fc51030df1bc5f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
-"last_changed": "2026-12-22T06:58:48+00:00"
+"last_checked": "2026-12-25T06:27:50+00:00",
+"last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
 "id": "013e43b1e4db",
@@ -2270,11 +2323,11 @@
 "snippets": [],
 "summary": "The MBA at ICMS develops future-ready leaders with strategic thinking, data-driven decision-making and global business insights. Weekend flexible classes.",
 "facts": {},
-"hash": "0c939c053671ffa5",
+"hash": "9feb82519ee3ec88",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
-"last_changed": "2026-12-22T06:58:48+00:00"
+"last_checked": "2026-12-25T06:27:50+00:00",
+"last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
 "id": "ce8a03183bb6",
@@ -2298,11 +2351,11 @@
 "facts": {
 "duration": "Duration 1 – 4 years Part-time: 2 – 6 years"
 },
-"hash": "54ded1a0fd6031c2",
+"hash": "a602e1b63406a7a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
-"last_changed": "2026-12-22T06:58:48+00:00"
+"last_checked": "2026-12-25T06:27:50+00:00",
+"last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
 "id": "515568ee200f",
@@ -2324,11 +2377,11 @@
 "facts": {
 "duration": "Duration 1 – 3 years Part-time: 2 – 5 years"
 },
-"hash": "77c1318ca8d5b270",
+"hash": "0bfcc55d48a0a57c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
-"last_changed": "2026-12-22T06:58:48+00:00"
+"last_checked": "2026-12-25T06:27:50+00:00",
+"last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
 "id": "89e820e2afe8",
@@ -3364,7 +3417,7 @@
 "hash": "efcfae1113cd8716",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
@@ -3681,7 +3734,7 @@
 "hash": "45e3697b99d55230",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
@@ -3707,7 +3760,7 @@
 "hash": "044b90d47e4d2485",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
@@ -3731,7 +3784,7 @@
 "hash": "97bf5ec9a6c6cc8d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
@@ -3755,7 +3808,7 @@
 "hash": "292202295788dbe3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T06:58:48+00:00",
-"last_checked": "2026-12-22T06:58:48+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
@@ -5144,30 +5197,6 @@
 "first_seen": "2026-12-23T11:44:39+00:00",
 "last_checked": "2026-12-23T11:44:39+00:00",
 "last_changed": "2026-12-23T11:44:39+00:00"
-},
-{
-"id": "47de69ab0833",
-"url": "https://inos.umt.edu.my/a-story-of-perseverance-from-felda-settler-orphan-to-doctorate",
-"title": "A Story of Perseverance : From Felda Settler Orphan to Doctorate – INOS UMT",
-"uni": "I4405280465",
-"uni_name": "Institut Oseanografi dan Sekitaran",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Written by: Siti Tafzilmeriam Binti Sheikh Abdul Kadir",
-"facts": {
-"duration": "Nurulafifah Yahya, a 34-year-old from Felda Maokil, Johor, who studied marine science at Institute Oceanography and Environment (INOS), Universiti Malaysia Terengganu, has become the first woman from Felda Maokil in history to earn a doctorate."
-},
-"hash": "789168ca3ba6c345",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "2595dfd7042f",

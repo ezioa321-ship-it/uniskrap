@@ -76,11 +76,11 @@
 "facts": {
 "funding": "Applications for 2027-2028 Chevening Scholarships are now open!"
 },
-"hash": "d81dc4712c8ebe39",
+"hash": "13a5bbd98cc65c65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-22T07:03:47+00:00"
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "c0cfc7f7ea6c",
@@ -108,7 +108,7 @@
 "hash": "bfe8ad39f7d9bd6d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -133,7 +133,7 @@
 "hash": "6878b995d2eb405f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -155,7 +155,7 @@
 "hash": "cc6be7e7acb223b0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -290,7 +290,7 @@
 "hash": "2d6d3afd43cd8825",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -319,7 +319,7 @@
 "hash": "35d30fa64aaea8f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -346,7 +346,7 @@
 "hash": "553a769d75d53126",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -373,7 +373,7 @@
 "hash": "5eecf2e8f00b5940",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -404,7 +404,7 @@
 "hash": "892557b64ca32439",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -433,8 +433,68 @@
 "hash": "4de70193b9d6fc4c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "7f06cd1300c7",
+"url": "https://www.stu.edu.iq/en/admission-plan",
+"title": "Admission plan – الجامعة التقنية الجنوبية",
+"uni": "I4210145266",
+"uni_name": "Southern Technical University",
+"country": "IQ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"medicine",
+"business",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Southern Technical University – Unified Admission Plan College / Institute Morning Study Evening Study Admission Plan2025/2026 Actually Admitted2025/2026 Admission Plan2026/2027 Admission Plan2025/2026 Actually Admitted2025/2026 Admission Plan2026/2027 Technical Engineering College / Maysan 100 144 ",
+"facts": {
+"funding": "The First Conference for Scholarship Students of Southern Technical University"
+},
+"hash": "f469006dfc1ebaee",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "9ddcb0e96e6c",
+"url": "https://www.stu.edu.iq/en/graduate_programs/admission-criteria",
+"title": "Admission criteria – الجامعة التقنية الجنوبية",
+"uni": "I4210145266",
+"uni_name": "Southern Technical University",
+"country": "IQ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"medicine",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"1. Graduate studies admission criteria 2026-2027"
+],
+"summary": "1. Graduate studies admission criteria 2026-2027 2. Study leave instructions 3. University Service Law 4. Business paper. 5. Pledge 6. Postgraduate Studies Application Form 7.Interview form 8.Martyrs form 9.Prisoners form 10.Form for those affected 11. Graduate Studies Administration Guide",
+"facts": {
+"funding": "The First Conference for Scholarship Students of Southern Technical University"
+},
+"hash": "c49a62dd2470928c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "4477ebbf74c7",
@@ -459,7 +519,7 @@
 "hash": "6160cd5f5246d5bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -485,8 +545,30 @@
 "hash": "dff2cfb81f76d27b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "4da06b7a1694",
+"url": "https://nawroz.edu.krd/admissions/graduate",
+"title": "Graduate Admissions",
+"uni": "I4210146391",
+"uni_name": "Nawroz University",
+"country": "IQ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "fd20d0bfb5085f96",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T06:24:51+00:00",
+"last_checked": "2026-12-25T06:24:51+00:00",
+"last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
 "id": "8454d3a0a7e8",
@@ -679,7 +761,7 @@
 "hash": "d47406d09bb422c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -705,7 +787,7 @@
 "hash": "d81bde524f4c404c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -730,11 +812,11 @@
 "facts": {
 "funding": "The Ministry of Higher Education and Scientific Research has announced the availability of 25 scholarships at the University of Cambridge, UK, for Ph.D."
 },
-"hash": "b906d28818e803d9",
+"hash": "87c17960203fa8db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-22T07:03:47+00:00"
+"last_checked": "2026-12-25T06:27:50+00:00",
+"last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
 "id": "480417cfd784",
@@ -755,11 +837,11 @@
 "snippets": [],
 "summary": "Degree College Department specialization Language of study Available seats for program 1 Master College of Electronics Engineering Computer and Information Engineering Computer and Information Engineering English 2 2 Master College […]",
 "facts": {},
-"hash": "2b4bac62e49e9e66",
+"hash": "ed31a527b4867956",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-22T07:03:47+00:00"
+"last_checked": "2026-12-25T06:27:50+00:00",
+"last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
 "id": "7a9cb544cb6f",
@@ -784,11 +866,11 @@
 "facts": {
 "funding": "of Scholarships and Cultural Relations, said that the total scholarships awarded by the Chinese Fellowship Committee (CSC)) for the academic year 2020/2021 amounted to 13 grants."
 },
-"hash": "b2d46c43661d8cfc",
+"hash": "d56f752781002f07",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-22T07:03:47+00:00"
+"last_checked": "2026-12-25T06:27:50+00:00",
+"last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
 "id": "de88f02ae731",
@@ -813,7 +895,7 @@
 "hash": "33a7e9945d738472",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T06:27:50+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
