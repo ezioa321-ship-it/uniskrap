@@ -720,11 +720,11 @@
 "facts": {
 "funding": "Thông báo Học bổng Chính phủ Thụy Sĩ 2027 (Research Fellowship & PhD Scholarship)"
 },
-"hash": "05fde8dd8194ba60",
+"hash": "0aaa2107765d6b14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-23T19:18:42+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "8ebb8e1ed2ad",
@@ -749,11 +749,11 @@
 "facts": {
 "funding": "Các loại học bổng được cấp bao gồm: Học bổng Nghiên cứu khoa học (Research Fellowships), Học bổng Tiến sĩ (PhD Scholarships) và Học bổng Sau Tiến sĩ (Postdoctoral Scholarships)."
 },
-"hash": "15308c4245e4d46d",
+"hash": "736a8f424b79a02b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-23T19:18:42+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "743b1e9e9f25",
@@ -778,11 +778,11 @@
 "facts": {
 "funding": "Bằng tiếng Pháp : https://ares-ac.be/fr/bourses-de-formations-internationales-2027-2028"
 },
-"hash": "08d54b0ecbfebd68",
+"hash": "a1c740f285c99ff3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-23T19:18:42+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "8f5e28a75783",
@@ -810,7 +810,7 @@
 "hash": "8681e5e9710f4d47",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -1275,7 +1275,7 @@
 "hash": "5920351d929f6d1d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -1304,7 +1304,7 @@
 "hash": "99db95f237ed9369",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -1868,6 +1868,124 @@
 "first_seen": "2026-12-24T17:29:40+00:00",
 "last_checked": "2026-12-24T17:29:40+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
+},
+{
+"id": "59e2c874d585",
+"url": "https://vgu.edu.vn/academic-year-2026-2027",
+"title": "Academic year 2026-2027",
+"uni": "I8775707",
+"uni_name": "Vietnamese-German University",
+"country": "VN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Checklist for entry and start in Germany",
+"Academic year 2026-2027",
+"Academic year 2027-2028"
+],
+"summary": "",
+"facts": {
+"funding": "Scholarship Information"
+},
+"hash": "5cf633d06aee5bf3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "00d05382cbdc",
+"url": "https://vgu.edu.vn/academic-year-2027-2028",
+"title": "Academic year 2027-2028",
+"uni": "I8775707",
+"uni_name": "Vietnamese-German University",
+"country": "VN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Checklist for entry and start in Germany",
+"Academic year 2026-2027",
+"Academic year 2027-2028"
+],
+"summary": "",
+"facts": {
+"funding": "Scholarship Information"
+},
+"hash": "5cf633d06aee5bf3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "7204c407c741",
+"url": "https://vgu.edu.vn/admission/master-admission",
+"title": "Chương trình Thạc sĩ",
+"uni": "I8775707",
+"uni_name": "Vietnamese-German University",
+"country": "VN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Checklist for entry and start in Germany",
+"Năm học 2026-2027",
+"Năm học 2027-2028"
+],
+"summary": "",
+"facts": {
+"funding": "Scholarship Information"
+},
+"hash": "8260e3d2bc6aab56",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "bb827effc137",
+"url": "https://vgu.edu.vn/vi/admission/master-admission",
+"title": "Chương trình Thạc sĩ",
+"uni": "I8775707",
+"uni_name": "Vietnamese-German University",
+"country": "VN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Checklist for entry and start in Germany",
+"Năm học 2026-2027",
+"Năm học 2027-2028"
+],
+"summary": "",
+"facts": {
+"funding": "Scholarship Information"
+},
+"hash": "8260e3d2bc6aab56",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "5a2f704f9464",

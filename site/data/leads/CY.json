@@ -731,7 +731,7 @@
 "hash": "9600c97bcc703deb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -757,7 +757,7 @@
 "hash": "a538706b43ebbe93",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -861,11 +861,231 @@
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
-"id": "054f21558584",
-"url": "https://www.nup.ac.cy/doctoral-studies-unit",
-"title": "Doctoral Studies Unit – Neapolis University in Cyprus",
-"uni": "I4210122463",
-"uni_name": "Neapolis University Pafos",
+"id": "14b6049b8386",
+"url": "https://www.uclancyprus.ac.cy/postgraduate-course/master-of-laws-llm",
+"title": "Master of Laws LLM – UCLan Cyprus",
+"uni": "I4210108889",
+"uni_name": "University of Central Lancashire Cyprus",
+"country": "CY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"law",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"PROFESSOR OF EUROPEAN LAW AND REFORM (on leave of absence until October 2027)"
+],
+"summary": "The Department of Law of UCLan Cyprus is proud to offer the newly designed LLM Master of Laws. This postgraduate […]",
+"facts": {
+"funding": "Fees & Scholarships",
+"language": "Language of Instruction"
+},
+"hash": "28b5117a86b2fc7d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "b60c9a801a2d",
+"url": "https://www.uclancyprus.ac.cy/postgraduate-course/msc-computing",
+"title": "MSc Computing – UCLan Cyprus",
+"uni": "I4210108889",
+"uni_name": "University of Central Lancashire Cyprus",
+"country": "CY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"engineering",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Computing-related technologies, such as new mobile devices and applications, next-gen AI, and intelligent software, are changing the way we communicate, […]",
+"facts": {
+"funding": "Fees & Scholarships",
+"language": "Language of Instruction",
+"duration": "10 ECTS (20 UK CREDITS)"
+},
+"hash": "f289eb8b67b4cc68",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "4eaf46d87a8f",
+"url": "https://www.uclancyprus.ac.cy/postgraduate-course/msc-cybersecurity",
+"title": "MSc Cybersecurity – UCLan Cyprus",
+"uni": "I4210108889",
+"uni_name": "University of Central Lancashire Cyprus",
+"country": "CY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"30% Scholarships Available for January 2027"
+],
+"summary": "Available via Distance Learning. Cloud services, the Internet of Things, smart devices, artificial intelligence and wireless communications are now part […]",
+"facts": {
+"funding": "Fees & Scholarships",
+"language": "Language of Instruction",
+"duration": "10 ECTS (20 UK CREDITS)"
+},
+"hash": "5e23851b33b3f8e4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "108c46cad787",
+"url": "https://www.uclancyprus.ac.cy/postgraduate-course/msc-data-analytics",
+"title": "MSc Data Analytics – UCLan Cyprus",
+"uni": "I4210108889",
+"uni_name": "University of Central Lancashire Cyprus",
+"country": "CY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"30% Scholarships Available for January 2027"
+],
+"summary": "Also available as Distance Learning. Data Analytics is the science that allows decision makers to unveil new business insights by […]",
+"facts": {
+"funding": "Fees & Scholarships",
+"language": "Language of Instruction",
+"duration": "10 ECTS (20 UK CREDITS)"
+},
+"hash": "494d72602f0bf26c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "ce03e9e21269",
+"url": "https://www.uclancyprus.ac.cy/postgraduate-course/msc-forensic-psychology",
+"title": "MSc Forensic Psychology – UCLan Cyprus",
+"uni": "I4210108889",
+"uni_name": "University of Central Lancashire Cyprus",
+"country": "CY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences",
+"law",
+"humanities",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "The MSc Forensic Psychology is a unique programme designed to prepare students for numerous diverse or specific careers within the […]",
+"facts": {
+"funding": "Fees & Scholarships",
+"language": "Language of Instruction",
+"duration": "130 ECTS with Practical Year."
+},
+"hash": "eefdb63d0eef23b1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "02dcddba5bfa",
+"url": "https://www.uclancyprus.ac.cy/postgraduate-course/msc-sport-exercise-sciences",
+"title": "MSc Sport & Exercise Sciences – UCLan Cyprus",
+"uni": "I4210108889",
+"uni_name": "University of Central Lancashire Cyprus",
+"country": "CY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"nutrition",
+"humanities",
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "The MSc in Sport and Exercise Sciences is designed to develop students’ knowledge in the area of sport and exercise […]",
+"facts": {
+"funding": "Fees & Scholarships",
+"language": "Language of Instruction",
+"duration": "20 ECTS (40 UK CREDITS)"
+},
+"hash": "18d1c0845723cc94",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "0aaae61509ed",
+"url": "https://www.uclancyprus.ac.cy/postgraduate-course/msc-user-experience-design",
+"title": "MSc User Experience (UX) Design – UCLan Cyprus",
+"uni": "I4210108889",
+"uni_name": "University of Central Lancashire Cyprus",
+"country": "CY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business",
+"computer-science",
+"law"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Our MSc in User Experience (UX) Design is a unique postgraduate offering that stands as the sole MSc programme dedicated […]",
+"facts": {
+"funding": "Fees & Scholarships",
+"language": "Language of Instruction",
+"duration": "30 ECTS (60 UK CREDITS)"
+},
+"hash": "35abe8c7741de5f4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "b092e5895773",
+"url": "https://www.uclancyprus.ac.cy/vacancy/international-admissions-officer",
+"title": "International Admissions Officer – UCLan Cyprus",
+"uni": "I4210108889",
+"uni_name": "University of Central Lancashire Cyprus",
 "country": "CY",
 "kind": "admission",
 "degrees": [
@@ -873,24 +1093,22 @@
 ],
 "subjects": [
 "business",
-"social-sciences",
-"humanities",
 "law"
 ],
-"intake_2027": true,
+"intake_2027": false,
 "snippets": [
-"Call for Applications for Doctoral Candidates for the Winter Semester 2026–2027",
-"The Unit of Doctoral Studies of Neapolis University Pafos, announces a limited number of Doctoral Candidate positions for the academic year 2026-2027, which are distributed in the following subjects and more specifically:",
-"Letters of recommendation should be included in the application along with the other supporting documents or sent directly by the author(s) via e-mail: [email protected] [email protected] and until the same deadline.",
-"No supporting documents will be accepted after the above deadline."
+"Closing Date: November 12, 2025 12:00 am",
+"The closing date for applications is:"
 ],
-"summary": "The Doctoral Studies Unit provides a supportive and organized environment for conducting high-level doctoral research, offering guidance, resources,",
-"facts": {},
-"hash": "4f7ef68b8640587e",
+"summary": "As part of the expansion of our University’s successful activities, we are seeking to appoint an International Admissions Officer (Full […]",
+"facts": {
+"funding": "Fees & Scholarships"
+},
+"hash": "4f6997356e55bb51",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "a12aaab85169",
@@ -916,7 +1134,7 @@
 "hash": "f9ba92f82627afc1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -943,7 +1161,7 @@
 "hash": "104264188ca0a3cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -972,7 +1190,7 @@
 "hash": "20078d6fd62d7fbb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -1366,7 +1584,7 @@
 "hash": "0b5069d21c7ff614",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -1396,7 +1614,7 @@
 "hash": "e91621b1d0c41673",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -1425,7 +1643,7 @@
 "hash": "aa83f71e3ffde479",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -1453,7 +1671,7 @@
 "hash": "151d3ae1c24d4054",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -2217,7 +2435,7 @@
 "hash": "5310d550c3eb794b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -2241,7 +2459,7 @@
 "hash": "e112b3068222b1b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -2268,7 +2486,7 @@
 "hash": "8534baa86d489133",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -2297,7 +2515,7 @@
 "hash": "277e007ffbd07511",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -2325,7 +2543,7 @@
 "hash": "41b4eb05a9864d18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {

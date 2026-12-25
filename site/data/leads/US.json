@@ -1045,7 +1045,7 @@
 "hash": "667a74c024252b5d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1076,7 +1076,7 @@
 "hash": "6c6410e133df3074",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1102,7 +1102,7 @@
 "hash": "197612e1b459ba95",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1129,8 +1129,37 @@
 "hash": "372c43b22bfe4386",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "1a69618a9dc4",
+"url": "https://www.logan.edu/tuition/scholarships",
+"title": "Chiropractic & Health Sciences Scholarships",
+"uni": "I102499492",
+"uni_name": "Logan University",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [
+"Applications open each August, and winners are announced in November."
+],
+"summary": "Explore merit-based, incoming student, and endowed scholarships for Doctor of Chiropractic and health sciences students at Logan University.",
+"facts": {
+"funding": "Scholarship Opportunities",
+"tuition": "Standard bachelor's tuition is $500 per credit hour."
+},
+"hash": "0c58462c6a7bd66c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "9ab95d86a529",
@@ -1161,7 +1190,7 @@
 "hash": "84d232ce0eb36ca9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1875,7 +1904,7 @@
 "hash": "17d9482d09e53457",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2318,98 +2347,6 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
-"id": "9e245f315041",
-"url": "http://www.mountunion.edu/admission/tuition-and-aid/applying-for-financial-aid/cost-of-attendance",
-"title": "Cost of Attendance",
-"uni": "I106465526",
-"uni_name": "University of Mount Union",
-"country": "US",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"medicine",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Accelerated Bachelor of Nursing: 2026-2027 Semester Costs",
-"Doctor of Physical Therapy: 2026-2027 Semester Costs",
-"Master of Business Administration (MBA): 2026-2027 Semester Costs",
-"Master of Education (M.Ed.): 2026-2027 Semester Costs"
-],
-"summary": "The Cost of Attendance (COA), established by the Office of Student Financial Aid, is a reasonable cost for each program at the University of Mount Union.",
-"facts": {
-"duration": "Accelerated Bachelor of Nursing: 2026-2027 Semester Costs",
-"tuition": "Tuition ($800 per credit hour)"
-},
-"hash": "18ff5bbb75a2aedd",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "b2ad38f7e938",
-"url": "http://www.mountunion.edu/admission/tuition-and-aid/tuition",
-"title": "Tuition",
-"uni": "I106465526",
-"uni_name": "University of Mount Union",
-"country": "US",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"medicine",
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"2026-2027 Tuition and Fees for First-Time Undergraduate Students",
-"2027-2028 Tuition and Fees for First-Time Undergraduate Students",
-"2026-2027 Tuition and Fees for Returning Undergraduate Students",
-"2026-2027 Tuition and Fees for Summer Undergraduate Students"
-],
-"summary": "At the University of Mount Union, we do our utmost to ensure an ideal combination of high academic quality, competitive cost, a robust scholarship and financial aid program, and excellent preparation for success after graduation. Visit mountunion.edu to apply online today!",
-"facts": {
-"funding": "That’s why we do our utmost to ensure an ideal combination of high academic quality, competitive cost, a robust scholarship and financial aid program, and excellent preparation for success after graduation."
-},
-"hash": "cc753ac637aeec8f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "1e194219f8f7",
-"url": "http://www.mountunion.edu/admission/tuition-and-aid/tuition/tuition-payment-plans",
-"title": "Tuition Payment Plans",
-"uni": "I106465526",
-"uni_name": "University of Mount Union",
-"country": "US",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Mount Union has partnered with TouchNet to offer a variety of payment plans to assist with managing the cost of tuition and fees. Payment plans are an interest-free way to finance your college costs each semester.",
-"facts": {
-"tuition": "The enrollment fee is $45. What happens if I miss a payment?"
-},
-"hash": "8181b88211b57227",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
 "id": "c9a91225725a",
 "url": "https://loras.edu/admission",
 "title": "Our Programs – Dubuque, Iowa",
@@ -2656,7 +2593,7 @@
 "hash": "418ad5a9cc625185",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -2683,7 +2620,7 @@
 "hash": "8a37122107c03106",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -4858,6 +4795,52 @@
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
+"id": "ea718397ab39",
+"url": "https://www.asurams.edu/enrollment-management/admissions/graduate.php",
+"title": "Graduate",
+"uni": "I113508548",
+"uni_name": "Albany State University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "a73bdeb2e0c8e596",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "76c300afa736",
+"url": "https://www.cameron.edu/admissions/graduate",
+"title": "Graduate Students – Office of Admissions",
+"uni": "I113618177",
+"uni_name": "Cameron University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Choosing to pursue a graduate degree is a life-changing decision that will help you to achieve your personal and professional goals.",
+"facts": {},
+"hash": "4c40ed93e9925090",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "060905a29265",
 "url": "https://www.cameron.edu/admissions/graduate/faq",
 "title": "Frequently Asked Questions – Graduate Students",
@@ -4879,7 +4862,7 @@
 "hash": "87bee40866a73f8c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -4909,8 +4892,32 @@
 "hash": "2038b8fad0e6fab5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "69b1181a86d3",
+"url": "https://www.cameron.edu/catalog/graduate/admissions-academic-financial-student-services/admissions-information",
+"title": "Admissions & Financial Information – Graduate Catalog",
+"uni": "I113618177",
+"uni_name": "Cameron University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Students must submit an application for admission and official transcripts from all undergraduate and graduate institutions attended and pay an application fee.",
+"facts": {
+"duration": "The applicant has a minimum graduate GPA of 3.0 based upon a 4.0 scale in all graduate courses taken within the last 6 years."
+},
+"hash": "dbb5737a9a4470f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "34227c03334f",
@@ -5045,7 +5052,7 @@
 "hash": "c29cc6bcd2bcd5d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -5075,7 +5082,7 @@
 "hash": "656c8a2d2a76bfc8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -5102,7 +5109,7 @@
 "hash": "b70664c7a7cafeb5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -6408,8 +6415,30 @@
 "hash": "cd8a53814943801d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "a5b628da0782",
+"url": "https://www.ollusa.edu/admissions/graduate-admissions/admissions-team.html",
+"title": "Graduate Admissions Team",
+"uni": "I116480835",
+"uni_name": "Our Lady of the Lake University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Prospective students who need more information regarding graduate admissions should contact the Graduate admissions team members",
+"facts": {},
+"hash": "8cfa85e7c7bbd11e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "77eb79ada8d3",
@@ -6436,7 +6465,7 @@
 "hash": "20be082940e1dbb9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -8142,8 +8171,34 @@
 "hash": "82b29dd8417af3b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "d7ca4df2ba86",
+"url": "https://www.alaskapacific.edu/admissions-aid/financial-aid-scholarships/apu-scholarships",
+"title": "APU Scholarships List",
+"uni": "I119343350",
+"uni_name": "Alaska Pacific University",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admitted students can apply for most APU scholarships through one application, the OneApp. See the full list of APU scholarships.",
+"facts": {
+"funding": "APU Scholarships"
+},
+"hash": "64a1bef760064f95",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "6faad51b9b3d",
@@ -8964,7 +9019,7 @@
 "hash": "97d7c2f6d918a51d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -9084,11 +9139,11 @@
 "facts": {
 "funding": "Financial Aid and Scholarships"
 },
-"hash": "567fff15467fde9d",
+"hash": "c7f9c159d090b8d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "1ef464908b47",
@@ -9113,11 +9168,11 @@
 "facts": {
 "funding": "Home / Admissions / Resources / Financial Aid and Scholarships / Contact Financial Aid"
 },
-"hash": "5ff1064977b00b89",
+"hash": "b56aab19b62a8e18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "a8e7cc9ae2f8",
@@ -9145,11 +9200,11 @@
 "facts": {
 "funding": "Home / Admissions / Resources / Financial Aid and Scholarships / Applying for Financial Aid"
 },
-"hash": "dfc1838ed6053478",
+"hash": "d0077af328d67551",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "57ab534236ec",
@@ -9176,11 +9231,11 @@
 "facts": {
 "funding": "Home / Admissions / Resources / Financial Aid and Scholarships / Grants, Loans and Jobs"
 },
-"hash": "6122939c07a7ad87",
+"hash": "7f6bc659fe56dd0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "1af8b5ddbaeb",
@@ -9205,11 +9260,11 @@
 "facts": {
 "funding": "Home / Admissions / Resources / Financial Aid and Scholarships / Scholarships"
 },
-"hash": "a6f43e80a9bec5ef",
+"hash": "321a624f69e50605",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "8ddc29f9ede6",
@@ -9233,11 +9288,11 @@
 "facts": {
 "funding": "Home / Admissions / Resources / Financial Aid and Scholarships / Veterans Benefits"
 },
-"hash": "56f2d1434bd15339",
+"hash": "ee3b596c547574ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "4d83932caa0b",
@@ -9266,11 +9321,11 @@
 "duration": "Estimated per-term cost of attendance for the 2026-2027 year",
 "tuition": "Transcript fee $5 per transcript*"
 },
-"hash": "3ddb3bff4754f62a",
+"hash": "5bc61ab6f047713e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "1ce0f9e3c8c6",
@@ -9297,11 +9352,11 @@
 "funding": "Home / Admissions / Resources / Financial Aid and Scholarships / Federal Student Loan Changes for 2026-2027",
 "duration": "Student enrolled for two terms as of July 1, 2026"
 },
-"hash": "f557a5cacdd9a638",
+"hash": "d744e4d3e00382f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "34026f7a1214",
@@ -10548,7 +10603,7 @@
 "hash": "2052f156209d274f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -10575,8 +10630,80 @@
 "hash": "0c76ebb38c5f3bee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "6eb5b832add1",
+"url": "https://mercy.edu/admissions-aid/financial-aid/scholarships-grants/outside-scholarships",
+"title": "Outside Scholarships",
+"uni": "I125924841",
+"uni_name": "Mercy University",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The open application period for the 2025-2026 Completing the Dream Scholarship Program is currently closed.",
+"Please check back for updates on the 2026-2027 application.",
+"Deadline is May 15, 2026"
+],
+"summary": "Looking to learn more about scholarship opportunities? Check out this page to learn all of the scholarship offerings that Mercy University has to offer!",
+"facts": {
+"funding": "Outside Scholarships"
+},
+"hash": "23dc1706db9b3cf7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "1d24fb1a5578",
+"url": "https://mercy.edu/admissions-aid/graduate-admissions/applying-mercy-university",
+"title": "Graduate Student Application Process",
+"uni": "I125924841",
+"uni_name": "Mercy University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Looking to pursue a graduate degree? Explore the application process at Mercy University and discover the opportunities waiting for you. Apply today!",
+"facts": {},
+"hash": "9a12c569975dd57f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "cfa7266c20f7",
+"url": "https://www.mercy.edu/admissions-aid/graduate-admissions/applying-mercy-university",
+"title": "Graduate Student Application Process",
+"uni": "I125924841",
+"uni_name": "Mercy University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Looking to pursue a graduate degree? Explore the application process at Mercy University and discover the opportunities waiting for you. Apply today!",
+"facts": {},
+"hash": "9a12c569975dd57f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "2e8df028ba54",
@@ -12998,7 +13125,7 @@
 "hash": "ab3632fb6bcdf2e8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -13736,6 +13863,38 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "c586cd82a311",
+"url": "https://www.tamusa.edu/academics/college-of-graduate-studies/graduate-admissions.html",
+"title": "Graduate Admission",
+"uni": "I1335518801",
+"uni_name": "Texas A&M University – San Antonio",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"The application will not be accepted after deadline dates.",
+"Applications that are not completed by the deadline will not be processed for an admission decision for that application term and will be withdrawn by the university.",
+"Submit your application and required supporting documents by the deadline for your intended term.",
+"Review the application-deadline section of this page and confirm any program-specific deadlines before applying."
+],
+"summary": "Complete the online application for admission to Texas A&M University-San Antonio through the Graduate Application Portal:",
+"facts": {
+"tuition": "Applicants applying or reapplying to Texas A&M University-San Antonio are required to pay a non-refundable application fee of $49 ($69 for International Applicants).",
+"duration": "Scores are valid for five years."
+},
+"hash": "827166f941c03cf4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "013dd4587869",
 "url": "https://www.uml.edu/catalog/graduate/admissions/graduate-certificate-admissions.aspx",
 "title": "Graduate Certificate Admissions Policies – Graduate Programs & Policies",
@@ -13781,8 +13940,33 @@
 "hash": "42df6202c9ad9ca7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "20a78b1dc0db",
+"url": "https://snc.edu/admissions/tuition-and-fees",
+"title": "College Tuition and Fees",
+"uni": "I133937715",
+"uni_name": "St. Norbert College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "View undergraduate tuition, fees, room and board, and estimated costs at St. Norbert College. Learn about financial aid and affordability options.",
+"facts": {
+"funding": "This average financial aid package includes institutional scholarships and grants, as well as federal and external aid such as Pell Grants, SEOG and loans.",
+"duration": "Graduate on time: SNC has one of the best four-year graduation rates in the Midwest which means you can get into the job of dreams or grad school ahead of the graduates from other institutions"
+},
+"hash": "8f4ce6e13de90391",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "c18a1ae3b589",
@@ -13807,7 +13991,7 @@
 "hash": "a0e18f26f00e7b46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -13834,7 +14018,7 @@
 "hash": "3a33eda20e7e1f9e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -14648,7 +14832,7 @@
 "hash": "52115f5f28482eda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -15847,7 +16031,7 @@
 "hash": "05b87524f2765b5c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -15869,7 +16053,7 @@
 "hash": "f5071a78ae83bbd8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -15893,7 +16077,7 @@
 "hash": "833524116df1f13d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -16052,7 +16236,7 @@
 "hash": "79c260ad6f3c0993",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -16079,7 +16263,7 @@
 "hash": "0c6718fc4235b1d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -16114,7 +16298,7 @@
 "hash": "6e03e8da9c3e5c4a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -17365,7 +17549,7 @@
 "hash": "5ac2f4f16e08f701",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -17396,7 +17580,7 @@
 "hash": "8ca34811d7f77115",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -17427,7 +17611,7 @@
 "hash": "ab1861d16d5d1414",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -17457,7 +17641,7 @@
 "hash": "c1676ed43f934472",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -17487,7 +17671,7 @@
 "hash": "9aded96d0f9c030d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -17517,7 +17701,7 @@
 "hash": "4041579d19a5043a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -17544,7 +17728,7 @@
 "hash": "050a4601106daa4c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -17571,7 +17755,7 @@
 "hash": "2f840cfd8dd2f974",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -21300,7 +21484,7 @@
 "hash": "7cb85c5d80615dcd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -21321,11 +21505,11 @@
 "snippets": [],
 "summary": "Apply for graduate admission to LVC or sign up for graduate admission events. Fellowships available for select programs.",
 "facts": {},
-"hash": "cf56e669cf2b8a8d",
+"hash": "8e598fb6cc068503",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "eb084f1e189c",
@@ -21348,7 +21532,7 @@
 "hash": "01d7872bad8136fb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -22042,6 +22226,30 @@
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
+"id": "b0d90791e3fd",
+"url": "https://westminsteru.edu/admissions/graduate-admissions/graduate-experience.html",
+"title": "The Graduate Experience at Westminster University",
+"uni": "I156220630",
+"uni_name": "Westminster University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Advance your career, broaden your professional network, and experience growth with a graduate degree from Westminster University in Salt Lake City.",
+"facts": {},
+"hash": "497ce1c1c36aa013",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "d62e930dd5eb",
 "url": "https://westminsteru.edu/tuition-and-aid/tuition-and-fees/2021-22-graduate-tuition-and-fees.html",
 "title": "2021–22 Graduate Tuition and Fees",
@@ -22066,7 +22274,7 @@
 "hash": "fd6f843534ed4213",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -22094,7 +22302,7 @@
 "hash": "222fe30ee4973e10",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -22122,7 +22330,7 @@
 "hash": "e32731cb02937159",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -22150,7 +22358,7 @@
 "hash": "0a9e70ad5424a854",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -22178,7 +22386,7 @@
 "hash": "02d27f37425f06e4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -22206,7 +22414,7 @@
 "hash": "dc99f19432d0edbc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -23087,6 +23295,33 @@
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
+"id": "d04b3d7c01f9",
+"url": "https://www.nsula.edu/admissions/how-to-apply",
+"title": "How to Apply to NSU",
+"uni": "I157717896",
+"uni_name": "Northwestern State University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Apply for on-campus housing once applications open"
+],
+"summary": "Learn how to apply to Northwestern State University and take the next step towards your educational goals.",
+"facts": {
+"duration": "For over 140 years, Northwestern State University has empowered students from all walks of life to achieve their academic and professional goals.",
+"funding": "Discover scholarships, grants, loans, and resources to help fund your education."
+},
+"hash": "714997e8869357c2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "137de039d39c",
 "url": "https://www.nsula.edu/financial-aid/financial-aid-faq",
 "title": "Financial Aid FAQ",
@@ -23113,7 +23348,7 @@
 "hash": "dbeadadce9ffb8f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -23142,7 +23377,7 @@
 "hash": "50f9ed70ae3b7ea3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -23224,7 +23459,7 @@
 "hash": "378d0d01bda235a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -23249,7 +23484,7 @@
 "hash": "a9c5f6dc196ed79a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -23274,7 +23509,7 @@
 "hash": "ed66a70a088b0b73",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -27935,7 +28170,7 @@
 "hash": "bbd39e84958bd291",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -27961,7 +28196,7 @@
 "hash": "56c42499d11b62c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -27987,8 +28222,34 @@
 "hash": "adeb266867764b04",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "bcad526073e5",
+"url": "https://www.whitworth.edu/cms/academics/graduate-studies-in-business/mba/tuition-and-financial-aid",
+"title": "Tuition & Financial Aid",
+"uni": "I168046917",
+"uni_name": "Whitworth University",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "31 to help Whitworth students discover their purpose, pursue their calling and prepare for lives of service and leadership.",
+"facts": {
+"funding": "Scholarships and Grants"
+},
+"hash": "e6a0808f4174fee5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "aa8eed1ccfb8",
@@ -28013,7 +28274,7 @@
 "hash": "a044a1f13ca78352",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -28037,7 +28298,7 @@
 "hash": "4f2272050c8a9b75",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -28141,7 +28402,7 @@
 "hash": "c92f2b3727f4e7f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -28172,7 +28433,7 @@
 "hash": "a4754135929a4cec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -28197,7 +28458,7 @@
 "hash": "fe312861aee42ff3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -29007,8 +29268,8 @@
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
-"id": "fe6505e54082",
-"url": "https://www.endicott.edu/admission/graduate-admission/apply/doctoral-admission",
+"id": "09c064eee957",
+"url": "https://prod-cd.endicott.edu/admission/graduate-admission/apply/doctoral-admission",
 "title": "Doctoral Admission – Doctorate Degree Procedures",
 "uni": "I170384812",
 "uni_name": "Endicott College",
@@ -29029,13 +29290,13 @@
 "facts": {},
 "hash": "73c998708066a1f9",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
-"last_changed": "2026-12-23T02:40:10+00:00"
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
-"id": "17f9d9a68a51",
-"url": "https://www.endicott.edu/admission/graduate-admission/apply/masters-admission",
+"id": "7fff7efdb43c",
+"url": "https://prod-cd.endicott.edu/admission/graduate-admission/apply/masters-admission",
 "title": "Masters Degree Admission Procedures",
 "uni": "I170384812",
 "uni_name": "Endicott College",
@@ -29059,13 +29320,42 @@
 },
 "hash": "21e1158788a8f525",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
-"id": "a583b3c7f5cb",
-"url": "https://www.endicott.edu/admission/undergraduate-admission/tuition-financial-aid/financial-aid-forms",
+"id": "7a107b09387f",
+"url": "https://prod-cd.endicott.edu/admission/undergraduate-admission/tuition-financial-aid/financial-aid-faqs",
+"title": "Financial Aid FAQs",
+"uni": "I170384812",
+"uni_name": "Endicott College",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The College has a priority deadline of March 15, although we continue to make financial aid awards on a funds-available basis for students whose forms are received after March 15. The exception is that early decision applicants have a priority deadline of November 15. What should I do if my family's",
+"The majority of recipients are selected by our Scholarship Committee and no application is required; scholarships that require applications are posted every year in May with a deadline of June 1. All returning students are notified via email of these scholarships.",
+"Can I still receive financial aid after the priority deadline of March 15?",
+"Yes, students will still be considered for financial aid if they apply after the priority deadline, but it will be on a funds-available basis."
+],
+"summary": "Find answers to some of the most commonly asked questions about the financial aid process at Endicott College.",
+"facts": {
+"funding": "Merit-based Presidential Academic, Presidential Art, and Health Science Scholarships are determined by the Admission Office and are based upon a student's SAT/ACT scores, rank in class, GPA, and other outstanding qualities."
+},
+"hash": "09da31981f214f07",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "ace98a0630fa",
+"url": "https://prod-cd.endicott.edu/admission/undergraduate-admission/tuition-financial-aid/financial-aid-forms",
 "title": "Financial Aid Forms – Tuition & Financial Aid",
 "uni": "I170384812",
 "uni_name": "Endicott College",
@@ -29086,9 +29376,9 @@
 "facts": {},
 "hash": "d58c8dd58c80de13",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "ac61bc05dc7e",
@@ -32166,6 +32456,80 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "80824052336e",
+"url": "https://www.carthage.edu/admissions",
+"title": "Admission & Aid",
+"uni": "I176902721",
+"uni_name": "Carthage College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The deadline to apply for most undergraduate competitive scholarships is Dec."
+],
+"summary": "Your future starts at Carthage College. Explore scholarships, financial aid, campus visits, and a personalized admissions experience.",
+"facts": {
+"funding": "SCHOLARSHIPS & FINANCIAL ASSISTANCE"
+},
+"hash": "2f3e468ab351d10b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "ff00161efdcc",
+"url": "https://www.carthage.edu/admissions/apply",
+"title": "Apply to Carthage",
+"uni": "I176902721",
+"uni_name": "Carthage College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "See what’s next for you at Carthage College. Apply online now! You can apply anytime after you complete your junior year of high school.",
+"facts": {
+"funding": "Your guide to transferring to Carthage, from your application, to credit transfer, to scholarships and aid."
+},
+"hash": "28372e2a55e2bcef",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "76c5cfc74668",
+"url": "https://www.carthage.edu/admissions/contact-admissions",
+"title": "Contact Admissions",
+"uni": "I176902721",
+"uni_name": "Carthage College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Works with: All students starting in the spring; all students transferring to Carthage; adult undergraduate students; graduate education students"
+],
+"summary": "Questions about Carthage College? We’re here to help! Contact our admissions reps and staff for more information about the admissions process.",
+"facts": {},
+"hash": "e7e51e2bf347132a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "25d47d0988b5",
 "url": "https://www.molloy.edu/academics/schools/nursing-health-sciences/nursing/doctorate/nursing-phd/post-masters-phd",
 "title": "Post Masters to PhD",
@@ -33145,7 +33509,7 @@
 "hash": "d97495565cb31383",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -33621,7 +33985,7 @@
 "hash": "3a3a5977c9bbac33",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -33645,7 +34009,7 @@
 "hash": "fd6366b57332327e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -33671,7 +34035,7 @@
 "hash": "12d1c4960f286336",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -33697,7 +34061,7 @@
 "hash": "facd08b95865af4c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -34604,7 +34968,7 @@
 "hash": "5262f121f577566d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -34626,7 +34990,7 @@
 "hash": "99993d6476f233c8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -34648,7 +35012,7 @@
 "hash": "479f9526a80bdc65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -34678,7 +35042,7 @@
 "hash": "792d960ba33e3e43",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -34703,7 +35067,7 @@
 "hash": "c030a77197ece9b0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -34732,7 +35096,7 @@
 "hash": "05433b304f12bd94",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -34756,7 +35120,7 @@
 "hash": "a4f50df4dc9be588",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -34778,7 +35142,7 @@
 "hash": "d7dbad68f2d5593a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -37967,7 +38331,7 @@
 "hash": "f5ab33b7d27c52cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -37998,7 +38362,7 @@
 "hash": "a382140b99f81a83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -38024,7 +38388,7 @@
 "hash": "3c62a4a213601130",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -38142,6 +38506,61 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "02e828952796",
+"url": "https://www.alma.edu/admissions/apply",
+"title": "Free Online College Application Available",
+"uni": "I186589156",
+"uni_name": "Alma College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"What is the deadline for depositing at Alma?",
+"The National Deposit Deadline is May 1, but many families make college decisions during the winter."
+],
+"summary": "Apply to Alma College today using our free application form. Take a step toward an exceptional education at a leading liberal arts college located in Michigan.",
+"facts": {},
+"hash": "6f33e86449d0fd7a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "bec6cda7b14c",
+"url": "https://www.alma.edu/admissions/apply/international-students",
+"title": "International Students – A Global Community",
+"uni": "I186589156",
+"uni_name": "Alma College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"If the funds are from a fixed or term deposit account, the maturity or expiry date should be before your program start date.",
+"Application Deadline – We review applications on a rolling basis, but you are encouraged to apply by July 1 (fall semester) and November 1 (winter semester).",
+"Commitment Deadline – Submit your commitment deposit by May 1 to receive priority housing selections."
+],
+"summary": "Explore programs, support services, and resources designed for international students to thrive academically and socially.",
+"facts": {
+"duration": "We do not accept test scores that are more than two years old.",
+"language": "On an individual basis, we will waive the English proficiency requirement for applicants who have successfully earned a high school diploma at an international high school where the only language of instruction is English.",
+"funding": "Scholarships are a specific type of financial aid known as gift-aid that does not have to be repaid after graduation."
+},
+"hash": "51e506cebba14afb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "0fe4e7c91de9",
@@ -39664,7 +40083,7 @@
 "hash": "d26bc21aaf8e4861",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -39691,7 +40110,7 @@
 "hash": "0b59924396e8c913",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -39727,7 +40146,7 @@
 "hash": "031136092d5f10e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-20T05:25:42+00:00"
 },
 {
@@ -40972,7 +41391,7 @@
 "hash": "a86ee8ea3cbc8423",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -41004,7 +41423,7 @@
 "hash": "2e80d6de5e04ec58",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -41028,7 +41447,7 @@
 "hash": "b098a1f0e8edc9d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -41054,7 +41473,7 @@
 "hash": "03f87a01509fa078",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -41085,7 +41504,7 @@
 "hash": "4dfae726353e3ac5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -43203,7 +43622,7 @@
 "hash": "cb6554fb879385fb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -43232,7 +43651,7 @@
 "hash": "76b9a721a197741e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -43259,7 +43678,7 @@
 "hash": "52bc9ef5ce141aaa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -44386,7 +44805,7 @@
 "hash": "84bfeb8d19dfd186",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-23T02:40:10+00:00"
 },
 {
@@ -44423,7 +44842,7 @@
 "hash": "a0310210056e1f20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -44454,7 +44873,7 @@
 "hash": "12550e686021efa0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -44490,7 +44909,7 @@
 "hash": "fbfad2022aa4508d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -45617,11 +46036,11 @@
 "facts": {
 "funding": "With Bristol's low costs, federal and state financial aid, scholarships and more, an education at Bristol"
 },
-"hash": "85710e1625d271e2",
+"hash": "80e61120044770d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
-"last_changed": "2026-12-19T18:41:35+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "cf9471f7dabf",
@@ -45692,7 +46111,7 @@
 "hash": "973d9fd649bc000c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -45717,7 +46136,7 @@
 "hash": "7dcad1ab05841763",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -45740,8 +46159,55 @@
 "hash": "9c7d40deadffa578",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "df3b76206a7f",
+"url": "https://spalding.edu/admissions/transfer-admissions",
+"title": "Transfer Admissions",
+"uni": "I205353530",
+"uni_name": "Spalding University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Transfer to Spalding University with personalized support and a seamless credit transfer process to help you finish your degree.",
+"facts": {},
+"hash": "3ec2f6ccbd9ebf6a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "9b9d81efa864",
+"url": "https://spalding.edu/financial-aid/financial-aid-faq",
+"title": "Financial Aid FAQ",
+"uni": "I205353530",
+"uni_name": "Spalding University",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "We’ve compiled the top list of questions that we get from students about the financial aid process.",
+"facts": {
+"funding": "You can search for outside scholarships, private student loans or if you are a dependent student, a parent plus loan.",
+"duration": "The annual award is divided over 3 semesters instead of 2. It is recommended that you meet with your financial aid counselor if taking summer classes to ensure you will have enough aid for the entire financial aid year."
+},
+"hash": "58a8b8222ee410a6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "bf54842058e6",
@@ -45771,8 +46237,35 @@
 "hash": "9de718b08c4ed42f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "4588acf79bd5",
+"url": "https://spalding.edu/financial-aid/scholarships/outside-scholarships",
+"title": "Outside Scholarships",
+"uni": "I205353530",
+"uni_name": "Spalding University",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "By providing free resources to students, parents, counselors, and educators, we help you to plan and pay for college, find a career, and manage your money.",
+"facts": {
+"funding": "Outside Scholarships"
+},
+"hash": "83133445ea67ed9a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "595e9a9624da",
@@ -46407,62 +46900,6 @@
 "first_seen": "2026-12-18T17:41:00+00:00",
 "last_checked": "2026-12-23T02:40:10+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
-},
-{
-"id": "b290e41a0792",
-"url": "https://www.sbc.edu/admissions/apply",
-"title": "Apply",
-"uni": "I2125089",
-"uni_name": "Sweet Briar College",
-"country": "US",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Spring 2027 Admissions",
-"Planning to start in February?",
-"Application Deadline",
-"Enrollment Deposit Deadline"
-],
-"summary": "Apply to Sweet Briar College today and skip the application fee.",
-"facts": {
-"funding": "Scholarships, grants, federal financial aid, and Sweet Briar programs may significantly reduce your actual cost."
-},
-"hash": "1011852a7aa61c55",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "d733392b18ae",
-"url": "https://www.sbc.edu/admissions/apply/graduate",
-"title": "Graduate",
-"uni": "I2125089",
-"uni_name": "Sweet Briar College",
-"country": "US",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Application deadline for spring admission",
-"Application deadline for fall admission"
-],
-"summary": "Sweet Briar’s M.A.T. program provides a pathway toward teacher licensure while preparing you with the knowledge, practical skills, and professional experie...",
-"facts": {
-"funding": "Application Hub Visit Campus Scholarships & Aid Meet Your Counselor"
-},
-"hash": "6bfec0e1c8bd5058",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
 "id": "e5c4b422dc6c",
@@ -47243,6 +47680,77 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-25T06:24:51+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "c6ffe69da9a6",
+"url": "https://carrollu.edu/academics/graduate",
+"title": "Graduate Programs",
+"uni": "I22092394",
+"uni_name": "Carroll University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Learn about graduate programs in education, business and health sciences at Carroll University.",
+"facts": {},
+"hash": "e1458d867b001b35",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "6f56200362ac",
+"url": "https://carrollu.edu/admission/graduate-studies",
+"title": "Graduate Studies Admission",
+"uni": "I22092394",
+"uni_name": "Carroll University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Earn an advanced degree from Carroll University. View program-specific admission details, requirements and deadlines. Admissions counselors are here to help!",
+"facts": {},
+"hash": "0265cb9680c9bc09",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "54e3f1ebb286",
+"url": "https://carrollu.edu/admission/international",
+"title": "International Student Admission",
+"uni": "I22092394",
+"uni_name": "Carroll University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Information for students from outside the United States interested in getting a global education at Carroll University, Wisconsin's first four-year college.",
+"facts": {
+"duration": "Carroll University is a Pioneer—Wisconsin's first four-year institution of higher"
+},
+"hash": "b0fa52b67a1ae441",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "20ad6bce7a1e",
@@ -49428,6 +49936,60 @@
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
+"id": "fd8bd38e19a3",
+"url": "https://www.mcla.edu/admission-aid/financial-aid/financial-aid-graduate-programs.php",
+"title": "Financial Aid Graduate Programs",
+"uni": "I26321052",
+"uni_name": "Massachusetts College of Liberal Arts",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Students should confirm the current deposit amount and deadline"
+],
+"summary": "Financial aid for MCLA graduate students in the MBA, MEd and CAGS programs. Federal Direct Unsubsidized Loan eligibility, minimum enrollment requirements and current-year per-course tuition rates.",
+"facts": {},
+"hash": "7a5ab6988755d12b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "02b67339b578",
+"url": "https://www.mcla.edu/admission-aid/graduate-admission",
+"title": "Graduate Programs at MCLA – MBA, MEd & Leadership Academy with optional CAGS in Massachusetts",
+"uni": "I26321052",
+"uni_name": "Massachusetts College of Liberal Arts",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"apply by their junior year to be considered for the accelerated pathway."
+],
+"summary": "MCLA graduate programs for working professionals: MBA, M.Ed. (with and without licensure), and Leadership Academy with optional CAGS. Flexible scheduling at a public college in North Adams, Massachusetts.",
+"facts": {
+"duration": "MCLA offers an accelerated, one-year Master of Education (M.Ed.) program with second initial licensure in Moderate Disabilities."
+},
+"hash": "b0ab9ba495ee1039",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "31d24473e8f4",
 "url": "https://llu.edu/admissions-aid/graduate-admissions",
 "title": "Graduate Admissions",
@@ -50718,7 +51280,7 @@
 "hash": "ec8eb97b9b4b623c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -50740,7 +51302,7 @@
 "hash": "4868023153d956ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -50770,7 +51332,7 @@
 "hash": "aabae818d1277a24",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -51716,7 +52278,7 @@
 "hash": "e9dcfdc25955d062",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -51738,7 +52300,7 @@
 "hash": "b314ca618e258b35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -51919,7 +52481,7 @@
 "hash": "9daf3b090d4f63b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -52024,7 +52586,7 @@
 "hash": "db1b047b4c3cb29c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -52463,7 +53025,7 @@
 "hash": "20f45847e9200147",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -52491,7 +53053,7 @@
 "hash": "32ac35ce1243a0e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -52570,11 +53132,11 @@
 "facts": {
 "funding": "Institutional Scholarships & Grants: Many universities are pivoting to offer more merit-based and need-based internal aid to help offset the new federal limits."
 },
-"hash": "7521700ebb7ec514",
+"hash": "df183666e60a9a94",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "50afd7fa5270",
@@ -52602,11 +53164,11 @@
 "facts": {
 "funding": "Tuition & Scholarships"
 },
-"hash": "4e9e99ab3599b822",
+"hash": "4262d8c9ad615a55",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "49b35e591bad",
@@ -52633,11 +53195,11 @@
 "facts": {
 "funding": "We provide a robust financial assistance program for our undergraduate and graduate students, consisting of institutional scholarships, state and federal financial aid, federal work-study opportunities, loans, and military benefits."
 },
-"hash": "0f8fa9a51d781c09",
+"hash": "4a76391b4a4c9893",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "b2a48581bd03",
@@ -52666,11 +53228,11 @@
 "duration": "Master of Architectural Studies (5+1) 1-Year Program: A 5-year Bachelor of Architecture degree is required.",
 "funding": "Financial Aid & Scholarships"
 },
-"hash": "0c16a502ede1c42f",
+"hash": "1a954680a1d3c828",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "4a80be768f9e",
@@ -52697,11 +53259,11 @@
 "facts": {
 "funding": "Financial Aid & Scholarships"
 },
-"hash": "55b2d7be53d5d62a",
+"hash": "32886f4727c54c5d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "eea069bd7ee0",
@@ -52728,11 +53290,11 @@
 "facts": {
 "funding": "NewSchool and AIA San Diego Announce New Graduate Architecture Scholarship"
 },
-"hash": "05c9486707f8116a",
+"hash": "8d8969f3b2f412d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "a8e4c5b02edf",
@@ -53155,7 +53717,7 @@
 "hash": "6012101e1f5d1080",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -53185,7 +53747,7 @@
 "hash": "51998da3142ba461",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -53211,7 +53773,7 @@
 "hash": "44af1b9d7c78c4be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -53237,7 +53799,7 @@
 "hash": "7248910d7fb7db9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -53266,7 +53828,7 @@
 "hash": "da52858300c6eb05",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -53530,7 +54092,7 @@
 "hash": "2dd3746545d451d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -53557,7 +54119,7 @@
 "hash": "6f9c0e57ec43fcea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -53581,7 +54143,7 @@
 "hash": "32ddcbc4eacd986a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -53607,7 +54169,7 @@
 "hash": "a7ad2178688983a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -53629,7 +54191,7 @@
 "hash": "689e004d618d48c0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -53809,7 +54371,7 @@
 "hash": "46176830e562108b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -53833,7 +54395,7 @@
 "hash": "316678bbaef15645",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -55599,7 +56161,7 @@
 "hash": "7c3f4c8e66e8c4dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -55771,7 +56333,7 @@
 "hash": "b0cf95ab6466cbf8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -56681,7 +57243,7 @@
 "hash": "08d07e0d43a187b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -56709,7 +57271,7 @@
 "hash": "48d25857f2e73e50",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -56740,7 +57302,7 @@
 "hash": "39f159b962d7d9b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -56771,7 +57333,7 @@
 "hash": "f98767b1808cd998",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -56795,11 +57357,11 @@
 "funding": "of AAC students receive an entrance scholarship",
 "duration": "Over the last 10 years, 92% of graduates from the MAAE program have started working in their field before they graduate."
 },
-"hash": "50bc7e5e9a7e4466",
+"hash": "83ad5b34b7b85ea4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
-"last_changed": "2026-12-22T16:05:53+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "9eab22f70f1f",
@@ -56821,11 +57383,11 @@
 "facts": {
 "funding": "Entrance scholarships are awarded to every student who is accepted into our program."
 },
-"hash": "270a1d754a9dc050",
+"hash": "c623bcfc231d9033",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
-"last_changed": "2026-12-22T16:05:53+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "6bdd914e6e1a",
@@ -56849,11 +57411,11 @@
 "facts": {
 "duration": "This two-year undergrad degree combines Liberal Arts and Studio coursework in the practice of graphic design."
 },
-"hash": "a9c5b0ef6fc55a30",
+"hash": "f2cd16816832af91",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
-"last_changed": "2026-12-22T16:05:53+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "383ce616266a",
@@ -56876,11 +57438,11 @@
 "duration": "For more than 157 years, AAC has created a legacy of artists who are shaping culture, challenging ideas, and building creative lives through their practice.",
 "funding": "discuss scholarships and financial aid"
 },
-"hash": "988d3257b3103e15",
+"hash": "84417416b8fd6c2c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
-"last_changed": "2026-12-22T16:05:53+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "2981d3c0442b",
@@ -56901,11 +57463,11 @@
 "snippets": [],
 "summary": "Information for teachers to let them know if their art student is a good fit for the Art Academy of Cincinnati.",
 "facts": {},
-"hash": "a456c15504e305fd",
+"hash": "412703fb192e9ee8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
-"last_changed": "2026-12-22T16:05:53+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "dc04edf80786",
@@ -56928,11 +57490,11 @@
 "funding": "Transfer students from The Modern College of Design are guaranteed comprehensive scholarship opportunities up to $30,000 per academic year based on:",
 "duration": "A one-semester housing grant (valued at $4,150) for use in AAC student loft housing for eligible transfer students who are accepted and enroll at the Art Academy of Cincinnati for the Fall 2026 semester."
 },
-"hash": "cd9e761d2aec2c47",
+"hash": "8994ba19e166ef0f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
-"last_changed": "2026-12-22T16:05:53+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "83e0ec542185",
@@ -56954,11 +57516,11 @@
 "facts": {
 "duration": "AAC reserves the right to decline credits that are more than 10 years old unless a degree has been awarded."
 },
-"hash": "963e34e0781a190d",
+"hash": "2737ee82efd66442",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
-"last_changed": "2026-12-22T16:05:53+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "3d109d797254",
@@ -56980,11 +57542,11 @@
 "facts": {
 "funding": "UArts AAC entrance scholarship guaranteed for all transfers."
 },
-"hash": "cccc9d3ea5c550fe",
+"hash": "1748623646e52c97",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
-"last_changed": "2026-12-22T16:05:53+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "9d74864a34e1",
@@ -58353,7 +58915,7 @@
 "hash": "2eeae4fe12997ed4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -58381,7 +58943,7 @@
 "hash": "3b3a1908e471c8e4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -58407,7 +58969,7 @@
 "hash": "4701a5ce773bbbd7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -58432,7 +58994,7 @@
 "hash": "3ebd642699f14189",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -58457,7 +59019,7 @@
 "hash": "80b375fb8e30e224",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -58927,7 +59489,7 @@
 "hash": "bc81446790ae0fce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -59427,7 +59989,7 @@
 "hash": "4863e2be55ab275c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -59457,7 +60019,7 @@
 "hash": "b2926e8d471549f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -59880,7 +60442,7 @@
 "hash": "7fcb3cca67907020",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -59907,7 +60469,7 @@
 "hash": "33cd37d50b88ce04",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -59933,7 +60495,7 @@
 "hash": "08662b455652bc8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -59963,7 +60525,7 @@
 "hash": "ff29e9799d90ab71",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -60346,7 +60908,7 @@
 "hash": "7c461afd4cb59b32",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -60622,7 +61184,7 @@
 "hash": "1b6049b20179190b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -60931,11 +61493,11 @@
 "duration": "Students must have attended a Minnesota high school for at least three years, graduated from a Minnesota high school or earned a GED in Minnesota, register with the U.S.",
 "funding": "Minnesota Indian Scholarship"
 },
-"hash": "0f5b90f5915c3b3e",
+"hash": "3ae3a721cd01d654",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "ca1403de5318",
@@ -61934,7 +62496,7 @@
 "hash": "67d6219c312984af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -62249,7 +62811,7 @@
 "hash": "c9d00ccd7e78e498",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -62282,7 +62844,7 @@
 "hash": "4e8b6b145d53b8a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -62374,7 +62936,7 @@
 "hash": "0cf73ec10c1957c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -62398,7 +62960,7 @@
 "hash": "91a1cf03390e3b20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62427,7 +62989,7 @@
 "hash": "08eebcd46e6f6754",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-20T05:25:42+00:00"
 },
 {
@@ -62455,7 +63017,7 @@
 "hash": "7ba31d58649983fe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62484,7 +63046,7 @@
 "hash": "8af1f905af96025e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62510,7 +63072,7 @@
 "hash": "eee37419900f3d96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62541,7 +63103,7 @@
 "hash": "12073fbe8247d6f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -62623,7 +63185,7 @@
 "hash": "442d2e2ee348d18e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -62710,6 +63272,83 @@
 "first_seen": "2026-12-21T15:44:25+00:00",
 "last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
+},
+{
+"id": "e9772bbfe554",
+"url": "https://www.gordon.edu/admissions",
+"title": "Admissions & Enrollment",
+"uni": "I305130695",
+"uni_name": "Gordon College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Reach out to us to learn more about the Gordon College admissions process. As a top Christian college, Gordon will help you be known, grown and prepared.",
+"facts": {
+"funding": "Gordon College does not discriminate on the basis of race, color, national or ethnic origin in administration of its educational policies, admissions policies, scholarship and loan programs, and athletic and other school-administered programs."
+},
+"hash": "b42b09d88094cf6a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "45089b322501",
+"url": "https://www.gordon.edu/admissions/apply",
+"title": "Top Christian College",
+"uni": "I305130695",
+"uni_name": "Gordon College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Apply by any admission deadline and receive your admission decision, merit scholarship award, and financial aid package within two weeks of completing your application and FAFSA.",
+"Apply by November 1",
+"Apply by November 15",
+"Apply by December 15"
+],
+"summary": "Gordon College is New England's top Christian college, located on the North Shore of Boston in Wenham, MA.",
+"facts": {
+"funding": "Apply by any admission deadline and receive your admission decision, merit scholarship award, and financial aid package within two weeks of completing your application and FAFSA."
+},
+"hash": "3188f0a5770e638d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "a42d29e41891",
+"url": "https://www.gordon.edu/admissions/request-info",
+"title": "Information Request",
+"uni": "I305130695",
+"uni_name": "Gordon College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Use the forms below to get in touch with Gordon College. Let us know what you're interested in and our counselors will be happy to answer your questions!",
+"facts": {},
+"hash": "06c90a94e65a8233",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "40005574ae51",
@@ -62913,7 +63552,7 @@
 "hash": "bed273d729912c78",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -62936,11 +63575,11 @@
 "facts": {
 "funding": "Scholarships and Grants"
 },
-"hash": "901db67aa36540cd",
+"hash": "36fb00741a464e79",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "7cc3b6d836e9",
@@ -62962,11 +63601,11 @@
 "tuition": "Active duty students and their spouses are eligible to have their graduate tuition rate reduced to $275 per credit hour.",
 "duration": "Two-, three- and four-year scholarship options based on the time remaining to complete your degree"
 },
-"hash": "2c6908dd842a4288",
+"hash": "b7e716e17a9f1089",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "a0c5f070772b",
@@ -62995,7 +63634,7 @@
 "hash": "aad9b97c9ba28af9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-23T02:40:10+00:00"
 },
 {
@@ -63023,7 +63662,7 @@
 "hash": "42bd59d50c143e8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -63346,7 +63985,7 @@
 "hash": "bdfdc9c04f4d199a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -63373,7 +64012,7 @@
 "hash": "d29a3167813e5783",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -63400,7 +64039,7 @@
 "hash": "4978b798b3787040",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -63426,7 +64065,7 @@
 "hash": "e47caec74870666e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -63448,7 +64087,7 @@
 "hash": "b3124b287d0a332d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -63472,7 +64111,7 @@
 "hash": "31ab4b3ab6e41bee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -63494,7 +64133,7 @@
 "hash": "cd41697fd674f928",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -63516,7 +64155,7 @@
 "hash": "dbe5baab1fbadc4e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -63937,7 +64576,7 @@
 "hash": "0811dd29d1afdfa1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -63970,7 +64609,7 @@
 "hash": "75e0d11f24d7372e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -64002,7 +64641,7 @@
 "hash": "d7f6ab209ac708cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -64031,7 +64670,7 @@
 "hash": "4927c029c7ae5969",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -64084,11 +64723,11 @@
 "facts": {
 "funding": "Scholarship Reimagined: A Scholarship of Teaching and Learning (SoTL) Program for ACM Faculty and Staff"
 },
-"hash": "50bf3c19461fcf2b",
+"hash": "9efecd6220f6e721",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "260190c4ff37",
@@ -64113,11 +64752,11 @@
 "facts": {
 "duration": "Funding for two years of each fellow’s salary and benefits;"
 },
-"hash": "7084d2e40d2e2ea5",
+"hash": "3bdc1dce576cc812",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "6546ea8451be",
@@ -64150,7 +64789,7 @@
 "hash": "0c6647fb9eb8ae97",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -64351,7 +64990,7 @@
 "hash": "ee9c9e717b2b4655",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -64637,8 +65276,30 @@
 "hash": "5c89186e443e3357",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "30801666525d",
+"url": "https://www.husson.edu/admissions/graduate-professional-admissions/criminal-justice-admissions",
+"title": "Criminal Justice Administration",
+"uni": "I32208735",
+"uni_name": "Husson University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Graduate admissions for Husson University's Criminal Justice program.",
+"facts": {},
+"hash": "11ee135cf31108d3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "ee096a0cbeb6",
@@ -64665,8 +65326,38 @@
 "hash": "621dc141bf0b6824",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "e73efccedd4e",
+"url": "https://www.husson.edu/admissions/graduate-professional-admissions/pt-admission",
+"title": "Physical Therapy Graduate Admissions",
+"uni": "I32208735",
+"uni_name": "Husson University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Completed PTCAS applications will be reviewed starting in September and will continue until the class is full.",
+"Official transcripts showing evidence of completion of a Bachelor's degree must be sent to Husson's Graduate Admissions Office by the program's start date in July."
+],
+"summary": "Explore admissions requirements for Husson University's graduate physical therapy programs. Learn about the application process, deadlines, and more.",
+"facts": {
+"duration": "Graduate student applicants applying for entry into the three-year DPT program must apply online through PTCAS, the Central Application Service for Physical Therapy programs."
+},
+"hash": "bcd501baa97b3046",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "04cbadc90536",
@@ -65170,7 +65861,7 @@
 "hash": "613cc8f6c18eaec0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -66087,7 +66778,7 @@
 "hash": "c1635983e9384517",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -66111,8 +66802,30 @@
 "hash": "13bafac3c49047b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "d3a0cb4543c8",
+"url": "http://www.wi.edu/admission-faq",
+"title": "Admission Frequently Asked Questions",
+"uni": "I33943759",
+"uni_name": "Wright Institute",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Founded in 1968 by the distinguished psychologist Nevitt Sanford, The Wright Institute is a graduate school of psychology in Berkeley, California.",
+"facts": {},
+"hash": "ff365551ef060bb2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "603c4dc0c120",
@@ -66143,7 +66856,7 @@
 "hash": "036faf532703d28a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -66174,7 +66887,7 @@
 "hash": "32505288dbee19e6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -66198,7 +66911,7 @@
 "hash": "349adbd165c82a45",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -66222,7 +66935,7 @@
 "hash": "f1a10b42589c1805",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -66371,7 +67084,7 @@
 "hash": "2acab96b86fdb8aa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -66637,7 +67350,7 @@
 "hash": "6e2802746001034d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -66666,7 +67379,7 @@
 "hash": "9493f9c4bd7154fb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -66828,7 +67541,7 @@
 "hash": "fb12d344f57d2aac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -66858,7 +67571,7 @@
 "hash": "d5c16a3833f8acd0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -66889,7 +67602,7 @@
 "hash": "0612b917bd28244b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -66916,7 +67629,7 @@
 "hash": "30f4035d597f08cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -66944,7 +67657,7 @@
 "hash": "d580e35f8feca800",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -67149,7 +67862,7 @@
 "hash": "2e8572866ef729ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -67179,8 +67892,33 @@
 "hash": "612703fb3ff6d1c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "11c19c10df7d",
+"url": "https://www.ciis.edu/admissions-and-financial-aid/admissions-events-calendar",
+"title": "Admissions Event Calendar",
+"uni": "I35778689",
+"uni_name": "California Institute of Integral Studies",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Visit our Admissions-specific calendar for all of our upcoming in-person and online events coordinated and hosted by the Admissions department at CIIS.",
+"facts": {},
+"hash": "b9fc14efff427647",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "b33aef7ef6e6",
@@ -67212,7 +67950,7 @@
 "hash": "8d304588fbfa773a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -67247,7 +67985,7 @@
 "hash": "bb7915313f711e1a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -67278,7 +68016,7 @@
 "hash": "f058fcbd3796bd42",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -67895,7 +68633,7 @@
 "hash": "8b30dec4309c31dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -67946,7 +68684,7 @@
 "hash": "34182d98985f9fab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -67971,8 +68709,33 @@
 "hash": "c993060505a309df",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "f3e006ff4d39",
+"url": "https://www.ycp.edu/admissions/graduate-admissions/graduate-program-tuition-discounts/pa-partnership",
+"title": "Commonwealth of Pennsylvania Partnership",
+"uni": "I37693276",
+"uni_name": "York College of Pennsylvania",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "York College partners with the Commonwealth of Pennsylvania and the Department of the Auditor General to offer employees within approved agencies and their families valuable tuition discounts.",
+"facts": {
+"duration": "For Dependents: Full-time undergraduate students who are dependents of Commonwealth employees are eligible for a $6,000 per year tuition discount on four-year degree programs.",
+"funding": "Apply to York College today and submit your Scholarship Universe application to receive exclusive tuition discounts for Commonwealth employees and their families.Graduate AdmissionsUndergraduate Admissions"
+},
+"hash": "34a57e714ac785aa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "20a154624127",
@@ -68914,6 +69677,30 @@
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
+"id": "a2f85a437d0b",
+"url": "https://www.westminster.edu/admissions/graduate.cfm",
+"title": "Graduate Admissions / Admissions & Aid / Westminster College",
+"uni": "I40189715",
+"uni_name": "Westminster College - Pennsylvania",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "See all course offerings from Westminster College’s graduate school, located in PA, including a Master’s of Education and more.",
+"facts": {
+"duration": "Westminster College Graduate School has awarded graduate degrees for over 75 years, preparing students to become leaders in their professions."
+},
+"hash": "be5dd4046d7a9f53",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "5e44020abfcf",
 "url": "https://www.newhaven.edu/admissions/financial-aid/graduate/apply/index.php",
 "title": "Apply for Graduate Financial Aid",
@@ -69659,7 +70446,7 @@
 "hash": "b8820396dc0d9425",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T02:40:10+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -69694,36 +70481,6 @@
 "first_seen": "2026-12-17T23:53:25+00:00",
 "last_checked": "2026-12-23T02:40:10+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "a3ecc79380fa",
-"url": "http://www.roanoke.edu/admissions/graduate_student_admissions",
-"title": "Graduate Student Admissions",
-"uni": "I41833579",
-"uni_name": "Roanoke College",
-"country": "US",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"social-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"January 12, 2027",
-"February 16, 2027"
-],
-"summary": "Roanoke offers graduate programs that each have their own admissions requirements and deadlines. Learn more!",
-"facts": {
-"duration": "Learn how our two-year master’s program can help you build your research skills, grow professionally and prepare for your next chapter."
-},
-"hash": "3d38c159e7e46858",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-18T18:28:51+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
 "id": "efc6e1716d66",
@@ -70092,7 +70849,7 @@
 "hash": "a2a64ff17a44f63f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -70119,7 +70876,7 @@
 "hash": "44ccef1530bf8a79",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -70146,7 +70903,7 @@
 "hash": "1fb7593e5f80a8cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -70170,7 +70927,7 @@
 "hash": "b226ab56156e2e0e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -70194,7 +70951,7 @@
 "hash": "2792867bc2d36c53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -70223,7 +70980,7 @@
 "hash": "d13021ef4de3c4d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -70248,7 +71005,7 @@
 "hash": "81a7269281237ea4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -70275,7 +71032,7 @@
 "hash": "9e17118a07cbe8bc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -70537,7 +71294,7 @@
 "hash": "f9b1ed94643421eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -70562,11 +71319,11 @@
 "duration": "Approval from the University is required to enroll in more than 12 semester credits per semester (two 8-week terms).",
 "tuition": "$.00 x tuition charge rounded to the nearest $1000"
 },
-"hash": "bb2c6f22a4eea8bb",
+"hash": "2b2667c725bce2bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
-"last_changed": "2026-12-22T16:05:53+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "f209b2252538",
@@ -70588,11 +71345,11 @@
 "facts": {
 "duration": "5 months 27 days"
 },
-"hash": "61cb38b004c17412",
+"hash": "efddd344b0786067",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
-"last_changed": "2026-12-22T16:05:53+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "28d457ca518f",
@@ -70621,7 +71378,7 @@
 "hash": "3689f05c0191cb42",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -70646,7 +71403,7 @@
 "hash": "044abde5f72c41d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -70673,7 +71430,7 @@
 "hash": "e0c96bb6cb88380a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -70727,7 +71484,7 @@
 "hash": "62f8b9231f0deae0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -70759,7 +71516,7 @@
 "hash": "eb9795999a633079",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -70787,7 +71544,7 @@
 "hash": "5b6f5c4cb0008cc4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -72056,7 +72813,7 @@
 "hash": "2d2f815881f0f128",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -72082,7 +72839,7 @@
 "hash": "0337462f856c148a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -72109,7 +72866,7 @@
 "hash": "d1dcc600c9f412f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -72134,7 +72891,7 @@
 "hash": "2ccdeb0301ad34c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -72264,11 +73021,11 @@
 "facts": {
 "duration": "Have taken and passed the Wonderlic (SLE) exam within the past five years*"
 },
-"hash": "6422bad1446ece75",
+"hash": "32b2e4c9d39aa288",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
-"last_changed": "2026-12-22T21:39:18+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "2763aaa37db4",
@@ -72292,11 +73049,11 @@
 "facts": {
 "funding": "Sallie Mae Scholarship Search"
 },
-"hash": "f86214e2c397872c",
+"hash": "f184ca30bc4d4e2b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
-"last_changed": "2026-12-22T21:39:18+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "8422217615c9",
@@ -72321,11 +73078,11 @@
 "duration": "It is a two-term course.",
 "funding": "Scholarships and Financial Aid"
 },
-"hash": "627e90a3cfb9224a",
+"hash": "f7547e8a4508bb49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
-"last_changed": "2026-12-22T21:39:18+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "09a8d035936f",
@@ -72720,7 +73477,7 @@
 "hash": "1f34609a98aaebc0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -72747,7 +73504,7 @@
 "hash": "0e86a9842018a141",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -72774,7 +73531,7 @@
 "hash": "cdd52e5fc066647e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -72799,7 +73556,7 @@
 "hash": "70d365a56033f0a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -72826,7 +73583,7 @@
 "hash": "75582e943072fc91",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -72882,11 +73639,11 @@
 "facts": {
 "funding": "The American Theatre Wing launches applications for its 10th year of University Scholarships – established for high school seniors from populations historically underrepresented in the theatre industry."
 },
-"hash": "556284dc36bfddcb",
+"hash": "d8b05df5a6508556",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
-"last_changed": "2026-12-22T16:05:53+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "518b7a7131e5",
@@ -74040,7 +74797,7 @@
 "hash": "faccb6699ba36092",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74064,7 +74821,7 @@
 "hash": "7c99cdcec4509830",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74086,7 +74843,7 @@
 "hash": "39ebbff927729c5c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74164,7 +74921,7 @@
 "hash": "9ed77b652a7e0f5b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -74189,7 +74946,7 @@
 "hash": "7adbd448192289a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -74216,7 +74973,7 @@
 "hash": "a1aad6b31e6e49c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -74242,7 +74999,7 @@
 "hash": "5c3829c54fbe69b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -74371,7 +75128,7 @@
 "hash": "1a10337f50b00568",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -74591,7 +75348,7 @@
 "hash": "2bfc32c57ed2205a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74621,7 +75378,7 @@
 "hash": "db1059f08671619e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74782,7 +75539,7 @@
 "hash": "18a1474a10d4a04d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74812,7 +75569,7 @@
 "hash": "c16aeed77743aef2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74840,7 +75597,7 @@
 "hash": "d405e3213b35669e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74872,7 +75629,7 @@
 "hash": "370df23200661eb6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74899,7 +75656,7 @@
 "hash": "0b21c71fe0bdb028",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74929,7 +75686,7 @@
 "hash": "c16aeed77743aef2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74962,7 +75719,7 @@
 "hash": "6a12db36b7e0eee9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -74987,7 +75744,7 @@
 "hash": "5b44369965bea9a4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -75015,7 +75772,7 @@
 "hash": "e49e71a7834669c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -75043,7 +75800,7 @@
 "hash": "04cb0fee843d2590",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -75071,7 +75828,7 @@
 "hash": "91797312484eec3a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -75096,7 +75853,7 @@
 "hash": "e83e3cc70da475e1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -75124,7 +75881,7 @@
 "hash": "c81fc1723508afa1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -75622,7 +76379,7 @@
 "hash": "d9a6c13068b7b722",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -75650,7 +76407,7 @@
 "hash": "221ed12151c44808",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -75876,7 +76633,7 @@
 "hash": "d7bfc2a7bcc7de3c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -76241,7 +76998,7 @@
 "hash": "7770bfd997a8339c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -76271,7 +77028,7 @@
 "hash": "4793930fc172cb50",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -76300,7 +77057,7 @@
 "hash": "604b54fd38071cf1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -76326,7 +77083,7 @@
 "hash": "40f3a01fcfda94a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -76351,7 +77108,7 @@
 "hash": "c263fbe35f15af3c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -76399,7 +77156,7 @@
 "hash": "7498c2dc50553d00",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -76423,7 +77180,7 @@
 "hash": "82a6b9c050487e71",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -76450,7 +77207,7 @@
 "hash": "232348ce4a182c36",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -76472,7 +77229,7 @@
 "hash": "0cdec56db8898afd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -76895,7 +77652,7 @@
 "hash": "6bef2680f8f35b65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -76922,7 +77679,7 @@
 "hash": "23fcc8e18b54b0c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -77005,7 +77762,7 @@
 "hash": "0d6cbe5cf01eb12e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -77032,7 +77789,7 @@
 "hash": "94a27f51551ae6c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -77056,7 +77813,7 @@
 "hash": "520d285a7286d7e4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -77087,7 +77844,7 @@
 "hash": "1ed6ab2357096fbe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -78296,7 +79053,7 @@
 "hash": "44976dcdea8cb6d6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -78321,7 +79078,7 @@
 "hash": "35a3a24237630f5c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -79226,7 +79983,7 @@
 "hash": "877f087777d904e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -79256,7 +80013,7 @@
 "hash": "4d7719b323da2d5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -79282,7 +80039,7 @@
 "hash": "746c2fab608eae61",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -79309,7 +80066,7 @@
 "hash": "7c8c706f5462bd87",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -79336,7 +80093,7 @@
 "hash": "3182ddf9c34a30f2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -79370,7 +80127,7 @@
 "hash": "4c5545c3e8b813c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -79692,6 +80449,35 @@
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
+"id": "c1026ecc94d6",
+"url": "https://www.kings.edu/admissions/graduate/faqs.html",
+"title": "Graduate Programs FAQs",
+"uni": "I4210143716",
+"uni_name": "King's College - Pennsylvania",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Courses are visible in Moodle 48 hours before the start date."
+],
+"summary": "We know that starting graduate studies—and “going back to school,” often while balancing full-time work and other personal commitments—can feel a bit overwhelming.",
+"facts": {
+"funding": "What types of financial aid, scholarships, or assistantships are available?",
+"duration": "Lambda Pi Eta is the honor society of the National Communication Association for four-year institutions of higher education."
+},
+"hash": "f15ba3f53a6d7654",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "ef09627942ef",
 "url": "https://www.kings.edu/admissions/graduate/graduate-degrees-snapshot.html",
 "title": "Graduate Degrees Snapshot",
@@ -79716,7 +80502,7 @@
 "hash": "faad5cb26e892074",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -79743,7 +80529,7 @@
 "hash": "20b2cd0dc4550cc4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -79767,7 +80553,7 @@
 "hash": "fa3fe8c042cd4fba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -79793,7 +80579,7 @@
 "hash": "70e4a63de94f7c2a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -79824,7 +80610,7 @@
 "hash": "37009cc78d2f98a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -79855,7 +80641,7 @@
 "hash": "37009cc78d2f98a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -79886,7 +80672,7 @@
 "hash": "37009cc78d2f98a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -80347,7 +81133,7 @@
 "hash": "086cb39f394ff3cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -80948,7 +81734,7 @@
 "hash": "b6c4994950aac372",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -80970,7 +81756,7 @@
 "hash": "78aac36dbb38c51c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -81002,7 +81788,7 @@
 "hash": "849dee5de9f429c8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -81032,7 +81818,7 @@
 "hash": "9e1276418bc9a94e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -81145,7 +81931,7 @@
 "hash": "6077fd16fdadded8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -81479,7 +82265,7 @@
 "hash": "21bff7d23d46f602",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -81734,7 +82520,7 @@
 "hash": "dc2285e316a361e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -81765,7 +82551,7 @@
 "hash": "8a1258bfc9f9128d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -81797,11 +82583,11 @@
 "funding": "Students can expect full-time, in-person work (with limited hybrid/remote options considered), Harvard-funded stipends, and direct mentorship from project supervisors.",
 "duration": "watotoCare is a transportation and telehealth solution designed to ensure continuity of care for high- and medium-risk newborns during their first two months of life."
 },
-"hash": "1262c4875dd37512",
+"hash": "ca113ab1cc5064dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-23T11:48:23+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "757f47ab47bc",
@@ -81835,7 +82621,7 @@
 "hash": "6bdbfe2e07a1d289",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -81857,7 +82643,7 @@
 "hash": "e7148eada35caf24",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -81881,7 +82667,7 @@
 "hash": "37146113eaa1372b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -82124,7 +82910,7 @@
 "hash": "7581d0a17350d31f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -82816,7 +83602,7 @@
 "hash": "9d5ed9be535834ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -85468,37 +86254,6 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "61735b0aaa40",
-"url": "https://www.westcliff.edu/academics/college-of-business/doctor-of-business-administration-dba",
-"title": "Doctor of Business Administration (DBA)",
-"uni": "I4404532904",
-"uni_name": "Westcliff University",
-"country": "US",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business",
-"computer-science",
-"engineering",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Take your business expertise further with a DBA degree from Westcliff University. Gain leadership skills, strategic knowledge, and achieve your career goals.",
-"facts": {
-"funding": "Scholarships and Grants",
-"duration": "Doctor of Business Administration (DBA) – 48 Credits"
-},
-"hash": "e205878a9d5a49af",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
 "id": "44a66841e167",
 "url": "https://www.westcliff.edu/academics/college-of-business/graduate-certificate-in-marketing",
 "title": "Graduate Certificate in Marketing",
@@ -85524,8 +86279,38 @@
 "hash": "79264fdd2b9ff251",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "63db113b4434",
+"url": "https://www.westcliff.edu/academics/college-of-business/master-of-business-administration-mba",
+"title": "Master of Business Administration (MBA)",
+"uni": "I4404532904",
+"uni_name": "Westcliff University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science",
+"engineering",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Pursue an MBA at Westcliff University and develop strategic skills for leadership roles that set you apart in today’s competitive business world.",
+"facts": {
+"funding": "Scholarships and Grants",
+"duration": "Doctor of Business Administration (DBA) – 48 Credits"
+},
+"hash": "fdd22f635765f452",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "b023b0e82a9c",
@@ -85554,7 +86339,7 @@
 "hash": "32309786c6ec9bd7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -85582,7 +86367,7 @@
 "hash": "eae71b4a45562834",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -85613,7 +86398,7 @@
 "hash": "310c1d1cad8a7843",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -85643,7 +86428,7 @@
 "hash": "90258a931eb2c41b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -85667,7 +86452,7 @@
 "hash": "4bff9803905b0d6e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -85691,7 +86476,7 @@
 "hash": "bb65f3039de69db4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -86377,7 +87162,7 @@
 "hash": "a0f94d15248d267f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -86404,7 +87189,7 @@
 "hash": "17af0ce06759429f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -86431,7 +87216,7 @@
 "hash": "7c1c58c5e52db3d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -86461,7 +87246,7 @@
 "hash": "ea274d776ce76689",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -86488,7 +87273,7 @@
 "hash": "2320d48ee12f700a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -86519,7 +87304,7 @@
 "hash": "c47e8573e917b829",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -86818,7 +87603,7 @@
 "hash": "0aad79f8c92dcedb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -86844,7 +87629,7 @@
 "hash": "7e041cee80e18c5b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -86874,7 +87659,7 @@
 "hash": "7e08f92e2d89f6e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -86905,7 +87690,7 @@
 "hash": "b7d026875f5c1592",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -86936,7 +87721,7 @@
 "hash": "b0ad387c3a8356df",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -86960,7 +87745,7 @@
 "hash": "e181b64238f9879d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -87512,7 +88297,7 @@
 "hash": "4c8734d56c83e3ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -88707,7 +89492,7 @@
 "hash": "5bf50e4618a297bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -89632,7 +90417,7 @@
 "hash": "d57ff1089d3b767f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -89656,7 +90441,7 @@
 "hash": "7fae32221e5bec8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -89683,7 +90468,7 @@
 "hash": "a95b0a5e35eef3cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -89742,7 +90527,7 @@
 "hash": "0f1f22656af0c22b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -89766,7 +90551,7 @@
 "hash": "61ca300142049a88",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -89788,7 +90573,7 @@
 "hash": "6eec73580c0c45be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -89813,7 +90598,7 @@
 "hash": "f3d9e8194b653ebc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -91374,7 +92159,7 @@
 "hash": "931963d2b41f7d68",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -91398,7 +92183,7 @@
 "hash": "6b6b179433b1a800",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -91420,11 +92205,11 @@
 ],
 "summary": "We want to get to know you through your application — to hear your voice and explore your potential.",
 "facts": {},
-"hash": "26e69a2d1d6f94af",
+"hash": "a2bba231dd8d1e67",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "8f10d275b6a9",
@@ -91446,11 +92231,11 @@
 "facts": {
 "funding": "Applying by the priority deadline gives you the best access to scholarships and housing."
 },
-"hash": "cea1f92ed2ba450c",
+"hash": "b0c3e5c46ee64fdf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "c2c349dd075e",
@@ -91471,7 +92256,7 @@
 "hash": "db9dea156f8b5446",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -91500,7 +92285,7 @@
 "hash": "2a863fa7f641654e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -91529,7 +92314,7 @@
 "hash": "cd5c7bc060f3b2dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -93405,7 +94190,7 @@
 "hash": "2b3abe44a2b2a88c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -93435,7 +94220,7 @@
 "hash": "88ede9ad9b15ae8b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -94054,7 +94839,7 @@
 "hash": "8a43cb6bf63839fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -94078,7 +94863,7 @@
 "hash": "f348c4d92ccd5461",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -94102,7 +94887,7 @@
 "hash": "7ad25ad6c73bb5f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -94132,7 +94917,7 @@
 "hash": "2ca0ba72d7d8015b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -94476,7 +95261,7 @@
 "hash": "b3d962bce4b6c7c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -95314,7 +96099,7 @@
 "hash": "c1ddc98f9a3648a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -95344,8 +96129,87 @@
 "hash": "9449438868e9f2c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "765244345fee",
+"url": "https://www.msoe.edu/admissions-aid/graduate-admissions/graduate-admission-requirements",
+"title": "Graduate Admission Requirements",
+"uni": "I50702494",
+"uni_name": "Milwaukee School of Engineering",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Learn about MSOE’s admissions requirements for graduate programs in business, engineering, nursing and perfusion.",
+"facts": {
+"duration": "One year of college course work or equivalent minimum."
+},
+"hash": "d84f3ce0936a6629",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "6f52b05d0714",
+"url": "https://www.msoe.edu/admissions-aid/graduate-admissions/graduate-admissions-checklist",
+"title": "Graduate Admissions Checklist",
+"uni": "I50702494",
+"uni_name": "Milwaukee School of Engineering",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The priority deadline for filing the FAFSA is Jan."
+],
+"summary": "Follow this checklist to complete your application to MSOE’s graduate programs and continue your professional journey.",
+"facts": {},
+"hash": "91a14f8d9428a0a0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "ebbe6a435af8",
+"url": "https://www.bemidjistate.edu/admissions/apply",
+"title": "Apply",
+"uni": "I50898853",
+"uni_name": "Bemidji State University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Bemidji State is currently accepting applications for spring 2027 through the fall 2027 semester.",
+"Because of this deadline, applications submitted after this time will generally be reviewed for the next term."
+],
+"summary": "You belong at Bemidji State University — a place where you’ll be part of a thriving community of students, and where you’re never just a number.",
+"facts": {
+"duration": "Bemidji State is currently accepting applications for spring 2027 through the fall 2027 semester."
+},
+"hash": "6acbfe4d7ae60238",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "81bc16b5492b",
@@ -96942,7 +97806,7 @@
 "hash": "6e32cdb9df9f465d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -96970,7 +97834,7 @@
 "hash": "38426e24569c2b0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -96997,7 +97861,7 @@
 "hash": "8b4d914db7907faf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-20T12:45:32+00:00"
 },
 {
@@ -97164,7 +98028,7 @@
 "hash": "f6e6cb8f0c03aab0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -97192,7 +98056,7 @@
 "hash": "63415a2f32334721",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -97218,7 +98082,7 @@
 "hash": "be6730b2550b1f1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -97243,7 +98107,7 @@
 "hash": "1d76876d07cb0046",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -97886,6 +98750,28 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
+"id": "2dae59b210c3",
+"url": "https://www.sarahlawrence.edu/admissions/index.html",
+"title": "The curiosity to start something extraordinary.",
+"uni": "I56327960",
+"uni_name": "Sarah Lawrence College",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admissions at Sarah Lawrence reflects the same values as our academic approach: creativity over convention. Conversation over checklists. Collaboration over com...",
+"facts": {},
+"hash": "834ee2db399aedb4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "5cba3f3edc88",
 "url": "https://www.sarahlawrence.edu/graduate/admissions/index.html",
 "title": "Graduate Admissions & Financial Aid",
@@ -97906,7 +98792,7 @@
 "hash": "f29dc1955d16d395",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -97934,7 +98820,7 @@
 "hash": "a4dfcd54517966a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -98006,6 +98892,33 @@
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
+"id": "1f9a4a7e9809",
+"url": "https://www.alcorn.edu/2017/06/03/graduate-admission",
+"title": "Graduate Admission",
+"uni": "I57298602",
+"uni_name": "Alcorn State University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"All required admission documents must be submitted to the Graduate Office by the posted deadline for the term intended.",
+"Applicants are advised to take the GRE in time for official scores to reach The Graduate School by the application deadline."
+],
+"summary": "Graduate Admission Fall – July 15 Spring – November 25 Read More",
+"facts": {
+"duration": "GRE scores are considered valid for five years from the testing date."
+},
+"hash": "3d57a12c20bf45da",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "826e3bafb4f1",
 "url": "https://www.alcorn.edu/2017/07/20/new-graduate-master-of-liberal-arts-degree-program",
 "title": "\"New\" Graduate Master of Liberal Arts Degree Program",
@@ -98026,7 +98939,7 @@
 "hash": "05eb64a4f4f12b95",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -98384,7 +99297,7 @@
 "hash": "f236d97f6a341047",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -98420,7 +99333,7 @@
 "hash": "8844c116b670cc0a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -98444,7 +99357,7 @@
 "hash": "f4eb22f4ec05d0b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -98468,7 +99381,7 @@
 "hash": "60c931e09b83ca6e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -98499,7 +99412,7 @@
 "hash": "91de31705db026bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -98641,7 +99554,7 @@
 "hash": "190568e2dde20b13",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -98669,7 +99582,7 @@
 "hash": "f4e0558ed21506ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -99845,6 +100758,28 @@
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
+"id": "856b05d94921",
+"url": "http://lesley.edu/admissions/graduate-students/admissions-visits-events-graduate",
+"title": "Admissions Visits & Events",
+"uni": "I60997889",
+"uni_name": "Lesley University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Learn about when Admissions will be holding visits and events for incoming graduate students.",
+"facts": {},
+"hash": "7cd23daf36e29a5b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "ee7eaebd42fc",
 "url": "http://lesley.edu/admissions/graduate-students/how-to-apply-graduate",
 "title": "How to Apply",
@@ -99865,8 +100800,40 @@
 "hash": "48e3e35da84a85d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "9928689adeed",
+"url": "http://lesley.edu/admissions/graduate-students/how-to-apply/how-to-apply-art-design",
+"title": "How to Apply – Art & Design",
+"uni": "I60997889",
+"uni_name": "Lesley University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"2027 MFA in Visual & Literary Arts Program",
+"Priority deadline: March 1, 2027",
+"Standard deadline: April 30, 2027",
+"Please note: For priority scholarship consideration, you must submit your application by the priority deadline."
+],
+"summary": "The MFA in Visual & Literary Arts brings together visual artists and writers to both focus and expand their work through interdisciplinary discourse, creative practice and professional development.",
+"facts": {
+"funding": "Please note: For priority scholarship consideration, you must submit your application by the priority deadline.",
+"duration": "Letters should be dated within two years and written by someone who is not a friend or family member."
+},
+"hash": "f011af934959143f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "0ab0e218af1c",
@@ -99898,7 +100865,7 @@
 "hash": "3080413b0ce42b03",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -99925,7 +100892,7 @@
 "hash": "1d9accabfcd4d712",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -99959,7 +100926,7 @@
 "hash": "60eee9e4122a43c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -102171,7 +103138,7 @@
 "hash": "d137d8bfe77563ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -102197,8 +103164,59 @@
 "hash": "a08f37c87b12af6d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "7b244231ce96",
+"url": "https://www.erikson.edu/admissions/financial-aid-tuition/scholarship/early-childhood-education-grants",
+"title": "Erikson Grants",
+"uni": "I67734520",
+"uni_name": "Erikson Institute",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Erikson students could be eligible for Social Work or Early Childhood Education Grants",
+"facts": {
+"funding": "Admissions / Financial Aid & Tuition / Scholarship",
+"duration": "The post-graduation service requirement for both grants is for 4 years, along with required participation in a 2-year virtual Professional Learning Community."
+},
+"hash": "78d0e473271c45d8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "0891af2f4ed1",
+"url": "https://www.erikson.edu/admissions/financial-aid-tuition/student-loans",
+"title": "Federal Student Loans for Early Childhood Ed",
+"uni": "I67734520",
+"uni_name": "Erikson Institute",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Erikson’s master’s degree and certificate programs may borrow through the Direct Unsubsidized loan or the Direct Graduate PLUS loan program.",
+"facts": {
+"funding": "Apply for Erikson Scholarships & Grants"
+},
+"hash": "482591ca6b4b1693",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "bff87f82c74a",
@@ -102222,7 +103240,7 @@
 "hash": "91f1d79f25412a95",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -102277,7 +103295,7 @@
 "hash": "3650e523cc9033d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -102306,7 +103324,7 @@
 "hash": "2010afffd795b037",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -102331,7 +103349,7 @@
 "hash": "cd7f458f5463e943",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -104009,7 +105027,7 @@
 "hash": "7218929de549952d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -104031,7 +105049,7 @@
 "hash": "d797dd55cd8b6b1f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -110351,7 +111369,7 @@
 "hash": "044eb54734e935b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -110377,7 +111395,7 @@
 "hash": "9480a91a19308451",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -110405,7 +111423,7 @@
 "hash": "5c554fe6e7c92dd7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -110434,7 +111452,7 @@
 "hash": "bb666432f9398f77",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -110463,7 +111481,7 @@
 "hash": "2c220aa610bf9234",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -111082,31 +112100,7 @@
 "hash": "2a38756d6cd14f76",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-17T13:28:20+00:00"
-},
-{
-"id": "1d9413e4496d",
-"url": "https://www.graduateschool.edu/learn/after-effects/master-animation-tips",
-"title": "Tips for Effective Layer Management – Free Video Tutorial",
-"uni": "I880766802",
-"uni_name": "Graduate School USA",
-"country": "US",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Create animations in After Effects by importing files, setting comp durations generously, using keyframes for properties like scale and effects, and applying",
-"facts": {},
-"hash": "0ef7b9f3340d2696",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -111132,7 +112126,7 @@
 "hash": "e3eb75bdbac750c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -111159,7 +112153,7 @@
 "hash": "96a987bca6322074",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -112868,7 +113862,7 @@
 "hash": "1dead13f6fcee16b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -113395,7 +114389,7 @@
 "hash": "9cf3229e24053a12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -113422,7 +114416,7 @@
 "hash": "adf770a4ae861f11",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -113449,7 +114443,7 @@
 "hash": "ba94ad2181008275",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -115049,6 +116043,80 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "362d96ce8958",
+"url": "https://www.minotstateu.edu/enroll/apply.shtml",
+"title": "Apply Now",
+"uni": "I92063915",
+"uni_name": "Minot State University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Advance your education and career by enrolling in a graduate program at Minot State.",
+"facts": {},
+"hash": "99746e537c7a6440",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "11bdd00a6e00",
+"url": "https://www.minotstateu.edu/finaid/scholarships/index.shtml",
+"title": "Scholarships & Awards",
+"uni": "I92063915",
+"uni_name": "Minot State University",
+"country": "US",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027-2028 Minot State General Scholarship Application",
+"Deadline - February 15, 2027",
+"Late applications may be submitted after the deadline; however, priority will be given to applications received by the deadline.",
+"Complete the MSU Admission requirements and complete the MSU General Scholarship application by the February 15 deadline to avoid missing out on scholarship opportunities."
+],
+"summary": "Late applications may be submitted after the deadline; however, priority will be given to applications received by the deadline.",
+"facts": {
+"funding": "/ Scholarships & Awards",
+"duration": "Full time for an undergraduate student is a minimum of 12 credits."
+},
+"hash": "e05bf8b2640d5365",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "b864e3932dc6",
+"url": "https://www.minotstateu.edu/graduate/index.shtml",
+"title": "Welcome to Graduate School",
+"uni": "I92063915",
+"uni_name": "Minot State University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Lead, specialize, or pivot—Minot State graduate programs are built for your next step.",
+"facts": {},
+"hash": "293e262aa8bf7c12",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "f4a9ab6d7bc6",
 "url": "https://architectureandplanning.ucdenver.edu/admissions/master-of-science-in-historic-preservation-admissions",
 "title": "Master of Science in Historic Preservation Admissions",
@@ -116072,7 +117140,7 @@
 "hash": "44277f6b8248ba5f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -116097,7 +117165,7 @@
 "hash": "16322b489f219f56",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -117302,7 +118370,7 @@
 "hash": "16d38c57fe93cf4c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -117326,7 +118394,7 @@
 "hash": "c1ddef105dec22df",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -118512,7 +119580,7 @@
 "hash": "108e6921c0fd559e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -118541,8 +119609,43 @@
 "hash": "345a1fdfc347da99",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "1f9b7fae1f01",
+"url": "https://www.pointloma.edu/undergraduate/admissions/how-apply",
+"title": "How to Apply",
+"uni": "I98607628",
+"uni_name": "Point Loma Nazarene University",
+"country": "US",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"humanities",
+"social-sciences",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [
+"Deadline: November 15",
+"Fall General Admissions Priority Deadline: February 15",
+"Spring Deadline: Still accepting applications",
+"Early Action Deadline (Applies to Fall Semester Only)"
+],
+"summary": "Information for High School Seniors, Transfer Students, International Students, and Military Applicants on how to apply to undergraduate programs at PLNU.",
+"facts": {
+"funding": "PLNU uses a cumulative, weighted GPA for admissions and for awarding merit scholarships.",
+"duration": "All undergraduate programs can be completed in 36 months or less to accommodate terms of eligibility for your military benefits."
+},
+"hash": "98df53d772f22fe9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "b79343e44aec",

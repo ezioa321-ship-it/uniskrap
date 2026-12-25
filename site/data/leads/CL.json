@@ -1494,7 +1494,7 @@
 "hash": "a898caed449e44b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -1614,11 +1614,11 @@
 "funding": "Cabe destacar que la Universidad de O’Higgins cuenta con diferentes Becas para apoyar e incentivar los estudios de Postgrado.",
 "duration": "Duración: 2 años"
 },
-"hash": "d924fa6c889a6a34",
+"hash": "95f72501e40dd149",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-24T00:44:52+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "40b7d140cb62",
@@ -1640,11 +1640,11 @@
 "funding": "En la ceremonia de Bienvenida de los Programas 2024, se realizó el lanzamiento del Programa de Becas de Apoyo a la Investigación, destinado a los estudiantes que cursan actualmente los programas de Magister y Doctorado.",
 "duration": "Duración: 2 años"
 },
-"hash": "79d952309ab8f76a",
+"hash": "00cf68120be7830e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-24T00:44:52+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "7f74005a22aa",
@@ -1664,11 +1664,11 @@
 "facts": {
 "duration": "Duración: 2 años"
 },
-"hash": "c452f3d24963170e",
+"hash": "c4ffe0bb20134c4f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-24T00:44:52+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "1863439b86a0",
@@ -1690,11 +1690,11 @@
 "funding": "Esta beca estará vigente por los primeros años del programa y será otorgada a los/as estudiantes que cumplan con todos los requisitos de admisibilidad y compatibilidad y con los requerimientos de la postulación a becas.",
 "duration": "Duración: 2 años"
 },
-"hash": "5764d4442181af98",
+"hash": "150a26bf860ac922",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-24T00:44:52+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "7be1daaae90a",
@@ -1865,6 +1865,52 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-24T23:11:26+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "0e29dc85dff4",
+"url": "https://www.institutosaphir.cl/anid-entrega-resultados-de-beca-doctorado",
+"title": "Nuevos futuros doctores: ANID entrega resultados de su beca de doctorado – Instituto Milenio SAPHIR",
+"uni": "I4387153024",
+"uni_name": "Instituto Milenio de Física Subatómica en la Frontera de Altas Energías, SAPHIR",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "La formación continua de los estudiantes y profesionales del mundo de la ciencia es fundamental para avanzar en la escala académica.",
+"facts": {
+"funding": "Nuevos futuros doctores: ANID entrega resultados de su beca de doctorado"
+},
+"hash": "39710cf7af3dcf04",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "6f8b3e421fa7",
+"url": "https://www.institutosaphir.cl/conoce-la-experiencia-de-sebastian-becario-de-saphir-que-trabajo-en-el-experimento-snd-del-cern",
+"title": "Conoce la experiencia de Sebastián, becario de SAPHIR que trabajó en el experimento SND del CERN – Instituto Milenio SAPHIR",
+"uni": "I4387153024",
+"uni_name": "Instituto Milenio de Física Subatómica en la Frontera de Altas Energías, SAPHIR",
+"country": "CL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Conoce la experiencia de Sebastián, becario de SAPHIR que trabajó en el experimento SND del CERN",
+"facts": {},
+"hash": "dc2806260182eb9e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "6badb966158a",

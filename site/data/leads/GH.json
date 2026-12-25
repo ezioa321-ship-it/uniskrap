@@ -461,7 +461,7 @@
 "hash": "4ca6dea551a0fe80",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -488,7 +488,7 @@
 "hash": "705a03df31497845",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -523,7 +523,7 @@
 "hash": "2f3124c916904780",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -551,7 +551,7 @@
 "hash": "75eb9a920c930967",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -578,7 +578,7 @@
 "hash": "a3ebdae94500d21c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -1094,7 +1094,7 @@
 "hash": "7cc5eb7af70ad12c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -1186,7 +1186,7 @@
 "hash": "c82c90d5a84b5503",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1220,8 +1220,30 @@
 "hash": "7a97b944420fe763",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "697f9c326528",
+"url": "https://www.central.edu.gh/check-admission",
+"title": "Check Admission Status",
+"uni": "I36353753",
+"uni_name": "Central University",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Check your Central University admission offer: search Degree, Diploma/ATHE or Postgraduate by full name.",
+"facts": {},
+"hash": "0115f92e7c5f0761",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "12ab1ae1b9a3",
@@ -1246,7 +1268,7 @@
 "hash": "2acb57c14d5e52d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1272,7 +1294,7 @@
 "hash": "2acb57c14d5e52d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1302,7 +1324,7 @@
 "hash": "3a3caad1a5f584f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1669,7 +1691,7 @@
 "hash": "1cd40b563ba1e7ee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -2227,8 +2249,30 @@
 "hash": "85e0d6735adb9072",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "c5c6a72b993b",
+"url": "https://ktu.edu.gh/faculty/school-of-graduate-studies",
+"title": "School of Graduate Studies – School of Graduate Studies",
+"uni": "I4210151633",
+"uni_name": "Koforidua Technical University",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "We are offline right now — leave your email and we will reply as soon as we can.",
+"facts": {},
+"hash": "ee2644e98813cabd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "531eb02ba006",
@@ -2253,7 +2297,7 @@
 "hash": "621f6fb2ebf6b769",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -2279,7 +2323,7 @@
 "hash": "ed92cfbf75c97deb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -2305,7 +2349,7 @@
 "hash": "9c8afe7b1bfb8952",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -2333,7 +2377,7 @@
 "hash": "06750e532b91830b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -2362,7 +2406,7 @@
 "hash": "b098ca0444db925c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -2386,7 +2430,7 @@
 "hash": "b25d48c222906586",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-21T15:47:23+00:00"
 },
 {
@@ -2583,6 +2627,168 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-24T17:33:08+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "75315ea9c4a4",
+"url": "https://usted.edu.gh/2026-2027-academic-calendar",
+"title": "2026/2027 ACADEMIC CALENDAR",
+"uni": "I4387154669",
+"uni_name": "University of Skills Training and Entrepreneurial Development",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Click to download a copy of the 2026/2027 Academic Calendar",
+"Tags: 2026/2027 Academic Calendar"
+],
+"summary": "The University of Skills Training and Entrepreneurial Development publishes its Academic Calendar, providing the official schedule of academic activities",
+"facts": {
+"funding": "Scholarships & Grants"
+},
+"hash": "a9996836de02ac31",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "3f548d112edb",
+"url": "https://usted.edu.gh/2026-2027-admission-application",
+"title": "2026-2027 Application",
+"uni": "I4387154669",
+"uni_name": "University of Skills Training and Entrepreneurial Development",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "LIST OF UNDERGRADUATE PROGRAMMES LIST OF POSTGRADUATE PROGRAMMES Already have a voucher? Apply Here! GENERAL ENTRY REQUIREMENTS Direct Applicants Direct Applicants are applicants to be selected on the strength of their WASSCE/SSSCE. They usually do not write the University’s Entrance Examinations ex",
+"facts": {
+"duration": "Applicants must be 25 years old or above by 1st September of the year of application.",
+"funding": "Scholarships & Grants"
+},
+"hash": "3a3bed157f72b5be",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "e614051f9562",
+"url": "https://usted.edu.gh/2026-2027-matriculation-ceremony",
+"title": "2026/2027 Matriculation Ceremony",
+"uni": "I4387154669",
+"uni_name": "University of Skills Training and Entrepreneurial Development",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"We happy to inform members of the University Community and the general public that fresh students admitted to Diploma, Undergraduate, and Postgraduate programmes for the 2026/2027 Academic Year would be matriculated as follows:",
+"Tags: 2026/2027 Matriculation Ceremony, Matriculation Ceremony"
+],
+"summary": "The Matriculation Ceremony for the Diploma, Undergraduate, and Postgraduate programmes for 2026/2027 Academic Year",
+"facts": {
+"funding": "Scholarships & Grants"
+},
+"hash": "f082789f5b3968b4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "f922e2b634a0",
+"url": "https://usted.edu.gh/important-guidelines-for-newly-admitted-students-for-2026-2027-academic-year",
+"title": "Important Guidelines for Newly Admitted Students for 2026/2027 Academic Year",
+"uni": "I4387154669",
+"uni_name": "University of Skills Training and Entrepreneurial Development",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The University of Skills Training and Entrepreneurial Development (USTED) warmly welcomes all newly admitted Full-Time and Weekend students for the 2026/2027 academic year, which officially begins on Friday, October 2, 2026.",
+"Tags: 2026/2027 Academic Calendar"
+],
+"summary": "USTED USTED warmly welcomes all newly admitted Full-Time and Weekend students for the 2026/2027 academic year",
+"facts": {
+"funding": "Scholarships & Grants"
+},
+"hash": "69fd9ef86167496b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "73c123682f35",
+"url": "https://usted.edu.gh/provisional-fees-for-2026-2027-academic-year",
+"title": "Provisional Fees for 2026/2027 Academic Year",
+"uni": "I4387154669",
+"uni_name": "University of Skills Training and Entrepreneurial Development",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Download a PDF copy of the Provisional Fees Schedule for the 2026/2027 Academic Year below:",
+"Provisional Fees for 2026/2027 Academic Year (Regular & Part-Time/Weekend)",
+"Provisional Sandwich Programme Fees for 2026/2027",
+"Provisional Fees for International Foreign Students 2026/2027 Academic Year"
+],
+"summary": "The University of Skills Training and Entrepreneurial Development publishes the provisional fees schedule for the 2026/2027 Academic Year",
+"facts": {
+"funding": "Scholarships & Grants"
+},
+"hash": "3da3b6314f67cdea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "60cf60c9a31f",
+"url": "https://usted.edu.gh/usted-matriculates-10096-fresh-students-for-2026-2027-academic-year",
+"title": "USTED Matriculates 10,096 Fresh Students for 2026/2027 Academic Year",
+"uni": "I4387154669",
+"uni_name": "University of Skills Training and Entrepreneurial Development",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"The University of Skills Training and Entrepreneurial Development (USTED) has held a matriculation ceremony for 10,096 newly admitted students enrolled in various undergraduate and postgraduate programmes for the 2026/2027 academic year.",
+"Tags: 2026/2027 Matriculation Ceremony, Matriculation Ceremony"
+],
+"summary": "USTED matriculates 10,096 newly admitted students into various undergraduate and postgraduate programmes for the 2026/2027 academic year.",
+"facts": {
+"funding": "He encouraged the students to take advantage of the various scholarship opportunities offered by the university to enable them to complete their programmes without financial difficulties."
+},
+"hash": "8431ed531ac908f6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "43bfce58923c",
@@ -2920,8 +3126,32 @@
 "hash": "35169cfd0a805354",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "d2d740386e2e",
+"url": "https://ubids.edu.gh/admissions/how-to-apply",
+"title": "How to Apply",
+"uni": "I4399657938",
+"uni_name": "Simon Diedong Dombo University of Business and Integrated Development Studies",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"All Local (Ghanaian) applicants for the 2026/2027 Academic Year admissions are required to buy the application E-Voucher (The E-Voucher contains the PIN and Serial Number required in completing the online form)."
+],
+"summary": "All Local (Ghanaian) applicants for the 2025/2026 Academic Year admissions are required to buy the application E-Voucher (The E-Voucher contains the PIN and Serial Number required in completing the online form). APPLICATION FOR ADMISSION FOR 2025/2026 ACADEMIC YEAR IS OPEN",
+"facts": {},
+"hash": "dd5ea8a63b3435d4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "c20e3f2bde5b",
@@ -2955,7 +3185,7 @@
 "hash": "d8c050170d9b0829",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2989,7 +3219,7 @@
 "hash": "072d2090de595f61",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
@@ -3377,7 +3607,7 @@
 "hash": "306972d35dc2350d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -3399,7 +3629,7 @@
 "hash": "b442225b6ea8dced",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -3423,7 +3653,7 @@
 "hash": "b70676b835b5dbd4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -3449,7 +3679,7 @@
 "hash": "1d0b668608a1554d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -3471,7 +3701,7 @@
 "hash": "4aeea2bd93879746",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -3497,7 +3727,7 @@
 "hash": "4f24b4a561bf6e90",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {

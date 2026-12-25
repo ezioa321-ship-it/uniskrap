@@ -80,7 +80,7 @@
 "hash": "de34b45ceb8fbf42",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -106,7 +106,7 @@
 "hash": "492c94021bb49adb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -974,6 +974,51 @@
 "last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
+"id": "4de3668830e2",
+"url": "https://www.sstu.ru/obrazovanie/instituty/immt/struktura/kafedry/mbi/nauchnaya-rabota/studencheskaya-nauka/imennye-stipendii.php",
+"title": "Именные стипендии – Саратовский государственный технический университет имени Гагарина Ю.А.",
+"uni": "I177697070",
+"uni_name": "Yuri Gagarin State Technical University of Saratov",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Институт машиностроения, материаловедения",
+"facts": {},
+"hash": "57ae491e58ebb905",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "3265ed48b853",
+"url": "https://www.sstu.ru/obrazovanie/instituty/inen/struktura/kafedry/pt/nauchnaya-rabota/stipendii-i-granty",
+"title": "Стипендии и гранты – Саратовский государственный технический университет имени Гагарина Ю.А.",
+"uni": "I177697070",
+"uni_name": "Yuri Gagarin State Technical University of Saratov",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "В Политехе подвели итоги Всероссийской научно-практической конференции по электроэнергетике и электротехнике",
+"facts": {},
+"hash": "952c7e66fbd9d98c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "be0dff4d91ec",
 "url": "http://www.sechenov.ru/eng/education-study/postgraduate/master-programs/admission.php",
 "title": "Admission to Master's Programs",
@@ -1659,7 +1704,7 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1681,7 +1726,7 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1703,8 +1748,175 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "9ac15add3906",
+"url": "http://www.eng.timacad.ru/admission-requirements",
+"title": "RSAU-MTAA",
+"uni": "I3019350493",
+"uni_name": "Moscow State Agroengineering University named after V.P. Goryachkin",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The following papers must be submitted before July, 15th (Ph.D.",
+"To be registered at the University the following papers are to be submitted before July, 15:"
+],
+"summary": "An officially certified copy of the high/secondary school-leaving certificate or the «A» level examination results, translated into Russian;",
+"facts": {
+"duration": "A copy of the M.Sc.(or 5-year Specialist) diploma."
+},
+"hash": "69895c289682b306",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "372744e60d5b",
+"url": "http://www.eng.timacad.ru/admission-requirements/admission-requirements",
+"title": "Admission requirements – RSAU-MTAA",
+"uni": "I3019350493",
+"uni_name": "Moscow State Agroengineering University named after V.P. Goryachkin",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The following papers must be submitted before July, 15th (Ph.D.",
+"To be registered at the University the following papers are to be submitted before July, 15:"
+],
+"summary": "An officially certified copy of the high/secondary school-leaving certificate or the «A» level examination results, translated into Russian;",
+"facts": {
+"duration": "A copy of the M.Sc.(or 5-year Specialist) diploma."
+},
+"hash": "6d960a207d7213d1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "b84b849b5223",
+"url": "http://www.eng.timacad.ru/admission-requirements/admission-requirements-for-5-year-specialist-degree-program",
+"title": "Admission requirements and costs for 5-year “Specialist” degree program – RSAU-MTAA",
+"uni": "I3019350493",
+"uni_name": "Moscow State Agroengineering University named after V.P. Goryachkin",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"medicine",
+"life-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "You are here: Main Admission Admission requirements and costs for 5-year “Specialist” degree program",
+"facts": {
+"duration": "You are here: Main Admission Admission requirements and costs for 5-year “Specialist” degree program",
+"language": "Subjects taught in foreign languages"
+},
+"hash": "02dc549849588803",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "bca8aec63774",
+"url": "http://www.eng.timacad.ru/admission-requirements/admission-requirements-for-master-m-sc-degree-programs",
+"title": "Admission requirements and costs for Master (M.Sc.) degree programs – RSAU-MTAA",
+"uni": "I3019350493",
+"uni_name": "Moscow State Agroengineering University named after V.P. Goryachkin",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"life-sciences",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "You are here: Main Admission Admission requirements and costs for Master (M.Sc.) degree programs",
+"facts": {
+"language": "Subjects taught in foreign languages",
+"duration": "Admission requirements and costs for 5-year “Specialist” degree program"
+},
+"hash": "154f289fd35d4f63",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "dfce6a93c6cc",
+"url": "http://www.eng.timacad.ru/admission-requirements/admission-requirements-for-ph-d-programs",
+"title": "Admission requirements and costs for Ph.D. programs – RSAU-MTAA",
+"uni": "I3019350493",
+"uni_name": "Moscow State Agroengineering University named after V.P. Goryachkin",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Entrance examinations: subjects, types of examinations, Russian as a foreign language tests",
+"facts": {
+"duration": "3-4 years (depending on the subject"
+},
+"hash": "961a93d24b361b1d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "932b0a509061",
+"url": "http://www.eng.timacad.ru/admission-requirements/preparatory-department-for-foreign-citizens",
+"title": "Preparatory department for foreign citizens – RSAU-MTAA",
+"uni": "I3019350493",
+"uni_name": "Moscow State Agroengineering University named after V.P. Goryachkin",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "(In case of closed borders, classes will begin remotely, students are to arrive after the borders are open)",
+"facts": {
+"duration": "Full-time education (two semesters)"
+},
+"hash": "b708fd8b8b62d647",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "1942b75c28cb",
@@ -1989,8 +2201,124 @@
 "hash": "4ac87fc99258c3f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "3e102e8c6903",
+"url": "https://siriusuniversity.ru/admission",
+"title": "Университет – Сириус",
+"uni": "I4210093196",
+"uni_name": "Sirius University of Science and Technology",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Университет «Сириус» — это качественно новый подход к образованию и научно-исследовательской деятельности. В нем нет привычных факультетов и кафедр, ядро университета составляют Научные центры по приоритетным для России направлениям, которые возглавляют ученые с мировым именем.",
+"facts": {},
+"hash": "81dff08eb4da146d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "933623202a4f",
+"url": "https://siriusuniversity.ru/admission/faq",
+"title": "Университет – Сириус",
+"uni": "I4210093196",
+"uni_name": "Sirius University of Science and Technology",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "В этом разделе мы постарались ответить на наиболее часто задаваемые вопросы, связанные с поступлением в Университет «Сириус».",
+"facts": {},
+"hash": "9be17e2a532666ea",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "be11ea24f232",
+"url": "https://siriusuniversity.ru/admission/grant",
+"title": "Университет – Сириус",
+"uni": "I4210093196",
+"uni_name": "Sirius University of Science and Technology",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "В Университете «Сириус» предусмотрено финансовое обеспечение: студенты колледжа получают базовую стипендию в размере от 3 000 до 10 000 рублей; студенты бакалавриата и специалитета получают стипендию в размере от 10 000 до 20 000 рублей; магистранты получают стипендию в размере от 20 000 до 40 000 р",
+"facts": {},
+"hash": "1faa5f81ac8ebb60",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "be31fa66924a",
+"url": "https://siriusuniversity.ru/admission/informatsiya-po-priemu",
+"title": "Университет – Сириус",
+"uni": "I4210093196",
+"uni_name": "Sirius University of Science and Technology",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Информация о поступающих, размещаемая организацией на официальном сайте и (или) публикуемая иными способами, информация, размещаемая на ЕПГУ (в том числе списки подавших заявление, сведения о результатах вступительных испытаний, конкурсные списки, сведения о зачислении, приказы о зачислении) (публик"
+],
+"summary": "Внутри разделов вы можете ознакомиться с правилами приёма, расписанием и программами вступительных испытаний.",
+"facts": {},
+"hash": "6e3edb97c49d8677",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "ecd86d14abc8",
+"url": "https://siriusuniversity.ru/admission/konkursnie-spiski",
+"title": "Университет – Сириус",
+"uni": "I4210093196",
+"uni_name": "Sirius University of Science and Technology",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "01.04.02 Прикладная математика и информатика — Финансовая математика и финансовые технологии",
+"facts": {},
+"hash": "45a3e83bba7e216c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "f54079053210",
@@ -2008,11 +2336,37 @@
 "snippets": [],
 "summary": "Официальный сайт Уральского государственного медицинского университета. Получить высшее медицинское образование в Екатеринбурге можно у нас. Обзор институтов и специальностей. Информация для абитуриентов. Научные направления и достижения. Конференции. Издательская деятельность.",
 "facts": {},
-"hash": "f646332ef13e0a91",
+"hash": "c008c0d1d356ad9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "bb4c7c048135",
+"url": "https://usma.ru/en/office-for-international-education-and-cooperation/educational-programs-for-training-in-postgraduate-studies",
+"title": "Educational programs for training in postgraduate studies",
+"uni": "I4210093938",
+"uni_name": "Ural State Medical University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Официальный сайт Уральского государственного медицинского университета. Получить высшее медицинское образование в Екатеринбурге можно у нас. Обзор институтов и специальностей. Информация для абитуриентов. Научные направления и достижения. Конференции. Издательская деятельность.",
+"facts": {
+"duration": "full time – 4 years correspondence form – 5 years"
+},
+"hash": "2e4ad84a9b6b53fe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "9e6b55517df4",
@@ -2030,11 +2384,11 @@
 "snippets": [],
 "summary": "Официальный сайт Уральского государственного медицинского университета. Получить высшее медицинское образование в Екатеринбурге можно у нас. Обзор институтов и специальностей. Информация для абитуриентов. Научные направления и достижения. Конференции. Издательская деятельность.",
 "facts": {},
-"hash": "3e43e46531c4a93a",
+"hash": "f6ec516ffeb5dfda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "76576911a207",
@@ -2055,11 +2409,11 @@
 ],
 "summary": "Официальный сайт Уральского государственного медицинского университета. Получить высшее медицинское образование в Екатеринбурге можно у нас. Обзор институтов и специальностей. Информация для абитуриентов. Научные направления и достижения. Конференции. Издательская деятельность.",
 "facts": {},
-"hash": "fb3faed9e074b192",
+"hash": "7f21912d8715cf0d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "467e7e635417",
@@ -2479,7 +2833,7 @@
 "hash": "0f5349d945799dc5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -2525,7 +2879,7 @@
 "hash": "ee507a875755bd00",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-22T07:03:47+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -2556,7 +2910,7 @@
 "hash": "1698917136a91e65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T18:41:35+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
 },
 {
@@ -2912,7 +3266,7 @@
 "hash": "85419e62e26a6221",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -3082,7 +3436,7 @@
 "hash": "be2d69821deea62e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -3105,7 +3459,7 @@
 "hash": "d7f780034fa96096",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -3127,7 +3481,7 @@
 "hash": "3d32ab1662846e35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -3152,7 +3506,7 @@
 "hash": "eb7f427b2cd18908",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -3790,6 +4144,28 @@
 "first_seen": "2026-12-18T19:08:32+00:00",
 "last_checked": "2026-12-23T11:48:23+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "47bd3c5db9be",
+"url": "https://mospolytech.ru/obuchauschimsya/stipendii",
+"title": "Стипендии в Московском Политехе",
+"uni": "I9115533",
+"uni_name": "Moscow Polytechnic University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Государственная академическая стипендия назначается обучающимся на очной форме обучения на бюджетной основе по программам бакалавриата, специалитета или магистратуры без оценок «удовлетворительно» и без академических задолженностей.",
+"facts": {},
+"hash": "581e9b0dd6542a0c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "763e6e8018fc",

@@ -486,11 +486,11 @@
 "facts": {
 "funding": "Not hold another scholarship that fully supports the same programme of study."
 },
-"hash": "87ee55442fb90711",
+"hash": "2997c685986a1f0e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "56bdba6c327c",
@@ -511,7 +511,7 @@
 "hash": "36589c83fa7101eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -542,7 +542,7 @@
 "hash": "496fdf73b35bdac9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -575,7 +575,7 @@
 "hash": "da4d8b5ca52686cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -600,8 +600,80 @@
 "hash": "47461f2f2b00272d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "5128347b79af",
+"url": "https://www.seku.ac.ke/postgraduate-admissions.html",
+"title": "Postgraduate Admissions",
+"uni": "I263567798",
+"uni_name": "South Eastern Kenya University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "To be considered for postgraduate admission to South Eastern Kenya University (SEKU), you must meet minimum requirements set by the postgraduate School.",
+"facts": {},
+"hash": "955424f705a463ef",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "a2a7c086e85c",
+"url": "https://www.seku.ac.ke/postgraduate-admissions.html?view=article&amp;id=80:gssp-2019-2020-first-year-new-students-admission-letters&amp;catid=22",
+"title": "GSSP 2019/2020 first year (New) students admission letters",
+"uni": "I263567798",
+"uni_name": "South Eastern Kenya University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "We are happy to inform the GSSP 2019/2020 first year (New) students who have been selected to join South Eastern Kenya University in the various degree programmes",
+"facts": {},
+"hash": "f4c581c2d107223e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "f81c5d8e44ee",
+"url": "https://www.seku.ac.ke/south-eastern-kenya-university-undergraduate-admissions.html?view=article&amp;id=120:seku-intakes&amp;catid=22",
+"title": "SEKU Intakes",
+"uni": "I263567798",
+"uni_name": "South Eastern Kenya University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "View South Eastern Kenya University August / September 2021 Intake, April / May 2019 intake, August- September 2018 intake...",
+"facts": {},
+"hash": "6ce1cc93ca2be719",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "abc139f20e7a",
@@ -625,8 +697,56 @@
 "hash": "abcfac7138c79312",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "f411626bde29",
+"url": "https://www.seku.ac.ke/south-eastern-kenya-university-undergraduate-admissions.html?view=article&amp;id=63:south-eastern-kenya-university-application-procedures&amp;catid=22",
+"title": "South Eastern Kenya University Application Procedures",
+"uni": "I263567798",
+"uni_name": "South Eastern Kenya University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Applications for the programmes shall be made through Official Application Forms, which are available at a non-refundable fee",
+"facts": {},
+"hash": "556f53f79f421df3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "af0d4319772e",
+"url": "https://www.seku.ac.ke/south-eastern-kenya-university-undergraduate-admissions.html?view=article&amp;id=80:gssp-2019-2020-first-year-new-students-admission-letters&amp;catid=22",
+"title": "GSSP 2019/2020 first year (New) students admission letters",
+"uni": "I263567798",
+"uni_name": "South Eastern Kenya University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "We are happy to inform the GSSP 2019/2020 first year (New) students who have been selected to join South Eastern Kenya University in the various degree programmes",
+"facts": {},
+"hash": "49e899a4ca31f8da",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "f27cb8b1aa01",
@@ -955,11 +1075,11 @@
 "snippets": [],
 "summary": "Technical University of Mombasa - a premier institution of higher learning at sea level.",
 "facts": {},
-"hash": "9afc560aa1c25d3e",
+"hash": "1b00fa4a36167fb2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "80c955d21538",
@@ -980,11 +1100,11 @@
 "snippets": [],
 "summary": "Bachelor of Medicine and Bachelor of Surgery, Bachelor of Science in Community Health, Population Health, Environmental Health OR Public Health, Medical Lab Sciences, Nutrition and Dietetics with at least Second Class Honours (Upper Division) from TUM OR An equivalent qualification from a recognized",
 "facts": {},
-"hash": "1524ea56da7576fb",
+"hash": "9bf31ca2028e2792",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "d3f1ad9646db",
@@ -1005,11 +1125,11 @@
 "snippets": [],
 "summary": "Master’s degree in Biochemistry, Biotechnology, Molecular Biology, Molecular Medicine, or Microbiology from a recognized/ accredited institution.",
 "facts": {},
-"hash": "02b7630105f030a5",
+"hash": "ba8ee944cd9bbdcb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "46ab95ba8ca0",
@@ -1030,11 +1150,11 @@
 "snippets": [],
 "summary": "Master’s degree in Biotechnology, Molecular Biology, Biochemistry, Molecular Medicine, Microbiology from a recognized/accredited institution.",
 "facts": {},
-"hash": "d47b7a0ce683f761",
+"hash": "e5f95b14b9923f96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "718b225663c0",
@@ -1054,11 +1174,11 @@
 "snippets": [],
 "summary": "Master of Arts/Master of Science Degree in Social Sciences from a recognized/accredited institution",
 "facts": {},
-"hash": "98fdb318d8c38b27",
+"hash": "430d85e278292041",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "8697cc8a0098",
@@ -1323,11 +1443,11 @@
 ],
 "summary": "Kabarak University invites applications from interested, eligible, capable individuals and firms for prequalification/Registration as suppliers and services...",
 "facts": {},
-"hash": "ef82e6d7da54e821",
+"hash": "0d383e34f7011170",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "71fdaa0ba9a3",
@@ -1354,11 +1474,11 @@
 ],
 "summary": "Kenya's Top Private chartered Institution of Higher Learning",
 "facts": {},
-"hash": "8bfabedfeb5acac6",
+"hash": "ef450684b07c1517",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "735d02609f5e",
@@ -1384,11 +1504,11 @@
 ],
 "summary": "Kenya's Top Private chartered Institution of Higher Learning",
 "facts": {},
-"hash": "4d8952f112fa5224",
+"hash": "072656726ab77092",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "313525979469",
@@ -1414,11 +1534,11 @@
 "facts": {
 "duration": "Duration: 4–7 years"
 },
-"hash": "ab312a8a60f33d89",
+"hash": "6c3b8870179d723e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "3c2ec68ec07f",
@@ -1448,11 +1568,11 @@
 "facts": {
 "duration": "The plan should serve as a practical management tool to guide decision-making, resource allocation, performance management and institutional development over the next five years."
 },
-"hash": "2bb6a6211b1959ff",
+"hash": "ae82a4b608ea18fb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "05080c2d23c1",
@@ -1479,11 +1599,11 @@
 "facts": {
 "funding": "East African Community (EAC) Scholarship Programme Opens Opportunities for Master’s Students Across East Africa"
 },
-"hash": "951d389cc9aa76d0",
+"hash": "4909c882be2bbf81",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "5483a4c8624e",
@@ -1508,11 +1628,11 @@
 ],
 "summary": "Kenya's Top Private chartered Institution of Higher Learning",
 "facts": {},
-"hash": "59a8d1043d978425",
+"hash": "cecf5c48bb43f722",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "a9fad75b4c89",
@@ -1822,8 +1942,32 @@
 "hash": "1fda7ce2fc4f4e24",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
+},
+{
+"id": "30712b3d02b5",
+"url": "https://www.jooust.ac.ke/index.php/jooust-academics/jooust-board-of-postgraduate-studies",
+"title": "Board of Postgraduate studies",
+"uni": "I315205436",
+"uni_name": "Jaramogi Oginga Odinga University of Science and Technology",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Board of Postgraduate Studies (BPS) at Jaramogi Oginga Odinga University of Science and Technology (JOOUST) is committed to fostering excellence in postgraduate education, research, and innovation.",
+"facts": {
+"funding": "At BPS, we are dedicated to nurturing a dynamic intellectual environment that promotes advanced scholarship, critical thinking, and innovation."
+},
+"hash": "1700c87089bca90e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "679d27e57729",
@@ -1844,7 +1988,7 @@
 "hash": "f7c819712ae33449",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1952,7 +2096,7 @@
 "hash": "dedbf8076949346f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -2074,7 +2218,7 @@
 "hash": "2a51b446913e111e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -2102,7 +2246,7 @@
 "hash": "4257b0402e98c612",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2124,7 +2268,7 @@
 "hash": "b96a1da2021294ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2148,7 +2292,7 @@
 "hash": "7da5604bfb224d1f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2237,6 +2381,30 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
+"id": "0e0b888c2b81",
+"url": "https://pau-au.africa/admissions",
+"title": "Admissions - Pan African University",
+"uni": "I4387152863",
+"uni_name": "Pan African University Institute for Basic Sciences, Technology and Innovation",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Pan African University is the culmination of continental initiatives of the Commission of the African Union to revitalize higher education and research in Africa, under the Second Decade of Education for Africa and the consolidated Plan of Action of Science and Technology for Africa.",
+"facts": {
+"funding": "Attractive scholarship scheme;"
+},
+"hash": "853fe947444b2557",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "30af3294d1e4",
 "url": "https://pau-au.africa/admissions/prerequisites-to-apply",
 "title": "Prerequisites to apply",
@@ -2261,7 +2429,7 @@
 "hash": "e87daddfde61b8f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -2287,7 +2455,7 @@
 "hash": "4b1b18332479124b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -2313,7 +2481,7 @@
 "hash": "e708262df9bcc308",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -2337,7 +2505,7 @@
 "hash": "8b5f9b0cab66310c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {

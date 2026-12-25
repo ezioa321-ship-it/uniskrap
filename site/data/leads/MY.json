@@ -68,11 +68,11 @@
 "facts": {
 "duration": "Business PhD 4 years (PT), 3 years (FT) From RM 60,084"
 },
-"hash": "da66800e1a48715f",
+"hash": "906cc0c6299b854e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "1e8f325689ba",
@@ -306,33 +306,108 @@
 "last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
-"id": "bfbb820b99ab",
-"url": "https://unisel.edu.my/program-post/phd-in-management",
-"title": "Doctor of Philosophy in Management – Universiti Selangor",
+"id": "98e03ee2bf20",
+"url": "https://unisel.edu.my/academic-calendar-postgraduate",
+"title": "Academic Calendar",
 "uni": "I188524465",
 "uni_name": "University of Selangor",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
-"subjects": [
-"business",
-"humanities"
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"ACADEMIC CALENDAR 2026/2027"
 ],
-"intake_2027": false,
-"snippets": [],
-"summary": "The Doctor of Philosophy (PhD) in Management at Universiti Selangor (UNISEL) is a rigorous research-oriented programme tailored for academics, professionals, and practitioners seeking to advance their expertise in business and management.",
+"summary": "",
 "facts": {
-"duration": "DURATION: 3- 8 years",
 "funding": "Scholarship & Financial Aid"
 },
-"hash": "1ab729b4fe1057e9",
+"hash": "2e44e0c5fd1270e0",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "491ce98645db",
+"url": "https://unisel.edu.my/admission",
+"title": "Admission Local Student",
+"uni": "I188524465",
+"uni_name": "University of Selangor",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application deadline",
+"You can apply by clicking the ( APPLY NOW) button."
+],
+"summary": "To accept this offer, you are required to make payment of the Registration Fee and upload proof of payment via online.",
+"facts": {
+"funding": "Scholarship & Financial Aid"
+},
+"hash": "53d55b7807d2648f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "3f50122b66d4",
+"url": "https://unisel.edu.my/admission-international-student",
+"title": "International Students Admission",
+"uni": "I188524465",
+"uni_name": "University of Selangor",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Application deadline",
+"You can apply by clicking the ( APPLY NOW) button."
+],
+"summary": "*You are advised to strictly follow the instructions, failure to do so will cause unnecessary delay of your Student Visa Application",
+"facts": {
+"funding": "Scholarship & Financial Aid"
+},
+"hash": "80d5a43126e62f71",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "03b0c99902d0",
+"url": "https://unisel.edu.my/vacancy",
+"title": "Vacancy",
+"uni": "I188524465",
+"uni_name": "University of Selangor",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {
+"funding": "Scholarship & Financial Aid"
+},
+"hash": "9ef97e19088235f1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "6ce236c4a0d5",
@@ -489,7 +564,7 @@
 "hash": "b45da9ed5c97f1fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -518,7 +593,7 @@
 "hash": "2155c90442d7823b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -545,7 +620,7 @@
 "hash": "6a33a467d5a5e46e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -572,7 +647,7 @@
 "hash": "6a33a467d5a5e46e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -599,7 +674,7 @@
 "hash": "209890d40c5ca6cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -627,7 +702,7 @@
 "hash": "aef22f56854e9bf6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -654,7 +729,7 @@
 "hash": "6a33a467d5a5e46e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -970,7 +1045,7 @@
 "hash": "de67dcb6ce3ebd87",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -992,7 +1067,7 @@
 "hash": "a54d45ceb8402c8b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -1018,7 +1093,7 @@
 "hash": "a689abadf76ba07c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -1256,7 +1331,7 @@
 "hash": "eb1994254c36a15f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1286,7 +1361,7 @@
 "hash": "4d5f6e97196bfc0e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1316,7 +1391,7 @@
 "hash": "8641c38cea37f0cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1345,7 +1420,7 @@
 "hash": "f237e5dcd4946fbf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1375,7 +1450,7 @@
 "hash": "1a6312fdefa12b23",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1406,7 +1481,7 @@
 "hash": "8a7db9fe4dde0898",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1432,11 +1507,11 @@
 "facts": {
 "duration": "Duration: 3 Years (Graduate On Time Plan)"
 },
-"hash": "e5ddb66aca4fd4cb",
+"hash": "78df1c314e9414e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "4c20ac493411",
@@ -2059,7 +2134,7 @@
 "hash": "bcea7023451a3ed1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -2083,7 +2158,7 @@
 "hash": "263502224cd2f9b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -2106,7 +2181,7 @@
 "hash": "35cf1db07f645116",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2171,6 +2246,61 @@
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
+"id": "250c53a582f9",
+"url": "https://sdsc.uts.edu.my/financial-assistance/scholarship",
+"title": "Student Development And Service Centre",
+"uni": "I4387156232",
+"uni_name": "University of Technology Sarawak",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Application Period",
+"Deadline : 15.March.2026",
+"Deadline : 17 August 2025 (5pm)"
+],
+"summary": "The Scholarships & Loans Unit administers issues regarding the welfare and finances of students in obtaining loans/scholarships or other assistance so that students are able to continue their studies despite economic burdens.",
+"facts": {
+"funding": "SCHOLARSHIPS & LOANS UNIT",
+"duration": "Open to all Diploma, and Degree levels, with minimum 2 years of study left."
+},
+"hash": "18cc04a008b8587c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "1796eb0f23a3",
+"url": "https://www.uts.edu.my/admissions",
+"title": "Admissions",
+"uni": "I4387156232",
+"uni_name": "University of Technology Sarawak",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Build the academic foundation and learning skills needed to progress confidently into undergraduate study.",
+"facts": {},
+"hash": "6e4a72df9f6637ad",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "774f067be97b",
 "url": "https://www.uts.edu.my/tuitionfees",
 "title": "Tuition Fees",
@@ -2196,7 +2326,7 @@
 "hash": "a9cfbe4c9af18d59",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -2596,7 +2726,7 @@
 "hash": "d280133acae7a157",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2626,7 +2756,7 @@
 "hash": "f504a3f72382cd0c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2653,11 +2783,11 @@
 "funding": "MILA Foon Yew Excellence Scholarship",
 "duration": "Our 1-year Foundation equips students with essential academic knowledge and hands-on skills, laying a strong groundwork for high-demand degrees in Business, Engineering, and Biotechnology."
 },
-"hash": "aa2b8513b047e712",
+"hash": "9be8807aa590e03f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "15b383f0985b",
@@ -2674,7 +2804,7 @@
 "computer-science",
 "business",
 "engineering",
-"humanities"
+"biotechnology"
 ],
 "intake_2027": false,
 "snippets": [],
@@ -2683,11 +2813,11 @@
 "language": "Applicants who have completed an academic qualification taught in English may be eligible for exemption from the University English and MQA requirements.",
 "duration": "Full Time: 1 year 3 months - 2 years,"
 },
-"hash": "5059e3257ea9da39",
+"hash": "522fa941e8e5257e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "7bc4fcc392ea",
@@ -2713,11 +2843,11 @@
 "duration": "Full Time: 2 – 4 years",
 "funding": "Postgraduate students are not eligible for AIU scholarships"
 },
-"hash": "de52c65576fde558",
+"hash": "95357b9b5b32eac0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T18:14:08+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "0a00c9061cee",
@@ -3044,7 +3174,7 @@
 "hash": "1c739ffaf8253ce8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3066,7 +3196,7 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3096,11 +3226,11 @@
 "funding": "Scholarships and Bursaries",
 "duration": "Bằng tốt nghiệp trung học phổ thông (THPT)/Senior Secondary School Graduation Diploma: overall grade of 5.0/10.0 if applicant has studied 3 years of high school (up to year 12) based on UKENIC guideline"
 },
-"hash": "de6a26cc142bbf22",
+"hash": "b370e99c78000ec1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "6a5a975c640f",
@@ -3128,7 +3258,7 @@
 "hash": "9f4f83a28626cd65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3158,7 +3288,7 @@
 "hash": "101febec19df14ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3185,11 +3315,11 @@
 "duration": "9 Semesters / 3 Years",
 "funding": "Financial Aid & Scholarships"
 },
-"hash": "09e3b5a4508c2a60",
+"hash": "ce293291c0c2c792",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "94dbe8af401e",
@@ -3215,11 +3345,11 @@
 "duration": "9 Semesters / 3 Years",
 "funding": "Financial Aid & Scholarships"
 },
-"hash": "a783036b2b7346fc",
+"hash": "b7a03aa63f7f5b58",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "eadcb27a79c6",
@@ -3247,7 +3377,7 @@
 "hash": "9f4f83a28626cd65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3277,7 +3407,7 @@
 "hash": "101febec19df14ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3312,7 +3442,7 @@
 "hash": "79a24d17c90faf58",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3391,7 +3521,7 @@
 "hash": "c7883d06547a037a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -3519,7 +3649,7 @@
 "hash": "2025baac088e0312",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3547,7 +3677,7 @@
 "hash": "3ad082f63fd22ff4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3571,7 +3701,7 @@
 "hash": "f36ce6696f5a7de7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3590,16 +3720,16 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": "MISI is honoured to have received a full scholarship award for the MIT-Malaysia Master of Science in Supply Chain Management (MSCM) program from Yayasan Sultan…",
+"summary": "Yayasan Sultan Iskandar Johor Scholarship for Malaysians Seeking Enrolment into the MIT-Malaysia Master of Science in Supply Chain Management program – MISI University",
 "facts": {
-"funding": "Yayasan Sultan Iskandar Johor Scholarship for Malaysians Seeking Enrolment into the MIT-Malaysia Master of Science in Supply Chain Management program - MISI University",
+"funding": "Yayasan Sultan Iskandar Johor Scholarship for Malaysians Seeking Enrolment into the MIT-Malaysia Master of Science in Supply Chain Management program – MISI University",
 "duration": "There is no service contract with the YSIJ but the student, upon graduation, must work in Malaysia for a period of 5 years."
 },
-"hash": "97b68f4a7e1698d4",
+"hash": "00dd6c236a3abcee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "900fa041fb9a",
@@ -3624,7 +3754,7 @@
 "hash": "dec5e3496bfc1853",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -3652,7 +3782,7 @@
 "hash": "d827b379325a7ec3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -3680,7 +3810,7 @@
 "hash": "5c77a52abac14f1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -3708,7 +3838,7 @@
 "hash": "e02c62ad5b4da71d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -3832,7 +3962,7 @@
 "hash": "7163d2275ea1b185",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -3859,7 +3989,7 @@
 "hash": "25a751832564a050",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -4177,7 +4307,7 @@
 "hash": "343bb9fb3a0ed123",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -4204,7 +4334,7 @@
 "hash": "a03f2748acc29a96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -4231,7 +4361,7 @@
 "hash": "a83eb0c1b0a9fc16",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -4476,7 +4606,7 @@
 "hash": "ed46471683a2a056",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4512,7 +4642,7 @@
 "hash": "acabe42355e234b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4548,7 +4678,7 @@
 "hash": "b4bf2ec153aec14a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4582,7 +4712,7 @@
 "hash": "5b2ddb968381a0cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4617,7 +4747,7 @@
 "hash": "99081989647ce9e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4651,7 +4781,7 @@
 "hash": "7cc20e603ffc2c63",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4685,7 +4815,7 @@
 "hash": "1597bfcb2588f5c5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4719,7 +4849,7 @@
 "hash": "2849d7e2d8fd43fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -5466,7 +5596,7 @@
 "hash": "a491e2b816974e18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5493,7 +5623,7 @@
 "hash": "d93e01b707b91377",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5520,7 +5650,7 @@
 "hash": "24ef4a0a31e27721",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5548,7 +5678,7 @@
 "hash": "46f5470c6a62ccfb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5578,7 +5708,7 @@
 "hash": "73759cab2bceb6eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5606,7 +5736,7 @@
 "hash": "a7b5c988008db564",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5635,7 +5765,7 @@
 "hash": "ec102a6f4ca018e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5662,7 +5792,7 @@
 "hash": "c328198dbd74ebbd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -6070,11 +6200,11 @@
 "facts": {
 "duration": "12 Semesters / 4 Years 0 Months"
 },
-"hash": "7306fa2eb115b813",
+"hash": "a1253f9c14e43aae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "4f8079e02aa7",
@@ -6100,11 +6230,11 @@
 "facts": {
 "duration": "12 Semesters / 4 Years 0 Months"
 },
-"hash": "190b6c552c9f8d3c",
+"hash": "66d40e072ed6b4e7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "9db6fa8390d0",
@@ -6129,11 +6259,11 @@
 "facts": {
 "duration": "6 Semesters / 2 Years"
 },
-"hash": "8f85cf7a79f159da",
+"hash": "d67fa7d266e51f68",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "c83cd06ad4a8",
@@ -6155,11 +6285,11 @@
 "facts": {
 "duration": "7 semesters / 2 years 4 months"
 },
-"hash": "13c1f4f690f33073",
+"hash": "ac545f48d54bb6d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "d05577e6c139",
@@ -6184,11 +6314,11 @@
 "facts": {
 "duration": "6 Semesters / 2 Years 0 Months"
 },
-"hash": "b99050ae181116e0",
+"hash": "350ed82c538ea81e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "3e3f72915009",
@@ -6212,11 +6342,11 @@
 "facts": {
 "duration": "6 Semesters / 2 Years 0 Months"
 },
-"hash": "e0ec594e0d473553",
+"hash": "eae737a2b206e0fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "49305392b09c",
@@ -6242,11 +6372,11 @@
 "facts": {
 "duration": "6 Semesters / 2 Years 0 Months"
 },
-"hash": "ba5719099c72036a",
+"hash": "ea89c880cc13cc4a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "f1ee65f4bcda",
@@ -6269,11 +6399,11 @@
 "facts": {
 "duration": "6 Semesters / 2 Years 0 Months"
 },
-"hash": "7417e8602bf365ae",
+"hash": "d58d5405bea67cc9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "74ad3d574506",

@@ -631,7 +631,7 @@
 "hash": "aa2ffbc7f784d32d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -875,7 +875,7 @@
 "hash": "64a50e67e4b784d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -902,7 +902,7 @@
 "hash": "6d1b03feefdb3794",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1667,9 +1667,9 @@
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
-"id": "277d8d139fc9",
-"url": "https://umanizales.edu.co/convocatoria-becas-para-doctorados-paso-paso",
-"title": "Convocatoria becas para doctorados: Paso a paso",
+"id": "b054758a5102",
+"url": "https://umanizales.edu.co/becas-0",
+"title": "Becas",
 "uni": "I4210127211",
 "uni_name": "Universidad de Manizales",
 "country": "CO",
@@ -1678,22 +1678,24 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "1- Ingrese a https://sigum.umanizales.edu.co/vinculacion/ Y realice la inscripción al programa de doctorado de su interés valor de inscripción: $383.000.",
+"intake_2027": true,
+"snippets": [
+"1. Haber sido admitido al programa de Psicología, jornada diurna, modalidad presencial, en calidad de estudiante nuevo a partir del período 2027-1, previo cumplimiento de los requisitos de ingreso y superación del proceso de admisión de la Universidad de Manizales."
+],
+"summary": "Desde sus orígenes la Universidad de Manizales ha visto en la educación una posibilidad de promoción social que debe ser democratizada para que cada vez llegue a más personas.",
 "facts": {
-"funding": "Convocatoria becas para doctorados: Paso a paso"
+"funding": "Becas SABER - Sistema de Apoyo al Bienestar Educativo para Regiones Sostenibles"
 },
-"hash": "27f44ce57c085d84",
+"hash": "f341aabffb78c34c",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
-"id": "e540b427ee6e",
-"url": "https://umanizales.edu.co/convocatoria-becas-para-doctorados-requsitos",
-"title": "Convocatoria becas para doctorados: Requsitos",
+"id": "8105010cbe6a",
+"url": "https://www.umanizales.edu.co/becas-0",
+"title": "Becas",
 "uni": "I4210127211",
 "uni_name": "Universidad de Manizales",
 "country": "CO",
@@ -1702,41 +1704,19 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Estar admitido o estar adelantando estudios de doctorado con registro calificado vigente en una IES Colombiana (adjuntar carta de admisión o certificación de estudiante del doctorado).",
-"facts": {
-"funding": "Convocatoria becas para doctorados: Requsitos"
-},
-"hash": "57a5e82076c82bf8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-17T06:13:13+00:00"
-},
-{
-"id": "c07c220b29c0",
-"url": "https://umanizales.edu.co/umedia/ganador-de-beca-posdoctoral-realizara-su-estancia-en-el-doctorado-en-administracion-de-la-0",
-"title": "Ganador de beca posdoctoral realizará su estancia en el Doctorado en Administración de la UManizales",
-"uni": "I4210127211",
-"uni_name": "Universidad de Manizales",
-"country": "CO",
-"kind": "scholarship",
-"degrees": [
-"doctoral"
+"intake_2027": true,
+"snippets": [
+"1. Haber sido admitido al programa de Psicología, jornada diurna, modalidad presencial, en calidad de estudiante nuevo a partir del período 2027-1, previo cumplimiento de los requisitos de ingreso y superación del proceso de admisión de la Universidad de Manizales."
 ],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Manizales, jueves, 31 de marzo de 2022. Jorge Andrés Vivares Vergara, ganador de una beca postdoctoral de Minciencias con recursos del Fondo de Regalías, se vincula durante un año como investigador en la Línea de Gestión de Talento Humano del Doctorado en Administración de la Universidad de Manizale",
+"summary": "Desde sus orígenes la Universidad de Manizales ha visto en la educación una posibilidad de promoción social que debe ser democratizada para que cada vez llegue a más personas.",
 "facts": {
-"funding": "Ganador de beca posdoctoral realizará su estancia en el Doctorado en Administración de la UManizales"
+"funding": "Becas SABER - Sistema de Apoyo al Bienestar Educativo para Regiones Sostenibles"
 },
-"hash": "8475f87afe760b03",
+"hash": "f341aabffb78c34c",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
-"last_changed": "2026-12-18T18:28:51+00:00"
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "cf2f67adc78b",
@@ -2875,7 +2855,7 @@
 "hash": "fcf0ee9cff7b0e4e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 }
 ]

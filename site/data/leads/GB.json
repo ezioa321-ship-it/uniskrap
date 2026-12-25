@@ -3615,7 +3615,7 @@
 "hash": "1a44b9c414916306",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -3817,6 +3817,119 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2026-12-23T19:15:13+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "76d37b015227",
+"url": "https://www.hult.edu/apply-now/postgraduate",
+"title": "Apply to Hult Today",
+"uni": "I180507712",
+"uni_name": "Hult International Business School",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Scholarship Deadline: December 31, 2026"
+],
+"summary": "Take the first step toward an education that changes everything. Apply to Hult's undergraduate and graduate programs across Boston, London, and Dubai.",
+"facts": {
+"funding": "Scholarship Deadline: December 31, 2026"
+},
+"hash": "1b045323361f6c7f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "ec1d7b39383c",
+"url": "https://www.hult.edu/masters/admissions",
+"title": "Master's Admissions – Hult Master's Degrees",
+"uni": "I180507712",
+"uni_name": "Hult International Business School",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Scholarship Deadline"
+],
+"summary": "You’ll have a dedicated enrollment advisor to guide you and your family through the application process. Apply now.",
+"facts": {
+"funding": "Scholarship Deadline"
+},
+"hash": "1b37e61577d9bc1d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "cf5569f5be6c",
+"url": "https://www.hult.edu/masters/admissions/scholarships",
+"title": "Master's Scholarships – Hult Master's Degrees",
+"uni": "I180507712",
+"uni_name": "Hult International Business School",
+"country": "GB",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Scholarship Deadline"
+],
+"summary": "We encourage you to apply early to give yourself the best possible chance of securing a master's scholarship at Hult. Apply now.",
+"facts": {
+"funding": "Scholarships & Awards for Master’s Students",
+"duration": "The Global Professional Scholarship is awarded to aspiring business leaders who have worked full-time for a minimum of one year in a large global corporation."
+},
+"hash": "008fda9704d27aba",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "f05ae7022f8b",
+"url": "https://www.hult.edu/masters/apply-now",
+"title": "Apply for a Hult Master's",
+"uni": "I180507712",
+"uni_name": "Hult International Business School",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Scholarship Deadline: December 31, 2026"
+],
+"summary": "With our uniquely global one-year master's programs, you’ll do more than study business—you'll experience the world. Apply today.",
+"facts": {
+"funding": "Scholarship Deadline: December 31, 2026"
+},
+"hash": "868c5027483781c2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "6832ae670779",
@@ -5658,7 +5771,7 @@
 "hash": "b0ae642079ce32b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
@@ -5684,8 +5797,39 @@
 "hash": "f89a2e842f286844",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "efabec9be5ab",
+"url": "https://www.hsu.ac.uk/study/apply/how-to-apply",
+"title": "How to Apply",
+"uni": "I200358475",
+"uni_name": "Health Sciences University",
+"country": "GB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"environmental-health"
+],
+"intake_2027": true,
+"snippets": [
+"UCAS 2027 Entry Dates",
+"25 February 2027",
+"Please ensure you are familiar with the entry requirements and application deadline of the course you are interested in."
+],
+"summary": "See the application journey for our undergraduate & postgraduate degree programmes, including step-by-step guidance and FAQs.",
+"facts": {
+"funding": "Explore how you can fund your studies with us, from student loans, bursaries and scholarships and advice on living costs."
+},
+"hash": "cd39dd85494bffe5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "b427ca6f9e3e",
@@ -6985,7 +7129,7 @@
 "hash": "9ecb6888aa2a534c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -7416,7 +7560,7 @@
 "hash": "79538276b7745ce2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -7438,7 +7582,7 @@
 "hash": "175fc136532f2693",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -7468,7 +7612,7 @@
 "hash": "58918f72718f67d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -7688,7 +7832,7 @@
 "hash": "696b6d287bbea1cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -7713,7 +7857,7 @@
 "hash": "3b4a16931d224c5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -7741,7 +7885,7 @@
 "hash": "37df3afdf3d52ebe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -7766,7 +7910,7 @@
 "hash": "80d5c7a464f0675a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -7790,7 +7934,7 @@
 "hash": "6c867c7945695957",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -7821,7 +7965,7 @@
 "hash": "31f7ee2711efb137",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -7850,7 +7994,7 @@
 "hash": "224f5e20aab9aff2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -8181,7 +8325,7 @@
 "hash": "2dbf2c97df0b736e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -8852,18 +8996,18 @@
 ],
 "intake_2027": true,
 "snippets": [
+"The RCSLT offices will be closed from 4pm on Thursday 24 December until 4 January 2027. We would like to wish you a happy holiday period and look forward to working with you in 2027.",
 "Outline application deadline 5 October 2026.",
 "Deadline 7 October 13:00. Health and Social Care Delivery Research (HSDR) Programme is open for applications.",
-"Deadline 19 November.",
-"No closing date, with shortlisting and interviews twice a year or more frequently depending on applications."
+"Deadline 19 November."
 ],
-"summary": "The latest in funding, opportunities and resources relating to research and evidence-based practice in the speech and language therapy profession.",
+"summary": "The RCSLT offices will be closed from 4pm on Thursday 24 December until 4 January 2027. We would like to wish you a happy holiday period and look forward to working with you in 2027.",
 "facts": {},
-"hash": "7c1b5e9f86246a67",
+"hash": "425002b0512eb9ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-25T14:13:37+00:00",
+"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "0c766c0df6c5",
@@ -10428,7 +10572,7 @@
 "hash": "ab518c9169ce8ac0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10514,7 +10658,7 @@
 "hash": "316d7903f7796fb1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10544,7 +10688,7 @@
 "hash": "e788b911b48e6fa9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10575,7 +10719,7 @@
 "hash": "1fa94daab65bfdfe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10608,7 +10752,7 @@
 "hash": "a98245e327037482",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10640,7 +10784,7 @@
 "hash": "730d365d38140816",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10670,7 +10814,7 @@
 "hash": "29caa67dd23f1995",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10702,7 +10846,7 @@
 "hash": "56a53bdc1e826ed2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10733,7 +10877,7 @@
 "hash": "75a699a07c7e9bdd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -10903,7 +11047,7 @@
 "hash": "070090a2fedd1d01",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -10932,7 +11076,7 @@
 "hash": "496e4a5045ed2449",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -10965,7 +11109,7 @@
 "hash": "7739e98837d84991",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -11511,7 +11655,7 @@
 "hash": "68d10d1ec8f22412",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-22T21:42:43+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -12008,7 +12152,7 @@
 "hash": "7205db6aecfc21af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -12033,7 +12177,7 @@
 "hash": "6f7c86c6083f649e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -12060,7 +12204,7 @@
 "hash": "3ad2d6d82df3e468",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -12084,7 +12228,7 @@
 "hash": "d842c79863158dac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -12106,7 +12250,7 @@
 "hash": "042268ec39a9a110",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -12130,7 +12274,7 @@
 "hash": "62010765ae22675f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-22T16:05:53+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -13346,7 +13490,7 @@
 "hash": "7605b000ccbdfb1f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -13372,7 +13516,7 @@
 "hash": "a04cff8a306902ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -13396,7 +13540,7 @@
 "hash": "e815b1a535a97c46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -13425,7 +13569,7 @@
 "hash": "bbd8a9a12bf1a630",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -13451,7 +13595,7 @@
 "hash": "fed27913f6928c5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -13473,7 +13617,7 @@
 "hash": "817b1124e2b3c589",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -13495,7 +13639,7 @@
 "hash": "c9de968292230d8b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -13517,7 +13661,7 @@
 "hash": "33445ad00e903297",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
@@ -13542,7 +13686,7 @@
 "hash": "99a702307d8fdf93",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T21:39:18+00:00",
-"last_checked": "2026-12-22T21:39:18+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {

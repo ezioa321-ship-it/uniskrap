@@ -24,8 +24,57 @@
 "hash": "6a34834035cb00fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "e838f9bc9be3",
+"url": "https://www.mzuni.ac.mw/notice/2026-27-postgraduate-programmes-admissions-selection",
+"title": "2026/27 Postgraduate Programmes Admissions Selection",
+"uni": "I18020613",
+"uni_name": "Mzuzu University",
+"country": "MW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "Mzuzu University Announces 2026/27 Postgraduate Programmes Admissions Selection Mzuzu University is pleased to announce the selection of candidates into various postgraduate programmes for the 2026/27 academic year. The selection includes candidates admitted into postgraduate programmes across the U",
+"facts": {},
+"hash": "32bdecb5ec8227d6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "a32c966f92d8",
+"url": "https://www.mzuni.ac.mw/notice/mzuzu-university-announces-2026-2027-postgraduate-admissions-second-intake",
+"title": "Second Intake",
+"uni": "I18020613",
+"uni_name": "Mzuzu University",
+"country": "MW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Mzuzu University Announces 2026/2027 Postgraduate Admissions – Second Intake",
+"HomeNoticeLatestMzuzu University Announces 2026/2027 Postgraduate Admissions – Second Intake",
+"Mzuzu University invites applications from suitably qualified candidates for admission into its postgraduate programmes for the second intake of the 2026/2027 Academic Year.",
+"Application Deadline: Friday, 13 November 2026."
+],
+"summary": "Mzuzu University invites applications from suitably qualified candidates for admission into its postgraduate programmes for the second intake of the 2026/2027 Academic Year. The University offers a range of Master's and Doctor of Philosophy (PhD) programmes across various disciplines, providing oppo",
+"facts": {},
+"hash": "70a935658f298f79",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "62185c9d06e6",
@@ -176,6 +225,78 @@
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
+"id": "8f6beb75be55",
+"url": "https://www.mubas.ac.mw/admissions",
+"title": "Admissions | Malawi University of Business and Applied Sciences",
+"uni": "I4388482734",
+"uni_name": "Malawi University of Business and Applied Sciences",
+"country": "MW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Malawi University of Business and Applied Sciences (MUBAS) is committed to making higher education accessible to all, regardless of economic background. Our admission process is based on merit, meaning any candidate who meets the entry requirements is eligible for entry.",
+"facts": {},
+"hash": "db08257aa148f49d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "cae00d062542",
+"url": "https://www.mubas.ac.mw/admissions/how-to-apply",
+"title": "How to Apply",
+"uni": "I4388482734",
+"uni_name": "Malawi University of Business and Applied Sciences",
+"country": "MW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"Visit the NCHE official website when the application period begins."
+],
+"summary": "Follow these steps to submit your application to MUBAS. Please ensure you read the specific call for applications for your chosen programme, as deadlines and requirements may vary.",
+"facts": {},
+"hash": "6441610e46755eb6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
+"id": "b7931e4687ed",
+"url": "https://www.mubas.ac.mw/admissions/international-students-guide",
+"title": "International Students",
+"uni": "I4388482734",
+"uni_name": "Malawi University of Business and Applied Sciences",
+"country": "MW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Choosing to study abroad is an exciting journey, and at the MUBAS, we are committed to making the transition for international students as seamless as possible.",
+"facts": {
+"funding": "Scholarship Opportunities"
+},
+"hash": "10c712dfffbc330a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-25T14:10:32+00:00",
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
+},
+{
 "id": "8c426745cd6c",
 "url": "https://www.mubas.ac.mw/announcements/call-for-applications-postgraduate-programmes-march-2027-intake",
 "title": "Call for Applications – Postgraduate Programmes March 2027 Intake",
@@ -199,11 +320,11 @@
 ],
 "summary": "The Malawi University of Business and Applied Sciences (MUBAS) is pleased to invite eligible candidates to apply for admission into its Postgraduate Programmes as presented below.",
 "facts": {},
-"hash": "970268f01b4cca72",
+"hash": "b5c9e6b073bf5933",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "ed993b53a447",
@@ -231,11 +352,11 @@
 "funding": "DAAD Scholarship Announcement (2027 Cohort)",
 "duration": "The recommended programme duration is four semesters (two years) full-time."
 },
-"hash": "19b6ab82e1854352",
+"hash": "b4a9732b7a392028",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2026-12-25T14:10:32+00:00",
+"last_changed": "2026-12-25T14:10:32+00:00"
 },
 {
 "id": "a63459e52e46",
@@ -263,7 +384,7 @@
 "hash": "1cba9b2fb018ce9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-22T16:08:46+00:00",
+"last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
