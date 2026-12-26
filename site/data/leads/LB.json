@@ -384,58 +384,6 @@
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
-"id": "6dd168d544df",
-"url": "https://mubs.edu.lb/en/faculties/cmu/programs/postgraduate-level/7733.aspx",
-"title": "MBA Master of Business Administration in Marketing- CMU",
-"uni": "I3132890902",
-"uni_name": "Modern University for Business and Science",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Modern University for Business & Science (MUBS), Lebanon: evalag-accredited programs in business, health sciences, arts and sciences, and fine arts and design.",
-"facts": {
-"duration": "Marketing (20 credits)"
-},
-"hash": "ab6ca7a1443f87a1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
-"last_changed": "2026-12-18T17:41:00+00:00"
-},
-{
-"id": "b1f42fda045f",
-"url": "https://mubs.edu.lb/en/faculties/cmu/programs/postgraduate-level/7741.aspx",
-"title": "MBA Master of Business Administration (General)- CMU",
-"uni": "I3132890902",
-"uni_name": "Modern University for Business and Science",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Modern University for Business & Science (MUBS), Lebanon: evalag-accredited programs in business, health sciences, arts and sciences, and fine arts and design.",
-"facts": {
-"duration": "• Accounting for Decision-Makers (20 credits)"
-},
-"hash": "95a711dade7c9cfd",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
-"last_changed": "2026-12-18T17:41:00+00:00"
-},
-{
 "id": "ee6ebdf3f21f",
 "url": "https://www.bau.edu.lb/Admissions/GraduateStudents",
 "title": "Graduate Students",
@@ -578,7 +526,7 @@
 "hash": "74b7e31fecef636d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-26T19:06:29+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -604,7 +552,7 @@
 "hash": "0bf9fbbf47d5a534",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-26T19:06:29+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -628,7 +576,7 @@
 "hash": "0b99a568a1733701",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-26T19:06:29+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -653,7 +601,7 @@
 "hash": "0339223fb8fa4503",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-26T19:06:29+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -680,8 +628,56 @@
 "hash": "5bb91b10a40b63a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-26T19:06:29+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
+},
+{
+"id": "2163805645b7",
+"url": "https://web.aou.edu.lb/admission/pages/undergraduate-faq.aspx?list=faq_undergraduate",
+"title": "FAQ for Admission and Registration",
+"uni": "I4210090878",
+"uni_name": "Arab Open University",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Arab Open University - Lebanon, Faculty of Business Studies,Faculty of Computer Studies, Faculty of Language Studies,academics, Student Information System (SIS)",
+"facts": {
+"language": "What is the language of instruction?"
+},
+"hash": "0f4e490fed580e3b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-26T19:06:29+00:00",
+"last_changed": "2026-12-26T19:06:29+00:00"
+},
+{
+"id": "25a11f8786e7",
+"url": "https://web.aou.edu.lb/admission/pages/undergraduate-fees.aspx",
+"title": "Admission Fees",
+"uni": "I4210090878",
+"uni_name": "Arab Open University",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Arab Open University - Lebanon, Faculty of Business Studies,Faculty of Computer Studies, Faculty of Language Studies,academics, Student Information System (SIS)",
+"facts": {},
+"hash": "cb6075a0d3fe9f17",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-26T19:06:29+00:00",
+"last_changed": "2026-12-26T19:06:29+00:00"
 },
 {
 "id": "a9d9bdd3d493",
@@ -938,7 +934,7 @@
 "hash": "092b295a7a842c36",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-26T19:11:36+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -962,7 +958,7 @@
 "hash": "e512315d4843c72c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-26T19:11:36+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -1333,32 +1329,6 @@
 "first_seen": "2026-12-18T19:08:32+00:00",
 "last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
-},
-{
-"id": "4a2abda6b76d",
-"url": "https://www.gu.edu.lb/graduate-programs",
-"title": "Graduate ADMISSIONS",
-"uni": "I904090387",
-"uni_name": "Global University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Explore graduate and diploma programs at Global University — master's degrees and professional diplomas taught across Health Sciences, Administrative Sciences, and Literature & Humanities.",
-"facts": {
-"duration": "A signed NSSF declaration form (for students under 30 years old)"
-},
-"hash": "2f04571e42cf5c6b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
-"last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
 "id": "c8b407f85f4a",

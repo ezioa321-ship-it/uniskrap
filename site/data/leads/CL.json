@@ -67,7 +67,7 @@
 "hash": "4565e0e19a2c9402",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T19:11:36+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -93,7 +93,7 @@
 "hash": "73f860c539f6057f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T19:11:36+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -117,7 +117,7 @@
 "hash": "c851d1febfd1406b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T19:11:36+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -139,7 +139,7 @@
 "hash": "ba639904a75f3554",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T19:11:36+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -525,7 +525,7 @@
 "hash": "a057fd18809a07d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T19:11:36+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -548,11 +548,11 @@
 "facts": {
 "funding": "Universidad de los Andes > Actualidad > Noticias > Becas FAI Doctorado benefician a 50 estudiantes de programas doctorales Uandes"
 },
-"hash": "e0dedf6c8fdc6350",
+"hash": "404cf0a3c64c0034",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2026-12-26T19:11:36+00:00",
+"last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
 "id": "2525a5429ccd",
@@ -572,11 +572,11 @@
 "facts": {
 "funding": "Universidad de los Andes > Actualidad > Noticias > Dirección de Investigación y Doctorado dio a conocer los resultados de las Becas de Pasantía Doctoral en el extranjero"
 },
-"hash": "83bfdd3897fbb58d",
+"hash": "55eb612e8081afef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T00:44:52+00:00"
+"last_checked": "2026-12-26T19:11:36+00:00",
+"last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
 "id": "78ad105d0401",
@@ -596,11 +596,11 @@
 "facts": {
 "funding": "Universidad de los Andes > Actualidad > Noticias > Investigación y Doctorado refuerza acompañamiento institucional para postulaciones a Becas ANID 2026"
 },
-"hash": "b84dfc4109c20b0c",
+"hash": "69aeaa8d1d88fe65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2026-12-26T19:11:36+00:00",
+"last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
 "id": "1c5d8e9cead5",
@@ -624,11 +624,11 @@
 "facts": {
 "funding": "Universidad de los Andes > Actualidad > Noticias > Uandes impulsa ciclo de talleres para fortalecer la postulación a becas doctorales"
 },
-"hash": "6177c342ee9c2a43",
+"hash": "fef7849f204894e8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2026-12-26T19:11:36+00:00",
+"last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
 "id": "26fc20a7db8a",
@@ -647,17 +647,17 @@
 "Beca de Doctorado Nacional 2027",
 "La Beca de Doctorado Nacional 2027 tiene por objetivo apoyar financieramente la realización de estudios conducentes al grado académico de doctor en todas las áreas del conocimiento, en programas acreditados e impartidos por universidades chilenas.",
 "Novedad convocatoria 2027: A partir de esta convocatoria, las personas seleccionadas deberán presentar, antes de la firma del convenio, un certificado emitido por la Tesorería General de la República que acredite no mantener deudas morosas del Crédito con Aval del Estado (CAE).",
-"https://api-uai.sietecms.app/api/v1/corporativo/eventos/universidad/beca-de-doctorado-nacional-2027?getip=68.154.116.125&getutm="
+"https://api-uai.sietecms.app/api/v1/corporativo/eventos/universidad/beca-de-doctorado-nacional-2027?getip=3.42.157.160&getutm="
 ],
 "summary": "Apoyo financiero para estudios de doctorado en programas acreditados de universidades chilenas, dirigido a todas las áreas del conocimiento.",
 "facts": {
 "funding": "Beca de Doctorado Nacional 2027"
 },
-"hash": "736bf3b0c03e0250",
+"hash": "c1a5d8d37e2a0d24",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2026-12-26T19:11:36+00:00",
+"last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
 "id": "00f2b4e597a3",
@@ -842,7 +842,7 @@
 "hash": "4f5b8e8c1df211f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T19:11:36+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -866,7 +866,7 @@
 "hash": "16579fcc68dd9f91",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T19:11:36+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -891,7 +891,7 @@
 "hash": "749ccb77a9106912",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T19:11:36+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -1543,7 +1543,7 @@
 "hash": "822f79c16c635c20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-26T19:06:29+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {

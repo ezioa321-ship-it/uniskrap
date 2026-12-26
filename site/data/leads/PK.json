@@ -8851,7 +8851,7 @@
 "hash": "2e98200ed032d066",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T19:06:29+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -8873,7 +8873,7 @@
 "hash": "5b872367c2480005",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T19:06:29+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -9276,16 +9276,15 @@
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
-"id": "791204455ec9",
-"url": "https://sharifmedicalcity.org/dpt-admission-open",
-"title": "Sharif College of Rehabilitation Sciences",
+"id": "f7daad3ffcd3",
+"url": "http://sharifmedicalcity.org/sharif-post-graduate-medical-institute",
+"title": "Sharif Post Graduate Medical Institute",
 "uni": "I4405266950",
 "uni_name": "Sharif Medical and Dental College",
 "country": "PK",
-"kind": "admission",
+"kind": "scholarship",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "medicine"
@@ -9293,15 +9292,12 @@
 "intake_2027": false,
 "snippets": [],
 "summary": "Sharif Medical and Dental College is an Institution under the umbrella of Sharif Trust with its academic campus in the Sharif Medical City, located in the southwest of Lahore",
-"facts": {
-"duration": "Five-year degree program with comprehensive training",
-"funding": "SCHOLARSHIP POLICY"
-},
-"hash": "b381f2dfddec591e",
+"facts": {},
+"hash": "50d76bc80511a867",
 "status": "unverified_discovery",
-"first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"first_seen": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-26T19:06:29+00:00",
+"last_changed": "2026-12-26T19:06:29+00:00"
 },
 {
 "id": "aa9503ab2034",
