@@ -18,7 +18,7 @@
 "hash": "e16abf49a5b35317",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -40,7 +40,7 @@
 "hash": "2927842c9602339a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -1271,7 +1271,7 @@
 "hash": "1d4c8f68149c907c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
@@ -1300,8 +1300,91 @@
 "hash": "5ad0c7f6f05274ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-24T17:33:08+00:00"
+},
+{
+"id": "4483d96f0870",
+"url": "https://vvu.edu.gh/provisional_admission_list.php",
+"title": "Provisional Admission List",
+"uni": "I3133169337",
+"uni_name": "Valley View University",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [
+"Secure your spot by paying the required commitment fee before the deadline."
+],
+"summary": "Explore our diverse range of academic schools and faculties offering world-class education.",
+"facts": {
+"funding": "Scholarship Forms→"
+},
+"hash": "94b44a1b0db2f888",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
+"id": "13cf5e5fb6ad",
+"url": "https://vvu.edu.gh/scholarships-forms.php",
+"title": "Scholarship Forms",
+"uni": "I3133169337",
+"uni_name": "Valley View University",
+"country": "GH",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore our diverse range of academic schools and faculties offering world-class education.",
+"facts": {
+"funding": "Scholarship Forms→"
+},
+"hash": "c66fe09acdd6c8ed",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
+"id": "18ac7f97db86",
+"url": "https://vvu.edu.gh/scholarships.php",
+"title": "Scholarships & Financial Aid",
+"uni": "I3133169337",
+"uni_name": "Valley View University",
+"country": "GH",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore our diverse range of academic schools and faculties offering world-class education.",
+"facts": {
+"funding": "Scholarship Forms→"
+},
+"hash": "e9a6f42d0950bbf8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
 "id": "e66c6083899e",
@@ -3350,7 +3433,7 @@
 "hash": "5f5512cae2a7840e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -3376,8 +3459,33 @@
 "hash": "5422ff8e66423a9a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "21ce02855184",
+"url": "https://bolgatu.edu.gh/vacancies",
+"title": "Vacancies",
+"uni": "I4399598459",
+"uni_name": "Bolgatanga Technical University",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "We are always looking for passionate, skilled and committed individuals to join our dynamic team and contribute to our mission of providing quality education, research and innovation for sustainable development.",
+"facts": {},
+"hash": "48e804c0b6e377a1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
 "id": "fd2dc2dba5ab",

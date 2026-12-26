@@ -305,7 +305,7 @@
 "hash": "e6a7f376e139924e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -333,7 +333,7 @@
 "hash": "2bf69030f96c5a7d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -366,7 +366,7 @@
 "hash": "0a46c3c8e85d87fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -395,7 +395,7 @@
 "hash": "ca7748b6e846d747",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -845,5 +845,136 @@
 "first_seen": "2026-12-18T23:56:24+00:00",
 "last_checked": "2026-12-24T00:44:52+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "e9f3842c5d8c",
+"url": "https://www.tugab.bg/en/admission",
+"title": "Технически Университет – Габрово",
+"uni": "I64251745",
+"uni_name": "Technical University of Gabrovo",
+"country": "BG",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Те се ползват с цел да запомним предпочитанията ви за безопасно търсене, да направим страниците, които виждате, по-подходящи за вас, да преброим колко посетители имаме на дадена страница, да ви помогнем да се регистрирате за услугите ни и др.",
+"facts": {},
+"hash": "21f0a5f17058e2f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
+"id": "2e697241f39f",
+"url": "https://www.tugab.bg/en/admission/curriculum",
+"title": "Curriculum – Технически Университет",
+"uni": "I64251745",
+"uni_name": "Technical University of Gabrovo",
+"country": "BG",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Те се ползват с цел да запомним предпочитанията ви за безопасно търсене, да направим страниците, които виждате, по-подходящи за вас, да преброим колко посетители имаме на дадена страница, да ви помогнем да се регистрирате за услугите ни и др.",
+"facts": {},
+"hash": "b4b258d1eddfb13c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
+"id": "8dccda2b95ed",
+"url": "https://www.tugab.bg/en/admission/doctoral-admission-requirements-for-citizens-of-countries-members-of-eu",
+"title": "Doctoral admission requirements for citizens of countries members of EU – Технически Университет",
+"uni": "I64251745",
+"uni_name": "Technical University of Gabrovo",
+"country": "BG",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Applicants willing to follow postgraduate studies at Technical University of Gabrovo shall submit the following set of documents:",
+"facts": {
+"duration": "The confirmation procedure usually takes about 2 months.",
+"tuition": "The fee for the procedure is 300 BGN (about 154 EUR), which must be paid before the start of the procedure."
+},
+"hash": "5c8067cf651c728d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
+"id": "76e0a04bce80",
+"url": "https://www.tugab.bg/en/admission/doctoral-admission-requirements-for-citizens-of-countries-not-members-of-eu",
+"title": "Doctoral admission requirements for citizens of countries not members of EU – Технически Университет",
+"uni": "I64251745",
+"uni_name": "Technical University of Gabrovo",
+"country": "BG",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Applicants willing to follow postgraduate studies at Technical University of Gabrovo shall submit the following set of documents:",
+"facts": {
+"duration": "The confirmation procedure usually takes about 2 months.",
+"tuition": "The fee for the procedure is 300 BGN (about 154 EUR), which must be paid before the start of the procedure."
+},
+"hash": "8fdb986f2cdb0503",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
+"id": "99af9c3c7cc2",
+"url": "https://www.tugab.bg/en/admission/tuition-fees-and-enrolment-of-admitted-students",
+"title": "Tuition fees and enrolment of admitted students – Технически Университет",
+"uni": "I64251745",
+"uni_name": "Technical University of Gabrovo",
+"country": "BG",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"engineering",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The annual tuition fees for full-time and part-time studies for the academic year 2025/2026 are:",
+"facts": {},
+"hash": "abbae650b3de07f2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
 }
 ]

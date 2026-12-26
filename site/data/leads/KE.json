@@ -1267,7 +1267,7 @@
 "hash": "b7828745e47560cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1703,74 +1703,6 @@
 "first_seen": "2026-12-18T13:05:09+00:00",
 "last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-25T14:13:37+00:00"
-},
-{
-"id": "a9fad75b4c89",
-"url": "https://www.mmarau.ac.ke/maasai-mara-university-admission",
-"title": "Contact Us for any Queries",
-"uni": "I3131228027",
-"uni_name": "Maasai Mara University",
-"country": "KE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "The University offers a wide range of competitive academic programmes under the Government-sponsored student’s Programme (GSSP) and privately sponsored students programmes (PSSP).",
-"facts": {},
-"hash": "e1501c3a750d9ca7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "4e5883550b09",
-"url": "https://www.mmarau.ac.ke/maasai-mara-university-admission/admission-requirements",
-"title": "Admission Requirements",
-"uni": "I3131228027",
-"uni_name": "Maasai Mara University",
-"country": "KE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Applicants admitted into programmes offered at Maasai Mara University must meet the following general minimum entry requirements in addition to specific subject requirements for each programme.",
-"facts": {
-"duration": "1 year Diploma programmes require a minimum mean grade of C plain at KCSE"
-},
-"hash": "fca2eb53c764f258",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "37d9bb6ec743",
-"url": "https://www.mmarau.ac.ke/maasai-mara-university-admission/admission-requirements/faqs",
-"title": "FAQs",
-"uni": "I3131228027",
-"uni_name": "Maasai Mara University",
-"country": "KE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Does MMARAU show preference in the admission process for students who have demonstrated interest by visiting, calling and emailing?",
-"facts": {},
-"hash": "49af723ec8db2023",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
 "id": "b0410c4ab42a",
@@ -2474,37 +2406,58 @@
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
-"id": "5becc1b03880",
-"url": "https://kisiiuniversity.ac.ke/admissions",
+"id": "6b026e8bfc8f",
+"url": "https://kisiiuniversity.ac.ke/media/articles/call-for-applications-20262027-language-education-postgraduate-scholarships-in-foundational-literacy",
 "title": "Kisii University",
 "uni": "I4210151796",
 "uni_name": "Kisii University",
 "country": "KE",
-"kind": "admission",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Kisii University public website focused on teaching, research, and community service.",
+"facts": {
+"funding": "https://pub-2e283512c90f482580880c085707e480.r2.dev/live-site-content/call-for-applications-20262027-language-education-postgraduate-scholarships-in-foundational-literacy-305555e6531d.png"
+},
+"hash": "06d0c41b6ffe3552",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
+"id": "c9a972c3fc52",
+"url": "https://kisiiuniversity.ac.ke/media/articles/review-and-development-of-masters-and-phd-curricula",
+"title": "Kisii University",
+"uni": "I4210151796",
+"uni_name": "Kisii University",
+"country": "KE",
+"kind": "scholarship",
 "degrees": [
 "masters",
 "doctoral"
 ],
-"subjects": [
-"physical-sciences",
-"medicine"
-],
+"subjects": [],
 "intake_2027": false,
-"snippets": [
-"Check the current status and deadline before applying."
-],
+"snippets": [],
 "summary": "Kisii University public website focused on teaching, research, and community service.",
-"facts": {},
-"hash": "4257b0402e98c612",
+"facts": {
+"funding": "At Kisii University, visionary leadership continues to shape a future anchored on innovation, relevance, and transformative scholarship."
+},
+"hash": "b47cccbf841ace19",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
-"id": "d618ed4f0237",
-"url": "https://kisiiuniversity.ac.ke/postgraduate",
-"title": "Postgraduate Studies",
+"id": "84e006a1b877",
+"url": "https://kisiiuniversity.ac.ke/postgraduate/how-to-apply",
+"title": "How to apply – Postgraduate Studies",
 "uni": "I4210151796",
 "uni_name": "Kisii University",
 "country": "KE",
@@ -2515,37 +2468,13 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"summary": "Explore postgraduate programmes, application guidance, and research support at Kisii University.",
+"summary": "Apply through Kisii University’s online application portal. Check your programme’s eligibility criteria and the application instructions for the current intake.",
 "facts": {},
-"hash": "b96a1da2021294ff",
+"hash": "abbc12873aee3ec4",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "545a08520c2d",
-"url": "https://kisiiuniversity.ac.ke/postgraduate/programmes",
-"title": "Postgraduate programmes – Postgraduate Studies",
-"uni": "I4210151796",
-"uni_name": "Kisii University",
-"country": "KE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Browse postgraduate diplomas, master’s programmes and doctorates. Check the entry requirements and current intake before you apply.",
-"facts": {},
-"hash": "7da5604bfb224d1f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
 "id": "cd0e7b421b4e",

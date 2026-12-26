@@ -218,7 +218,7 @@
 "hash": "6537906e33d3134d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
@@ -247,7 +247,7 @@
 "hash": "6537906e33d3134d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
@@ -276,7 +276,7 @@
 "hash": "6537906e33d3134d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
@@ -980,6 +980,36 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
+"id": "caa131d61ea5",
+"url": "https://ess.fernandopessoa.pt/en/admissions_essfp/biomedical-laboratorysciences",
+"title": "Biomedical Laboratory Sciences",
+"uni": "I4401200313",
+"uni_name": "Escola Superior de Saúde da Fundação 'Fernando Pessoa'",
+"country": "PT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"life-sciences",
+"public-health",
+"social-sciences",
+"microbiology"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "People with the licenciatura degree (BSc) in Clinical Analysis and Public Health will be able to work as Clinical Analysis and Public Health technicians in public or private hospital units; private clinical analysis laboratories; university laboratories; public health laboratories; research institut",
+"facts": {
+"language": "Course taught in Portuguese​",
+"duration": "Full Accreditation, for 6 years, by A3ES (Portuguese Accreditation Agency), 15-01-2016 (link)"
+},
+"hash": "df7669eeab7be12f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
 "id": "61b12a4e2681",
 "url": "https://ess.fernandopessoa.pt/en/admissions_essfp/nursing",
 "title": "Nursing",
@@ -1006,8 +1036,62 @@
 "hash": "060a70ad020668f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "71d932a8ac66",
+"url": "https://ess.fernandopessoa.pt/en/admissions_essfp/physiotherapy",
+"title": "Physiotherapy",
+"uni": "I4401200313",
+"uni_name": "Escola Superior de Saúde da Fundação 'Fernando Pessoa'",
+"country": "PT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "At the end of the course, graduates can practice as Physiotherapists in hospital units; occupational health units; continuing care units; rehabilitation centers; health centers; homes and residences for the elderly; private institutions of social solidarity; education and special education instituti",
+"facts": {
+"language": "Course taught in Portuguese​",
+"duration": "Full Accreditation, for 6 years, by A3ES (Portuguese Accreditation Agency), 08-02-2017."
+},
+"hash": "fc4beb60826cd6f2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
+"id": "9534f1bc600e",
+"url": "https://ess.fernandopessoa.pt/en/admissions_essfp/speech-therapy",
+"title": "Speech Therapy",
+"uni": "I4401200313",
+"uni_name": "Escola Superior de Saúde da Fundação 'Fernando Pessoa'",
+"country": "PT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Graduates in Speech Therapy may engage in professional activity, independently or work in interdisciplinary teams, in several places: hospitals; health centers; private clinics; centers of physical medicine and rehabilitation; local early intervention teams; kindergartens and schools; social solidar",
+"facts": {
+"language": "Course taught in Portuguese​",
+"duration": "Full Accreditation, for 6 years, by A3ES (Portuguese Accreditation Agency), 08-02-2017."
+},
+"hash": "258ed1431df54895",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
 "id": "dcdf1a785dda",

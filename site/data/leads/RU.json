@@ -25,7 +25,7 @@
 "hash": "0bff9586c50c43bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -52,7 +52,7 @@
 "hash": "af2838ab0f721d8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -280,7 +280,7 @@
 "hash": "304c54f4e0ab19a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -307,7 +307,7 @@
 "hash": "daf400beec0aa537",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -334,7 +334,7 @@
 "hash": "304c54f4e0ab19a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -369,7 +369,7 @@
 "hash": "2f5dcc44016a2614",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -1293,7 +1293,7 @@
 "hash": "7f24330281763c8e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1319,7 +1319,7 @@
 "hash": "70ae6d6dae453d3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1343,7 +1343,7 @@
 "hash": "d3e4d3b68b07f5e8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1365,7 +1365,7 @@
 "hash": "fa678648554753e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1719,6 +1719,30 @@
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
+"id": "8f86e068f78c",
+"url": "https://en.unecon.ru/admission",
+"title": "St. Petersburg State University of Economics (UNECON)",
+"uni": "I2801267580",
+"uni_name": "Saint Petersburg State University of Economics",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The University is eager to attract talented international undergraduate and postgraduate students There are numerous opportunities to study on Bachelor and Master programs in Russian and English, to join Unecon for semester or academic year for credit mobility, to learn Russian language for further ",
+"facts": {},
+"hash": "3786f338c2ab4ff2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
 "id": "86bc03f1c059",
 "url": "https://en.unecon.ru/admission/full-time-students",
 "title": "Full-time Students – St. Petersburg State University of Economics (UNECON)",
@@ -1743,7 +1767,7 @@
 "hash": "904364b98f40a491",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2887,6 +2911,72 @@
 "first_seen": "2026-12-25T20:08:17+00:00",
 "last_checked": "2026-12-25T20:08:17+00:00",
 "last_changed": "2026-12-25T20:08:17+00:00"
+},
+{
+"id": "11709fce5fb1",
+"url": "https://new.vyatsu.ru/admission/admission_faq",
+"title": "Часто задаваемые вопросы ВятГУ",
+"uni": "I4210103655",
+"uni_name": "Vyatka State University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Вятский государственный университет. Часто задаваемые вопросы",
+"facts": {},
+"hash": "b68a8027d6fc1c8f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
+"id": "83538eb1832d",
+"url": "https://new.vyatsu.ru/admission/admission_result",
+"title": "Итоги приёма прошлых лет. Бакалавриат/Специалитет Очная 2025",
+"uni": "I4210103655",
+"uni_name": "Vyatka State University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Итоги приёма прошлых лет. Бакалавриат/Специалитет Очная 2025",
+"facts": {},
+"hash": "453ac0092fe9c2b9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
+"id": "b69ce7e5662f",
+"url": "https://new.vyatsu.ru/admission/admission_special",
+"title": "Специальности и направления подготовки",
+"uni": "I4210103655",
+"uni_name": "Vyatka State University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Список специальностей и направлений подготовки в ВятГУ",
+"facts": {},
+"hash": "415f9b9c4f919afd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
 "id": "032e04506551",
@@ -4377,6 +4467,28 @@
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
+"id": "810bc1e8f148",
+"url": "https://pgups.ru/graduate-students/admission",
+"title": "Поступление",
+"uni": "I7888777",
+"uni_name": "Petersburg State Transport University",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Первый инженерный транспортный вуз России. Более 30 направлений подготовки ВО, высококачественные услуги в области образования и научно-исследовательской деятельности",
+"facts": {},
+"hash": "7d6a03439a588805",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-26T06:11:41+00:00",
+"last_changed": "2026-12-26T06:11:41+00:00"
+},
+{
 "id": "885a405f0a22",
 "url": "http://eng.unn.ru/admission-calendar",
 "title": "Lobachevsky University",
@@ -4501,7 +4613,7 @@
 "hash": "c723da47216c7142",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4532,7 +4644,7 @@
 "hash": "cd5e71841705474d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4560,7 +4672,7 @@
 "hash": "bdfc86077d76e9be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4590,7 +4702,7 @@
 "hash": "95fb73ce707a3349",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4619,7 +4731,7 @@
 "hash": "0e77aa7198f36019",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4647,7 +4759,7 @@
 "hash": "4f3ef0b9d5d6e269",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4673,7 +4785,7 @@
 "hash": "92f0ea76fe6698d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T06:15:06+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
