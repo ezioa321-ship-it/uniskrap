@@ -519,11 +519,11 @@
 "duration": "The study plan has a duration of 2 academic years (4 semesters), totalling 120 ECTS credits",
 "funding": "Ispa rewards students who demonstrate outstanding academic merit by awarding scholarships, granted based on admission grades or performance within their programme of study."
 },
-"hash": "b2b02452485c5ba6",
+"hash": "8548ae84b5e67426",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "6c0d4f1dd10f",
@@ -546,11 +546,11 @@
 "duration": "The study plan has a duration of 2 academic years (4 semesters), totalling 120 ECTS credits.",
 "funding": "Ispa rewards students who demonstrate outstanding academic merit by awarding scholarships, granted on the basis of admission grades or performance within their programme of study."
 },
-"hash": "ddc5ffaf9863b298",
+"hash": "689ea3c961256642",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "cc5aae12ba88",
@@ -573,11 +573,11 @@
 "duration": "The study plan has a duration of 2 academic years (4 semesters), totalling 120 ECTS credits.",
 "funding": "Ispa rewards students who demonstrate outstanding academic merit by awarding scholarships, granted on the basis of admission grades or performance within their programme of study."
 },
-"hash": "d7da18bb9e3ab999",
+"hash": "72bf283fa3378f20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "40f8c237a1d3",
@@ -600,11 +600,11 @@
 "facts": {
 "duration": "The Study Cycle has a duration of 2 academic years (4 semesters), totalling 120 ECTS credits."
 },
-"hash": "8869fcd726c48e54",
+"hash": "cf974805c6701aaf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "83397df9acc8",
@@ -630,7 +630,7 @@
 "hash": "f913f9d9358e93e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -1351,7 +1351,7 @@
 "hash": "90d3e19da86bea26",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1377,7 +1377,7 @@
 "hash": "9dd84291e5f94c0c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1403,7 +1403,7 @@
 "hash": "8ef57f4185bfab47",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1654,7 +1654,7 @@
 "hash": "d7093243ecb091e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1687,7 +1687,7 @@
 {
 "id": "cfd0da66eb8d",
 "url": "https://www.novasbe.unl.pt/en/programs/apply/executive-masters/general-admission",
-"title": "Executive Masters Admissions – NOVA SBE",
+"title": "https://www.novasbe.unl.pt/en/programs/apply/executive-masters/general-admission",
 "uni": "I4405256010",
 "uni_name": "NOVA School of Business and Economics",
 "country": "PT",
@@ -1695,30 +1695,21 @@
 "degrees": [
 "masters"
 ],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Applications for Executive Masters have the following calendar for the academic year 2027/2028:",
-"Until March 30, 2027",
-"March 31 to May 31, 2027",
-"June 1 to August 1, 2027"
-],
-"summary": "Discover the general admission process for Executive Masters programs at Nova SBE. Learn about requirements, deadlines, and how to apply.",
-"facts": {
-"language": "English language skills are required as some of the curricular units will be taught in English."
-},
-"hash": "25a4fc56c8a4b851",
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "d346275496cb",
 "url": "https://www.novasbe.unl.pt/en/programs/apply/masters/admission",
-"title": "Master's Programs",
+"title": "https://www.novasbe.unl.pt/en/programs/apply/masters/admission",
 "uni": "I4405256010",
 "uni_name": "NOVA School of Business and Economics",
 "country": "PT",
@@ -1726,27 +1717,16 @@
 "degrees": [
 "masters"
 ],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Master's Programs 2027/28",
-"Applications will be open from November 11, 2026 at 10.00 am (Lisbon Time) to April 30, 2027 at 5.00 pm.",
-"Applications close at 5:00 pm, Lisbon time",
-"January 20-22, 2027"
-],
-"summary": "Whether you're exploring your Master's options, preparing your application, or waiting for an admissions decision, we're here to help you navigate the process.",
-"facts": {
-"duration": "*** The second payment (P2) is due approximately one month after the first payment (P1) deadline.",
-"tuition": "Application fee: A non-refundable application fee of €51 is required for each application.",
-"funding": "Make sure to apply for a scholarship at the same time and through the same form as your Master's application."
-},
-"hash": "34bd67c272a4410c",
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-22T21:42:43+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "c70283c2b031",
@@ -1774,7 +1754,7 @@
 "hash": "85d41ce81e3f8b0a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1801,7 +1781,7 @@
 "hash": "b011ddcaf3d47658",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1834,7 +1814,7 @@
 "hash": "2fe0bd62a25d18e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1867,7 +1847,7 @@
 "hash": "ae992c4ffe0cd15e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2171,7 +2151,7 @@
 "hash": "87aa33f72810e1ce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2195,7 +2175,7 @@
 "hash": "d7743164d81d3047",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2221,7 +2201,7 @@
 "hash": "03f7be94988a3009",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2249,7 +2229,7 @@
 "hash": "58db48693364f18e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2347,7 +2327,7 @@
 "hash": "5edd5f3d32d23634",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -2371,7 +2351,7 @@
 "hash": "b0204b5a22ec5139",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {

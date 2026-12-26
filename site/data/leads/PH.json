@@ -167,23 +167,22 @@
 "masters"
 ],
 "subjects": [
-"business",
-"computer-science"
+"business"
 ],
 "intake_2027": true,
 "snippets": [
 "Over 9,000 students enroll at BukSU main campus for AY 2026–2027",
 "Home » News » Over 9,000 students enroll at BukSU main campus for AY 2026–2027",
 "Bukidnon State University (BukSU) opened Academic Year 2026–2027 with 9,317 registered students across its undergraduate and graduate programs.",
-"BukSU ranks 3rd among Philippine public universities in AppliedEdu ALL ASIA 2027"
+"BukSU board reviews ₱1.57-B 2027 spending plan, reclassifies 237 Faculty"
 ],
 "summary": "Bukidnon State University (BukSU) opened Academic Year 2026–2027 with 9,317 registered students across its undergraduate and graduate programs. Females comprise nearly 62% of the university’s student population, with 5,807 students, while 3,510 are male. The enrollment covers undergraduate and gradu",
 "facts": {},
-"hash": "47ca6d63c4e698d6",
+"hash": "cba6e012a64083d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "38afedf1223d",
@@ -1435,7 +1434,7 @@
 "hash": "7c1a5be6eed4a719",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1460,7 +1459,7 @@
 "hash": "73d8ac9919178332",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1565,6 +1564,32 @@
 "last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
+"id": "bf1be8d1e906",
+"url": "https://main.psu.edu.ph/faculty-on-scholarship",
+"title": "Faculty on scholarship",
+"uni": "I3130638595",
+"uni_name": "Pangasinan State University",
+"country": "PH",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Institutionalizing Sustainability: The Establishment of the PSU Office for Sustainable Development and Its Commitment to Responsible Investment",
+"facts": {
+"funding": "Scholarship Grants"
+},
+"hash": "cacff7471afdf3d4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
 "id": "ba5a8dcbf5ba",
 "url": "https://baliuagu.edu.ph/post-categories/apply-now",
 "title": "Apply Now - Baliuag University",
@@ -1661,7 +1686,7 @@
 "hash": "b114b7a5aa442deb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1710,7 +1735,7 @@
 "hash": "0735dd787368ee7d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1732,7 +1757,7 @@
 "hash": "c0e2a2cb08a576e6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1758,7 +1783,7 @@
 "hash": "1327172625dd5b76",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -2234,7 +2259,7 @@
 "hash": "960c0714deafe91f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -2712,6 +2737,91 @@
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
+"id": "cfbf81ea64b0",
+"url": "https://usls.edu.ph/gsadmissions",
+"title": "Graduate School Admission Steps",
+"uni": "I4210101364",
+"uni_name": "University of St. La Salle",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"GRADUATE SCHOOL - ADMISSION STEPS AY 2026 - 2027:"
+],
+"summary": "The University of St. La Salle, a non-stock and non-profit corporation, was established in 1952 by three American Brothers under the umbrella of the Philippine Province of the Brothers of the Christian Schools which is an international institute of religious dedicated to the service of mankind with ",
+"facts": {
+"duration": "Chest X-Ray Result (valid within 6 months prior to Admission Application)",
+"funding": "A hard copy of which may also be generated from the Admissions and Scholarships Administration Office."
+},
+"hash": "aa0d60c23f116f09",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "52bf330ace53",
+"url": "https://www.usls.edu.ph/overviews/Graduate-Studies",
+"title": "Graduate Studies",
+"uni": "I4210101364",
+"uni_name": "University of St. La Salle",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"medicine",
+"engineering",
+"social-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The University of St. La Salle, a non-stock and non-profit corporation, was established in 1952 by three American Brothers under the umbrella of the Philippine Province of the Brothers of the Christian Schools which is an international institute of religious dedicated to the service of mankind with ",
+"facts": {
+"duration": "A member of the Yu An Log-College of Business & Accountancy, he has been teaching business courses such as Supply Management, Operations Management, TQM and Strategic Management both in the undergraduate and the graduate program for more than 20 years."
+},
+"hash": "aa13a73d5ff5b1b2",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "364359f21ae7",
+"url": "https://www.usls.edu.ph/profadmissions",
+"title": "Professional Schools",
+"uni": "I4210101364",
+"uni_name": "University of St. La Salle",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Admissions for the Academic Year 2026-2027 of the University of St."
+],
+"summary": "The University of St. La Salle, a non-stock and non-profit corporation, was established in 1952 by three American Brothers under the umbrella of the Philippine Province of the Brothers of the Christian Schools which is an international institute of religious dedicated to the service of mankind with ",
+"facts": {},
+"hash": "c67a2572ff97040a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
 "id": "8e962d62d924",
 "url": "https://spumanila.edu.ph/apply-to-st-paul-university-manila",
 "title": "Apply to St. Paul University Manila",
@@ -2921,7 +3031,7 @@
 "hash": "9f96c99e7ec33e98",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -2947,7 +3057,7 @@
 "hash": "139bddb661a433a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -2971,7 +3081,7 @@
 "hash": "3ff4994aa3702641",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -2998,7 +3108,7 @@
 "hash": "71f50af2aedcb1f0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3026,7 +3136,7 @@
 "hash": "af7555ec866b429e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -3079,8 +3189,30 @@
 "hash": "945556e7e11835ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "dae940cc33c1",
+"url": "https://spup.edu.ph/graduate-school",
+"title": "GRADUATE SCHOOL ADMISSIONS",
+"uni": "I4210126785",
+"uni_name": "St. Paul University Philippines",
+"country": "PH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "GRADUATE SCHOOL ENTRY REQUIREMENTS Graduate School Students Three (3) copies of a 2×2 ID picture for the admission test form prior to the exam Placement Test Result from SPUP Guidance Center Original Copy of TOR from the previous school attended; Photocopy for SPUP Graduates Barangay Clearance / Pol",
+"facts": {},
+"hash": "1568c00dfb6fdc08",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
 },
 {
 "id": "972cf8b23465",
@@ -3729,7 +3861,7 @@
 "hash": "d492b3c5a8a25859",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -4943,7 +5075,7 @@
 "hash": "c65508d6fe079a43",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5068,7 +5200,7 @@
 "hash": "abef52ab91e2d399",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -5098,7 +5230,7 @@
 "hash": "fc06fd330b8d61c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -5129,7 +5261,7 @@
 "hash": "a334ab0e69491502",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -5160,7 +5292,7 @@
 "hash": "1f0d3a9037a168b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -6177,7 +6309,7 @@
 "hash": "01b9bd74b41fcc80",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {

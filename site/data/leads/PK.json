@@ -363,7 +363,7 @@
 "hash": "c933d1f46db6e159",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -822,6 +822,30 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
+"id": "068fc8eb00ca",
+"url": "https://kasbit.edu.pk/admission-schedule",
+"title": "KASB Institute of Technology",
+"uni": "I1334529163",
+"uni_name": "Khadim Ali Shah Bukhari Institute of Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "KASBIT University is a leading educational institution of Pakistan offering a wide range of undergraduate and postgraduate programs in business, science, and the technology. Join us to excel in your career and achieve academic excellence.",
+"facts": {
+"funding": "Scholarship at the time of Admission"
+},
+"hash": "a39b3b97dce868ff",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
 "id": "74561d6450b5",
 "url": "https://kasbit.edu.pk/mba-admission-criteria",
 "title": "KASB Institute of Technology",
@@ -844,7 +868,7 @@
 "hash": "b43460770a3750fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -871,8 +895,34 @@
 "hash": "8605cf734e22a55a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
+},
+{
+"id": "8bde6de5d455",
+"url": "https://kasbit.edu.pk/phd",
+"title": "KASB Institute of Technology",
+"uni": "I1334529163",
+"uni_name": "Khadim Ali Shah Bukhari Institute of Technology",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "KASBIT University is a leading educational institution of Pakistan offering a wide range of undergraduate and postgraduate programs in business, science, and the technology. Join us to excel in your career and achieve academic excellence.",
+"facts": {
+"duration": "Based on semesters 5 months each"
+},
+"hash": "b379e488f8837b51",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
 },
 {
 "id": "29948f9e0290",
@@ -895,7 +945,7 @@
 "hash": "d02bdb5fa541326f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1955,7 +2005,7 @@
 "hash": "8420d0c2eecefeba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1989,7 +2039,7 @@
 "hash": "5aa8786e183f8e49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2011,7 +2061,7 @@
 "hash": "7ec4ca479d9977dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2035,7 +2085,7 @@
 "hash": "040ce9af7109274f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2122,7 +2172,7 @@
 "hash": "316404e68427f3e6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2149,7 +2199,7 @@
 "hash": "63a051f1e9b8a8fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2175,7 +2225,7 @@
 "hash": "04ef1bd87af1cb21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2201,7 +2251,7 @@
 "hash": "4a398286765ee649",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2226,7 +2276,7 @@
 "hash": "e743f03c10465f5c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2377,7 +2427,7 @@
 "hash": "4fff8ad201abc6a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2403,11 +2453,11 @@
 ],
 "summary": "Find the most up-to-date merit lists for all degree programs offered by our Riphah International University",
 "facts": {},
-"hash": "3687cdc03eb8c78b",
+"hash": "0c3354013737012b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "b30821ed54af",
@@ -2522,7 +2572,7 @@
 "hash": "e69aed45eea56b38",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2557,7 +2607,7 @@
 "hash": "37a0c800e61a265b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2588,7 +2638,7 @@
 "hash": "54e586caf7230cff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2610,7 +2660,7 @@
 "hash": "1eb687219bf54234",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2635,7 +2685,7 @@
 "hash": "0c09299a63205d23",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2661,7 +2711,7 @@
 "hash": "e65e693b63c33b63",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2685,7 +2735,7 @@
 "hash": "eb69eb2434e30503",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2709,7 +2759,7 @@
 "hash": "984eb656a19fb6b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2819,7 +2869,7 @@
 "hash": "4e77ca529aac7d08",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2855,7 +2905,7 @@
 "hash": "eb75daac049ad85e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2885,7 +2935,7 @@
 "hash": "7b3440325b7cc645",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2915,7 +2965,7 @@
 "hash": "c1516be74d00c49b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -3206,7 +3256,7 @@
 "hash": "e299853b268752db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -3230,7 +3280,7 @@
 "hash": "9bedc2719f390da3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -3254,7 +3304,7 @@
 "hash": "bd51c5a1bcbdf91b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -3280,7 +3330,7 @@
 "hash": "4963225a38d04138",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -3302,7 +3352,7 @@
 "hash": "9c7c91fe9a061cbd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -3884,7 +3934,7 @@
 "hash": "8766beaabc1a07a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -5601,7 +5651,7 @@
 "hash": "31492b38d94bcd3b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -5625,7 +5675,7 @@
 "hash": "7d8468556154f783",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -6547,7 +6597,7 @@
 "hash": "717ea0162b32700c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -8435,7 +8485,7 @@
 "hash": "52cfa723bc2f43fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
@@ -8457,7 +8507,7 @@
 "hash": "693d89b5804bdbac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-24T00:44:52+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-20T18:44:18+00:00"
 },
 {
@@ -8563,7 +8613,7 @@
 "hash": "9f113975fd0deaaa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -8587,7 +8637,7 @@
 "hash": "abca6a72ee2b6bd5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -8975,7 +9025,7 @@
 "hash": "224e854e526ded93",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -9005,7 +9055,7 @@
 "hash": "2bc066aa099441e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -9034,7 +9084,7 @@
 "hash": "5414ba772980727e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -9067,7 +9117,7 @@
 "hash": "535ba76d29cb4060",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -9247,7 +9297,7 @@
 "hash": "447d0c952dc456ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9272,7 +9322,7 @@
 "hash": "3f73841588dc3fcf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9320,7 +9370,7 @@
 "hash": "d4298aef5c4b3126",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -10174,7 +10224,7 @@
 "hash": "e7b9d517a9f3e8d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -10201,11 +10251,11 @@
 ],
 "summary": "Air University aspires to be recognized globally in innovative research, transformative education, and sustainable development.",
 "facts": {},
-"hash": "4eefe29298f7a166",
+"hash": "20c267912aa5b48e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "51f1523600b0",
@@ -10234,7 +10284,7 @@
 "hash": "69dd4916b20814d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -10263,7 +10313,7 @@
 "hash": "f94d6e1fb1dd0457",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -10285,7 +10335,7 @@
 "hash": "792d04cc0756c725",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -10307,7 +10357,7 @@
 "hash": "ea8e9f30450c347f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -10329,7 +10379,7 @@
 "hash": "b1a4a2a34e1760b8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -10600,7 +10650,7 @@
 "hash": "e343d447ef25490d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -10630,7 +10680,7 @@
 "hash": "376ae68c81c7fd66",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -10660,7 +10710,7 @@
 "hash": "9694fc615206eb53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -10682,7 +10732,7 @@
 "hash": "7a67d29189a3f28a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -10708,7 +10758,7 @@
 "hash": "e5724b550ca0d979",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -10730,7 +10780,7 @@
 "hash": "2d279c392a002fcb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -10754,7 +10804,7 @@
 "hash": "06336cfffeb38f6a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 }
 ]

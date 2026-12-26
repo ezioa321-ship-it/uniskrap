@@ -1080,7 +1080,7 @@
 "hash": "e9dcebe921f803c0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1110,7 +1110,7 @@
 "hash": "ee105deb0c23f492",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1141,7 +1141,7 @@
 "hash": "85c4f95d3a34decd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1171,7 +1171,7 @@
 "hash": "deae530e1cf6ba49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1202,7 +1202,7 @@
 "hash": "c333b621d21541ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1231,7 +1231,7 @@
 "hash": "05d983570fbda507",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1571,7 +1571,7 @@
 "hash": "2927bb342ee56b2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -3923,35 +3923,6 @@
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
-"id": "64bfc5cec8b2",
-"url": "https://www.fus.edu/admissions-and-aid/applying-to-franklin/graduate",
-"title": "Apply to Graduate Program – Franklin Switzerland",
-"uni": "I903955410",
-"uni_name": "Franklin University Switzerland",
-"country": "CH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Final Deadline (Non-EU / Non-EFTA Students) - May 15",
-"Final Deadline (EU / EFTA Students) - August 1",
-"Later deadline available for applicants who do not require a visa."
-],
-"summary": "Admission to the MAST program is highly competitive and designed to identify exceptional individuals with a proven record of academic excellence, professional experience, and personal drive.",
-"facts": {
-"language": "The MAST program is taught in English, and the collaborative Master’s thesis must be written in English.",
-"funding": "Scholarships & Financial Aid"
-},
-"hash": "de7e6cd69c77c651",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
-"last_changed": "2026-12-18T19:08:32+00:00"
-},
-{
 "id": "bb1bf0697015",
 "url": "https://www.fus.edu/admissions-and-aid/scholarships-and-financial-aid/applying-for-financial-aid",
 "title": "Applying for Financial Aid – Franklin Switzerland",
@@ -3977,8 +3948,40 @@
 "hash": "947d554fae21aefa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
+},
+{
+"id": "ae3acdf1e9b2",
+"url": "https://www.fus.edu/admissions-and-aid/tuition/international-tuition",
+"title": "International Tuition – Franklin Switzerland",
+"uni": "I903955410",
+"uni_name": "Franklin University Switzerland",
+"country": "CH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Students staying in Franklin residences will be charged for housing until July 30th, 2027, if not advised differently.",
+"The payment dates for 2026-2027 graduate students are as follows:",
+"Payment deadline:",
+"May 1st, 2027 for Summer Session 1"
+],
+"summary": "These prices apply to Swiss/EU/EEA citizens in the Study Abroad program*, and anyone else who is not a US or Canadian citizen or a permanent US resident.",
+"facts": {
+"duration": "The following estimated tuition costs are for the full 12-month program.",
+"funding": "Our scholarships, programs and payment plans make attending Franklin possible for students from all backgrounds."
+},
+"hash": "6e0f9a75e89dc4d4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
 },
 {
 "id": "487b48038b58",
@@ -4009,7 +4012,7 @@
 "hash": "e3969c6c30732ca2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -4041,7 +4044,7 @@
 "hash": "c5bf428237b567f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {

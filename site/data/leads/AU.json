@@ -1055,6 +1055,164 @@
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
+"id": "2d9f3a5bca12",
+"url": "https://www.ac.edu.au/2027-home",
+"title": "2027 Home",
+"uni": "I130081021",
+"uni_name": "Alphacrucis University College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Connect your faith with the knowledge and practical skills to make a difference.",
+"facts": {},
+"hash": "1ecb9782407dd223",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "b7e86fad61fd",
+"url": "https://www.ac.edu.au/admission-requirements",
+"title": "Admission Requirements",
+"uni": "I130081021",
+"uni_name": "Alphacrucis University College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Applicants are advised to consult the relevant Alphacrucis (AC) University College Course of Study Handbook for course specific academic entry requirements and indicative student enrolments.",
+"facts": {
+"duration": "Applicants who left secondary education more than two years previously (i.e."
+},
+"hash": "9f7f6e32efd58b1d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "6df86481ce27",
+"url": "https://www.ac.edu.au/apply-now",
+"title": "Start Your Application",
+"uni": "I130081021",
+"uni_name": "Alphacrucis University College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "You can apply directly to Alphacrucis University College. Study Ministry, Education, Business or Counseling. Simple online application. Apply Now!",
+"facts": {
+"funding": "Apply here if you are an Australian Citizen, Australian Permanent Resident, New Zealand Citizen or high school student applying for Early Entry or NextGen Scholarships."
+},
+"hash": "e0272c629e00d68d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "b06a50a8da32",
+"url": "https://www.ac.edu.au/apply-now/how-apply",
+"title": "How to Apply – Step-by-Step Guide",
+"uni": "I130081021",
+"uni_name": "Alphacrucis University College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Your complete guide on how to apply at Alphacrucis University College. 5 steps to submit your application. Domestic & international students welcome.",
+"facts": {
+"duration": "Note: Referee needs to have known the applicant for minimum 2 years.",
+"funding": "Apply here if you are an Australian Citizen, Australian Permanent Resident, New Zealand Citizen, or high school student applying for Early Entry or NextGen Scholarships"
+},
+"hash": "d0035a21d96787f5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "396a53527f69",
+"url": "https://www.ac.edu.au/future-students/csps-and-scholarship-information",
+"title": "CSPs and Scholarship information",
+"uni": "I130081021",
+"uni_name": "Alphacrucis University College",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Limited Commonwealth Supported Places are still available for eligible domestic students commencing selected Alphacrucis Education courses in 2026.",
+"facts": {
+"funding": "If you do not qualify for a CSP, you will automatically be considered for an eligible Alphacrucis scholarship as part of your application."
+},
+"hash": "24873cdfc909835d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "2d0107d32626",
+"url": "https://www.ac.edu.au/research/higher-degree-research/funding-opportunities",
+"title": "Funding Opportunities",
+"uni": "I130081021",
+"uni_name": "Alphacrucis University College",
+"country": "AU",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "AC values its HDR community and provides a substantial level of financial support to students in all disciplines.",
+"facts": {
+"funding": "Graduate Research Scholarships",
+"duration": "The scholarship provides up to $60,000 of financial support for PhD students over 3 years (full-time)."
+},
+"hash": "32827e14c653a9c9",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
 "id": "64e2583558d3",
 "url": "https://www.federation.edu.au/study/scholarships/details/international/2027-accommodation-bursary",
 "title": "Accommodation Bursary",
@@ -1875,7 +2033,7 @@
 "hash": "fec7c0a13417109d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -1898,11 +2056,11 @@
 "facts": {
 "funding": "Scholarship for Domestic Students"
 },
-"hash": "1e71756c80f0028b",
+"hash": "31e17b44045bcdbd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "4252eef51394",
@@ -2375,7 +2533,7 @@
 "hash": "22f53934764d49b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2403,7 +2561,7 @@
 "hash": "ef9569d26ea2dc1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -2432,7 +2590,7 @@
 "hash": "cf32d9d13f54cb04",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -3307,11 +3465,11 @@
 "facts": {
 "duration": "If you are 18–24 years old, an Australian Citizen and planning to study full-time, you may be eligible for Youth Allowance for your course."
 },
-"hash": "4858d6ea8f9ffbe9",
+"hash": "e9fb4d5c2253bafc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "cdc576bf5dcf",
@@ -3334,11 +3492,11 @@
 "duration": "The minimum time for candidature in the Doctor of Philosophy is three years and the maximum time is six years.",
 "funding": "The thesis must embody the results of independent scholarship and research."
 },
-"hash": "57580197bd28a2f3",
+"hash": "42878ea202af73d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "185e3281bc99",
@@ -3358,11 +3516,11 @@
 "facts": {
 "duration": "The minimum time for candidature in the Master of Theology (Research) is one year."
 },
-"hash": "c57784de8cdab5c9",
+"hash": "093db249d0e5ecc3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "3711ccb9a37f",
@@ -3387,7 +3545,7 @@
 "hash": "04d204e8b7971e0f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -3413,7 +3571,7 @@
 "hash": "2ded71bcf2caafa7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -3437,7 +3595,7 @@
 "hash": "8fe05b4e1fa236b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -3723,7 +3881,7 @@
 "hash": "957b50a7afe12f28",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3748,7 +3906,7 @@
 "hash": "4b7232ded65b000c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -4835,7 +4993,7 @@
 "hash": "85bfe7f57ea84295",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5000,7 +5158,7 @@
 "hash": "a81d7d40ace4c5d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5028,7 +5186,7 @@
 "hash": "5de3e8b16eaf0989",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5057,7 +5215,7 @@
 "hash": "b4f87fdf7736754c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5089,7 +5247,7 @@
 "hash": "daf7d37cce5ff99c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5498,7 +5656,7 @@
 "hash": "cf484bc56ea75bb0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5735,7 +5893,7 @@
 "hash": "28cbff88f626c8a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
@@ -6011,7 +6169,7 @@
 "hash": "2b9cd06e1c61e9e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -6548,7 +6706,7 @@
 "hash": "3f687465d594dc11",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7039,7 +7197,7 @@
 "hash": "87aeec7c35b95c80",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-26T00:22:01+00:00"
 },
 {
@@ -7065,7 +7223,7 @@
 "hash": "cdac672ca91f0aa9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-26T00:22:01+00:00"
 },
 {
@@ -7094,7 +7252,7 @@
 "hash": "e12216f2d2656145",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-26T00:22:01+00:00"
 },
 {
@@ -7120,7 +7278,7 @@
 "hash": "ab328f324ffb2365",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-26T00:22:01+00:00"
 },
 {
@@ -7151,7 +7309,7 @@
 "hash": "71e907162d04ead4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
 "last_changed": "2026-12-26T00:22:01+00:00"
 },
 {
@@ -7422,7 +7580,7 @@
 "hash": "cee8d8a084eb6f71",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7449,7 +7607,7 @@
 "hash": "6a34372a6aa1d908",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7479,7 +7637,7 @@
 "hash": "8e07d9d074358600",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7541,7 +7699,7 @@
 "hash": "0041c8be427177ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7569,7 +7727,7 @@
 "hash": "d2b06044af5a0d87",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7598,7 +7756,7 @@
 "hash": "7397c501e23f5209",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -8398,11 +8556,11 @@
 "facts": {
 "duration": "Applicants with recent secondary education (within the past two years)"
 },
-"hash": "7eab9134c3306600",
+"hash": "5ed3f606e5882bd7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "8f412bb608e5",
@@ -8426,11 +8584,11 @@
 "facts": {
 "duration": "Duration - 0.5 Years full-time or part-time equivalent"
 },
-"hash": "db14666f742fd0d3",
+"hash": "4095e8921066ee12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "743e1597149b",
@@ -8452,11 +8610,11 @@
 "facts": {
 "duration": "Duration - 2 years full-time (or part-time equivalent)"
 },
-"hash": "23bad11e15a16972",
+"hash": "f168dd80c1a82da6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "695d6b2c9fe4",
@@ -8482,7 +8640,7 @@
 "hash": "5f0c04401df6297b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -8503,11 +8661,11 @@
 "facts": {
 "duration": "Duration - 2 Years full-time or part-time equivalent"
 },
-"hash": "a5d6ed82cd5cdf76",
+"hash": "90d9ea2714cced94",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "bd943ea052fa",
@@ -8532,11 +8690,11 @@
 "facts": {
 "duration": "Duration - 2 Years full-time or part time equivalent"
 },
-"hash": "7ca44361b9405dcf",
+"hash": "620636bf1a00e218",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "eb44fd7099b0",

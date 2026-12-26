@@ -190,18 +190,16 @@
 "public-health"
 ],
 "intake_2027": false,
-"snippets": [
-"Opening date: 5th July 2019 Closing date: 1st August 2019, 17:00 hours, East Africa Time Programs eligible for the scholarship at Mbarara University of Science and Technology: Master of Science in Biology Master of Science in Chemistry Master of Science in Medical Lab Science Eligible applicants: EA"
-],
+"snippets": [],
 "summary": "In order to meet the need to expand human resource capacity to deliver quality healthcare services in Uganda, Massachusetts General Hospital (MGH), Mbarara University of Science and Technology (MUST) and Global Health Collaborative provide scholarships. these scholarships arise out of the goodwill a",
 "facts": {
 "funding": "In order to meet the need to expand human resource capacity to deliver quality healthcare services in Uganda, Massachusetts General Hospital (MGH), Mbarara University of Science and Technology (MUST) and Global Health Collaborative provide scholarships."
 },
-"hash": "70b1e075ffa1e985",
+"hash": "5090987c138b5779",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "9146881f8d10",
@@ -222,7 +220,7 @@
 "hash": "bc00e10b923de446",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -246,7 +244,7 @@
 "hash": "20b6440c4eeb6aad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -260,19 +258,22 @@
 "degrees": [
 "masters"
 ],
-"subjects": [],
+"subjects": [
+"medicine",
+"public-health"
+],
 "intake_2027": false,
 "snippets": [],
 "summary": "The University of Edinburgh through partnership with the Mastercard Foundation Scholars Program is inviting postgraduate scholarship applications. In response to the climate crisis the Mastercard Foundation Scholars Program at the University of Edinburgh will invest in a community of skilled, entrep",
 "facts": {
 "funding": "The University of Edinburgh through partnership with the Mastercard Foundation Scholars Program is inviting postgraduate scholarship applications.",
-"duration": "The three newly appointed Government representatives will serve on Busitema Senate for three years but are eligible…"
+"duration": "Verena Geissbuher from the University of Basel Switzerland and St Claraspital, Basel won a 3-year grant from Else Kröner-Fresenius Foundation (Germany)."
 },
-"hash": "5873715d3fb75121",
+"hash": "622064b91cf6d46c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-24T09:10:14+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2026-12-26T23:58:22+00:00",
+"last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
 "id": "108b1c8fe2f1",
@@ -821,6 +822,75 @@
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
+"id": "640fd526384c",
+"url": "https://www.bsu.ac.ug/2026/03/call-for-applications-for-january-april-august-intakes-2026-2027",
+"title": "Call for Applications for January, April & August Intakes 2026/2027",
+"uni": "I3131279189",
+"uni_name": "Bishop Stuart University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"2027 after Christmas Holiday Read more →",
+"Fees Structure for AY 2026/2027 is now available.",
+"Call for Applications for January, April & August Intakes 2026/2027",
+"Programmes for January, April and August Intakes, Academic Year 2026/2027."
+],
+"summary": "Academic Registrar invites applications for Undergraduate, Postgraduate & PhD Programmes - January, April & August Intakes, Academic Year 2026/2027",
+"facts": {
+"funding": "Enoka Rukare Family Scholarship is available for the Bachelor of Education Programme and covers only tuition.",
+"duration": "An applicant with a diploma of the same bachelor course directly joins year two and does the course for 2 years, except for Bachelor of Science in Animal Health and Production, Bachelor of Laws and Bachelor of Nursing Science."
+},
+"hash": "ff39ddcc5ab0b217",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "9db8c76acf6b",
+"url": "https://www.bsu.ac.ug/2026/12/call-for-applications-for-january-april-intakes-ay-2027-28",
+"title": "Call for Applications for January & April Intakes AY 2027/2028",
+"uni": "I3131279189",
+"uni_name": "Bishop Stuart University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"agriculture",
+"law",
+"humanitarian"
+],
+"intake_2027": true,
+"snippets": [
+"2027 after Christmas Holiday Read more →",
+"Fees Structure for AY 2026/2027 is now available.",
+"The Office of the Academic Registrar, Bishop Stuart University, invites applications for admission to Postgraduate Programmes (Postgraduate Diplomas, Master’s and PhD) and Certificates for January and April Academic Year 2027/2028.",
+"Fees Structure 2027/2028: Postgraduate Programmes & HECs"
+],
+"summary": "Now Open: Applications for admission to Postgraduate Programmes and Certificates for January and April Academic Year 2027/2028",
+"facts": {
+"duration": "Higher Education Certificates (1 year)",
+"funding": "Enoka Rukare Family Scholarship 2026/2027Continue ReadingAdmissions13 Mar 2026· 92 viewsCall for Applications for January, April & August Intakes 2026/2027Continue Reading"
+},
+"hash": "83e9ddfe698e6801",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
 "id": "a55b42b5027f",
 "url": "https://www.isbatuniversity.ac.ug/admission-open-spring-2027-at-isbat-university-apply-now-for-your-future",
 "title": "Admission Open Spring 2027 at ISBAT University – Apply Now for Your Future!",
@@ -937,6 +1007,221 @@
 "first_seen": "2026-12-19T23:17:40+00:00",
 "last_checked": "2026-12-25T14:13:37+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
+},
+{
+"id": "12484d4acb50",
+"url": "https://ndejjeuniversity.ac.ug/admission-list",
+"title": "Admission List 2025",
+"uni": "I3132131080",
+"uni_name": "Ndejje University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"humanitarian"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "We are excited to announce that the Provisional Admission List for the Academic Year 2025/2026 as per 21th/June/2025 is now available. Congratulations to all",
+"facts": {
+"duration": "He also performs an overall supervisory role over the university affairs during his four-year term of office as provided by the charter administrative instruments.",
+"funding": "Nakazibwe provides visionary leadership that fosters critical thinking, innovation, and impactful scholarship, while advancing the university’s mission of excellence in teaching, research, and community engagement."
+},
+"hash": "f0813f50b9c16c9b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "72cc8dc8a396",
+"url": "https://ndejjeuniversity.ac.ug/admissions",
+"title": "Admissions - Ndejje University",
+"uni": "I3132131080",
+"uni_name": "Ndejje University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"agriculture"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Study for a diploma, degree and a career enhancement certificate at undergraduate or postgraduate from Ndejje University and gain a unique identity in your",
+"facts": {
+"duration": "He also performs an overall supervisory role over the university affairs during his four-year term of office as provided by the charter administrative instruments.",
+"funding": "Nakazibwe provides visionary leadership that fosters critical thinking, innovation, and impactful scholarship, while advancing the university’s mission of excellence in teaching, research, and community engagement."
+},
+"hash": "d3c65dfdf8b51600",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "433d0c9450e0",
+"url": "https://ndejjeuniversity.ac.ug/graduate-prospectus",
+"title": "Graduate Prospectus",
+"uni": "I3132131080",
+"uni_name": "Ndejje University",
+"country": "UG",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"humanitarian"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "6Master of Sust. Agric. & Rural Devt.MSATwo YearsWeekend / On-lineJan/AugustKampala",
+"facts": {
+"duration": "He also performs an overall supervisory role over the university affairs during his four-year term of office as provided by the charter administrative instruments.",
+"funding": "Nakazibwe provides visionary leadership that fosters critical thinking, innovation, and impactful scholarship, while advancing the university’s mission of excellence in teaching, research, and community engagement."
+},
+"hash": "fa5634a98208ca5c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "ba9d9cb7c9bc",
+"url": "https://ndejjeuniversity.ac.ug/graduate-school",
+"title": "Graduate School",
+"uni": "I3132131080",
+"uni_name": "Ndejje University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"humanitarian"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Professor Martha Kibukamusoke is an accomplished academic, researcher and development practitioner who serves as the Acting Director of the Graduate School at Ndejje University.",
+"facts": {
+"duration": "Our dynamic two-year postgraduate programmes blend rigorous academic theory with hands-on research and real-world professional development.",
+"funding": "Nakazibwe provides visionary leadership that fosters critical thinking, innovation, and impactful scholarship, while advancing the university’s mission of excellence in teaching, research, and community engagement."
+},
+"hash": "bb79103088ca41ff",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "5eb0640a4e8b",
+"url": "https://ndejjeuniversity.ac.ug/ndejje-university-graduate-school-to-host-phd-viva-voce-presentations",
+"title": "Ndejje University Graduate School to Host PhD Viva Voce Presentations - Ndejje University",
+"uni": "I3132131080",
+"uni_name": "Ndejje University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"humanitarian"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Ndejje University Graduate School is pleased to announce the upcoming PhD Viva Voce presentations scheduled for Tuesday, 26th August 2025. The academic",
+"facts": {
+"duration": "He also performs an overall supervisory role over the university affairs during his four-year term of office as provided by the charter administrative instruments.",
+"funding": "Nakazibwe provides visionary leadership that fosters critical thinking, innovation, and impactful scholarship, while advancing the university’s mission of excellence in teaching, research, and community engagement."
+},
+"hash": "6aa41f70fa429ddb",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "3ced13eeb306",
+"url": "https://ndejjeuniversity.ac.ug/post-graduate-programmes",
+"title": "Post Graduate Programmes",
+"uni": "I3132131080",
+"uni_name": "Ndejje University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"humanitarian"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Hanninton Mutebi, the assistant Bishop of Kampala Diocese became the University Chancellor on 17th December, 2021. He marks the 2nd bishop to assume the office of Chancellor since inception.",
+"facts": {
+"duration": "He also performs an overall supervisory role over the university affairs during his four-year term of office as provided by the charter administrative instruments.",
+"funding": "Nakazibwe provides visionary leadership that fosters critical thinking, innovation, and impactful scholarship, while advancing the university’s mission of excellence in teaching, research, and community engagement."
+},
+"hash": "81b52e3b672d2792",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
+},
+{
+"id": "17a3f23d0181",
+"url": "https://ndejjeuniversity.ac.ug/scholarships",
+"title": "Scholarships - Ndejje University",
+"uni": "I3132131080",
+"uni_name": "Ndejje University",
+"country": "UG",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"engineering",
+"physical-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Higher Education Students’ Financing Board",
+"facts": {
+"funding": "Contact Scholarship office for details.",
+"duration": "He also performs an overall supervisory role over the university affairs during his four-year term of office as provided by the charter administrative instruments."
+},
+"hash": "1beabcce7fd3700e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T23:53:47+00:00",
+"last_checked": "2026-12-26T23:53:47+00:00",
+"last_changed": "2026-12-26T23:53:47+00:00"
 },
 {
 "id": "e9aa0c34e6b1",
@@ -1226,7 +1511,7 @@
 "hash": "7104e3a34d9248c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1305,7 +1590,7 @@
 "hash": "5adb76fbd345cec3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1333,7 +1618,7 @@
 "hash": "8d43b1ca5673700c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1361,7 +1646,7 @@
 "hash": "ed0dfdc9367681b0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1390,7 +1675,7 @@
 "hash": "e1368717d6c20611",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1418,7 +1703,7 @@
 "hash": "bb72d3eaffa9ac0d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1446,7 +1731,7 @@
 "hash": "54c47f46eb20a2f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1474,7 +1759,7 @@
 "hash": "089c9b228449cbb3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -1871,7 +2156,7 @@
 "hash": "cdcf1661c7d3ec6d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-26T23:58:22+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
