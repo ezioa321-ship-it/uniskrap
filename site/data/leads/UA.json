@@ -50,8 +50,56 @@
 "hash": "bcc8fa341b807449",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "2201f18cf93e",
+"url": "https://hneu.edu.ua/postgraduate-studies-documents-for-admission",
+"title": "Postgraduate studies: Documents for admission",
+"uni": "I122725048",
+"uni_name": "Simon Kuznets Kharkiv National University of Economics",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "To enter S. Kuznets KhNUE the applicant must have the following documents: origin and copy of the document on previous education; origin and copy of the document (attachment to the document on education), which contains information about",
+"facts": {
+"duration": "medical certificate of health, certified by the official health authority of the country, and issued no later than 2 months before coming to Ukraine;"
+},
+"hash": "39edf04eb9c12232",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "b273ef9e2ed7",
+"url": "https://hneu.edu.ua/postgraduate-studies-terms-of-admission",
+"title": "Postgraduate studies: Terms of admission",
+"uni": "I122725048",
+"uni_name": "Simon Kuznets Kharkiv National University of Economics",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admission to study is carried out in the established Ministry of Education and Science of Ukraine and the rules of admission to the university in the following terms: to the preparatory department during the year; for admission to the educat",
+"facts": {},
+"hash": "a6ff65532a8a9b6e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "6c97a33af0f7",
@@ -81,50 +129,6 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
-"id": "7cb38b55b2f8",
-"url": "https://www.ifnmu.edu.ua/admission-committee/admission-to-the-masters-program-in-specialty-227-therapy-and-rehabilitation",
-"title": "Вступ у магістратуру за спеціальністю 227 – Терапія та реабілітація",
-"uni": "I1323554757",
-"uni_name": "Ivano-Frankivsk National Medical University",
-"country": "UA",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "IFNMU > Приймальна комісія архів 2024 > Вступ у магістратуру за спеціальністю 227 «Терапія та реабілітація»",
-"facts": {},
-"hash": "5e7275101087e4c2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "c96e9972b757",
-"url": "https://www.ifnmu.edu.ua/admission-committee/admission-to-the-university-2024-bachelors-and-masters-programs-for-ukrainian-citizens",
-"title": "ВСТУП ДО УНІВЕРСИТЕТУ 2024 (БАКАЛАВРАТ ТА МАГІСТРАТУРА ДЛЯ ГРОМАДЯН УКРАЇНИ)",
-"uni": "I1323554757",
-"uni_name": "Ivano-Frankivsk National Medical University",
-"country": "UA",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "IFNMU > Приймальна комісія архів 2024 > ВСТУП ДО УНІВЕРСИТЕТУ 2024 (БАКАЛАВРАТ ТА МАГІСТРАТУРА ДЛЯ ГРОМАДЯН УКРАЇНИ)",
-"facts": {},
-"hash": "c48f97a227a70d42",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
 "id": "e7d987994932",
 "url": "https://www.ifnmu.edu.ua/admission-committee/admission-to-the-university-2024-masters-for-foreign-citizens",
 "title": "ВСТУП ДО УНІВЕРСИТЕТУ 2024 (МАГІСТРАТУРА ДЛЯ ІНОЗЕМНИХ ГРОМАДЯН)",
@@ -143,29 +147,7 @@
 "hash": "02f359467ba54faa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "7a25942485f9",
-"url": "https://www.ifnmu.edu.ua/admission_committe_2025/admission-to-the-masters-degree-programme-i7-therapy-and-rehabilitation",
-"title": "Вступ у магістратуру за спеціальністю І7 – Терапія та реабілітація",
-"uni": "I1323554757",
-"uni_name": "Ivano-Frankivsk National Medical University",
-"country": "UA",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "IFNMU > Приймальна комісія 2025 > Вступ у магістратуру за спеціальністю І7 «Терапія та реабілітація»",
-"facts": {},
-"hash": "22757fca4a75a957",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -189,7 +171,7 @@
 "hash": "7338a03a4fd8dbda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -449,7 +431,7 @@
 "hash": "bbdad82244332884",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -545,8 +527,35 @@
 "hash": "fa7f675e1aaa25cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
+},
+{
+"id": "8a783be78670",
+"url": "https://eng.kpnu.edu.ua/admission",
+"title": "Admission – Kamianets-Podіlskyi Ivan Ohiienko National University",
+"uni": "I3132613009",
+"uni_name": "Kamianets-Podіlskyi Ivan Ohiienko National University",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"a copy of the Document of Education (the original of the education document is submitted by a foreigner personally) and Transcript of Records (with obtained marks (grades) from the educational disciplines), certified in accordance with the legislation of the country of their issuance;",
+"Welcoming the New Erasmus+ Cohort for the 2026–2027 Academic Year!11.09.2026"
+],
+"summary": "Foreign citizens, as well as stateless persons, can enter and study in Kamianets-Podilskyi Ivan Ohiienko National University at bachelor’s, master’s and doctoral levels for their own costs or on the basis of intergovernmental agreements.",
+"facts": {
+"duration": "4 years for undergraduate program;"
+},
+"hash": "db6f7ec1f60437b4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "5c639035ef42",
@@ -571,8 +580,34 @@
 "hash": "16202ad054212e00",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-24T23:15:10+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "dad6a7f0a965",
+"url": "https://hnpu.edu.ua/university/structure/postgraduate/admission",
+"title": "Абітурієнту – Відділ аспірантури і докторантури",
+"uni": "I4210092214",
+"uni_name": "H.S. Skovoroda Kharkiv National Pedagogical University",
+"country": "UA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Список вступників до аспірантури у 2026/2027 н.р., яких допущено до складання вступних іспитів за розкладом",
+"Результати вступних іспитів до аспірантури у 2026/2027 н.р.",
+"Наказ про зарахування до аспірантури у 2026/2027 н.р."
+],
+"summary": "Організація, планування і супровід освітньо-наукових програм здобуття наукового ступеня доктора філософії та доктора наук.",
+"facts": {},
+"hash": "43377a93eabec50f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "c7524f7dbc0e",
@@ -1065,7 +1100,7 @@
 "hash": "c0b15f19dc954f96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -1089,7 +1124,7 @@
 "hash": "169948e2c774aea5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {

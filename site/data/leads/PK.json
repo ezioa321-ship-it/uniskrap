@@ -317,6 +317,30 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
+"id": "3568e748e482",
+"url": "https://sims.edu.pk/postgraduate",
+"title": "Postgraduate – Services Institute of Medical Sciences",
+"uni": "I125830269",
+"uni_name": "Services Institute of Medical Sciences",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The admissions / Enrollments are done by the Specialized Healthcare & Medical Education Department as per the policy.",
+"facts": {},
+"hash": "da45b4a90677739b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
 "id": "4ef54b5be3be",
 "url": "https://admission.usindh.edu.pk/admission",
 "title": "Directorate of Admissions",
@@ -818,7 +842,7 @@
 "hash": "b43460770a3750fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -845,7 +869,7 @@
 "hash": "8605cf734e22a55a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -2893,6 +2917,34 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "aadd1c2c983c",
+"url": "http://www.pmc.edu.pk/Admissions.aspx",
+"title": "Faisalabad Medical University, Faisalabad",
+"uni": "I224549313",
+"uni_name": "Punjab Medical College",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"02 January 2027."
+],
+"summary": "Applications are invited for admission to the following degree programmes for the Session 2026–27 at Faisalabad Medical University, Faisalabad.",
+"facts": {
+"duration": "for admission to two-year Clinical Diploma Courses"
+},
+"hash": "6695173a08a5c472",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
 "id": "0ca594e3ee93",
 "url": "https://jinnah.edu/apply-to-majus-bba-admission-in-karachi",
 "title": "Apply to MAJU's BBA Admission in Karachi – Muhammad Ali Jinnah University",
@@ -4448,7 +4500,7 @@
 "hash": "d07d4d5e7e6bfdda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4475,7 +4527,7 @@
 "hash": "49fa33447e50d58b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4501,7 +4553,7 @@
 "hash": "1ee936d67893c02c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4527,7 +4579,7 @@
 "hash": "30251aee9e06ddb4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4829,7 +4881,7 @@
 "hash": "ef459f347520cde7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4855,7 +4907,7 @@
 "hash": "a9d64b913d73ad5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4881,7 +4933,7 @@
 "hash": "0f6bee29f59183bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4909,7 +4961,7 @@
 "hash": "0407ade52f98c93f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4938,7 +4990,7 @@
 "hash": "9a67e968c0bb562b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4966,7 +5018,7 @@
 "hash": "6d54bee47da77063",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -7728,7 +7780,7 @@
 "hash": "ab050e06d0b8b670",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -7750,7 +7802,7 @@
 "hash": "b012ce9403c49889",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -7823,7 +7875,7 @@
 "hash": "874dba1c75fb93bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -7851,7 +7903,7 @@
 "hash": "0d69ea5b687ad18b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -7879,7 +7931,7 @@
 "hash": "dfa4e61b54e581a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -7906,7 +7958,7 @@
 "hash": "c8f6f4f84de4884c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -7937,7 +7989,7 @@
 "hash": "8c1cde0107aba046",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -7967,7 +8019,7 @@
 "hash": "a41df21705a78082",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -8396,7 +8448,7 @@
 "hash": "9f113975fd0deaaa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -8420,7 +8472,7 @@
 "hash": "abca6a72ee2b6bd5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -8474,7 +8526,7 @@
 "hash": "66b04c09b7ee0811",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -8502,8 +8554,35 @@
 "hash": "aabcfe39e3f2828d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "cdc0f71e500a",
+"url": "https://www.ubuner.edu.pk/admissions-2",
+"title": "Admissions",
+"uni": "I4405255199",
+"uni_name": "University of Buner",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"business",
+"social-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "a2d284906a03a21a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "9b374e160dbf",
@@ -8529,8 +8608,35 @@
 "hash": "a6faa64948e6b651",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "1cb56bc53b71",
+"url": "https://www.ubuner.edu.pk/apply",
+"title": "Apply",
+"uni": "I4405255199",
+"uni_name": "University of Buner",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"business",
+"social-sciences",
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "6c1d7b347f570c86",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "05977d205911",
@@ -8557,7 +8663,7 @@
 "hash": "27b4d88ee9d114d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -8636,7 +8742,7 @@
 "hash": "ff90de75044468a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -8658,7 +8764,7 @@
 "hash": "aed1a874456533ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -9083,7 +9189,7 @@
 "hash": "447d0c952dc456ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9108,7 +9214,7 @@
 "hash": "3f73841588dc3fcf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -9247,9 +9353,9 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
-"id": "6d22187fa814",
-"url": "https://case.edu.pk/graduate-programs/master-of-science-in-engineering-management",
-"title": "Master of Science in Engineering Management",
+"id": "26ab854dc72d",
+"url": "https://case.edu.pk/graduate-programs/master-of-science-in-electrical-engineering",
+"title": "Master of Science in Electrical Engineering",
 "uni": "I4405282637",
 "uni_name": "Sir Syed CASE Institute of Technology",
 "country": "PK",
@@ -9258,20 +9364,22 @@
 "masters"
 ],
 "subjects": [
-"business",
-"engineering"
+"engineering",
+"humanities",
+"computer-science",
+"business"
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": "This thirty-credit hour graduate program is conducted in the evening and on weekends and has specifically been designed to accommodate working engineers and",
+"summary": "The following postgraduate programs are being offered in the Electrical and Computer Engineering Department:",
 "facts": {
-"duration": "Minimum: 1.5 years (3 semesters)"
+"duration": "The minimum duration for completion of an MSEE degree is 1.5 years or 3 regular semesters and a maximum of 3.5 years with a maximum of 6 months extension."
 },
-"hash": "4d633d913e528a9d",
+"hash": "085ff30f8b605abb",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "b7535657d72f",
@@ -9299,7 +9407,7 @@
 "hash": "acc1c6c6bffea2f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -9325,7 +9433,7 @@
 "hash": "83ab4f873f8ca1ce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -9351,7 +9459,7 @@
 "hash": "625e7a882d4eef55",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -9378,7 +9486,7 @@
 "hash": "c98aaed5a6c63cac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {

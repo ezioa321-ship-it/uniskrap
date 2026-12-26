@@ -816,9 +816,9 @@
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
-"id": "4bb0b5bdbb56",
-"url": "https://www.nmit.ac.nz/study/programmes/master-of-management",
-"title": "Master of Applied Management",
+"id": "ffbd3489f068",
+"url": "https://www.nmit.ac.nz/study/programmes/graduate-certificate-in-management",
+"title": "Graduate Certificate in Management",
 "uni": "I156171363",
 "uni_name": "Nelson Marlborough Institute of Technology",
 "country": "NZ",
@@ -827,33 +827,159 @@
 "masters"
 ],
 "subjects": [
-"business",
-"humanities",
-"environment",
-"physical-sciences"
+"business"
 ],
 "intake_2027": true,
 "snippets": [
 "Study fees-free in 2027! Explore eligible programmes.",
 "Discover +100 programmes starting in 2027.",
 "22 February 2027",
-"2027: $14,376 plus $450 Student Services Fee (180 credits)"
+"2027: $4,262 plus $150 Student Services Fee"
 ],
-"summary": "Fees listed are for each year of the programme, indicative only and may vary with course selection.",
+"summary": "Full time: 17 teaching weeks plus 2 weeks of study break Part time: 34 teaching weeks plus 6 weeks of study break",
 "facts": {
-"duration": "Full-time: 18 months (three x 17 week semesters)",
-"tuition": "A Student Service Fee applies (2026; $2.50 per credit)."
+"tuition": "A Student Service Fee applies (2026; $2.50 per credit).",
+"duration": "IELTS 6.0 Academic (no lower than 5.5 in any subtest) IELTS scores used must be taken from a single IELTS Test Report Form and are valid for two years from the date of the test."
 },
-"hash": "14a37d136f951ef4",
+"hash": "d413de3155cd8345",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
-"id": "a9ba6c40cb44",
-"url": "https://www.nmit.ac.nz/study/programmes/postgraduate-diploma-in-management",
-"title": "Postgraduate Diploma in Applied Management",
+"id": "3bf3e4e99922",
+"url": "https://www.nmit.ac.nz/study/programmes/graduate-diploma-in-accounting",
+"title": "Graduate Diploma in Accounting",
+"uni": "I156171363",
+"uni_name": "Nelson Marlborough Institute of Technology",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Study fees-free in 2027! Explore eligible programmes.",
+"Discover +100 programmes starting in 2027.",
+"22 February 2027",
+"2027: $1,085 plus $44 Student Services Fee per course"
+],
+"summary": "Full time: 34 teaching weeks plus 6 weeks of study break or part-time equivalent",
+"facts": {
+"tuition": "A Student Service Fee applies (2026; $2.50 per credit).",
+"duration": "IELTS scores used must be taken from a single IELTS Test Report Form and are valid for two years from the date of the test"
+},
+"hash": "d75815d1e9e6d2fa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "4fdc59ce0d33",
+"url": "https://www.nmit.ac.nz/study/programmes/graduate-diploma-in-management-2019",
+"title": "Graduate Diploma in Management",
+"uni": "I156171363",
+"uni_name": "Nelson Marlborough Institute of Technology",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Study fees-free in 2027! Explore eligible programmes.",
+"Discover +100 programmes starting in 2027.",
+"22 February 2027",
+"2027: $8,407 plus $300 Student Services Fee"
+],
+"summary": "1 year full time (or equivalent part-time study); 34 teaching weeks plus 6 weeks of study break",
+"facts": {
+"duration": "1 year full time (or equivalent part-time study); 34 teaching weeks plus 6 weeks of study break",
+"tuition": "A Student Service Fee applies (2026; $2.50 per credit)."
+},
+"hash": "3ba4f7a69db673cf",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "407533c270bd",
+"url": "https://www.nmit.ac.nz/study/programmes/graduate-diploma-in-marketing",
+"title": "Graduate Diploma in Marketing",
+"uni": "I156171363",
+"uni_name": "Nelson Marlborough Institute of Technology",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Study fees-free in 2027! Explore eligible programmes.",
+"Discover +100 programmes starting in 2027.",
+"22 February 2027",
+"2027: $9,452 plus $300 Student Services Fee"
+],
+"summary": "Full time: 34 teaching weeks plus 6 weeks of study break or part-time equivalent",
+"facts": {
+"tuition": "A Student Service Fee applies (2026; $2.50 per credit).",
+"duration": "One year full time or longer part time"
+},
+"hash": "2a5c74cd6806bd67",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "de25083826d0",
+"url": "https://www.nmit.ac.nz/study/programmes/master-of-applied-science",
+"title": "Master of Applied Science (Biodiversity Management)",
+"uni": "I156171363",
+"uni_name": "Nelson Marlborough Institute of Technology",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Study fees-free in 2027! Explore eligible programmes.",
+"Discover +100 programmes starting in 2027.",
+"22 February 2027",
+"2027: $14,643 plus $450 Student Services Fee (180 credits)"
+],
+"summary": "Thesis intake (120 credits): For those who have completed the Postgraduate Diploma in Sustainable Aquaculture qualification",
+"facts": {
+"duration": "Full-time intake (180 credits)",
+"tuition": "A Student Service Fee applies (2026; $2.50 per credit).",
+"funding": "NMIT Horticulture student Keenan Tuwhangai (Tainui waka) has been named as this year’s winner of the prestigious Fraser Award scholarship."
+},
+"hash": "12d8c27df1110a0d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "26a15e295bda",
+"url": "https://www.nmit.ac.nz/study/programmes/master-of-it",
+"title": "Master of Information Technology",
 "uni": "I156171363",
 "uni_name": "Nelson Marlborough Institute of Technology",
 "country": "NZ",
@@ -863,8 +989,7 @@
 ],
 "subjects": [
 "business",
-"physical-sciences",
-"environment",
+"computer-science",
 "humanities"
 ],
 "intake_2027": true,
@@ -872,18 +997,83 @@
 "Study fees-free in 2027! Explore eligible programmes.",
 "Discover +100 programmes starting in 2027.",
 "22 February 2027",
-"2027: $9,584 plus $300 Student Services Fee"
+"2027: $13,248 plus $450 Student Services Fee (180 credits)"
+],
+"summary": "Fees listed are for each year of the programme, indicative only and may vary with course selection.",
+"facts": {
+"duration": "Full time: 18 months (three 17-week semesters)",
+"tuition": "A Student Service Fee applies (2026; $2.50 per credit).",
+"funding": "For applicants for whom this does not apply to, we would encourage you to explore our 2027 Scholarships."
+},
+"hash": "d4aeac0626fc45f8",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "2f5ba2a215ed",
+"url": "https://www.nmit.ac.nz/study/programmes/master-of-professional-accounting",
+"title": "Master of Professional Accounting",
+"uni": "I156171363",
+"uni_name": "Nelson Marlborough Institute of Technology",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Study fees-free in 2027! Explore eligible programmes.",
+"Discover +100 programmes starting in 2027.",
+"22 February 2027",
+"2027: $13,248 plus $450 Student Services Fee (180 credits)"
+],
+"summary": "Fees listed are for each year of the programme, indicative only and may vary with course selection.",
+"facts": {
+"duration": "Full-time: 18 months (three x 17 week semesters)",
+"tuition": "A Student Service Fee applies (2026; $2.50 per credit).",
+"funding": "For applicants for whom this does not apply to, we would encourage you to explore our 2027 Scholarships."
+},
+"hash": "93b8e0b997c03aec",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "faaee4c1e3d2",
+"url": "https://www.nmit.ac.nz/study/programmes/postgrad-certificate-in-it",
+"title": "Postgraduate Certificate in Information Technology",
+"uni": "I156171363",
+"uni_name": "Nelson Marlborough Institute of Technology",
+"country": "NZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Study fees-free in 2027! Explore eligible programmes.",
+"Discover +100 programmes starting in 2027.",
+"2027: $4,416 plus $150 Student Services Fee"
 ],
 "summary": "Fees listed are for each year of the programme, indicative only and may vary with course selection.",
 "facts": {
 "tuition": "A Student Service Fee applies (2026; $2.50 per credit).",
-"duration": "LSC802 Transportation, distribution and network management (15 credits)"
+"duration": "The Postgraduate Certificate in Information Technology is a 60-credit Level 8 qualification that can be completed full-time in one semester or studied part-time around your work and personal commitments."
 },
-"hash": "e7f7c7d03c88c095",
+"hash": "4562fe84640b5a18",
 "status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "44a5d84466c6",

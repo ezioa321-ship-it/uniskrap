@@ -1207,11 +1207,11 @@
 "facts": {
 "duration": "LL.M (2 years), M.A English (2.5 Years), MSS Sociology (2 Years), MHRL, and MBA"
 },
-"hash": "91bb78edc5c27bdb",
+"hash": "2c1e2e771a34d3e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-23T19:18:42+00:00"
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "6960fbb27f26",
@@ -2518,7 +2518,7 @@
 "hash": "b2e89ed7b6099891",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -2547,7 +2547,7 @@
 "hash": "02f2026af13846cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -2575,7 +2575,7 @@
 "hash": "699e56bcf4ebeff6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3446,7 +3446,7 @@
 "hash": "3a619ebb6df42f8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3474,7 +3474,7 @@
 "hash": "bc4e1a5ccdd1d8c9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3502,7 +3502,7 @@
 "hash": "64f79922d8e44220",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3531,7 +3531,7 @@
 "hash": "a73498556d0b7ac4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3558,7 +3558,7 @@
 "hash": "e5880997e0819cde",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3666,8 +3666,40 @@
 "hash": "959c90755962b292",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
+},
+{
+"id": "d427507c564c",
+"url": "https://buft.edu.bd/tuition-fees",
+"title": "BGMEA University of Fashion & Technology (BUFT)",
+"uni": "I4399598471",
+"uni_name": "BGMEA University of Fashion & Technology",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"humanities",
+"environment"
+],
+"intake_2027": true,
+"snippets": [
+"Programs: Apparel Merchandising & Management (AMM), Apparel Manufacturing & Technology (AMT), Business Administration (BBA), Fashion Studies (BFS), Computer Science & Engineering (CSE), English, Environmental Science (ES), Industrial Engineering (IE), Fashion Design & Technology (FDT), Knitwear Engi"
+],
+"summary": "BGMEA University of Fashion & Technology is devoted to excellence in teaching, learning, research, and developing leaders and the finest human resources.",
+"facts": {
+"duration": "Certificate in KWM/WGM/SWM (6 Months)",
+"funding": "Scholarship and Tuition Waiver"
+},
+"hash": "c026e9979c0b790b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "b488c72bd18f",
@@ -3734,7 +3766,7 @@
 "hash": "3fb45eb349909ab3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3758,7 +3790,7 @@
 "hash": "e8efd3a9312e5f72",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3780,7 +3812,7 @@
 "hash": "e8efd3a9312e5f72",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3802,7 +3834,7 @@
 "hash": "e8efd3a9312e5f72",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3824,7 +3856,7 @@
 "hash": "e8efd3a9312e5f72",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3848,7 +3880,7 @@
 "hash": "e8efd3a9312e5f72",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -3872,7 +3904,7 @@
 "hash": "e8efd3a9312e5f72",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -4171,11 +4203,11 @@
 "duration": "Applications are invited from interested applicants of Bangladeshi nationals for admission to the following Undergraduate Programs (04 years) and Graduate Programs (01 year) for the Winter-2026 Semester.",
 "funding": "Scholarships & Waivers"
 },
-"hash": "2b40f18d5244a7ba",
+"hash": "1ed4fe6d89cbe106",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
-"last_changed": "2026-12-23T19:18:42+00:00"
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "8a59113460ce",
@@ -4414,7 +4446,7 @@
 "hash": "690b1d8051e10953",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {

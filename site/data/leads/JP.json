@@ -382,7 +382,7 @@
 "hash": "2a0d0ce8a48c0aee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
@@ -409,7 +409,7 @@
 "hash": "2d3f38ac54947c81",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -435,7 +435,7 @@
 "hash": "95f15c24e2665732",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -1559,15 +1559,17 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"2027（令和9）年度 研究生の募集について、詳細を掲載いたしました"
+],
 "summary": "長野大学の受験生応援サイトです。入試やオープンキャンパス等の情報をご覧になれます。",
 "facts": {},
-"hash": "35c8423b97d6d3fb",
+"hash": "e9905f520aeeef8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-23T11:48:23+00:00"
+"last_checked": "2026-12-26T00:22:01+00:00",
+"last_changed": "2026-12-26T00:22:01+00:00"
 },
 {
 "id": "bf42f1d28381",
@@ -1591,7 +1593,7 @@
 "hash": "5f0ae7f252644605",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3741,7 +3743,7 @@
 "hash": "c4fab0ec85e637e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -3880,29 +3882,6 @@
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
-"id": "41e2e122bf0c",
-"url": "https://www.bunkyo.ac.jp/admission/download",
-"title": "過去問ダウンロード／入試情報｜文教大学",
-"uni": "I153327471",
-"uni_name": "Bunkyo University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "文教大学の入試制度や日程、オープンキャンパスをはじめとする受験イベントについてご紹介します。本学では推薦入試・一般入試など、様々な入試制度を揃えています。",
-"facts": {},
-"hash": "ad750c9439d594a7",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
-},
-{
 "id": "12104663f5e2",
 "url": "https://www.bunkyo.ac.jp/admission/overview/graduateschool",
 "title": "大学院・専攻科入試／入試制度／入試情報｜文教大学",
@@ -3922,7 +3901,7 @@
 "hash": "369311c580d05c4b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3944,7 +3923,7 @@
 "hash": "e5417672d6154c05",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -3966,7 +3945,7 @@
 "hash": "2d2045d68c5f1468",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
@@ -4080,6 +4059,28 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-25T14:10:32+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "27f243a3441b",
+"url": "https://www.jobu.ac.jp/graduate",
+"title": "上武大学大学院 – 上武大学",
+"uni": "I156649623",
+"uni_name": "Jobu University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "実践重視の教育と少人数指導で、社会で活躍できる人材を育成する上武大学（群馬県伊勢崎市/高崎市）。ビジネス・看護・スポーツ分野で未来を切り拓く力を養います。",
+"facts": {},
+"hash": "57671a15219c4e6b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "96d4777ca4af",
@@ -4347,7 +4348,7 @@
 "hash": "bb158e0b26ea7fcc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -4832,7 +4833,7 @@
 "hash": "2a0878237bae5f64",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -4855,7 +4856,7 @@
 "hash": "8dbea2ed09a96551",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -4878,7 +4879,7 @@
 "hash": "b2a5eae7e4f01365",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -6692,6 +6693,28 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "a06cb3963dd3",
+"url": "http://www.daito.ac.jp/education/graduate_school/admission/fixed_number.html",
+"title": "入学定員／入試情報｜大東文化大学 大学院",
+"uni": "I201719341",
+"uni_name": "Daito Bunka University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "大東文化大学 大学院の公式サイトです。大学院案内、入試情報、研究科紹介、免許、資格などの情報をご覧いただけます。",
+"facts": {},
+"hash": "c06201be82bf9e39",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
 "id": "382fe0437aa4",
 "url": "http://www.daito.ac.jp/education/graduate_school/admission/kakomon.html",
 "title": "過去問題／入試情報｜大東文化大学 大学院",
@@ -6711,7 +6734,7 @@
 "hash": "3dc95524e58c5808",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -6734,7 +6757,7 @@
 "hash": "6f27c26ccac9191b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-25T06:27:50+00:00"
 },
 {
@@ -7503,7 +7526,7 @@
 "hash": "d89d7d0aa23e37f7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -7525,7 +7548,7 @@
 "hash": "a60e4cb67b65f321",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T06:27:50+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -9259,6 +9282,184 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
+"id": "47e6dcae53d8",
+"url": "https://www.tezuka-gu.ac.jp/nyushi/admission",
+"title": "入試情報｜帝塚山学院大学",
+"uni": "I311639361",
+"uni_name": "Tezukayama Gakuin University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"試験日：2027/3/20（土）"
+],
+"summary": "大阪の私立大学「帝塚山学院大学」の入試情報ページです。総合型選抜（AO入試）や学校推薦型選抜 公募制、一般選抜など多彩な受験方法を掲載しています。",
+"facts": {},
+"hash": "4829aa3a5c02775d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "df7e2da6f5d4",
+"url": "https://www.tezuka-gu.ac.jp/nyushi/admission/ao",
+"title": "総合型選抜｜入試情報｜帝塚山学院大学",
+"uni": "I311639361",
+"uni_name": "Tezukayama Gakuin University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "大阪の私立大学「帝塚山学院大学」の入試情報ページです。総合型選抜は個性や実績に合った「基礎学力型」「オープンキャンパス体験型」「活動評価型」「自己推薦型」の4タイプから受験型を選ぶことができます。",
+"facts": {},
+"hash": "da8b7c5d53b763a4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "2415e935a460",
+"url": "https://www.tezuka-gu.ac.jp/nyushi/admission/graduate",
+"title": "大学院入試｜入試情報｜帝塚山学院大学",
+"uni": "I311639361",
+"uni_name": "Tezukayama Gakuin University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "大阪の私立大学「帝塚山学院大学」の入試情報ページです。大学院入試は臨床心理学専攻、人間科学専攻の2専攻からなり、筆記試験や面接、レポートや研究計画書で合否判定をします。",
+"facts": {},
+"hash": "17e8261eecc7cbfa",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "def692109ab8",
+"url": "https://www.tezuka-gu.ac.jp/nyushi/admission/graduate/nyushi_data",
+"title": "入試結果データ｜大学院入試｜入試情報｜帝塚山学院大学",
+"uni": "I311639361",
+"uni_name": "Tezukayama Gakuin University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "大阪の私立大学「帝塚山学院大学」の大学院入試結果データページです。大学院入試は臨床心理学専攻、年度ごとの各専攻・コースへの志願者と合格者、競争率のデータを掲載しています。",
+"facts": {},
+"hash": "5df5aad8fb839f2c",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "2b70255b3747",
+"url": "https://www.tezuka-gu.ac.jp/nyushi/graduate",
+"title": "大学院｜帝塚山学院大学",
+"uni": "I311639361",
+"uni_name": "Tezukayama Gakuin University",
+"country": "JP",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "大阪の私立大学「帝塚山学院大学」の大学院紹介ページです。臨床心理学、健康科学、情報・認知科学、それぞれの専門分野における高度な専門性を要する職業などに必要な能力を有する人材を育成します。",
+"facts": {},
+"hash": "1d69eb5c70f6647a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "649de1cacb40",
+"url": "https://www.tezuka-gu.ac.jp/nyushi/graduate/graduate_scholarship",
+"title": "奨学金・スカラシップ(大学院)｜大学院｜帝塚山学院大学",
+"uni": "I311639361",
+"uni_name": "Tezukayama Gakuin University",
+"country": "JP",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "大阪の私立大学「帝塚山学院大学 大学院」奨学金・スカラシップ紹介ページです。本学独自の奨学金があり、入試成績優秀者特待生制度では最大4年間 授業料半額免除することもできます。",
+"facts": {},
+"hash": "c945a7f7777eb3a6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "6b43fff9bcae",
+"url": "https://www.tezuka-gu.ac.jp/nyushi/graduate/tuition",
+"title": "帝塚山学院大学大学院 納付金一覧｜大学院｜帝塚山学院大学",
+"uni": "I311639361",
+"uni_name": "Tezukayama Gakuin University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "大阪の私立大学「帝塚山学院大学」の大学院納付金一覧ページです。各学部・学科の入学金や授業料などの納付金を一覧で掲載しています。",
+"facts": {},
+"hash": "55a122a171c885dd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "acde90f21762",
+"url": "https://www.tezuka-gu.ac.jp/to_graduate",
+"title": "卒業生の方へ｜帝塚山学院大学",
+"uni": "I311639361",
+"uni_name": "Tezukayama Gakuin University",
+"country": "JP",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "大阪の私立大学「帝塚山学院大学」の卒業生の方へ、証明書の発行や社会連携・地域貢献の取り組みなどについて掲載しています。",
+"facts": {},
+"hash": "daede8ecead4b9dc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
 "id": "480afbee4f1a",
 "url": "https://www.hama-med.ac.jp/admission/graduate/adm-policy/index.html",
 "title": "大学院 アドミッションポリシー｜国立大学法人 浜松医科大学",
@@ -9515,7 +9716,7 @@
 "hash": "31fc1c704b82d301",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -9537,7 +9738,7 @@
 "hash": "94ea6a3539ef4ee8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -9559,7 +9760,7 @@
 "hash": "0097f7d9844d1a98",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -9581,7 +9782,7 @@
 "hash": "161f0f6878a24372",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -9603,7 +9804,7 @@
 "hash": "1ef7f8391f0ac3e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -9626,7 +9827,7 @@
 "hash": "1c5864709385543c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -9648,7 +9849,7 @@
 "hash": "cdefe59436ddb121",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -9671,7 +9872,7 @@
 "hash": "c25c03c4891ab585",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -9694,7 +9895,7 @@
 "hash": "5dc65efb8962b3fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -9716,7 +9917,7 @@
 "hash": "6fa746b4e68181c9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -9738,7 +9939,7 @@
 "hash": "6fa746b4e68181c9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -9760,7 +9961,7 @@
 "hash": "3c62d1a85bc44b49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -10283,7 +10484,7 @@
 "hash": "ea7e7b1310491ef5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -10398,7 +10599,7 @@
 "hash": "eb075288bc005691",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12164,7 +12365,7 @@
 "hash": "8e9c6762adbee943",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -12186,7 +12387,7 @@
 "hash": "b7cf28ce1a224d7d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12208,7 +12409,7 @@
 "hash": "0c01d35db096a688",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12230,7 +12431,7 @@
 "hash": "15f4a5bba8628446",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12252,7 +12453,7 @@
 "hash": "5e6a04c8a501d436",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -12274,7 +12475,7 @@
 "hash": "0d43bd9f6093ceb5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12296,7 +12497,7 @@
 "hash": "9ca38badf8bd4888",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12318,7 +12519,7 @@
 "hash": "8da48d0a82d8fe3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:45:32+00:00"
 },
 {
@@ -12575,7 +12776,7 @@
 "hash": "beeb783888e2c188",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12598,7 +12799,7 @@
 "hash": "431431a2d87041b8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12818,7 +13019,7 @@
 "hash": "b4f97057cfe3d1c6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -12840,7 +13041,7 @@
 "hash": "df13e7e4e1db764a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -12862,7 +13063,7 @@
 "hash": "a2c11b08dee15d75",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -12884,7 +13085,7 @@
 "hash": "e432d43a8826b0bc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -12906,7 +13107,7 @@
 "hash": "b037c7a1f4de93d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -12928,7 +13129,7 @@
 "hash": "aace4549b57d2274",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -12950,7 +13151,7 @@
 "hash": "5f0f08ac388510c8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -13674,7 +13875,7 @@
 "hash": "6e0834fa16ab9921",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -13696,7 +13897,7 @@
 "hash": "fb546471d8f2b50a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -13744,7 +13945,7 @@
 "hash": "962a7a950690f564",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -13769,7 +13970,7 @@
 "hash": "d1389601a4cf9b84",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -13794,7 +13995,7 @@
 "hash": "1c836c613edd2c7e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -13819,7 +14020,7 @@
 "hash": "46ce4e83ea916d1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -13844,7 +14045,7 @@
 "hash": "9da897e81bf4fa2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -13869,7 +14070,7 @@
 "hash": "50893d7a683dedd3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -13894,7 +14095,7 @@
 "hash": "847d5c39a2ad76bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -13919,7 +14120,7 @@
 "hash": "2e23dcba2bf1bc9d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -15477,7 +15678,7 @@
 "hash": "d6408a2d746de13f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -15499,7 +15700,7 @@
 "hash": "0821ed30b377795b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -15521,7 +15722,7 @@
 "hash": "f548d2395dd9f385",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -15543,7 +15744,7 @@
 "hash": "20627755389609d6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -15565,7 +15766,7 @@
 "hash": "1b8c9d5866e19ae4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -15587,7 +15788,7 @@
 "hash": "07982e00df3c1cfc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -15609,7 +15810,7 @@
 "hash": "091b9357531a33ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -16325,6 +16526,28 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "e40bbb349145",
+"url": "https://www.okiu.ac.jp/graduate/admission/faq",
+"title": "大学院入試Q&A – 沖縄国際大学",
+"uni": "I52325981",
+"uni_name": "Okinawa International University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "1e8c9e246ce2b0c6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
 "id": "ad77e869e35e",
 "url": "https://www.okiu.ac.jp/graduate/guide/scholarships",
 "title": "大学院 奨学金制度 – 沖縄国際大学",
@@ -16343,7 +16566,7 @@
 "hash": "c36f022be338c484",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -16457,6 +16680,28 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-25T20:08:17+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "4fcf7b2f12fd",
+"url": "https://www.gku.ac.jp/academics/graduate_school/index.html",
+"title": "大学院 – 学部・大学院・留学生別科",
+"uni": "I53527052",
+"uni_name": "Gifu Kyoritsu University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "岐阜県大垣市にある岐阜協立大学の公式サイトです。県下初の「公設民営大学」として1967年に開学。学部・大学院、入試情報、教育・研究、学生生活、地域連携等を掲載しています。",
+"facts": {},
+"hash": "ffc65fda4f5c3953",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "a73e7994da74",
@@ -16678,7 +16923,7 @@
 "hash": "69f36f8fff02f484",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -17512,7 +17757,7 @@
 "hash": "ad5eb890518d9035",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -17535,7 +17780,7 @@
 "hash": "65e984bc46ce38bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -18726,7 +18971,7 @@
 "hash": "3325626ae2fd7838",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -19348,6 +19593,94 @@
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
+"id": "1d919bf5e6a7",
+"url": "https://www.human.ac.jp/graduate-school/admission",
+"title": "入学案内 – 人間総合科学大学",
+"uni": "I97781171",
+"uni_name": "University of Human Arts and Sciences",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "医療系大学「人間総合科学大学」のオフィシャルサイト。開設学科は通信制「心身健康科学科」、通学制「ヘルスフードサイエンス学科」「健康栄養学科」「看護学科」「リハビリテーション学科 理学療法学専攻・義肢装具学専攻」、大学院「心身健康科学専攻（通信制）」「健康栄養科学専攻（通学制）」 最寄り駅は蓮田キャンパスはJR宇都宮線「蓮田」駅、岩槻キャンパスは東武アーバンパークライン「岩槻」駅。",
+"facts": {},
+"hash": "43ecc9237a146478",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "a30c5a0a2c8b",
+"url": "https://www.human.ac.jp/graduate-school/admission/essay",
+"title": "小論文課題 – 人間総合科学大学",
+"uni": "I97781171",
+"uni_name": "University of Human Arts and Sciences",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "医療系大学「人間総合科学大学」のオフィシャルサイト。開設学科は通信制「心身健康科学科」、通学制「ヘルスフードサイエンス学科」「健康栄養学科」「看護学科」「リハビリテーション学科 理学療法学専攻・義肢装具学専攻」、大学院「心身健康科学専攻（通信制）」「健康栄養科学専攻（通学制）」 最寄り駅は蓮田キャンパスはJR宇都宮線「蓮田」駅、岩槻キャンパスは東武アーバンパークライン「岩槻」駅。",
+"facts": {},
+"hash": "fda4999a17d34e19",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "ac76a1838eaa",
+"url": "https://www.human.ac.jp/graduate-school/admission/hn",
+"title": "健康栄養科学専攻 修士課程 – 人間総合科学大学",
+"uni": "I97781171",
+"uni_name": "University of Human Arts and Sciences",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "医療系大学「人間総合科学大学」のオフィシャルサイト。開設学科は通信制「心身健康科学科」、通学制「ヘルスフードサイエンス学科」「健康栄養学科」「看護学科」「リハビリテーション学科 理学療法学専攻・義肢装具学専攻」、大学院「心身健康科学専攻（通信制）」「健康栄養科学専攻（通学制）」 最寄り駅は蓮田キャンパスはJR宇都宮線「蓮田」駅、岩槻キャンパスは東武アーバンパークライン「岩槻」駅。",
+"facts": {},
+"hash": "c4815a8c4b35d251",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "59a300f37dde",
+"url": "https://www.human.ac.jp/graduate-school/admission/mh",
+"title": "心身健康科学専攻 修士課程 – 人間総合科学大学",
+"uni": "I97781171",
+"uni_name": "University of Human Arts and Sciences",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "医療系大学「人間総合科学大学」のオフィシャルサイト。開設学科は通信制「心身健康科学科」、通学制「ヘルスフードサイエンス学科」「健康栄養学科」「看護学科」「リハビリテーション学科 理学療法学専攻・義肢装具学専攻」、大学院「心身健康科学専攻（通信制）」「健康栄養科学専攻（通学制）」 最寄り駅は蓮田キャンパスはJR宇都宮線「蓮田」駅、岩槻キャンパスは東武アーバンパークライン「岩槻」駅。",
+"facts": {},
+"hash": "455a9a850b65d317",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
 "id": "a85a7ff411b1",
 "url": "https://www.human.ac.jp/graduate-school/admission/phd",
 "title": "心身健康科学専攻 博士後期課程 – 人間総合科学大学",
@@ -19366,7 +19699,7 @@
 "hash": "1125bdc2b109d457",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -19389,7 +19722,7 @@
 "hash": "6266bd6e5e73914a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {

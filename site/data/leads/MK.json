@@ -219,7 +219,7 @@
 "hash": "685c1e0df10eb5eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
@@ -240,11 +240,37 @@
 "facts": {
 "funding": "LJUBE MILENKOVSKI, PHD SCHOLARSHIP FUND"
 },
-"hash": "c54173e0aa151a3f",
+"hash": "10f55f7fb56e8b53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
-"last_changed": "2026-12-25T14:13:37+00:00"
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "78050fbf2d2a",
+"url": "https://utms.edu.mk/en/studies/postgraduate-studies",
+"title": "Postgraduate studies",
+"uni": "I4405289439",
+"uni_name": "University Skopje – UTMS",
+"country": "MK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Универзитет Скопје, приватна високообразовна институција",
+"facts": {
+"funding": "Foundations and scholarships"
+},
+"hash": "cb91a029f921d738",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "b1aa724e6cf2",
@@ -327,7 +353,7 @@
 "hash": "40e50456ac8427d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -354,7 +380,7 @@
 "hash": "334f9ac22d51b607",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -382,7 +408,7 @@
 "hash": "7e14dd04f001df71",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -408,7 +434,7 @@
 "hash": "42baf6bfd6347e57",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -432,7 +458,7 @@
 "hash": "ebfc09b9c60d19d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 }
 ]

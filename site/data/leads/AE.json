@@ -540,7 +540,7 @@
 "hash": "794a6d054c9a9044",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -562,7 +562,7 @@
 "hash": "9ffa8ccc7d1411eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -589,7 +589,7 @@
 "hash": "61df6a4192ba6c53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -611,7 +611,7 @@
 "hash": "f1fa09cc227b234b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-23T19:15:13+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -945,8 +945,57 @@
 "hash": "1530fe7cefa91151",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "3e6cedee142b",
+"url": "https://cu.ac.ae/graduate-admission-policy",
+"title": "Graduate Admission Policy",
+"uni": "I2799651553",
+"uni_name": "City University Ajman",
+"country": "AE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "779c3d70ea5a83ae",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
+},
+{
+"id": "388fb22cf075",
+"url": "https://cu.ac.ae/graduate-admissions-prospectus",
+"title": "Graduate Admissions Prospectus",
+"uni": "I2799651553",
+"uni_name": "City University Ajman",
+"country": "AE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Admissions Prospectus 2026 – 2027-EN",
+"Download PDF — Admissions Prospectus 2026 – 2027-EN (PDF, 1.8 MB)",
+"Admissions Prospectus 2026 – 2027-AR",
+"Download PDF — Admissions Prospectus 2026 – 2027-AR (PDF, 1.9 MB)"
+],
+"summary": "",
+"facts": {},
+"hash": "66ebfca010a3b11a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "35a1fed494fb",
@@ -975,7 +1024,7 @@
 "hash": "631d6f8b6851d4cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1005,7 +1054,7 @@
 "hash": "30f6262b2dc33940",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1037,7 +1086,7 @@
 "hash": "0c5c2d67adee5f35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1064,7 +1113,7 @@
 "hash": "7e4acbd95741ee62",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1088,7 +1137,7 @@
 "hash": "10718ec30fe5817e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1113,7 +1162,7 @@
 "hash": "c74724c27f05d36a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1138,7 +1187,7 @@
 "hash": "c3d3076a7f327e2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1164,7 +1213,7 @@
 "hash": "e08fc0a97b74159b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1191,7 +1240,7 @@
 "hash": "2c7a070cf6af1eed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {

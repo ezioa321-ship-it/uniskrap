@@ -22,7 +22,7 @@
 "hash": "915fe8901aad0e98",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
@@ -300,7 +300,7 @@
 "hash": "20ee2ffe72638d9f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -324,8 +324,32 @@
 "hash": "e37cb7403486b906",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
+},
+{
+"id": "e9cf21d6f744",
+"url": "https://www.mcbs.edu.om/admission/graduate-admission-en",
+"title": "Graduate Admission English",
+"uni": "I4210131232",
+"uni_name": "Modern College of Business and Science",
+"country": "OM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Thank you for your interest in the Graduate English Programs at the Modern College of Business and Science (MCBS).",
+"facts": {},
+"hash": "2fdccf3933139c68",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T00:18:31+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
+"last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
 "id": "8b873c2d7e55",
@@ -352,229 +376,8 @@
 "hash": "8cdaacd88164849c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T00:18:31+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "88993b4d2f76",
-"url": "https://majancollege.edu.om/en/contact/vacancies",
-"title": "Vacancies",
-"uni": "I4210148924",
-"uni_name": "Majan College",
-"country": "OM",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [
-"Application Deadline: 31 December 2026"
-],
-"summary": "We require academic staff in the grade of Assistant Professor / Associate Professor in Faculty of Information Technology in the areas of:",
-"facts": {},
-"hash": "91a697a6b6fd06aa",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-23T11:48:23+00:00"
-},
-{
-"id": "6d488a967971",
-"url": "https://majancollege.edu.om/en/programmes/postgraduate-programes/about-postgraduate-centre",
-"title": "Postgraduate Centre",
-"uni": "I4210148924",
-"uni_name": "Majan College",
-"country": "OM",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [
-"The PGC has partnered with the University of Bedfordshire since its start in 2004 and offers a Master of Business Administration (MBA), MSc in Computer Science and an MA in International Human Resource Management."
-],
-"summary": "The Postgraduate centre (PGC) started in September 2004 by offering one of the first MBA programmes in Oman.",
-"facts": {
-"duration": "PGC partnered with the University of Glasgow for 3 years and offered a MSc in Organisational Leadership."
-},
-"hash": "30aa50ea1e0d1f2a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-23T11:48:23+00:00"
-},
-{
-"id": "649d9438fc18",
-"url": "https://majancollege.edu.om/en/programmes/postgraduate-programes/ma-in-applied-linguistics",
-"title": "MA in Applied Linguistics Oman (Post Graduate) – Majan University College",
-"uni": "I4210148924",
-"uni_name": "Majan College",
-"country": "OM",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"humanities",
-"business",
-"computer-science"
-],
-"intake_2027": true,
-"snippets": [
-"Applications Open",
-"Application Deadline",
-"04 February 2027 (Thursday)",
-"31 January 2027 (Sunday)"
-],
-"summary": "This programme builds expertise in language learning, teaching, & research, equipping students with key skills for international communication & career success.",
-"facts": {
-"duration": "2 Years / 4 Semesters (5 weekends in a semester)"
-},
-"hash": "a4a915f46fda4597",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-23T11:48:23+00:00"
-},
-{
-"id": "bb24bda74b36",
-"url": "https://majancollege.edu.om/en/programmes/postgraduate-programes/master-of-business-administration-mba",
-"title": "Master's in Business Administration (MBA) – Majan University College",
-"uni": "I4210148924",
-"uni_name": "Majan College",
-"country": "OM",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"computer-science"
-],
-"intake_2027": true,
-"snippets": [
-"Applications Open",
-"Application Deadline",
-"04 February 2027 (Thursday)",
-"31 January 2027 (Sunday)"
-],
-"summary": "Get an MBA degree in Oman from Majan University to build advanced leadership, management, & strategic skills for success in the modern global business world.",
-"facts": {
-"duration": "2 Years / 4 Semesters"
-},
-"hash": "8463cbba5379932f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-23T11:48:23+00:00"
-},
-{
-"id": "57f835b2e1cb",
-"url": "https://majancollege.edu.om/en/programmes/postgraduate-programes/mba-arabic",
-"title": "Master of Business Administration (MBA) Arabic – Majan University College",
-"uni": "I4210148924",
-"uni_name": "Majan College",
-"country": "OM",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Earn an MBA in Arabic from Majan University to develop leadership, management, & innovation skills for success in modern business and Arab work environments.",
-"facts": {},
-"hash": "58d83100f08d6828",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-23T11:48:23+00:00"
-},
-{
-"id": "63ed2cd2aaae",
-"url": "https://majancollege.edu.om/en/programmes/postgraduate-programes/postgraduate-qualifying-programme-pqp",
-"title": "Post Graduate Qualifying Programme (PQP) – Majan University College",
-"uni": "I4210148924",
-"uni_name": "Majan College",
-"country": "OM",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Prepare for master's level study with Majan's Postgraduate Qualifying Programme. Develop essential academic & language skills to meet entry requirements.",
-"facts": {},
-"hash": "ea1235ef4ab0f6ca",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-23T11:48:23+00:00"
-},
-{
-"id": "beb5c1a7a452",
-"url": "https://majancollege.edu.om/en/students/current-students/graduate-attributes",
-"title": "Graduate Attributes",
-"uni": "I4210148924",
-"uni_name": "Majan College",
-"country": "OM",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "1dabf5d99e751127",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-23T11:48:23+00:00"
-},
-{
-"id": "af35542b890c",
-"url": "https://majancollege.edu.om/en/students/prospective-students/how-to-apply",
-"title": "How to Apply?",
-"uni": "I4210148924",
-"uni_name": "Majan College",
-"country": "OM",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Applications can be made to the Admissions Department within the College at any stage throughout the year.",
-"facts": {},
-"hash": "162a73cbcaff4fb1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
-"last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
 "id": "9f44f81c5864",
@@ -862,7 +665,7 @@
 "hash": "494ce6b247f25fb7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T11:48:23+00:00",
+"last_checked": "2026-12-26T00:22:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
