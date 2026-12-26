@@ -632,7 +632,7 @@
 "hash": "27a2b6e9a772d798",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -660,7 +660,7 @@
 "hash": "49fdbdd8e9c85f1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -686,7 +686,7 @@
 "hash": "b11d08daecc2ef70",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -712,7 +712,7 @@
 "hash": "b3004b1533026b3f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -1228,6 +1228,32 @@
 "first_seen": "2026-12-21T05:57:41+00:00",
 "last_checked": "2026-12-24T09:13:35+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "bdde5a9f583c",
+"url": "https://ciu.ac.ug/admissions",
+"title": "Admissions",
+"uni": "I4210120173",
+"uni_name": "Clarke International University",
+"country": "UG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Certified copies of O and A-Level (UCE, UACE) Certificates, Degree certificates and transcripts or their equivalent from a recognized institution.",
+"facts": {
+"funding": "ADMISSIONS AND SCHOLARSHIPS"
+},
+"hash": "a0861c665955cd30",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T13:26:53+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
+"last_changed": "2026-12-26T13:26:53+00:00"
 },
 {
 "id": "923deba87132",

@@ -106,7 +106,7 @@
 "hash": "96cb2d75035315cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -142,7 +142,7 @@
 "hash": "989f266f070df45a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -178,7 +178,7 @@
 "hash": "12c13d67e2ecd612",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -211,7 +211,7 @@
 "hash": "00b7335e9860013a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -244,7 +244,7 @@
 "hash": "4377864856f6410f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -277,7 +277,7 @@
 "hash": "9a875afc2e2dca91",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -310,7 +310,7 @@
 "hash": "d213ecd1c2b09758",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -344,7 +344,7 @@
 "hash": "a75e41beacbfdcd5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -524,6 +524,53 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "9047d7f40197",
+"url": "https://www.hit.ac.zw/admissions",
+"title": "HOW TO APPLY",
+"uni": "I173434221",
+"uni_name": "Harare Institute of Technology",
+"country": "ZW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Become a student HOW TO APPLY ON-LINE APPLICATION Go to online application Click on the Online Application link Fill in the form accordingly Upload the following certified PDF documents during […]",
+"facts": {
+"tuition": "Application fee for Undergraduate applicants is non-refundable USD$20.00 for Zimbabwean citizens and USD$50.00 for International applicants.",
+"language": "English is the language of instruction at Harare Institute of Technology."
+},
+"hash": "f7a9cb0074a2c474",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T13:26:53+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
+"last_changed": "2026-12-26T13:26:53+00:00"
+},
+{
+"id": "f316410b9536",
+"url": "https://www.hit.ac.zw/admissions/downloads",
+"title": "Downloads",
+"uni": "I173434221",
+"uni_name": "Harare Institute of Technology",
+"country": "ZW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Downloads All prospective students who wish to apply for degree programmes can download application form below: Download Application Form: Download Offer Letter Degree Programmes Offered",
+"facts": {},
+"hash": "6d052a873a06ae38",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T13:26:53+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
+"last_changed": "2026-12-26T13:26:53+00:00"
+},
+{
 "id": "fc27b857426b",
 "url": "https://www.buse.ac.zw/admissions-registration-students-records/how-to-apply",
 "title": "How to Apply",
@@ -605,6 +652,32 @@
 "last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
+"id": "edef5f57be35",
+"url": "https://lsu.ac.zw/admissions/programmes?level=Diploma",
+"title": "Our Academic Programmes",
+"uni": "I215330179",
+"uni_name": "Lupane State University",
+"country": "ZW",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"2027 Intake — Apply Now"
+],
+"summary": "✨ As the year comes to a close, Lupane State University extends warm festive wishes to all.",
+"facts": {},
+"hash": "137027d0ec646859",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T13:26:53+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
+"last_changed": "2026-12-26T13:26:53+00:00"
+},
+{
 "id": "6cef79608b2f",
 "url": "https://lsu.ac.zw/admissions/programmes?level=Doctorate",
 "title": "Our Academic Programmes",
@@ -631,7 +704,7 @@
 "hash": "4023159d20ae14dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -658,7 +731,7 @@
 "hash": "357c4d0aae00dfd0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-23T19:18:42+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {

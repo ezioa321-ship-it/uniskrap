@@ -20,7 +20,7 @@
 "hash": "ee9dc1c50733c4d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -347,7 +347,7 @@
 "hash": "09370b2ba59bdcbd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -372,7 +372,7 @@
 "hash": "b8d1975c967bc927",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -401,7 +401,7 @@
 "hash": "04636817070f25af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -430,7 +430,7 @@
 "hash": "e3a993ac64710868",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -458,7 +458,7 @@
 "hash": "7d7dc2e28e0cfa7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -486,7 +486,7 @@
 "hash": "681ba326e8eccf8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -514,8 +514,35 @@
 "hash": "72e45c01e714cd26",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
+},
+{
+"id": "d8d5e5a77e29",
+"url": "https://www.stamford.edu/th/admissions/tuition-fees",
+"title": "Tuition Fees",
+"uni": "I269735430",
+"uni_name": "Stamford International University",
+"country": "TH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Home | Adminssions | Tuition Fees Stamford International University offers international quality education delivered by experienced faculty from all around the…",
+"facts": {
+"funding": "Program overview, admissions, scholarship, student life and more."
+},
+"hash": "caab013833ef2d2d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-26T13:26:53+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
+"last_changed": "2026-12-26T13:26:53+00:00"
 },
 {
 "id": "af991af36588",
@@ -762,7 +789,7 @@
 "hash": "af6c89f6af7a1dd6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -792,7 +819,7 @@
 "hash": "3f4e92f178cecedb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -816,7 +843,7 @@
 "hash": "31b44d2dd17d571f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -838,7 +865,7 @@
 "hash": "82bbd1b44ae9a164",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-26T13:26:53+00:00",
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
@@ -1419,7 +1446,7 @@
 "hash": "9c952a962d8b0c67",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1444,7 +1471,7 @@
 "hash": "995d54abec900f0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1498,7 +1525,7 @@
 "hash": "1f759df2f6c1850e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2026-12-26T13:30:01+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 }
 ]
