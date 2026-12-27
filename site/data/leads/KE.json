@@ -254,7 +254,7 @@
 "hash": "428d2b3e45e6d288",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -284,7 +284,7 @@
 "hash": "fbde4a3462972c1f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -312,7 +312,7 @@
 "hash": "4df397b72a7ed0a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -962,7 +962,7 @@
 "hash": "5eb5d2d7e1968d4d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -988,7 +988,7 @@
 "hash": "ceae35af4167a035",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1017,7 +1017,7 @@
 "hash": "12c00af3fc4161d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1049,7 +1049,7 @@
 "hash": "0fed339447d756bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1080,7 +1080,7 @@
 "hash": "6adb6ee4c1b87fa3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1487,7 +1487,7 @@
 "hash": "593eff6156dc51dd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2846,6 +2846,126 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
+"id": "aa26a903189b",
+"url": "https://bu.ac.ke/index.php/admission-downloads",
+"title": "Official Website – Downloads",
+"uni": "I4387153060",
+"uni_name": "Bomet University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Official website of Bomet University (BU), Green University for Sustainability, Kenya. Access admissions, programs, news, and student services.",
+"facts": {},
+"hash": "fe31539e105c70c4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
+},
+{
+"id": "55146549fdf9",
+"url": "https://bu.ac.ke/index.php/pages/postgraduate-studies",
+"title": "Official Website – Postgraduate Studies",
+"uni": "I4387153060",
+"uni_name": "Bomet University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Official website of Bomet University (BU), Green University for Sustainability, Kenya. Access admissions, programs, news, and student services.",
+"facts": {},
+"hash": "c95449fd42a9212a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
+},
+{
+"id": "0e7d888dadd8",
+"url": "https://bu.ac.ke/index.php/postgraduate-application-process",
+"title": "Official Website – APPLICATION PROCESS FOR POSTGRADUATE",
+"uni": "I4387153060",
+"uni_name": "Bomet University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Official website of Bomet University (BU), Green University for Sustainability, Kenya. Access admissions, programs, news, and student services.",
+"facts": {},
+"hash": "7ef10208ac1bca71",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
+},
+{
+"id": "6d98d114e81c",
+"url": "https://www.bu.ac.ke/index.php/admission-home",
+"title": "Official Website",
+"uni": "I4387153060",
+"uni_name": "Bomet University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Official website of Bomet University (BU), Green University for Sustainability, Kenya. Access admissions, programs, news, and student services.",
+"facts": {},
+"hash": "49c79589d5a246c7",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
+},
+{
+"id": "190b15ad7cf7",
+"url": "https://www.bu.ac.ke/index.php/pages/postgraduate-studies",
+"title": "Official Website – Postgraduate Studies",
+"uni": "I4387153060",
+"uni_name": "Bomet University",
+"country": "KE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Official website of Bomet University (BU), Green University for Sustainability, Kenya. Access admissions, programs, news, and student services.",
+"facts": {},
+"hash": "c95449fd42a9212a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
+},
+{
 "id": "461589e4f9ff",
 "url": "https://www.tharaka.ac.ke/admissions-and-marketing",
 "title": "Admissions and Marketing – A Divine University",
@@ -3167,7 +3287,7 @@
 "hash": "ea48c91bd4c71a06",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-24T09:13:35+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -3423,7 +3543,7 @@
 "hash": "4f9347f010fd011e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -3449,7 +3569,7 @@
 "hash": "201e01842dbfce85",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -3479,7 +3599,7 @@
 "hash": "eedabad849a08d14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {

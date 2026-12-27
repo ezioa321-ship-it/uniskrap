@@ -603,7 +603,7 @@
 "hash": "4eedea8ebdf7bae3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -635,7 +635,7 @@
 "hash": "8e4ada24f860c115",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1066,8 +1066,113 @@
 "last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
-"id": "0d6c4a0faa32",
-"url": "https://www.hkct.edu.hk/admission/non-local-admission",
+"id": "8569ea19c3ab",
+"url": "https://www.hkct.edu.hk/en/admission/non-local-admission",
+"title": "Non-local Students Admission",
+"uni": "I2800531931",
+"uni_name": "Hong Kong College of Technology",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Applications for non-local students for the 2027-2028 academic year (Sep intake) are now open",
+"Application Deadline: 4th July every year",
+"Payment Deadline: 4th July every year",
+"Click here to view or download the admission guide 2027/28"
+],
+"summary": "The eligible non-local students can apply for the accredited Master and Higher Diploma Programmes in HKCT. Click for more details about entry requirement, studying and living expenses, application of Study VISA",
+"facts": {
+"funding": "Scholarships and internships for academic and practical skills development",
+"language": "Choosing to study in Hong Kong allows you to benefit from programmes taught in English, facilitating a smoother transition for students from diverse linguistic backgrounds.",
+"duration": "Full-time Bachelor's Degree and Master's Degree students can work part-time, after graduation, are eligible to apply for the 2-year IANG visa to launch their career in Hong Kong."
+},
+"hash": "a4d7af6394236144",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
+},
+{
+"id": "3030af95ed63",
+"url": "https://www.hkct.edu.hk/en/admission/scholarship-government-assistance/scholarship",
+"title": "Entrance Scholarship",
+"uni": "I2800531931",
+"uni_name": "Hong Kong College of Technology",
+"country": "CN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "HKCT has established entrance scholarship for new students to recognise outstanding academic achievements and encourage diligent learning at our institution. Programmes range from diplomas to master's degrees.",
+"facts": {
+"funding": "Entrance Scholarship"
+},
+"hash": "ed420c9d3580810b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
+},
+{
+"id": "ba54354a7d86",
+"url": "https://www.hkct.edu.hk/sc/admission/non-local-admission",
+"title": "非本地生入学资讯",
+"uni": "I2800531931",
+"uni_name": "Hong Kong College of Technology",
+"country": "CN",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"按此浏览或下载章程 2027-28"
+],
+"summary": "合资格非本地生可升读政府认可高级文凭，网页提供入学要求、读书及生活费用、签证安排等资讯。",
+"facts": {},
+"hash": "898fafdce56865f6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
+},
+{
+"id": "376e1999f732",
+"url": "https://www.hkct.edu.hk/sc/admission/scholarship-government-assistance/scholarship",
+"title": "新生入学奖学金",
+"uni": "I2800531931",
+"uni_name": "Hong Kong College of Technology",
+"country": "CN",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "港专特别为新生设立入学奖学金，以表扬学业成绩杰出的学生，并推动他们在本校勤奋学习，课程涵盖文凭至硕士学位，立即了解申请资格及流程。",
+"facts": {},
+"hash": "f47ffd30892f4b5b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
+},
+{
+"id": "1e5f033f9471",
+"url": "https://www.hkct.edu.hk/tc/admission/non-local-admission",
 "title": "非本地生入學資訊",
 "uni": "I2800531931",
 "uni_name": "Hong Kong College of Technology",
@@ -1085,35 +1190,13 @@
 "facts": {},
 "hash": "fa8f5744f37c8f92",
 "status": "unverified_discovery",
-"first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
 },
 {
-"id": "a5ec13858962",
-"url": "https://www.hkct.edu.hk/admission/scholarship-government-assistance/fee",
-"title": "費用",
-"uni": "I2800531931",
-"uni_name": "Hong Kong College of Technology",
-"country": "CN",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "請到標註有「繳費易」的「銀通」自動櫃員機繳交。 選擇「繳費服務」>「商戶編號輸入」> 輸入商戶編號 [9277] > 輸入 [01] 以識別繳費類別 > 輸入賬單編號（可參閱取錄通知書） > 輸入所需繳付費用的總金額。請保留入數紙以作日後查詢用途。",
-"facts": {},
-"hash": "a81ee20cad7ef8f6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
-},
-{
-"id": "73f10c21f03a",
-"url": "https://www.hkct.edu.hk/admission/scholarship-government-assistance/scholarship",
+"id": "d7798ba6c23d",
+"url": "https://www.hkct.edu.hk/tc/admission/scholarship-government-assistance/scholarship",
 "title": "新生入學獎學金",
 "uni": "I2800531931",
 "uni_name": "Hong Kong College of Technology",
@@ -1129,9 +1212,9 @@
 "facts": {},
 "hash": "47ef32362c8731ea",
 "status": "unverified_discovery",
-"first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
 },
 {
 "id": "a67998829a43",
@@ -1224,7 +1307,7 @@
 "hash": "e66fd7f8d9e06e4d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -1248,7 +1331,7 @@
 "hash": "5fc2d05a66260f24",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-24T17:33:08+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -1271,7 +1354,7 @@
 "hash": "d6478140023c1c1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -1294,7 +1377,7 @@
 "hash": "f661916bd70542fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -1609,7 +1692,7 @@
 "hash": "b00fee0cbfcbba0a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -1636,7 +1719,7 @@
 "hash": "d517c5af0db1ba97",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -1661,7 +1744,7 @@
 "hash": "a8a5663366193c6c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -1691,7 +1774,7 @@
 "hash": "244c6f671c4ff095",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -1772,7 +1855,7 @@
 "hash": "0c2edd4ac38509ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1805,7 +1888,7 @@
 "hash": "64e9debfcff47117",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1832,7 +1915,7 @@
 "hash": "dcaa558cf2431152",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1856,7 +1939,7 @@
 "hash": "73f441134b416d91",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-24T17:29:40+00:00",
+"last_checked": "2026-12-27T06:10:43+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {

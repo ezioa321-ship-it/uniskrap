@@ -1654,7 +1654,7 @@
 "hash": "2bac5d14a821bd2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1685,7 +1685,7 @@
 "hash": "2d39f1d9ecacd43c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -1715,7 +1715,7 @@
 "hash": "76ff0f72a4dad981",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2882,8 +2882,36 @@
 "hash": "3ee2c3886142ff12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
+},
+{
+"id": "1d80b965f40b",
+"url": "https://lunn.ru/ru/en/admission",
+"title": "Join Us",
+"uni": "I4210101107",
+"uni_name": "Linguistics University of Nizhny Novgorod",
+"country": "RU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Join Us. LUNN — Нижегородский государственный лингвистический университет им. Н.А. Добролюбова.",
+"facts": {
+"language": "17 specialties including programs taught in English",
+"funding": "To enter a BA or a specialist program they are to pass three entrance exams to apply for the state-funded places on equal terms with Russian citizens."
+},
+"hash": "c3d74d9df8ccad1a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
+"last_changed": "2026-12-27T06:05:00+00:00"
 },
 {
 "id": "c62bf9d3d568",
@@ -3552,7 +3580,7 @@
 "hash": "5b5549c986b8330e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -3579,7 +3607,7 @@
 "hash": "6e7653f4e0dc15fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -3601,7 +3629,7 @@
 "hash": "6e42bd665e0d7460",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -3626,7 +3654,7 @@
 "hash": "69bda10de2b04d37",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
@@ -3949,72 +3977,6 @@
 "last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
-"id": "84be5085f988",
-"url": "https://www.tsaa.ru/novosti/stipendiatyi-ao-rosselxozbank?cecutient=1",
-"title": "Стипендиаты АО \"Россельхозбанк\"",
-"uni": "I4210140618",
-"uni_name": "Agrarian State University of Northern Zauralye",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Россельхозбанк поддерживает лучших студентов ГАУ «Северного Зауралья»",
-"facts": {},
-"hash": "4ae7b3a71d37d28b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
-},
-{
-"id": "303091fd55d9",
-"url": "https://www.tsaa.ru/novosti/stipendii-gubernatora-tyumenskoj-oblasti?cecutient=1",
-"title": "Стипендии Губернатора Тюменской области",
-"uni": "I4210140618",
-"uni_name": "Agrarian State University of Northern Zauralye",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Студенты и аспиранты аграрного университета получают именные стипендии 2020 года",
-"facts": {},
-"hash": "5a99f194923f3cf9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
-},
-{
-"id": "89593b521c88",
-"url": "https://www.tsaa.ru/novosti/stipendii-rosselxozbanka-v-2021-m?cecutient=1",
-"title": "Стипендии \"Россельхозбанка\" в 2021-м",
-"uni": "I4210140618",
-"uni_name": "Agrarian State University of Northern Zauralye",
-"country": "RU",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Семь лучших студентов ГАУ «Северного Зауралья» будут получать именную стипендию от Россельхозбанка",
-"facts": {},
-"hash": "3c810afd16cf3f2c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-20T23:52:46+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
-},
-{
 "id": "9cb4e8a006a8",
 "url": "https://rzgmu.ru/admission",
 "title": "Абитуриентам",
@@ -4247,7 +4209,7 @@
 "hash": "1b1e83147735b46c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -4270,7 +4232,7 @@
 "hash": "52f61af8e58828a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T06:05:00+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
