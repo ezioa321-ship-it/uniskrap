@@ -141,7 +141,7 @@
 "hash": "31b489e244a714cc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-24T23:15:10+00:00",
+"last_checked": "2026-12-27T19:05:59+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -163,7 +163,7 @@
 "hash": "e00de8905dc3f32c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-24T23:15:10+00:00",
+"last_checked": "2026-12-27T19:05:59+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -187,7 +187,7 @@
 "hash": "be4ee7d0ae8c087d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-24T23:15:10+00:00",
+"last_checked": "2026-12-27T19:05:59+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -211,7 +211,7 @@
 "hash": "5274971f782bcc9f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-24T23:15:10+00:00",
+"last_checked": "2026-12-27T19:05:59+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -235,7 +235,7 @@
 "hash": "8760dfb090e223ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-24T23:15:10+00:00",
+"last_checked": "2026-12-27T19:05:59+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -259,7 +259,7 @@
 "hash": "206396c1ce1ba239",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-24T23:15:10+00:00",
+"last_checked": "2026-12-27T19:05:59+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -283,7 +283,7 @@
 "hash": "108f8f07d8c91daf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-24T23:15:10+00:00",
+"last_checked": "2026-12-27T19:05:59+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -307,8 +307,30 @@
 "hash": "21cc41fcce3c1ed0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-24T23:15:10+00:00",
+"last_checked": "2026-12-27T19:05:59+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "cb95cb177366",
+"url": "https://isem.ac.ma/formation-initiale/admissions/procedure-dadmission",
+"title": "Procédure d’admission",
+"uni": "I4210098288",
+"uni_name": "Institut Supérieur d'Études Maritimes",
+"country": "MA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "L’admission en première année du cycle Ingénieur pour les trois spécialités se fait sur concours ouvert aux candidats répondant aux critères suivants : Avoir un diplôme Bac + 2 scientifique ou technique (DUT, DEUG, BTS, DEUT) avec au moins trois mentions; Avoir un diplôme de Licence ou équivalent (s",
+"facts": {},
+"hash": "4233a79d8ec900df",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-27T19:05:59+00:00",
+"last_changed": "2026-12-27T19:05:59+00:00"
 },
 {
 "id": "b314c7055c11",
