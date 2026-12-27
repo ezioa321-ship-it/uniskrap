@@ -98,7 +98,7 @@
 "hash": "378d9f23bff790f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-27T13:41:10+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -120,7 +120,7 @@
 "hash": "11f4a9686e2d0578",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-27T13:41:10+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -144,7 +144,7 @@
 "hash": "65dab4cef30cf1e4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T23:11:26+00:00",
-"last_checked": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-27T13:41:10+00:00",
 "last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
@@ -166,7 +166,7 @@
 "hash": "eb74bccba03729a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-24T23:11:26+00:00",
+"last_checked": "2026-12-27T13:41:10+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -551,7 +551,7 @@
 "hash": "38f213b4af2bfba6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T13:37:53+00:00",
 "last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
@@ -583,13 +583,14 @@
 "facts": {
 "duration": "Admission to a programme of study is based on academic merit; the applicant’s grades during the last three years of high school and the number of spaces available in the programme.",
 "language": "This requirement is generally waived if the candidate’s first degree and/or secondary education was obtained at an institution using English as the language of instruction.",
-"funding": "Prospective students can arrange an in-person or virtual appointment with an Admissions and Registration advisor to discuss academic programmes, admission requirements, tuition fees, scholarships and application procedures."
+"funding": "Prospective students can arrange an in-person or virtual appointment with an Admissions and Registration advisor to discuss academic programmes, admission requirements, tuition fees, scholarships and application procedures.",
+"tuition": "The University of Liverpool lists the tuition fee at £22,000 for the full-time year."
 },
-"hash": "dd4697ee14441cd5",
+"hash": "373286e271a0d0ec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-26T23:58:22+00:00"
+"last_checked": "2026-12-27T13:37:53+00:00",
+"last_changed": "2026-12-27T13:37:53+00:00"
 },
 {
 "id": "69906cedc4cc",
@@ -618,8 +619,38 @@
 "hash": "d1e1088071eff1f0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T13:37:53+00:00",
 "last_changed": "2026-12-26T23:58:22+00:00"
+},
+{
+"id": "8b2ab4fe031c",
+"url": "https://ruw.edu.bh/?q=programmes/postgraduate",
+"title": "Postgraduate Programmes",
+"uni": "I92731726",
+"uni_name": "Royal University for Women",
+"country": "BH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"law",
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Sustainability Impact Hub 2027"
+],
+"summary": "The Royal University for Women (RUW) is the first private, purpose-built, International University in the Kingdom of Bahrain dedicated solely to educating women.",
+"facts": {
+"duration": "Admission to a programme of study is based on academic merit; the applicant’s grades during the last three years of high school and the number of spaces available in the programme."
+},
+"hash": "a8dd828bd14e44a5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-27T13:37:53+00:00",
+"last_checked": "2026-12-27T13:37:53+00:00",
+"last_changed": "2026-12-27T13:37:53+00:00"
 },
 {
 "id": "df41c35ef5c2",
@@ -645,34 +676,7 @@
 "hash": "c2f74cca9a6ea7f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-26T23:58:22+00:00"
-},
-{
-"id": "bebae9c29810",
-"url": "https://ruw.edu.bh/?q=scientific-research-and-postgraduate-studies-council-srpg",
-"title": "The Scientific Research and Postgraduate Studies Council (SRPG)",
-"uni": "I92731726",
-"uni_name": "Royal University for Women",
-"country": "BH",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Sustainability Impact Hub 2027"
-],
-"summary": "The Royal University for Women (RUW) is the first private, purpose-built, International University in the Kingdom of Bahrain dedicated solely to educating women.",
-"facts": {
-"duration": "Admission to a programme of study is based on academic merit; the applicant’s grades during the last three years of high school and the number of spaces available in the programme.",
-"funding": "By maintaining rigorous academic and ethical standards, the council supports RUW’s commitment to cultivating advanced scholarship and producing high-quality research outputs."
-},
-"hash": "5048e5d17d5d4e3f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T13:37:53+00:00",
 "last_changed": "2026-12-26T23:58:22+00:00"
 },
 {
@@ -704,7 +708,7 @@
 "hash": "410080d353ced68b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-27T13:37:53+00:00",
 "last_changed": "2026-12-26T23:58:22+00:00"
 }
 ]
