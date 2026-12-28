@@ -995,7 +995,7 @@
 "hash": "6f4ad151fe7ad418",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-28T06:57:33+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -1366,7 +1366,7 @@
 "hash": "be60e086d0bdd9c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-28T06:57:33+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -1389,11 +1389,11 @@
 "facts": {
 "funding": "stipendijni_rad_2019.pdf"
 },
-"hash": "a81ba1e9d523a736",
+"hash": "169af702e3185eed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
-"last_changed": "2026-12-25T14:13:37+00:00"
+"last_checked": "2026-12-28T06:57:33+00:00",
+"last_changed": "2026-12-28T06:57:33+00:00"
 },
 {
 "id": "1dc951d5bfa1",
@@ -1423,34 +1423,35 @@
 "hash": "9ceeb27d3f17114d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-28T06:57:33+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
-"id": "803355e3c734",
-"url": "https://vsaps.cz/o-nas/uredni-deska/pokyny-rektora/pokyn-rektora-c-6-postup-pro-podani-zadosti-o-priznani-ubytovaciho-stipendia",
-"title": "Pokyn rektora č. 6 – Postup pro podání žádosti o přiznání ubytovacího stipendia",
+"id": "cf390d6710b4",
+"url": "https://vsaps.cz/en/czv/masterclass-vycvik-partnerske-rodinne-a-sexualni-terapie-zamereny-na-diagnostiku-a-prakticke-dovednosti",
+"title": "MasterClass – Výcvik partnerské, rodinné a sexuální terapie zaměřený na diagnostiku a praktické dovednosti",
 "uni": "I4210087167",
 "uni_name": "College of Applied Psychology",
 "country": "CZ",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
 "subjects": [
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {
-"funding": "6 - Postup pro podání žádosti o přiznání ubytovacího stipendia"
-},
-"hash": "603a96442e2c958d",
+"intake_2027": true,
+"snippets": [
+"3. semestr 2027: termíny budou doplněny po domluvě s účastníky",
+"4. semestr 2027: termíny budou doplněny po domluvě s účastníky"
+],
+"summary": "MasterClass - Výcvik partnerské, rodinné a sexuální terapie zaměřený na diagnostiku a praktické dovednosti",
+"facts": {},
+"hash": "c5164df820d51cc5",
 "status": "unverified_discovery",
-"first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
-"last_changed": "2026-12-25T14:13:37+00:00"
+"first_seen": "2026-12-28T06:57:33+00:00",
+"last_checked": "2026-12-28T06:57:33+00:00",
+"last_changed": "2026-12-28T06:57:33+00:00"
 },
 {
 "id": "339489c8766d",
@@ -1472,11 +1473,11 @@
 "facts": {
 "funding": "stipendijni_rad_2019.pdf"
 },
-"hash": "d8b43379d7b88aec",
+"hash": "9d3b890c0ae93bf7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
-"last_changed": "2026-12-25T14:13:37+00:00"
+"last_checked": "2026-12-28T06:57:33+00:00",
+"last_changed": "2026-12-28T06:57:33+00:00"
 },
 {
 "id": "272c18a14a13",
@@ -1611,7 +1612,7 @@
 "hash": "9915dfe5fd21364a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-25T14:13:37+00:00",
+"last_checked": "2026-12-28T06:57:33+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
