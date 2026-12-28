@@ -199,11 +199,11 @@
 "facts": {
 "funding": "https://www.institutfrancais.rs/info/stipendije-vlade/"
 },
-"hash": "15c4a5d6cb26dd5e",
+"hash": "f21b9cbe4a0978bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
-"last_changed": "2026-12-25T20:11:44+00:00"
+"last_checked": "2026-12-28T19:23:38+00:00",
+"last_changed": "2026-12-28T19:23:38+00:00"
 },
 {
 "id": "8dcf83033975",
@@ -224,7 +224,7 @@
 "hash": "44a2e2fdf038f9b7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-25T20:11:44+00:00",
+"last_checked": "2026-12-28T19:23:38+00:00",
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
@@ -326,30 +326,5 @@
 "first_seen": "2026-12-22T21:39:18+00:00",
 "last_checked": "2026-12-28T07:01:40+00:00",
 "last_changed": "2026-12-28T07:01:40+00:00"
-},
-{
-"id": "20c35167a676",
-"url": "https://www.gulfuniversity.edu.bh/apply/admission",
-"title": "Admission Enquiry",
-"uni": "I63327873",
-"uni_name": "Gulf University",
-"country": "RS",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Gulf University is a leading private university in the Kingdom of Bahrain, offering accredited bachelor, master, and doctoral programs across engineering, business, law, and communication & media technologies.",
-"facts": {},
-"hash": "d1608bc2a1ab22d2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T00:18:31+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
 }
 ]
