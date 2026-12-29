@@ -1239,7 +1239,7 @@
 "hash": "25e2d3f35b785e1f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -1267,7 +1267,7 @@
 "hash": "3671ee0029be5ac0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -1295,7 +1295,7 @@
 "hash": "a81dd5f6a9aba98c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -1325,7 +1325,7 @@
 "hash": "0d84b81845474d5c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1352,7 +1352,7 @@
 "hash": "f95c9432bf68f866",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -1383,7 +1383,7 @@
 "hash": "fd1345db19af3ece",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1413,7 +1413,7 @@
 "hash": "eeb98232f70cae30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -1443,7 +1443,7 @@
 "hash": "a67f0cccec04f57e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -2993,6 +2993,143 @@
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
+"id": "609752ceb5fa",
+"url": "https://alc.edu.au/study/apply",
+"title": "Apply",
+"uni": "I2800239581",
+"uni_name": "Australian Lutheran College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"2027 Applications",
+"Ministry and Theology courses: Enrolments are now open for 2027. Send us an enquiry to find out more about our Ministry and Theology courses.",
+"Counselling programs: Enrolments have now closed for 2026. Enrolments open in November for 2027. For those interested in our Counselling programs go to the Bachelor of Counselling page.",
+"Semester 1, 2027: Friday 12 February"
+],
+"summary": "View the step-by-step process for starting your course of study with ALC, with advice for your study level and whether you are a domestic or overseas student",
+"facts": {
+"funding": "Check UD’s information at Future Research Students and Research Scholarships."
+},
+"hash": "10dd25a270c0488e",
+"status": "unverified_discovery",
+"first_seen": "2026-12-29T21:27:05+00:00",
+"last_checked": "2026-12-29T21:27:05+00:00",
+"last_changed": "2026-12-29T21:27:05+00:00"
+},
+{
+"id": "3d792a212dbe",
+"url": "https://alc.edu.au/study/courses/doctor-of-philosophy",
+"title": "Doctor of Philosophy – Courses",
+"uni": "I2800239581",
+"uni_name": "Australian Lutheran College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Research divinity, or one or more of its associated disciplines, through ALC's Doctor of Philosophy higher research degree",
+"facts": {
+"duration": "3 years full-timeUp to 8 years part-time",
+"funding": "The purpose of the Doctor of Philosophy is to qualify individuals who apply a substantial body of knowledge to research, investigate and develop new knowledge, in one or more areas of investigation, scholarship or professional practice."
+},
+"hash": "05a0d41cf3918443",
+"status": "unverified_discovery",
+"first_seen": "2026-12-29T21:27:05+00:00",
+"last_checked": "2026-12-29T21:27:05+00:00",
+"last_changed": "2026-12-29T21:27:05+00:00"
+},
+{
+"id": "9a6972492593",
+"url": "https://alc.edu.au/study/courses/master-of-divinity",
+"title": "Master of Divinity – Courses",
+"uni": "I2800239581",
+"uni_name": "Australian Lutheran College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"View the units scheduled for delivery in 2027:",
+"ALC postgraduate units scheduled in 2027"
+],
+"summary": "Study a Master of Divinity to broaden your knowledge and skills to prepare you for professional practice and further learning.",
+"facts": {
+"duration": "3 years full-timeUp to 9 years part-time"
+},
+"hash": "7db2f583db8ac5b1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-29T21:27:05+00:00",
+"last_checked": "2026-12-29T21:27:05+00:00",
+"last_changed": "2026-12-29T21:27:05+00:00"
+},
+{
+"id": "47cb2daad3eb",
+"url": "https://alc.edu.au/study/courses/master-of-philosophy",
+"title": "Master of Philosophy – Courses",
+"uni": "I2800239581",
+"uni_name": "Australian Lutheran College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Further your research through ALC’s Master of Philosophy, applying knowledge in a range of contexts, and preparing for possible further study",
+"facts": {
+"duration": "1.5 years full-timeUp to 4 years part-time"
+},
+"hash": "7799ca2353ed2de1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-29T21:27:05+00:00",
+"last_checked": "2026-12-29T21:27:05+00:00",
+"last_changed": "2026-12-29T21:27:05+00:00"
+},
+{
+"id": "0be87cb588ae",
+"url": "https://alc.edu.au/study/courses/master-of-theology",
+"title": "Master of Theology – Courses",
+"uni": "I2800239581",
+"uni_name": "Australian Lutheran College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"View the units scheduled for delivery in 2027:",
+"ALC postgraduate units scheduled in 2027"
+],
+"summary": "Continue your theological studies with a Master of Theology (Coursework) to deepen your engagement and prepare for professional practice and further learning",
+"facts": {
+"duration": "2 years full-timeUp to 5 years part-time"
+},
+"hash": "b0478c9473f70640",
+"status": "unverified_discovery",
+"first_seen": "2026-12-29T21:27:05+00:00",
+"last_checked": "2026-12-29T21:27:05+00:00",
+"last_changed": "2026-12-29T21:27:05+00:00"
+},
+{
 "id": "e4348f16e5c8",
 "url": "https://aut.edu.au/admissions-institution",
 "title": "Institution information set",
@@ -4115,7 +4252,7 @@
 "hash": "e1dfa2da31e9e21b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4141,7 +4278,7 @@
 "hash": "b0f8a5f7d2d35243",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4168,7 +4305,7 @@
 "hash": "0d11af3f185ab358",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4194,7 +4331,7 @@
 "hash": "e6746511b0ae880e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4224,7 +4361,7 @@
 "hash": "83afff48d9a2dd9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4251,7 +4388,7 @@
 "hash": "ad4c88d24b63150f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -5233,7 +5370,7 @@
 "hash": "a2ce0f834057eed3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-29T21:27:05+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -6358,7 +6495,7 @@
 "hash": "0b53a81e44527d7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T21:29:59+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6457,7 +6594,7 @@
 "hash": "ebaa74eb66504918",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-29T21:27:05+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -6485,7 +6622,7 @@
 "hash": "5d844a0ae90f0d92",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-29T21:27:05+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -6511,7 +6648,7 @@
 "hash": "cbfee86abd2d1138",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-29T21:27:05+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -7359,7 +7496,7 @@
 "hash": "d82acf6350b4d673",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-29T21:27:05+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -7387,7 +7524,7 @@
 "hash": "8050ba02f5a186c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-29T21:27:05+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
