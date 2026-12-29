@@ -50,7 +50,7 @@
 "hash": "6d5eb5faafcbc7e8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -77,7 +77,7 @@
 "hash": "b43758a13ecfd258",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -103,7 +103,7 @@
 "hash": "008d90ce8586bf3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -130,7 +130,7 @@
 "hash": "0cec3d84ea3e55b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -156,7 +156,7 @@
 "hash": "e93412ced5477aaa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -180,7 +180,7 @@
 "hash": "9b8ae88bd35b9e1d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -599,5 +599,100 @@
 "first_seen": "2026-12-19T18:41:35+00:00",
 "last_checked": "2026-12-28T00:09:39+00:00",
 "last_changed": "2026-12-19T18:41:35+00:00"
+},
+{
+"id": "e7af051afdef",
+"url": "https://tau.edu.zm/admissions",
+"title": "Admissions, Entry Requirements and Fees – TAU Zambia",
+"uni": "I4405274459",
+"uni_name": "Texila American University Zambia",
+"country": "ZM",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"physical-sciences",
+"business",
+"life-sciences",
+"public-health"
+],
+"intake_2027": true,
+"snippets": [
+"Next intakesMedicineMarch 2027 (MBChB and HPFP)Online and campusJanuary, May and September every yearMedicine deadline30 March 2027",
+"Is there a deadline for the September intake?",
+"After receiving an admission offer, confirm your acceptance within the specified timeline, complete any pending documentation and enroll by the deadline to secure your place."
+],
+"summary": "See medical school requirements in Zambia & MBChB entry requirements at TAU. Learn how to apply to medical school step by step. March 2027 intake open.",
+"facts": {
+"duration": "Direct entry: a relevant accredited three-year healthcare or science diploma",
+"funding": "Scholarships and bursaries"
+},
+"hash": "4f2282e810b4e40f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-29T03:12:41+00:00",
+"last_checked": "2026-12-29T03:12:41+00:00",
+"last_changed": "2026-12-29T03:12:41+00:00"
+},
+{
+"id": "b2639bc38781",
+"url": "https://tau.edu.zm/postgraduate-admission-procedures",
+"title": "Postgraduate Admission Procedure – Step-by-Step",
+"uni": "I4405274459",
+"uni_name": "Texila American University Zambia",
+"country": "ZM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "See TAU Zambia's postgraduate admission process, including eligibility, application, evaluation and enrolment for master's and PhD programmes.",
+"facts": {
+"funding": "Scholarship & Award"
+},
+"hash": "f10b2a7c104c7fdd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-29T03:12:41+00:00",
+"last_checked": "2026-12-29T03:12:41+00:00",
+"last_changed": "2026-12-29T03:12:41+00:00"
+},
+{
+"id": "dc4a65f09cdf",
+"url": "https://tau.edu.zm/public-health-intake-2027",
+"title": "Public Health Intake 2027 in Zambia – BPH, MPH & PhD",
+"uni": "I4405274459",
+"uni_name": "Texila American University Zambia",
+"country": "ZM",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"public-health",
+"business",
+"physical-sciences"
+],
+"intake_2027": true,
+"snippets": [
+"Home / Public Health Intake 2027",
+"Public Health Intake 2027",
+"Public Health Intake 2027 in Zambia – Apply Now",
+"Applications are open for the 2027 public health intake at Texila American University (TAU) Zambia."
+],
+"summary": "Apply for the 2027 public health intake 2027 in Zambia at TAU. Join the March 2027 MPH, BPH, or PhD programs online or on campus. Secure your spot!",
+"facts": {
+"duration": "Bachelor of Public Health (BPH) – 4 years.",
+"funding": "Our admissions team will confirm your eligibility and guide you on tuition and scholarships."
+},
+"hash": "745fae64c6953d8b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-29T03:12:41+00:00",
+"last_checked": "2026-12-29T03:12:41+00:00",
+"last_changed": "2026-12-29T03:12:41+00:00"
 }
 ]

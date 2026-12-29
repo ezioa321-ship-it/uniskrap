@@ -437,7 +437,7 @@
 "hash": "7c7731e1e4a6a0d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -463,7 +463,7 @@
 "hash": "2373ace9eb1d748c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -2144,7 +2144,7 @@
 "hash": "6ff7acf7a9cef8ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -3040,7 +3040,7 @@
 "hash": "60a21f049e76cb08",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -3150,6 +3150,59 @@
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
+"id": "ea3c384a1346",
+"url": "https://www.nbiu.edu.bd/prospectivestudents/admission-procedure.html",
+"title": "Admission Procedure",
+"uni": "I4403386501",
+"uni_name": "North Bengal International University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Admission Procedure of the North Bengal International University (NBIU)",
+"facts": {},
+"hash": "2b834e929d769406",
+"status": "unverified_discovery",
+"first_seen": "2026-12-29T03:12:41+00:00",
+"last_checked": "2026-12-29T03:12:41+00:00",
+"last_changed": "2026-12-29T03:12:41+00:00"
+},
+{
+"id": "5759cbd2b6d5",
+"url": "https://www.nbiu.edu.bd/prospectivestudents/tuition-fees.html",
+"title": "Tuition Fees",
+"uni": "I4403386501",
+"uni_name": "North Bengal International University",
+"country": "BD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"social-sciences",
+"engineering",
+"business",
+"law"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Tuition & Fees Structure of Spring, Summer, Fall, Autumn Semester for Undergraduate/Honors and Graduate/Masters Programs of North Bengal International University, Motihar, Rajshahi, Bangladesh.",
+"facts": {
+"duration": "12 semesters (4-year)"
+},
+"hash": "80f21dbac2ffc1e6",
+"status": "unverified_discovery",
+"first_seen": "2026-12-29T03:12:41+00:00",
+"last_checked": "2026-12-29T03:12:41+00:00",
+"last_changed": "2026-12-29T03:12:41+00:00"
+},
+{
 "id": "3fb4aec3b0b4",
 "url": "https://baust.edu.bd/admission/admission-requirements",
 "title": "BAUST Admission Requirements – Eligibility & Documents",
@@ -3170,7 +3223,7 @@
 "hash": "cd9e6f17b0d52603",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -3201,7 +3254,7 @@
 "hash": "b5d5a1df30f93911",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -3250,7 +3303,7 @@
 "hash": "2d74bdcd1b455495",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -3276,7 +3329,7 @@
 "hash": "e82c2cc2fbee247d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -3405,18 +3458,19 @@
 "masters"
 ],
 "subjects": [
-"business",
-"computer-science"
+"business"
 ],
 "intake_2027": true,
-"snippets": [],
+"snippets": [
+"BIGM-SICIP Annual Procurement Plan (APP) for FY 2026-2027"
+],
 "summary": "Notice of Postponement of the BIGM-SICIP Training Programme: Sustainable Future – Environmental Challenges and Climate Change (Batch-2)",
 "facts": {},
-"hash": "28422fcc96a67ebd",
+"hash": "451867643b86f3d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-29T03:16:08+00:00",
+"last_changed": "2026-12-29T03:16:08+00:00"
 },
 {
 "id": "a2b8353cb072",
@@ -4016,7 +4070,7 @@
 "hash": "0545fb36a183356c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -4094,7 +4148,7 @@
 "hash": "570b847a2b7e722c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -4121,7 +4175,7 @@
 "hash": "b682c5686b6de123",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {

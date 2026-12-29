@@ -564,7 +564,7 @@
 "hash": "b45da9ed5c97f1fd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -576,25 +576,29 @@
 "country": "MY",
 "kind": "scholarship",
 "degrees": [
-"masters"
+"masters",
+"doctoral"
 ],
 "subjects": [
 "business"
 ],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [
-"When is the scholarship application deadline?"
+"Application Deadline: 10 January 2027",
+"Applicants must be enrolling in a WOU diploma, bachelor’s, master’s, or doctoral programme through the APEL.A or APEL.M pathway for the 2027 intake.",
+"Apply directly to WOU by the published deadline.",
+"Submit your completed scholarship application form, together with your enrolment form and all mandatory supporting documents, to your nearest WOU Regional Centre by 10 January 2027."
 ],
 "summary": "We believe every individual deserves access to higher education and a lifetime of enriching learning experiences",
 "facts": {
 "funding": "Explore our scholarship offering and your financial aid options.",
 "duration": "Existing students: with a term CGPA ≥ 2.5 after completing one year at WOU."
 },
-"hash": "2155c90442d7823b",
+"hash": "6d086f9f26b9d89b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
-"last_changed": "2026-12-17T23:53:25+00:00"
+"last_checked": "2026-12-29T03:16:08+00:00",
+"last_changed": "2026-12-29T03:16:08+00:00"
 },
 {
 "id": "84c6b865ff8e",
@@ -617,7 +621,7 @@
 "hash": "37e40881a32999f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -2150,7 +2154,7 @@
 "hash": "35cf1db07f645116",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2692,7 +2696,7 @@
 "hash": "d280133acae7a157",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2722,7 +2726,7 @@
 "hash": "f504a3f72382cd0c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2752,7 +2756,7 @@
 "hash": "9be8807aa590e03f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
+"last_checked": "2026-12-29T03:16:08+00:00",
 "last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
@@ -2779,11 +2783,11 @@
 "language": "Applicants who have completed an academic qualification taught in English may be eligible for exemption from the University English and MQA requirements.",
 "duration": "Full Time: 1 year 3 months - 2 years,"
 },
-"hash": "522fa941e8e5257e",
+"hash": "1023a9b71485151b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-26T06:11:41+00:00",
-"last_changed": "2026-12-25T14:13:37+00:00"
+"last_checked": "2026-12-29T03:16:08+00:00",
+"last_changed": "2026-12-29T03:16:08+00:00"
 },
 {
 "id": "7bc4fcc392ea",
@@ -4068,6 +4072,32 @@
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
+"id": "761798846968",
+"url": "https://kuijsi.edu.my/scholarships",
+"title": "Scholarships – KUIJSI | KOLEJ UNIVERSITI ISLAM JOHOR SULTAN IBRAHIM",
+"uni": "I4405277420",
+"uni_name": "Kolej Universiti Islam Johor Sultan Ibrahim",
+"country": "MY",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university.",
+"facts": {
+"funding": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university."
+},
+"hash": "89769718223423bc",
+"status": "unverified_discovery",
+"first_seen": "2026-12-29T03:12:41+00:00",
+"last_checked": "2026-12-29T03:12:41+00:00",
+"last_changed": "2026-12-29T03:12:41+00:00"
+},
+{
 "id": "335a87744bc3",
 "url": "https://www.unimy.edu.my/scholarships-funding",
 "title": "Scholarships & Funding",
@@ -4332,11 +4362,11 @@
 "facts": {
 "funding": "Special Scholarship"
 },
-"hash": "50dcff54680bdb5f",
+"hash": "47a97062eab4c80f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-26T00:22:01+00:00",
-"last_changed": "2026-12-26T00:22:01+00:00"
+"last_checked": "2026-12-29T03:12:41+00:00",
+"last_changed": "2026-12-29T03:12:41+00:00"
 },
 {
 "id": "c0043cec84c0",
