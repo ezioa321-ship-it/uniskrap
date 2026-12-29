@@ -92,11 +92,11 @@
 "facts": {
 "funding": "FINANCIAL ASSISTANCE & SCHOLARSHIPS"
 },
-"hash": "c5d4096e33390576",
+"hash": "7d5f2885b4c1ea63",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
-"last_changed": "2026-12-26T06:15:06+00:00"
+"last_checked": "2026-12-29T12:54:10+00:00",
+"last_changed": "2026-12-29T12:54:10+00:00"
 },
 {
 "id": "4dcb48a0b8d2",
@@ -115,11 +115,11 @@
 "snippets": [],
 "summary": "Applications for admission to UPM's undergraduate programs, including Diploma and Foundation in Science programs, are made through the UPUOnline system managed by the IPTA Student Admission Division (BKPA) under the Ministry of Higher Education.",
 "facts": {},
-"hash": "7740f982e6bf4e7e",
+"hash": "c8dd293955a74d07",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
-"last_changed": "2026-12-26T06:15:06+00:00"
+"last_checked": "2026-12-29T12:54:10+00:00",
+"last_changed": "2026-12-29T12:54:10+00:00"
 },
 {
 "id": "4b971521be4a",
@@ -142,11 +142,11 @@
 "snippets": [],
 "summary": "UPM offers more than 265 fields of postgraduate study in its effort to transform Malaysia into a higher education hub of excellence at the regional and international level.",
 "facts": {},
-"hash": "f9743ce698fbe672",
+"hash": "a4a859bbb29256d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
-"last_changed": "2026-12-26T06:15:06+00:00"
+"last_checked": "2026-12-29T12:54:10+00:00",
+"last_changed": "2026-12-29T12:54:10+00:00"
 },
 {
 "id": "bd96e7302df4",
@@ -166,11 +166,11 @@
 "snippets": [],
 "summary": "Discover world-class academic programmes, innovative research opportunities, and a vibrant campus environment designed for your success.",
 "facts": {},
-"hash": "4aae9851d03979bc",
+"hash": "d6e1cdbc6c569329",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
+"last_checked": "2026-12-29T12:54:10+00:00",
+"last_changed": "2026-12-29T12:54:10+00:00"
 },
 {
 "id": "21d4980dc735",
@@ -189,11 +189,11 @@
 "snippets": [],
 "summary": "Universiti Sains Malaysia (USM) offers a wide range of postgraduate programmes through its academic schools and research centres, in line with its status as an APEX and Research University.",
 "facts": {},
-"hash": "fb5550d933d39d04",
+"hash": "76d4c00cfb85f299",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
+"last_checked": "2026-12-29T12:54:10+00:00",
+"last_changed": "2026-12-29T12:54:10+00:00"
 },
 {
 "id": "472b685ad645",
@@ -214,7 +214,7 @@
 "hash": "6dd2c75ecd6ed086",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T12:54:10+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -963,7 +963,7 @@
 "hash": "1e983567d7b0c70f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T12:54:10+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -989,7 +989,7 @@
 "hash": "16e104c7c788b2c9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T12:54:10+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -1019,7 +1019,7 @@
 "hash": "3234a47e80eb463f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T12:54:10+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2517,65 +2517,64 @@
 {
 "id": "6bc924ee09c7",
 "url": "https://alfa.edu.my/doctor-of-philosophy-phd-in-education",
-"title": "Inspire. Innovate. Impact",
+"title": "Doctor Of Philosophy (PhD) in Education",
 "uni": "I4401726868",
 "uni_name": "Alfa University College",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
-"humanities",
-"business"
+"humanities"
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": ".ALFA University College comprises 5 schools and a language center, offering more than 70 full-time programs across diploma, undergraduate, master’s, and doctoral levels.",
-"facts": {},
-"hash": "30ab71ce2ec3bb48",
+"summary": "We called upon all charismatic personages to join us in Doctor of Philosophy in Education here at ALFA University College.",
+"facts": {
+"duration": "Duration Of Study: Full Time: 3/8 Year, Part Time: 5/10 Years"
+},
+"hash": "befdbb74a86dbf12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
-"last_changed": "2026-12-26T13:30:01+00:00"
+"last_checked": "2026-12-29T12:50:51+00:00",
+"last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
 "id": "1f32104b3897",
 "url": "https://alfa.edu.my/doctor-of-philosophy-phd-in-information-technology",
-"title": "Inspire. Innovate. Impact",
+"title": "Doctor Of Philosophy (PhD) in Information Technology",
 "uni": "I4401726868",
 "uni_name": "Alfa University College",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
-"humanities",
-"business"
+"humanities"
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": ".ALFA University College comprises 5 schools and a language center, offering more than 70 full-time programs across diploma, undergraduate, master’s, and doctoral levels.",
-"facts": {},
-"hash": "30ab71ce2ec3bb48",
+"summary": "We established the pillars that uphold our tag “A Leader for All”: Innovative, Positive, Persistence, and Integrity.",
+"facts": {
+"duration": "Duration Of Study: Full Time: 3/8 Year, Part Time: 5/10 Years"
+},
+"hash": "6499a86b2db37bd2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
-"last_changed": "2026-12-26T13:30:01+00:00"
+"last_checked": "2026-12-29T12:50:51+00:00",
+"last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
 "id": "f0f936ca9504",
 "url": "https://alfa.edu.my/doctor-of-philosophy-phd-in-management",
-"title": "Inspire. Innovate. Impact",
+"title": "Doctor Of Philosophy (PhD) in Management",
 "uni": "I4401726868",
 "uni_name": "Alfa University College",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
@@ -2584,70 +2583,72 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": ".ALFA University College comprises 5 schools and a language center, offering more than 70 full-time programs across diploma, undergraduate, master’s, and doctoral levels.",
-"facts": {},
-"hash": "30ab71ce2ec3bb48",
+"summary": "For those who set their heart to reach higher professional goals in managing, ALFA University College offers you a Doctor of Philosophy in Management.",
+"facts": {
+"duration": "Duration Of Study: Full Time: 3/8 Year, Part Time: 5/10 Years"
+},
+"hash": "7833e8272a5cf2bc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
-"last_changed": "2026-12-26T13:30:01+00:00"
+"last_checked": "2026-12-29T12:50:51+00:00",
+"last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
 "id": "0519825755cd",
 "url": "https://alfa.edu.my/doctor-of-philosophy-phd-in-social-sciences",
-"title": "Inspire. Innovate. Impact",
+"title": "Doctor Of Philosophy (PhD) in Social Sciences",
 "uni": "I4401726868",
 "uni_name": "Alfa University College",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
 "doctoral"
 ],
 "subjects": [
-"humanities",
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": ".ALFA University College comprises 5 schools and a language center, offering more than 70 full-time programs across diploma, undergraduate, master’s, and doctoral levels.",
-"facts": {},
-"hash": "30ab71ce2ec3bb48",
-"status": "unverified_discovery",
-"first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
-"last_changed": "2026-12-26T13:30:01+00:00"
-},
-{
-"id": "6723f99ac885",
-"url": "https://alfa.edu.my/doctor-phd-in-business-administration",
-"title": "Inspire. Innovate. Impact",
-"uni": "I4401726868",
-"uni_name": "Alfa University College",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business",
 "humanities"
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": ".ALFA University College comprises 5 schools and a language center, offering more than 70 full-time programs across diploma, undergraduate, master’s, and doctoral levels.",
-"facts": {},
-"hash": "30ab71ce2ec3bb48",
+"summary": "We called upon all charismatic personages to join us in Doctor of Philosophy in Social Sciences here at ALFA University College.",
+"facts": {
+"duration": "Duration Of Study: Full Time: 3/8 Year, Part Time: 5/10 Years"
+},
+"hash": "994b390e843b8e0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
-"last_changed": "2026-12-26T13:30:01+00:00"
+"last_checked": "2026-12-29T12:50:51+00:00",
+"last_changed": "2026-12-29T12:50:51+00:00"
+},
+{
+"id": "6723f99ac885",
+"url": "https://alfa.edu.my/doctor-phd-in-business-administration",
+"title": "Doctor (PhD) in Business Administration",
+"uni": "I4401726868",
+"uni_name": "Alfa University College",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "For those who set their heart to reach higher professional goals in managing, ALFA University College offers you a Doctor of Philosophy in Management.",
+"facts": {
+"duration": "Duration Of Study: Full Time: 3/8 Year, Part Time: 5/10 Years"
+},
+"hash": "ddc4831579ea8fee",
+"status": "unverified_discovery",
+"first_seen": "2026-12-20T18:40:59+00:00",
+"last_checked": "2026-12-29T12:50:51+00:00",
+"last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
 "id": "9d4db2e8c3c5",
 "url": "https://alfa.edu.my/master-of-music-by-research",
-"title": "Inspire. Innovate. Impact",
+"title": "Master of Music (By Research)",
 "uni": "I4401726868",
 "uni_name": "Alfa University College",
 "country": "MY",
@@ -2657,17 +2658,19 @@
 ],
 "subjects": [
 "humanities",
-"business"
+"medicine"
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": ".ALFA University College comprises 5 schools and a language center, offering more than 70 full-time programs across diploma, undergraduate, master’s, and doctoral levels.",
-"facts": {},
-"hash": "30ab71ce2ec3bb48",
+"summary": "The Master of Music (By Research) is designed for musicians, educators, performers, composers, and researchers who wish to advance their expertise through independent research and scholarly inquiry.",
+"facts": {
+"duration": "Duration Of Study: 1.5 year (Minimum)"
+},
+"hash": "b388aa843cc4fb7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
-"last_changed": "2026-12-26T13:30:01+00:00"
+"last_checked": "2026-12-29T12:50:51+00:00",
+"last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
 "id": "7649a60927a2",
@@ -3091,7 +3094,7 @@
 "hash": "772c9bf4ab0d952a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T12:50:51+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -3113,7 +3116,7 @@
 "hash": "69d3ea18f0125747",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-26T13:30:01+00:00",
+"last_checked": "2026-12-29T12:50:51+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -6378,7 +6381,7 @@
 "hash": "5e9ad649d70da71d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T12:54:10+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -6407,7 +6410,7 @@
 "hash": "5bed463043ea8056",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-26T06:15:06+00:00",
+"last_checked": "2026-12-29T12:54:10+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
