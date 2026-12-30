@@ -781,7 +781,7 @@
 "hash": "3724defd43b18153",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -812,7 +812,7 @@
 "hash": "2f09f44043322832",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -839,7 +839,7 @@
 "hash": "5dc7188c353b49bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2475,7 +2475,7 @@
 "hash": "3dc5d453acc625d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2503,7 +2503,7 @@
 "hash": "f3ae03cc08060443",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2530,7 +2530,7 @@
 "hash": "6f374a50f880bcf7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2554,7 +2554,7 @@
 "hash": "f38a3dba01808255",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2576,7 +2576,7 @@
 "hash": "65afb8f363736cbc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2971,7 +2971,7 @@
 "hash": "b4e792cc9d4577f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -2995,7 +2995,7 @@
 "hash": "1f2f7badf6d1a70d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -3010,17 +3010,19 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"Start Jahrgang 2027: September 2027"
+],
 "summary": "Informieren Sie sich über Zugangsvoraussetzungen für den Master Lehrgang Hochschuldidaktik. Anforderungen und Bewerbung für die FH Gesundheitsberufe OÖ sind hier zu finden.",
 "facts": {
 "duration": "ein im Curriculum des Hochschullehrganges definiertes Studium mit mindestens 180 ECTS"
 },
-"hash": "c569be16b85d70f4",
+"hash": "7d6fa8ec9756eba4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-30T12:09:50+00:00",
+"last_changed": "2026-12-30T12:09:50+00:00"
 },
 {
 "id": "5f74b212867e",
@@ -3034,15 +3036,17 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"Start Jahrgang 2027: September 2027 (Für den Start des Studiengangs ist eine Mindestanzahl an Studierenden notwendig."
+],
 "summary": "Erfahren Sie mehr über die Anforderungen und die Bewerbung zum Master Studium Applied Technologies for Medical Diagnostics.",
 "facts": {},
-"hash": "b6052ed19aec0504",
+"hash": "6c143ec9bb421e91",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-30T12:09:50+00:00",
+"last_changed": "2026-12-30T12:09:50+00:00"
 },
 {
 "id": "aeb5386f1b2e",
@@ -3058,17 +3062,19 @@
 "subjects": [
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"Start Jahrgang 2027: September 2027"
+],
 "summary": "Bewerben Sie sich jetzt für den Master - Studiengang \"Management for Health Professionals\" bei FH Gesundheitsberufe. Erfahren Sie hier die Anforderungen für die Bewerbung.",
 "facts": {
 "duration": "15 ECTS Wissenschaftliche Kompetenz"
 },
-"hash": "b53b29c383f0c0de",
+"hash": "a45f95efe8cdae20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-30T12:09:50+00:00",
+"last_changed": "2026-12-30T12:09:50+00:00"
 },
 {
 "id": "cc7863ff538b",
@@ -3082,15 +3088,15 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [],
 "summary": "Sie wollen personalisierte technische Medizin an der FH Gesundheitsberufe OÖ studieren? Erfahren Sie mehr über die Anforderungen und die Bewerbung zum Master Studium Personalisierte Technische Medizin.",
 "facts": {},
-"hash": "7776c835e4abcca5",
+"hash": "f33550d000e1985d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
-"last_changed": "2026-12-18T23:56:24+00:00"
+"last_checked": "2026-12-30T12:09:50+00:00",
+"last_changed": "2026-12-30T12:09:50+00:00"
 },
 {
 "id": "c3eddb1249c7",
@@ -3113,7 +3119,7 @@
 "hash": "71038ff03ebe9595",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -3137,7 +3143,7 @@
 "hash": "aa745f1fc2fc8790",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -3759,7 +3765,7 @@
 "hash": "49a9b51bfcd0605e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -4754,7 +4760,7 @@
 "hash": "96018b152e17de6e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-18T23:56:24+00:00"
 },
 {
@@ -4786,7 +4792,7 @@
 "hash": "7c05ccf0d371ce24",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
@@ -4819,7 +4825,7 @@
 "hash": "c54a726d09bfa47e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
@@ -4849,7 +4855,7 @@
 "hash": "25ff0b5e918186a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T23:56:24+00:00",
-"last_checked": "2026-12-27T06:05:00+00:00",
+"last_checked": "2026-12-30T12:09:50+00:00",
 "last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
