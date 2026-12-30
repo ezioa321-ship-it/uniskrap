@@ -18,7 +18,7 @@
 "hash": "f40a57fdcf543eae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -47,7 +47,7 @@
 "hash": "d0fe7b27eaac7311",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -81,7 +81,7 @@
 "hash": "585b6c6ac038b328",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -108,7 +108,7 @@
 "hash": "9e8643c1cdcd2b2b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -344,7 +344,7 @@
 "hash": "125be6577bc15f2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -373,7 +373,7 @@
 "hash": "88c070eaaa712536",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -404,7 +404,7 @@
 "hash": "c1851178b6118b73",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -433,7 +433,7 @@
 "hash": "ec877b26aa1a810c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -464,7 +464,7 @@
 "hash": "3139a20cbef93ed9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -498,7 +498,7 @@
 "hash": "69fefb4e12d3ce8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -527,7 +527,7 @@
 "hash": "f972b0ec576271ca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -1128,7 +1128,7 @@
 {
 "id": "f06290e97110",
 "url": "https://www.cuc.edu.co/noticias-principales/convocatoria-abierta-beca-doctoral-2026-para-el-caribe-colombiano-amplia-su-cronograma",
-"title": "One moment, please...",
+"title": "¡Convocatoria abierta! Beca Doctoral 2026 para el Caribe colombiano amplía su cronograma",
 "uni": "I4210112678",
 "uni_name": "Universidad de la Costa",
 "country": "CO",
@@ -1139,18 +1139,21 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"summary": "",
-"facts": {},
-"hash": "c19a192dff1f2561",
+"summary": "La Universidad Simón Bolívar, en alianza con la Universidad de la Costa, Universidad del Magdalena y la Universidad Nacional (sede Caribe), abre oficialmente la Convocatoria de Becas Doctorales 2026, un proyecto aprobado en el marco de la Convocatoria 35 del Sistema General de Regalías (SGR), con re",
+"facts": {
+"funding": "Beca Doctoral 2026 para el Caribe colombiano amplía su cronograma",
+"tuition": "Matrícula: hasta $96 millones durante toda la duración del programa."
+},
+"hash": "c8f53f0f446a9a54",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
-"last_changed": "2026-12-26T19:11:36+00:00"
+"last_checked": "2026-12-30T02:58:09+00:00",
+"last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
 "id": "9091c958319a",
 "url": "https://www.cuc.edu.co/sin-categoria-es/convocatoria-abierta-beca-doctoral-2026-para-el-caribe-colombiano-suenas-con-cursar-un-doctorado-con-beca-100-condonable",
-"title": "One moment, please...",
+"title": "¡Convocatoria abierta! Beca Doctoral 2026 para el Caribe colombiano ¿Sueñas con cursar un doctorado con beca 100 % condonable?",
 "uni": "I4210112678",
 "uni_name": "Universidad de la Costa",
 "country": "CO",
@@ -1161,37 +1164,17 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"summary": "",
-"facts": {},
-"hash": "c19a192dff1f2561",
+"summary": "La Universidad Simón Bolívar, en alianza con la Universidad de la Costa, Universidad del Magdalena y la Universidad Nacional (sede Caribe), abre oficialmente la Convocatoria de Becas Doctorales 2026, un proyecto aprobado en el marco de la Convocatoria 35 del Sistema General de Regalías (SGR), con re",
+"facts": {
+"funding": "Beca Doctoral 2026 para el Caribe colombiano",
+"tuition": "Matrícula: hasta $96 millones durante toda la duración del programa.",
+"duration": "Periodo de apoyo: hasta 4 años"
+},
+"hash": "8e58e868793ceef2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
-"last_changed": "2026-12-26T19:11:36+00:00"
-},
-{
-"id": "26de4cbbf969",
-"url": "https://ecci.edu.co/becas-y-descuentos",
-"title": "Becas y Descuentos – Apoya tu educación en Universidad ECCI",
-"uni": "I4210113595",
-"uni_name": "Escuela Colombiana de Carreras Industriales",
-"country": "CO",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Conoce las becas y descuentos disponibles en la Universidad ECCI. Apoya tu formación profesional con beneficios económicos para estudiantes. ¡Aplica ahora!",
-"facts": {
-"funding": "Becas y Descuentos"
-},
-"hash": "250ba1ea13a2ddc1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-26T19:06:29+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
-"last_changed": "2026-12-26T19:06:29+00:00"
+"last_checked": "2026-12-30T02:58:09+00:00",
+"last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
 "id": "f058944498ad",
@@ -1446,7 +1429,7 @@
 "hash": "71f73a685c0dd154",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -1472,7 +1455,7 @@
 "hash": "1391b48e2fb1df9c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -1496,7 +1479,7 @@
 "hash": "1abaae4a75ff5940",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {

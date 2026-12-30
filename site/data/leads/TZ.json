@@ -21,7 +21,7 @@
 "hash": "9dbcf1f013473c00",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -48,7 +48,7 @@
 "hash": "c642d97faf427f33",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -73,7 +73,7 @@
 "hash": "5f32aa1057d84e7e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -98,7 +98,7 @@
 "hash": "7a7487b593270022",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -323,6 +323,52 @@
 "first_seen": "2026-12-24T23:11:26+00:00",
 "last_checked": "2026-12-27T13:41:10+00:00",
 "last_changed": "2026-12-27T13:41:10+00:00"
+},
+{
+"id": "0e4125e029e9",
+"url": "https://tcu.go.tz/services/admissions-coordination-and-database-management/admission-guidebooks/postgraduate",
+"title": "Postgraduate Admission Guidebooks",
+"uni": "I3129228679",
+"uni_name": "Tanzania Commission for Universities",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Based on the set entry requirements for different entry pathways, the Tanzania Commission for Universities prepares postgraduate admission guidebook with a list of all bachelor degree programmes offered by all higher education institutions in Tanzania.",
+"facts": {},
+"hash": "830b916a8240c739",
+"status": "unverified_discovery",
+"first_seen": "2026-12-30T02:55:12+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
+},
+{
+"id": "9268328648ea",
+"url": "https://tcu.go.tz/services/students-admissions-and-transfers/postgraduate-admissions",
+"title": "Postgraduate Admissions",
+"uni": "I3129228679",
+"uni_name": "Tanzania Commission for Universities",
+"country": "TZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "2023, read together with Regulation 31(2), (3) and (4), mandate the Tanzania Commission for Universities (TCU) to coordinate admissions to university institutions and standardise the criteria for admission to higher education institutions, including admission to postgraduate programmes in Tanzania.",
+"facts": {},
+"hash": "3f319da1a57e78f3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-30T02:55:12+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
 "id": "9ac3123a3394",
@@ -753,11 +799,11 @@
 "facts": {
 "funding": "Tuition, payment plans and scholarships."
 },
-"hash": "aa49f3b70ab89c8c",
+"hash": "334602516fec6db7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-26T13:26:53+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2026-12-30T02:58:09+00:00",
+"last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
 "id": "a7a803fcf954",
@@ -1543,7 +1589,7 @@
 "hash": "0bb94c7613ff4c46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -1565,7 +1611,7 @@
 "hash": "b11587ca2c7a751c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -1589,7 +1635,7 @@
 "hash": "0cad74626767e23c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -1618,7 +1664,7 @@
 "hash": "108a5f049ef3fb60",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {

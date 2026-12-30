@@ -25,7 +25,7 @@
 "hash": "124144c1cb358e65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -52,7 +52,7 @@
 "hash": "99844670d83cd2a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -79,7 +79,7 @@
 "hash": "3f1708cc29853572",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -109,7 +109,7 @@
 "hash": "309a786f98a21db7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -136,7 +136,7 @@
 "hash": "7d7d189ae7d176b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -307,7 +307,7 @@
 {
 "id": "258034f1575f",
 "url": "https://euc.ac.cy/de/frankfurt/admissions/how-to-apply/phd",
-"title": "One moment, please...",
+"title": "PhD Bewerbung – Voraussetzungen & Unterlagen",
 "uni": "I201118511",
 "uni_name": "European University Cyprus",
 "country": "CY",
@@ -318,18 +318,21 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"summary": "",
-"facts": {},
-"hash": "c19a192dff1f2561",
+"summary": "Informieren Sie sich über die Voraussetzungen für das PhD-Programm der EUC Frankfurt. Alle Informationen zu Bewerbung, Unterlagen, Forschungsvorhaben, Interview und Englischkenntnissen.",
+"facts": {
+"duration": "Kopie eines gültigen Reisepasses (mindestens 2 Jahre gültig – nur für internationale Bewerberinnen und Bewerber) oder Kopie eines gültigen Ausweises für EU-Bürgerinnen und EU-Bürger.",
+"language": "Schulabschluss an einer Schule mit Englisch als Unterrichtssprache"
+},
+"hash": "cb74e423f1597e01",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
-"last_changed": "2026-12-26T19:11:36+00:00"
+"last_checked": "2026-12-30T02:58:09+00:00",
+"last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
 "id": "e59b5e3aceb8",
 "url": "https://euc.ac.cy/el/admissions/how-to-apply/phd",
-"title": "One moment, please...",
+"title": "Διδακτορικοί Φοιτητές",
 "uni": "I201118511",
 "uni_name": "European University Cyprus",
 "country": "CY",
@@ -340,18 +343,18 @@
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"summary": "",
+"summary": "Το Ευρωπαϊκό Πανεπιστήμιο Κύπρου προκηρύσσει κάθε χρόνο περιορισμένο αριθμό θέσεων για τα Διδακτορικά προγράμματα Σπουδών.",
 "facts": {},
-"hash": "c19a192dff1f2561",
+"hash": "18ff8257a2d9a636",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
-"last_changed": "2026-12-26T19:11:36+00:00"
+"last_checked": "2026-12-30T02:58:09+00:00",
+"last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
 "id": "d3827d420b3c",
 "url": "https://euc.ac.cy/en/admissions/how-to-apply/phd",
-"title": "One moment, please...",
+"title": "PhD",
 "uni": "I201118511",
 "uni_name": "European University Cyprus",
 "country": "CY",
@@ -359,21 +362,35 @@
 "degrees": [
 "doctoral"
 ],
-"subjects": [],
+"subjects": [
+"medicine",
+"humanities",
+"business"
+],
 "intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "c19a192dff1f2561",
+"snippets": [
+"Application Deadline",
+"Deadline for submitting applications for EU Applicants:",
+"For Fall Semester: Initial deadline: 15 June each year (if positions remain available, additional applications for these positions are accepted on 15 September each year)",
+"Deadline for submitting applications for Non-EU Applicants (Due to visa requirements):"
+],
+"summary": "Every year, European University Cyprus announces a limited number of positions for doctoral programs of study.",
+"facts": {
+"funding": "Scholarships and Financial Aid",
+"tuition": "A completed online application form together with the non-refundable fee of €80. Alternatively, the application form may be obtained and submitted in person from the Office of Admissions, 6 Diogenous Street, 2404 Engomi, Nicosia.",
+"duration": "Copy of valid passport (minimum 2 years expiry-international applicants only) or copy of valid ID for EU citizens.",
+"language": "A secondary (high) school leaving certificate from an institution where English is the language of instruction."
+},
+"hash": "b703d0eaf886e8cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
-"last_changed": "2026-12-26T19:11:36+00:00"
+"last_checked": "2026-12-30T02:58:09+00:00",
+"last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
 "id": "d8cb856b0634",
 "url": "https://euc.ac.cy/en/frankfurt/admissions/how-to-apply/phd",
-"title": "One moment, please...",
+"title": "PhD Application Requirements – EUC Frankfurt",
 "uni": "I201118511",
 "uni_name": "European University Cyprus",
 "country": "CY",
@@ -381,16 +398,27 @@
 "degrees": [
 "doctoral"
 ],
-"subjects": [],
+"subjects": [
+"medicine",
+"humanities"
+],
 "intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "c19a192dff1f2561",
+"snippets": [
+"Deadline for submitting applications for EU Applicants:",
+"For Fall Semester: Initial deadline: 15 June each year (if positions remain available, additional applications for these positions are accepted until 15 September each year)",
+"Deadline for submitting applications for Non-EU Applicants (due to visa requirements):"
+],
+"summary": "Learn about the PhD application requirements at EUC Frankfurt, including admission criteria, required documents, research proposal, English proficiency, interview and more.",
+"facts": {
+"tuition": "A completed application form together with a non-refundable fee of €200. Applicants may also apply here.",
+"duration": "Copy of valid passport (minimum 2 years to expiry–international applicants only) or copy of valid ID for EU citizens.",
+"language": "A secondary (high) school leaving certificate from an institution where English is the language of instruction."
+},
+"hash": "e53c407e393bb310",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
-"last_changed": "2026-12-26T19:11:36+00:00"
+"last_checked": "2026-12-30T02:58:09+00:00",
+"last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
 "id": "7be35feec227",

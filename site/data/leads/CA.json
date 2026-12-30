@@ -20,7 +20,7 @@
 "hash": "58b9e21fca240096",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2116,7 +2116,7 @@
 "hash": "6917c9aedffb97cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2147,7 +2147,7 @@
 "hash": "a0af60d4f09c04c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5230,7 +5230,7 @@
 "hash": "58890f072161dd34",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5256,7 +5256,7 @@
 "hash": "8f8af8e570ab79c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6399,7 +6399,7 @@
 "hash": "807816685d22e692",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
@@ -6427,7 +6427,7 @@
 "hash": "31bb47ce1b9dde89",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
@@ -7811,7 +7811,7 @@
 {
 "id": "243675143167",
 "url": "https://irbv.umontreal.ca/nouvelles/alexis-de-carufel-recoit-la-bourse-hydro-quebec-2026-2027-au-doctorat",
-"title": "One moment, please...",
+"title": "Alexis de Carufel et Juliet Yehia reçoivent la Bourse Hydro-Québec 2026-2027",
 "uni": "I4405290955",
 "uni_name": "Institut de recherche en biologie végétale",
 "country": "CA",
@@ -7820,15 +7820,20 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "c19a192dff1f2561",
+"intake_2027": true,
+"snippets": [
+"Alexis de Carufel et Juliet Yehia reçoivent la Bourse Hydro-Québec 2026-2027",
+"Alexis de Carufel (Ph.D.; au centre sur la photo) et Juliet Yehia (M.Sc.) reçoivent la Bourse Hydro-Québec 2026-2027 qui récompense l'excellence académique et le potentiel en recherche."
+],
+"summary": "Alexis de Carufel (Ph.D.; au centre sur la photo) et Juliet Yehia (M.Sc.) reçoivent la Bourse Hydro-Québec 2026-2027 qui récompense l'excellence…",
+"facts": {
+"funding": "Alexis de Carufel et Juliet Yehia reçoivent la Bourse Hydro-Québec 2026-2027"
+},
+"hash": "54ae88134746b228",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
-"last_changed": "2026-12-26T19:11:36+00:00"
+"last_checked": "2026-12-30T02:58:09+00:00",
+"last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
 "id": "1ec324056740",
@@ -9449,7 +9454,7 @@
 "hash": "4a8a61a4a5355177",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9477,7 +9482,7 @@
 "hash": "9cee257c85d9465c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9505,7 +9510,7 @@
 "hash": "eda3772a40077b06",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9533,7 +9538,7 @@
 "hash": "e166e705b19c7e84",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9561,7 +9566,7 @@
 "hash": "9d201842768a6235",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9589,7 +9594,7 @@
 "hash": "e3c84d35ae612aa1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9617,7 +9622,7 @@
 "hash": "2923b9e0b5883171",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9645,7 +9650,7 @@
 "hash": "446f1bc06124c31a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {

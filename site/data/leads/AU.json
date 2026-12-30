@@ -2961,7 +2961,7 @@
 "hash": "87a8f3642ff0d5bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -2989,7 +2989,7 @@
 "hash": "53e3912938156256",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -3558,30 +3558,6 @@
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
-"id": "a972f813101e",
-"url": "https://www.mst.edu.au/course/doctor-of-ministry-dmin20",
-"title": "Doctor of Ministry",
-"uni": "I2802584246",
-"uni_name": "Melbourne School of Theology",
-"country": "AU",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "The Doctor of Ministry is a research doctoral award whose graduates make a significant and original contribution to knowledge as applied in the context of professional Christian ministry practice.",
-"facts": {
-"duration": "If you are 18–24 years old, an Australian Citizen and planning to study full-time, you may be eligible for Youth Allowance for your course."
-},
-"hash": "e9fb4d5c2253bafc",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-26T23:58:22+00:00"
-},
-{
 "id": "cdc576bf5dcf",
 "url": "https://www.mst.edu.au/course/doctor-of-philosophy-phd20",
 "title": "Doctor of Philosophy",
@@ -3602,11 +3578,35 @@
 "duration": "The minimum time for candidature in the Doctor of Philosophy is three years and the maximum time is six years.",
 "funding": "The thesis must embody the results of independent scholarship and research."
 },
-"hash": "42878ea202af73d2",
+"hash": "0e9733b3d7dc2d5e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-26T23:58:22+00:00"
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
+},
+{
+"id": "beb544495274",
+"url": "https://www.mst.edu.au/course/master-of-ministry-mmin20",
+"title": "Master of Ministry",
+"uni": "I2802584246",
+"uni_name": "Melbourne School of Theology",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Receive thorough ministry training for your area of pastoral practice and form a solid grip on theology and biblical understandings.",
+"facts": {
+"duration": "The Master of Ministry requires the satisfactory completion of 24 units totalling 288 credit points."
+},
+"hash": "4c348296ec3b7a7a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-30T02:55:12+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
 "id": "185e3281bc99",
@@ -3626,11 +3626,11 @@
 "facts": {
 "duration": "The minimum time for candidature in the Master of Theology (Research) is one year."
 },
-"hash": "093db249d0e5ecc3",
+"hash": "9522344ddd3a2f06",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-26T23:58:22+00:00"
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
 "id": "3711ccb9a37f",
@@ -3655,7 +3655,7 @@
 "hash": "04d204e8b7971e0f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -3681,8 +3681,32 @@
 "hash": "2ded71bcf2caafa7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
+},
+{
+"id": "f947f76e91f3",
+"url": "https://ttc.wa.edu.au/course/master-of-theological-studies-aqf-level-9",
+"title": "Master of Theological Studies (AQF Level 9)",
+"uni": "I2802852925",
+"uni_name": "Trinity Theological College",
+"country": "AU",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Master of Theological Studies (MTS) provides eligible students with a prior theological degree the opportunity to develop their knowledge and skills in theology and ministry.",
+"facts": {
+"duration": "16 (equivalent to 192 credit points)"
+},
+"hash": "693f1eb3e35fea07",
+"status": "unverified_discovery",
+"first_seen": "2026-12-30T02:55:12+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
 "id": "1faf38860949",
@@ -3705,7 +3729,7 @@
 "hash": "8fe05b4e1fa236b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4568,7 +4592,7 @@
 "hash": "87741f213d296f1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -4816,7 +4840,7 @@
 "hash": "43d9778c7b8faabc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -4845,7 +4869,7 @@
 "hash": "e6e8fcb878eff8bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -4873,7 +4897,7 @@
 "hash": "0932c537aaea1b2e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -4899,7 +4923,7 @@
 "hash": "e389e3f92fc90b30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -4928,7 +4952,7 @@
 "hash": "371e9773d37d7b38",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -4955,7 +4979,7 @@
 "hash": "2cd5f0441bfa4c8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-26T19:11:36+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -5345,7 +5369,7 @@
 "hash": "85bfe7f57ea84295",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5537,7 +5561,7 @@
 "hash": "a81d7d40ace4c5d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5565,7 +5589,7 @@
 "hash": "5de3e8b16eaf0989",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5594,7 +5618,7 @@
 "hash": "b4f87fdf7736754c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5626,7 +5650,7 @@
 "hash": "daf7d37cce5ff99c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -6035,7 +6059,7 @@
 "hash": "cf484bc56ea75bb0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -6522,7 +6546,7 @@
 "hash": "2b9cd06e1c61e9e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7059,7 +7083,7 @@
 "hash": "3f687465d594dc11",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7087,7 +7111,7 @@
 "hash": "b73d813e35a4c583",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-26T19:06:29+00:00",
+"last_checked": "2026-12-30T02:58:09+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -7933,7 +7957,7 @@
 "hash": "cee8d8a084eb6f71",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7960,7 +7984,7 @@
 "hash": "6a34372a6aa1d908",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -7990,7 +8014,7 @@
 "hash": "8e07d9d074358600",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -8025,8 +8049,8 @@
 "last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
-"id": "0d5c3dd058f2",
-"url": "https://mscp.org.au/about/about-the-mscp-affiliates",
+"id": "8eaf40b783f2",
+"url": "https://www.mscp.org.au/about/about-the-mscp-affiliates",
 "title": "About the MSCP Affiliates",
 "uni": "I4405290919",
 "uni_name": "Melbourne School of Continental Philosophy",
@@ -8051,13 +8075,13 @@
 },
 "hash": "0041c8be427177ec",
 "status": "unverified_discovery",
-"first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-21T05:57:41+00:00"
+"first_seen": "2026-12-30T02:55:12+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
-"id": "6ff2c5727112",
-"url": "https://mscp.org.au/about/about-the-mscp-members",
+"id": "ddcd8d4cffa2",
+"url": "https://www.mscp.org.au/about/about-the-mscp-members",
 "title": "About the MSCP Members",
 "uni": "I4405290919",
 "uni_name": "Melbourne School of Continental Philosophy",
@@ -8079,13 +8103,13 @@
 "facts": {},
 "hash": "d2b06044af5a0d87",
 "status": "unverified_discovery",
-"first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-21T05:57:41+00:00"
+"first_seen": "2026-12-30T02:55:12+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
-"id": "1e21074f5a67",
-"url": "https://mscp.org.au/courses/summer-school-2027",
+"id": "2ec0bbfb096c",
+"url": "https://www.mscp.org.au/courses/summer-school-2027",
 "title": "Summer School 2027",
 "uni": "I4405290919",
 "uni_name": "Melbourne School of Continental Philosophy",
@@ -8108,9 +8132,9 @@
 "facts": {},
 "hash": "7397c501e23f5209",
 "status": "unverified_discovery",
-"first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-21T05:57:41+00:00"
+"first_seen": "2026-12-30T02:55:12+00:00",
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
 "id": "a101b4489e10",
@@ -8909,11 +8933,11 @@
 "facts": {
 "duration": "Applicants with recent secondary education (within the past two years)"
 },
-"hash": "5ed3f606e5882bd7",
+"hash": "b54dc2d7a7896197",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-26T23:58:22+00:00"
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
 "id": "8f412bb608e5",
@@ -8937,11 +8961,11 @@
 "facts": {
 "duration": "Duration - 0.5 Years full-time or part-time equivalent"
 },
-"hash": "4095e8921066ee12",
+"hash": "0a002f9987e3c007",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-26T23:58:22+00:00"
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
 "id": "743e1597149b",
@@ -8963,11 +8987,11 @@
 "facts": {
 "duration": "Duration - 2 years full-time (or part-time equivalent)"
 },
-"hash": "f168dd80c1a82da6",
+"hash": "23bad11e15a16972",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-26T23:58:22+00:00"
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
 "id": "695d6b2c9fe4",
@@ -8990,11 +9014,11 @@
 "facts": {
 "duration": "Duration: 2 years full-time (or part-time equivalent)"
 },
-"hash": "5f0c04401df6297b",
+"hash": "02564347041575eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-24T09:13:35+00:00"
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
 "id": "de8375174fff",
@@ -9014,11 +9038,11 @@
 "facts": {
 "duration": "Duration - 2 Years full-time or part-time equivalent"
 },
-"hash": "90d9ea2714cced94",
+"hash": "a5d6ed82cd5cdf76",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-26T23:58:22+00:00"
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
 "id": "bd943ea052fa",
@@ -9043,11 +9067,11 @@
 "facts": {
 "duration": "Duration - 2 Years full-time or part time equivalent"
 },
-"hash": "620636bf1a00e218",
+"hash": "7ca44361b9405dcf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-26T23:58:22+00:00",
-"last_changed": "2026-12-26T23:58:22+00:00"
+"last_checked": "2026-12-30T02:55:12+00:00",
+"last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
 "id": "eb44fd7099b0",
