@@ -1263,7 +1263,7 @@
 "hash": "d57bc61be7eb9fe7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-27T13:37:53+00:00",
+"last_checked": "2026-12-31T01:19:19+00:00",
 "last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
@@ -1288,7 +1288,7 @@
 "hash": "1df2284f7770212e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T05:31:29+00:00",
-"last_checked": "2026-12-27T13:37:53+00:00",
+"last_checked": "2026-12-31T01:19:19+00:00",
 "last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
@@ -1600,6 +1600,79 @@
 "first_seen": "2026-12-20T23:49:36+00:00",
 "last_checked": "2026-12-29T21:27:05+00:00",
 "last_changed": "2026-12-29T21:27:05+00:00"
+},
+{
+"id": "e39708b0dda1",
+"url": "https://www.hillside.edu.np/news-notices/admission-notices",
+"title": "Admission Notices",
+"uni": "I4405265602",
+"uni_name": "Hillside College of Engineering",
+"country": "NP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "e5beadcebc0b4862",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T01:15:44+00:00",
+"last_checked": "2026-12-31T01:15:44+00:00",
+"last_changed": "2026-12-31T01:15:44+00:00"
+},
+{
+"id": "fe79e91be0c2",
+"url": "https://www.hillside.edu.np/programs/msc-in-construction-management",
+"title": "Hillside College of Engineering",
+"uni": "I4405265602",
+"uni_name": "Hillside College of Engineering",
+"country": "NP",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "This course will provide you an excellent knowledge on building economics and law, project management, building technology, measurement and estimating, quantity surveying and building practice.",
+"facts": {},
+"hash": "c915c5b6715755fd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T01:15:44+00:00",
+"last_checked": "2026-12-31T01:15:44+00:00",
+"last_changed": "2026-12-31T01:15:44+00:00"
+},
+{
+"id": "3d6e2938b85b",
+"url": "https://www.hillside.edu.np/programs/msc-in-electrical-power-engineering",
+"title": "Hillside College of Engineering",
+"uni": "I4405265602",
+"uni_name": "Hillside College of Engineering",
+"country": "NP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"engineering",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Electrical Engineering in Electrical Power System Engineering from 2019 February –March which will be new program in our contest.",
+"facts": {},
+"hash": "8875e029aea339e0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T01:15:44+00:00",
+"last_checked": "2026-12-31T01:15:44+00:00",
+"last_changed": "2026-12-31T01:15:44+00:00"
 },
 {
 "id": "943d44c3e44a",
