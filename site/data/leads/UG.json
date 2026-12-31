@@ -1269,7 +1269,7 @@
 "hash": "5cd00f1e65f1b97f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-28T00:13:28+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -1291,7 +1291,7 @@
 "hash": "5b3034f2e36e103a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -1843,71 +1843,9 @@
 "last_changed": "2026-12-22T06:58:48+00:00"
 },
 {
-"id": "31d80abeea6d",
-"url": "https://kumiuniversity.ac.ug/admissions",
-"title": "Admissions",
-"uni": "I4210165537",
-"uni_name": "Kumi University",
-"country": "UG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Kumi University invites applications from suitably qualified candidates for admission into various undergraduate and postgraduate programmes for the 2026/2027 academic year.",
-"Mark your calendar with these key admission deadlines for the 2026/2027 academic year",
-"Early Application Deadline",
-"Regular Application Deadline"
-],
-"summary": "A Christian University committed to academic excellence and character formation.",
-"facts": {
-"funding": "We offer various financial aid options including scholarships, government loans, and work-study programmes to support deserving students."
-},
-"hash": "337ba4640833cdd2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
-},
-{
-"id": "397e0858eaf6",
-"url": "https://kumiuniversity.ac.ug/admissions/fees",
-"title": "Fees Structure",
-"uni": "I4210165537",
-"uni_name": "Kumi University",
-"country": "UG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"agriculture",
-"social-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"Tuition Fees for Academic Year 2026/2027",
-"The figures above are for the 2026/2027 academic year.",
-"Fee Structure 2026/2027",
-"Detailed fee structure for all programmes for the 2026/2027 academic year."
-],
-"summary": "A Christian University committed to academic excellence and character formation.",
-"facts": {
-"funding": "There will be a 20% scholarship on tuition for all programmes, excluding PGDS, HEAC and External Programmes."
-},
-"hash": "93edae46c5f308fc",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-27T19:10:12+00:00"
-},
-{
 "id": "8ae9facaba32",
 "url": "https://kumiuniversity.ac.ug/admissions/postgraduate",
-"title": "Admissions",
+"title": "https://kumiuniversity.ac.ug/admissions/postgraduate",
 "uni": "I4210165537",
 "uni_name": "Kumi University",
 "country": "UG",
@@ -1916,51 +1854,15 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": true,
-"snippets": [
-"Kumi University invites applications from suitably qualified candidates for admission into various undergraduate and postgraduate programmes for the 2026/2027 academic year.",
-"Mark your calendar with these key admission deadlines for the 2026/2027 academic year",
-"Early Application Deadline",
-"Regular Application Deadline"
-],
-"summary": "A Christian University committed to academic excellence and character formation.",
-"facts": {
-"funding": "We offer various financial aid options including scholarships, government loans, and work-study programmes to support deserving students."
-},
-"hash": "337ba4640833cdd2",
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "5fd924625f6ab16a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
-},
-{
-"id": "2e34d00b7939",
-"url": "https://kumiuniversity.ac.ug/admissions/undergraduate",
-"title": "Admissions",
-"uni": "I4210165537",
-"uni_name": "Kumi University",
-"country": "UG",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Kumi University invites applications from suitably qualified candidates for admission into various undergraduate and postgraduate programmes for the 2026/2027 academic year.",
-"Mark your calendar with these key admission deadlines for the 2026/2027 academic year",
-"Early Application Deadline",
-"Regular Application Deadline"
-],
-"summary": "A Christian University committed to academic excellence and character formation.",
-"facts": {
-"funding": "We offer various financial aid options including scholarships, government loans, and work-study programmes to support deserving students."
-},
-"hash": "337ba4640833cdd2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
+"last_checked": "2026-12-31T00:09:05+00:00",
+"last_changed": "2026-12-31T00:09:05+00:00"
 },
 {
 "id": "2e21e60a3f96",

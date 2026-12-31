@@ -2183,7 +2183,7 @@
 "hash": "65db74c2717677ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
@@ -2215,7 +2215,7 @@
 "hash": "abcd16e6fecebcf1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
@@ -3045,7 +3045,7 @@
 "hash": "bd7983319ff6fc35",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4128,142 +4128,6 @@
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
-"id": "95b9b73173fd",
-"url": "https://www.bac.edu.my/courses/doctor-of-business-administration-dba-odl",
-"title": "Doctor of Business Administration (DBA) (ODL) – BAC College",
-"uni": "I4405277548",
-"uni_name": "Brickfields Asia College",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Take your leadership journey to the highest level with the Doctor of Business Administration (DBA) at Veritas University College.",
-"facts": {},
-"hash": "aaf5a88744265683",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
-},
-{
-"id": "8a076caf4bb3",
-"url": "https://www.bac.edu.my/courses/doctor-of-philosophy-in-business-management",
-"title": "Doctor of Philosophy in Business Management – BAC College",
-"uni": "I4405277548",
-"uni_name": "Brickfields Asia College",
-"country": "MY",
-"kind": "research_position",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business",
-"humanities",
-"environment"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Digital transformation, artificial intelligence, sustainability pressures, and evolving leadership models are reframing how organisations compete and survive.",
-"facts": {
-"duration": "3 to 5 Years (Full-Time) / 4 to 8 Years (Part-Time)",
-"funding": "EPF withdrawals, EZ payment plans, zero percent credit card instalment schemes, scholarships, and bursaries are available."
-},
-"hash": "f77a27d42d1d4860",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
-},
-{
-"id": "e3b5231a5585",
-"url": "https://www.bac.edu.my/courses/master-of-business-administration-conventional",
-"title": "Master of Business Administration, MBA (Conventional) – BAC Malaysia",
-"uni": "I4405277548",
-"uni_name": "Brickfields Asia College",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Discover MBA courses in Malaysia tailored for aspiring leaders. Earn a Master of Business Administration (Conventional) and achieve your career ambitions. Enrol now!",
-"facts": {
-"duration": "Complete your MBA in as little as 12 months, with 100% coursework, no examinations and opportunities to earn globally recognised microcredentials."
-},
-"hash": "2563eb6a0a340056",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
-},
-{
-"id": "c717c72b1b97",
-"url": "https://www.bac.edu.my/courses/master-of-business-administration-mba",
-"title": "Master of Business Administration, MBA – BAC Malaysia",
-"uni": "I4405277548",
-"uni_name": "Brickfields Asia College",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Advance your career with Veritas's Master of Business Administration (MBA) in Malaysia. Explore flexible courses and specialist pathways. Enquire now!",
-"facts": {
-"duration": "Complete your MBA in as little as 12 months through blended learning, with 100% coursework, no examinations and opportunities to earn globally recognised microcredentials."
-},
-"hash": "2c2c8720031244cf",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
-},
-{
-"id": "7bd80ae59226",
-"url": "https://www.bac.edu.my/courses/master-of-corporate-law-governance-odl-veritas-university-college",
-"title": "Master of Corporate Law & Governance (ODL), Veritas University College – BAC College",
-"uni": "I4405277548",
-"uni_name": "Brickfields Asia College",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"law",
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Advance your professional career with the Master of Corporate Law & Governance at Veritas University College.",
-"facts": {
-"duration": "Approximately 1.5 Years"
-},
-"hash": "a79ef47a16114f0f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
-},
-{
 "id": "016ba0786f94",
 "url": "https://www.montroyale.edu.my/diploma-to-masters-malaysia-apel",
 "title": "Diploma to master's in Malaysia: can you skip the degree?",
@@ -4465,7 +4329,7 @@
 "hash": "605a4091773f92eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -4491,11 +4355,11 @@
 "facts": {
 "duration": "American University Program Degree 1+3 or 1.5+2.5 or 2+2 Years From RM 47,380"
 },
-"hash": "57c12c498553b3ac",
+"hash": "212138c1e3be9bc7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2026-12-31T00:12:25+00:00",
+"last_changed": "2026-12-31T00:12:25+00:00"
 },
 {
 "id": "60c3ca7adb06",
@@ -4526,11 +4390,11 @@
 "facts": {
 "duration": "“As we celebrate 40 years of excellence, this latest ranking is especially meaningful."
 },
-"hash": "4f71242d52d37098",
+"hash": "afb3c20e26e3684b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
-"last_changed": "2026-12-24T17:29:40+00:00"
+"last_checked": "2026-12-31T00:12:25+00:00",
+"last_changed": "2026-12-31T00:12:25+00:00"
 },
 {
 "id": "f2d888fe7ca3",
@@ -4556,11 +4420,11 @@
 "facts": {
 "duration": "Computing & IT PhD 4 years (PT), 3 years (FT) From RM 60,084"
 },
-"hash": "5cb211f98c64db3d",
+"hash": "37a4a8a1f39da12f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
-"last_changed": "2026-12-27T06:10:43+00:00"
+"last_checked": "2026-12-31T00:12:25+00:00",
+"last_changed": "2026-12-31T00:12:25+00:00"
 },
 {
 "id": "5a65bdef069c",
@@ -4585,11 +4449,11 @@
 "facts": {
 "duration": "Computing & IT PhD 4 years (PT), 3 years (FT) From RM 60,084"
 },
-"hash": "9f76bde2fb1c9f24",
+"hash": "264917f747194926",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
-"last_changed": "2026-12-27T06:10:43+00:00"
+"last_checked": "2026-12-31T00:12:25+00:00",
+"last_changed": "2026-12-31T00:12:25+00:00"
 },
 {
 "id": "40d1f51a6092",
@@ -4614,11 +4478,11 @@
 "facts": {
 "duration": "Business PhD 4 years (PT), 3 years (FT) From RM 60,084"
 },
-"hash": "04d1a5283366e19e",
+"hash": "b2f03cd1a9152567",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
-"last_changed": "2026-12-27T06:10:43+00:00"
+"last_checked": "2026-12-31T00:12:25+00:00",
+"last_changed": "2026-12-31T00:12:25+00:00"
 },
 {
 "id": "89edd5d2099b",
@@ -4917,7 +4781,7 @@
 "hash": "f5aa934c6cecb274",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4945,7 +4809,7 @@
 "hash": "d1ba142b5b4deb1e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4969,7 +4833,7 @@
 "hash": "1af4f511a1d9ae5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4993,7 +4857,7 @@
 "hash": "1af4f511a1d9ae5a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5017,7 +4881,7 @@
 "hash": "6ac82e7143da3e1d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5041,7 +4905,7 @@
 "hash": "38003e4931fb0fef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -5065,7 +4929,7 @@
 "hash": "b0c6be3831336c34",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -6357,7 +6221,7 @@
 "hash": "fa613395bd680377",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-23T11:44:39+00:00"
 },
 {

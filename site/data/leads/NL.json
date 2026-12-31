@@ -937,7 +937,7 @@
 "hash": "e40ce5630710f797",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -969,7 +969,7 @@
 "hash": "2a43d2c8183ef4d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-27T06:10:43+00:00"
 },
 {
@@ -1765,7 +1765,7 @@
 "hash": "8d7117b9b20bb068",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1799,7 +1799,7 @@
 "hash": "8e9e8a1bd6f389bf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-19T18:44:58+00:00"
 },
 {
@@ -1877,8 +1877,40 @@
 "hash": "b7a7353d3c943eb3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "091d2cfbb5f1",
+"url": "https://www.tio.nl/en/master-real-estate-management/admission",
+"title": "Admission requirements Master in Real Estate Management",
+"uni": "I4210093425",
+"uni_name": "Tio Business School",
+"country": "NL",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"The MBA starts in August and January.",
+"The full time one-year Master of Business Administration programme runs from 1 January 2027 to 31 December 2027 or from 1 August 2027 to 31 August 2028.",
+"The part-time two-year Master of Business Administration programme runs from 1 January 2027 to 31 December 2028 or from 1 August 2027 to 31 August 2029.",
+"Application deadline"
+],
+"summary": "Do you want to study this MBA: Master in Real Estate Management? Check the admission requirements for this master's degree and come along!",
+"facts": {
+"duration": "All test results must be no more than two years old at the start of your studies."
+},
+"hash": "b7a7353d3c943eb3",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T00:09:05+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
+"last_changed": "2026-12-31T00:09:05+00:00"
 },
 {
 "id": "5eb037efcfd0",
@@ -1903,7 +1935,7 @@
 "hash": "5d66051d24581194",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -1929,7 +1961,7 @@
 "hash": "c859646d97657063",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -1955,7 +1987,7 @@
 "hash": "637f0f2d13af065f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -1981,33 +2013,7 @@
 "hash": "340fb1df77eb1bc4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
-},
-{
-"id": "f247c45c01d4",
-"url": "https://www.tio.nl/master-internationaal-management/toelating",
-"title": "Toelatingseisen Global Leadership & Intercultural Management",
-"uni": "I4210093425",
-"uni_name": "Tio Business School",
-"country": "NL",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"Het eenjarige MBA-traject loopt van 1 januari 2027 tot 31 december 2027 of 1 augustus 2027 tot en met 31 augustus 2028. Of van 1 januari 2028 tot 31 december 2028 of 1 augustus 2028 tot en met 31 augustus 2029."
-],
-"summary": "Wil jij MBA Global Leadership & Intercultural Management studeren? Bekijk de toelatingseisen voor deze hbo-masteropleiding en kom langs!",
-"facts": {},
-"hash": "20482858dc19f9df",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -2033,7 +2039,7 @@
 "hash": "ae510cc20def9222",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -2490,7 +2496,7 @@
 "hash": "ce10c59412ed23f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2520,7 +2526,7 @@
 "hash": "c0ffb3d7420b7d0d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2549,7 +2555,7 @@
 "hash": "82811c483f6e39ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2575,7 +2581,7 @@
 "hash": "65170d2415bdd521",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2597,7 +2603,7 @@
 "hash": "72f808a0f95c56a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {

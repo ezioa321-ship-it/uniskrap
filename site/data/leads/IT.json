@@ -606,7 +606,7 @@
 "hash": "190f7eff00877509",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2287,7 +2287,7 @@
 "hash": "964bb9ffd7774387",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -2318,7 +2318,7 @@
 "hash": "c8e8beaf793045ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -2348,7 +2348,7 @@
 "hash": "a626c1dfd2b4e393",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -2381,7 +2381,7 @@
 "hash": "d3dd4821d7e47dd2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -2410,7 +2410,7 @@
 "hash": "cd02d477b8bc8ead",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -2445,7 +2445,7 @@
 "hash": "605236c4657d3da6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -2477,7 +2477,7 @@
 "hash": "1de7067cc46e0658",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-27T06:10:43+00:00",
+"last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -3014,28 +3014,6 @@
 "last_changed": "2026-12-22T21:39:18+00:00"
 },
 {
-"id": "78a4a7fd0d78",
-"url": "https://consbo.it/calendario-esami-di-ammissione-a-a-2026-2027-errata-corrige",
-"title": "CALENDARIO ESAMI DI AMMISSIONE A.A. 2026/2027 – ERRATA CORRIGE",
-"uni": "I4210116965",
-"uni_name": "Conservatorio di Musica \"G.B. Martini\"",
-"country": "IT",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [],
-"summary": "E’ stato pubblicato un aggiornamento del Calendario di ammissione che coinvolge i corsi di:",
-"facts": {},
-"hash": "86e9ef6db73a60b1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
-},
-{
 "id": "77ea3c4f24a0",
 "url": "https://consbo.it/pubblicazione-bando-di-ammissione-per-a-a-2026-2027",
 "title": "Pubblicazione Bando di ammissione per a.a. 2026/2027 – Conservatorio di Musica di Bologna Giovan Battista Martini",
@@ -3056,8 +3034,57 @@
 "hash": "a6fc459bdce2d58b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "f6ebc083dfd7",
+"url": "https://www.conservatorio-frosinone.it/crea/masterclass.html",
+"title": "Conservatorio Licinio Refice – MasterClass",
+"uni": "I4210118541",
+"uni_name": "Conservatorio di Musica Licinio Refice",
+"country": "IT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Elezioni Presidente del Conservatorio Statale di Musica “Licinio Refice” di Frosinone per il triennio 2022-2025",
+"facts": {},
+"hash": "7dcdd270080d3ee5",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T00:09:05+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
+"last_changed": "2026-12-31T00:09:05+00:00"
+},
+{
+"id": "07a1a4f40428",
+"url": "https://www.conservatorio-frosinone.it/international/erasmus/masterclass-e-concerti.html",
+"title": "Conservatorio Licinio Refice – Masterclass e Concerti",
+"uni": "I4210118541",
+"uni_name": "Conservatorio di Musica Licinio Refice",
+"country": "IT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Elezioni Presidente del Conservatorio Statale di Musica “Licinio Refice” di Frosinone per il triennio 2022-2025",
+"facts": {
+"duration": "Presgrave has for the past 15 years worked with a wealth social projects the Baccarelli Instititute, NGO´S Oficina de Sonhos and Atitude Cooperação and directed the Escola de Música de Macaíba with 1000 students from public schools around Natal.",
+"funding": "Through a generous scholarship program, the orchestra also provides an opportunity for several disadvantaged students to study at the university."
+},
+"hash": "80f43659c62b5d6d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T00:09:05+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
+"last_changed": "2026-12-31T00:09:05+00:00"
 },
 {
 "id": "f0c27ccdfec1",
@@ -3189,7 +3216,7 @@
 "hash": "5848b87d5f7f8883",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -3215,8 +3242,32 @@
 "hash": "bd0886ad911add4c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "19a0d040d784",
+"url": "https://www.accademiasilviodamico.it/ammissione/master-di-primo-livello-in-critica-giornalistica-a-a-2026-2027-risultati-finali",
+"title": "MASTER DI PRIMO LIVELLO IN CRITICA GIORNALISTICA A.A. 2026/2027 – RISULTATI FINALI",
+"uni": "I4210134585",
+"uni_name": "Silvio d'Amico National Academy of Dramatic Arts",
+"country": "IT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"La procedura di immatricolazione, comprensiva del pagamento della quota di iscrizione e delle relative tasse, va completata entro e non oltre l’8/01/2027."
+],
+"summary": "MASTER DI PRIMO LIVELLO IN CRITICA GIORNALISTICA RISULTATI FINALI AMMISSIONI A.A. 2026/2027 PREMATRICOLA ESITO FINALE 20 AMMESSA 2 AMMESSO...",
+"facts": {},
+"hash": "1f41ca114b4a8fc1",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T00:09:05+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
+"last_changed": "2026-12-31T00:09:05+00:00"
 },
 {
 "id": "6cac8254884b",
@@ -3237,7 +3288,7 @@
 "hash": "a10cb71d31cc273c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -3259,7 +3310,7 @@
 "hash": "56e80dbace929683",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -3284,7 +3335,7 @@
 "hash": "3d72981a2d76cf1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -3789,7 +3840,7 @@
 "hash": "901655f9ddf56474",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -3811,7 +3862,7 @@
 "hash": "fc103751ca59a17c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -3835,7 +3886,7 @@
 "hash": "c866cb8cd22ffd02",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -3857,7 +3908,7 @@
 "hash": "f6e0f2150ad75349",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-24T23:15:10+00:00"
 },
 {
@@ -3879,8 +3930,32 @@
 "hash": "f1933cf7984e381c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "07e13a1d1211",
+"url": "https://conservatoriosantacecilia.it/avviso-pubblico-proroga-bando-master-di-i-livello-in-musica-per-videogiochi-a-a-2026-2027",
+"title": "Avviso pubblico proroga bando Master di I livello in Musica per videogiochi a.a. 2026/2027 – Roma",
+"uni": "I4405259140",
+"uni_name": "Conservatorio di Musica Santa Cecilia",
+"country": "IT",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"PROROGA DELLE DOMANDE DI AMMISSIONE AL 12 GENNAIO 2027 – ORE 12:00"
+],
+"summary": "PROROGA DELLE DOMANDE DI AMMISSIONE AL 12 GENNAIO 2027 – ORE 12:00 Proroga del termine di presentazione delle domande di ammissione al Master Musica per Videogiochi per l’a.a. 2026/2027 Avviso […]",
+"facts": {},
+"hash": "c10cf8f653ca50e4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T00:09:05+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
+"last_changed": "2026-12-31T00:09:05+00:00"
 },
 {
 "id": "e4c2ce2d1b7d",
@@ -3901,32 +3976,7 @@
 "hash": "d55f92b2fe962522",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
-},
-{
-"id": "56b53c7bfac0",
-"url": "https://conservatoriosantacecilia.it/calendario-accademico-2026-2027",
-"title": "CALENDARIO ACCADEMICO 2026-2027 – Roma",
-"uni": "I4405259140",
-"uni_name": "Conservatorio di Musica Santa Cecilia",
-"country": "IT",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Santa Cecilia - Roma > Amministrazione Trasparente > Avvisi Pubblici > CALENDARIO ACCADEMICO 2026-2027",
-"CALENDARIO ACCADEMICO 2026-2027"
-],
-"summary": "Santa Cecilia - Roma > Amministrazione Trasparente > Avvisi Pubblici > CALENDARIO ACCADEMICO 2026-2027",
-"facts": {},
-"hash": "23e2801c44daf678",
-"status": "unverified_discovery",
-"first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -3951,7 +4001,7 @@
 "hash": "59948bdfee9ec803",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -3997,11 +4047,11 @@
 "funding": "Scholarships and Tuition Benefits",
 "duration": "4-Year Undergraduate Programs: 4-Year Curricula and their relative"
 },
-"hash": "b89d9acb50e1c9a5",
+"hash": "d8f09d05fba4b074",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-21T23:15:57+00:00"
+"last_checked": "2026-12-31T00:09:05+00:00",
+"last_changed": "2026-12-31T00:09:05+00:00"
 },
 {
 "id": "48035e15c909",
@@ -4022,7 +4072,7 @@
 "hash": "733a80c357f21435",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -4044,7 +4094,7 @@
 "hash": "89039e0affa45fd4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T00:09:05+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
