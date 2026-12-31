@@ -1366,7 +1366,7 @@
 "hash": "b6ec412b2f40cef4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-28T06:57:33+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -1388,7 +1388,7 @@
 "hash": "79591db07337c1f2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-28T06:57:33+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -1412,7 +1412,7 @@
 "hash": "2dd6b66f91dc2a8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-28T06:57:33+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -1562,11 +1562,11 @@
 "facts": {
 "funding": "Scholarships/Waivers"
 },
-"hash": "39495eacf8b5b618",
+"hash": "8618dc7fd32d324c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-25T20:08:17+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
-"last_changed": "2026-12-25T20:08:17+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "77a848100d32",
@@ -1672,11 +1672,11 @@
 "snippets": [],
 "summary": "Gono Bishwabidyalay - A University with a difference",
 "facts": {},
-"hash": "d4435e7606541bdc",
+"hash": "ab08e96c6a9dbfc4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-25T20:08:17+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
-"last_changed": "2026-12-28T07:01:40+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "6e30ca3456ca",
@@ -1701,11 +1701,11 @@
 "facts": {
 "duration": "2 years (4 semesters)"
 },
-"hash": "2d282ee283e5e297",
+"hash": "5008f5ba8fab93be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
-"last_changed": "2026-12-28T07:01:40+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "bd8db2316c5f",
@@ -1721,15 +1721,17 @@
 "subjects": [
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 University of Development Alternative All Rights Reserved."
+],
 "summary": "UODA offers Master's programs in the following fields of study",
 "facts": {},
-"hash": "b0ec851e31fb052c",
+"hash": "ddb6f03418be52fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "cd66ba727a7b",
@@ -1746,17 +1748,19 @@
 "humanities",
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 University of Development Alternative All Rights Reserved."
+],
 "summary": "UODA Tuition Fees of Honours Program and Masters Program",
 "facts": {
 "duration": "Credit & Expenses for Honours Program - 4 Years"
 },
-"hash": "b73ae530b8faf7c0",
+"hash": "bd9dc10c85c9ef3a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "e07c8720f360",
@@ -1777,7 +1781,7 @@
 "hash": "c32e412bbd8d5dac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-28T06:57:33+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-28T06:57:33+00:00"
 },
 {
@@ -1801,7 +1805,7 @@
 "hash": "de777a7724a13247",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-28T06:57:33+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-28T06:57:33+00:00"
 },
 {
@@ -3069,7 +3073,7 @@
 "hash": "1b006f13820a4c5e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-28T06:57:33+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -3199,7 +3203,7 @@
 "hash": "ac9bce89b5d034fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-28T06:57:33+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-19T23:17:40+00:00"
 },
 {
@@ -3267,22 +3271,23 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [
 "Important Date & Deadline",
 "Admission Deadline",
-"Registration Deadline"
+"Registration Deadline",
+"© 2027 All rights reserved by University of Global Village"
 ],
 "summary": "Or, O'Level in 5 subjects with minimum GPA 2.50 & A'Level in 2 subjects with GPA 2.00",
 "facts": {
 "duration": "Before 5 months of Final Exam",
 "funding": "Full Tuition Waiver"
 },
-"hash": "deee3219dff30ae6",
+"hash": "14909c78a165f86a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-28T06:57:33+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "cf456e5d24ba",
@@ -3298,17 +3303,19 @@
 "subjects": [
 "humanities"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 All rights reserved by University of Global Village"
+],
 "summary": "The Master of Arts in English (MA in English) program offers an in-depth study of English language, literature, linguistics, and critical theory.",
 "facts": {
 "duration": "Master of Arts in English ( 1 Year)"
 },
-"hash": "fb51eaf03128c284",
+"hash": "ba3a82b51640ed94",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-28T06:57:33+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "eed9cb014c78",
@@ -3328,17 +3335,19 @@
 "nutrition",
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 All rights reserved by University of Global Village"
+],
 "summary": "The Master of Public Health Science (MPH) program provides a rigorous and interdisciplinary education in public health, focusing on improving population health, preventing diseases, and promoting wellness.",
 "facts": {
 "duration": "M.Sc in Computer Science And Engineering (2 Years)"
 },
-"hash": "fc9151c89a97efc2",
+"hash": "41144d6ce5cd63bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-28T06:57:33+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "42c76689a666",
@@ -3355,19 +3364,21 @@
 "engineering",
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 All rights reserved by University of Global Village"
+],
 "summary": "scholarships specifically designed to support talented Palestinian students like you in achieving",
 "facts": {
 "funding": "Scholarship Of UGV",
 "duration": "4 year food + accommodation, total cost $4500",
 "tuition": "Exam fees: $35/semester"
 },
-"hash": "913d9891802e1dd7",
+"hash": "5595c7000effca9e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T23:17:40+00:00",
-"last_checked": "2026-12-28T06:57:33+00:00",
-"last_changed": "2026-12-19T23:17:40+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "8a59113460ce",
@@ -4897,7 +4908,7 @@
 "hash": "56b8acc66b6a3264",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -4926,7 +4937,7 @@
 "hash": "fc6ffd3788dac4c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -4951,7 +4962,7 @@
 "hash": "16d0305b9c43ab82",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -4982,7 +4993,7 @@
 "hash": "38643198bd76a94d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -5009,7 +5020,7 @@
 "hash": "f0ab742b3a5c433b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -5032,11 +5043,11 @@
 "facts": {
 "funding": "Scholarship/Waiver"
 },
-"hash": "df58f2288288a80c",
+"hash": "d338842a1408c90c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
-"last_changed": "2026-12-28T07:01:40+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "c572f64e2706",
@@ -5058,11 +5069,11 @@
 "snippets": [],
 "summary": "",
 "facts": {},
-"hash": "00a2d47d58afad30",
+"hash": "f0d159a388db4d75",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
-"last_changed": "2026-12-28T07:01:40+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "9349060fc391",
@@ -5084,11 +5095,11 @@
 "facts": {
 "funding": "Scholarship/Waiver"
 },
-"hash": "7c83416a438e0854",
+"hash": "68cfef0db047b336",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
-"last_changed": "2026-12-28T07:01:40+00:00"
+"last_checked": "2026-12-31T23:52:32+00:00",
+"last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
 "id": "23adae4a341f",
@@ -5109,7 +5120,7 @@
 "hash": "e7b134da73af6a9f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-25T20:08:17+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-25T20:08:17+00:00"
 },
 {

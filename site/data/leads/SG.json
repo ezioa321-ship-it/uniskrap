@@ -977,7 +977,7 @@
 "hash": "e31416d19257402c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T02:36:31+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
 "last_changed": "2026-12-23T02:36:31+00:00"
 },
 {
@@ -1001,7 +1001,7 @@
 "hash": "2319868045c785e4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T02:36:31+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
 "last_changed": "2026-12-23T02:36:31+00:00"
 },
 {
@@ -1170,7 +1170,7 @@
 "hash": "961c1dd44204adb1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T02:36:31+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
 "last_changed": "2026-12-23T02:36:31+00:00"
 },
 {
@@ -1194,7 +1194,7 @@
 "hash": "17651661b080d075",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T02:36:31+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
 "last_changed": "2026-12-23T02:36:31+00:00"
 },
 {
@@ -1344,6 +1344,28 @@
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
+"id": "5dc3e25f17eb",
+"url": "https://www.sa.edu.sg/admissions/eal",
+"title": "English as an Additional Language (EAL) Programme",
+"uni": "I4405277387",
+"uni_name": "Stalford Academy",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Our after-school EAL programme is strictly aligned with the Common European Framework of Reference for Languages (CEFR). We provide a structured roadmap that",
+"facts": {},
+"hash": "4c386d089bf9fbfe",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T23:48:27+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
+"last_changed": "2026-12-31T23:48:27+00:00"
+},
+{
 "id": "88da3d89df36",
 "url": "https://www.amitysingapore.sg/admissions/how-to-apply",
 "title": "How to Apply",
@@ -1452,6 +1474,39 @@
 "first_seen": "2026-12-20T18:40:59+00:00",
 "last_checked": "2026-12-29T12:50:51+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
+},
+{
+"id": "1ac3fcd82652",
+"url": "https://hanbridge.edu.sg/why-study-in-singapore-2027",
+"title": "Why Study in Singapore in 2027? – Leading Private Education in Singapore",
+"uni": "I4405277487",
+"uni_name": "Hanbridge Institute",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Why 2027 is a Good Time to Consider Studying in Singapore",
+"As 2027 approaches, many international students are beginning to consider the next chapter of their education.",
+"For international students considering studying abroad in 2027, the question is not simply where to study, but which educational pathway best supports their ambitions.",
+"7. Start Planning Your Education Journey for 2027"
+],
+"summary": "Explore why international students should study in Singapore in 2027 and discover private education pathways.",
+"facts": {
+"language": "As English is the main language of instruction across much of Singapore’s education system, international students have opportunities to strengthen their English proficiency in both academic and everyday settings.",
+"duration": "Number of students in higher education more than doubled in 20 years, but inequalities remain."
+},
+"hash": "7b00b1acb599153a",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T23:48:27+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
+"last_changed": "2026-12-31T23:48:27+00:00"
 },
 {
 "id": "dca35d25b0f4",
@@ -2079,16 +2134,15 @@
 ],
 "intake_2027": false,
 "snippets": [
-"The University is pleased to extend the application deadline for the 2021 intake.",
 "Online Applications Open"
 ],
 "summary": "Admissions are open ! Apply now to the Assas Université programmes offered on our Paris, Mauritius and Singapore campuses! Mauritius – Bachelor of Laws, LL.B. (Hons) [SEP 2022 INTAKE] Mauritius – LL.M. International Business Law [NOV 2022 INTAKE Regular /JAN 2023 INTAKE EFB] Paris – LL.M. Internatio",
 "facts": {},
-"hash": "ae3badfdc34812ad",
+"hash": "3024461228b0aa88",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T02:36:31+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-28T19:23:38+00:00"
+"last_checked": "2026-12-31T23:48:27+00:00",
+"last_changed": "2026-12-31T23:48:27+00:00"
 },
 {
 "id": "03919472a2a3",
@@ -2111,11 +2165,11 @@
 ],
 "summary": "Apply now for 2023 intake at Assas International! Study LL.B & LL.M in Dubai, LL.B (Hons) & LL.M in Mauritius, LL.M International Business Law, LL.M AWArDS & LL.M Public Law in Paris, or LL.M in Singapore. Start your career in law and reach new heights with our internationally recognized programs. C",
 "facts": {},
-"hash": "6d484bca955ab7a7",
+"hash": "b612f43bd59424af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T02:36:31+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-28T19:23:38+00:00"
+"last_checked": "2026-12-31T23:48:27+00:00",
+"last_changed": "2026-12-31T23:48:27+00:00"
 },
 {
 "id": "37f3be111c65",
@@ -2146,7 +2200,7 @@
 "hash": "b7898da96d629a47",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T02:36:31+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
 "last_changed": "2026-12-23T02:36:31+00:00"
 },
 {
@@ -2170,11 +2224,11 @@
 ],
 "summary": "January 2016 Meet usMeet with Pantheon- Assas Paris II representative Claire-Saint Jean at the Admission Tour 2016 event in India. DELHI – Sunday, Jan. 31st February 2016 Meet usMeet with Pantheon- Assas Paris II representative Claire Saint-Jean at the Admission Tour 2016 event in India. KOLKATA – W",
 "facts": {},
-"hash": "ea5441d8307b556d",
+"hash": "e1a02c82215dfe64",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T02:36:31+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-28T19:23:38+00:00"
+"last_checked": "2026-12-31T23:48:27+00:00",
+"last_changed": "2026-12-31T23:48:27+00:00"
 },
 {
 "id": "11d1ca36abe9",
@@ -2202,11 +2256,11 @@
 "facts": {
 "language": "Taught entirely in English, this programme is designed for international students seeking an advanced and rigorous understanding of European Union law, grounded in both theory and practice."
 },
-"hash": "fbeed13dcd8d44a6",
+"hash": "0818d650e193567e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T02:36:31+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-28T19:23:38+00:00"
+"last_checked": "2026-12-31T23:48:27+00:00",
+"last_changed": "2026-12-31T23:48:27+00:00"
 },
 {
 "id": "725f07ee528c",
@@ -2240,8 +2294,36 @@
 "hash": "9c2d57fcd385f1de",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T02:36:31+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
 "last_changed": "2026-12-23T02:36:31+00:00"
+},
+{
+"id": "bf8d43dcee3b",
+"url": "https://assas-international.com/study-in-france-admission-tour-winter-17",
+"title": "Study in France: Admission Tour Winter '17",
+"uni": "I4405277916",
+"uni_name": "Assas International School",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"law",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"Online Applications Open"
+],
+"summary": "Sorbonne-Assas International Law School will be, this year again, a participant to the Admission Tour India 2017! We are very glad to meet Indian students in Delhi (25 February), Kolkota (27 February), and Bangalore (2 March). Our representative Anais DOLADILLE will be here to reply all your questio",
+"facts": {},
+"hash": "1b47844377a2367f",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T23:48:27+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
+"last_changed": "2026-12-31T23:48:27+00:00"
 },
 {
 "id": "30126cd2cb59",
@@ -2348,6 +2430,120 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-31T00:12:25+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
+},
+{
+"id": "6265f1004faa",
+"url": "https://stanfort.edu.sg/courses/doctor-of-business-administration-dba",
+"title": "Doctor of Business Administration (DBA) – Singapore",
+"uni": "I4405278004",
+"uni_name": "Stanfort Academy",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "London Metropolitan University’s mission is to transform lives through the power of education – and it does that by welcoming students from all kinds of backgrounds and supporting them to achieve success.",
+"facts": {
+"duration": "Full-Time: 3 Years up to 4 years / Part-Time: up to 6 years",
+"funding": "Design and implement an original research or advanced scholarship project to a standard acceptable at level 8 with an immediate relevance to organisations",
+"language": "Language of instruction"
+},
+"hash": "052d0f4c9fb4f142",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T23:48:27+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
+"last_changed": "2026-12-31T23:48:27+00:00"
+},
+{
+"id": "a7d978e1fc28",
+"url": "https://stanfort.edu.sg/courses/master-of-arts-digital-media",
+"title": "Master of Arts Digital Media – Singapore",
+"uni": "I4405278004",
+"uni_name": "Stanfort Academy",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "London Metropolitan University’s mission is to transform lives through the power of education – and it does that by welcoming students from all kinds of backgrounds and supporting them to achieve success.",
+"facts": {
+"duration": "12 months (Full-time/ Part- time)",
+"language": "Language of instruction"
+},
+"hash": "2391d4d744801dca",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T23:48:27+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
+"last_changed": "2026-12-31T23:48:27+00:00"
+},
+{
+"id": "cfdd4216baec",
+"url": "https://stanfort.edu.sg/courses/master-of-business-administration",
+"title": "Master of Business Administration – Singapore",
+"uni": "I4405278004",
+"uni_name": "Stanfort Academy",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "London Metropolitan University’s mission is to transform lives through the power of education – and it does that by welcoming students from all kinds of backgrounds and supporting them to achieve success.",
+"facts": {
+"duration": "12 months (Full-time/ Part- time)",
+"language": "Language of instruction"
+},
+"hash": "b891cbb8edb3d176",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T23:48:27+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
+"last_changed": "2026-12-31T23:48:27+00:00"
+},
+{
+"id": "9638a8128e4d",
+"url": "https://stanfort.edu.sg/courses/master-of-science-artificial-intelligence",
+"title": "Master of Science Artificial Intelligence – Singapore",
+"uni": "I4405278004",
+"uni_name": "Stanfort Academy",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"computer-science",
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "London Metropolitan University’s mission is to transform lives through the power of education – and it does that by welcoming students from all kinds of backgrounds and supporting them to achieve success.",
+"facts": {
+"duration": "12 months (Full-time/ Part- time)",
+"language": "Language of instruction"
+},
+"hash": "d3eb9cf7c670b2da",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T23:48:27+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
+"last_changed": "2026-12-31T23:48:27+00:00"
 },
 {
 "id": "f6774996cfee",
@@ -2774,7 +2970,7 @@
 "hash": "adfe15015eb92ac3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T02:36:31+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2026-12-31T23:48:27+00:00",
 "last_changed": "2026-12-23T02:36:31+00:00"
 },
 {
