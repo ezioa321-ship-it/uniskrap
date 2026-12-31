@@ -262,7 +262,7 @@
 "hash": "1b10cfdcb569c652",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-28T00:13:28+00:00",
+"last_checked": "2026-12-31T18:07:50+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -286,7 +286,7 @@
 "hash": "1a422ecdfe14f71d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-28T00:13:28+00:00",
+"last_checked": "2026-12-31T18:07:50+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -312,7 +312,7 @@
 "hash": "c146f6491ca4eb27",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-28T00:13:28+00:00",
+"last_checked": "2026-12-31T18:07:50+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -337,7 +337,7 @@
 "hash": "129c2d0fb46a3c93",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-28T00:13:28+00:00",
+"last_checked": "2026-12-31T18:07:50+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -361,7 +361,7 @@
 "hash": "810d50d1fd727a82",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T13:28:20+00:00",
-"last_checked": "2026-12-28T00:13:28+00:00",
+"last_checked": "2026-12-31T18:07:50+00:00",
 "last_changed": "2026-12-17T13:28:20+00:00"
 },
 {
@@ -687,5 +687,54 @@
 "first_seen": "2026-12-19T12:31:17+00:00",
 "last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-31T09:43:58+00:00"
+},
+{
+"id": "595a2b119d7e",
+"url": "https://universitelumumba.org/en/admissions",
+"title": "Admissions",
+"uni": "I4405273556",
+"uni_name": "Université Lumumba",
+"country": "CD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"law",
+"public-health",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Explore the degree programs, admission requirements and application procedures at Université Lumumba.",
+"facts": {},
+"hash": "2a47eb8875159293",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T18:04:54+00:00",
+"last_checked": "2026-12-31T18:04:54+00:00",
+"last_changed": "2026-12-31T18:04:54+00:00"
+},
+{
+"id": "866e5d041283",
+"url": "https://universitelumumba.org/fr/admissions",
+"title": "Admissions",
+"uni": "I4405273556",
+"uni_name": "Université Lumumba",
+"country": "CD",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Découvrez les programmes diplômants, les conditions d’admission et les modalités de candidature à l’Université Lumumba.",
+"facts": {},
+"hash": "a3bcafb2bd5e0039",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T18:04:54+00:00",
+"last_checked": "2026-12-31T18:04:54+00:00",
+"last_changed": "2026-12-31T18:04:54+00:00"
 }
 ]
