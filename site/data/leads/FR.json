@@ -828,7 +828,7 @@
 "hash": "908e9f287141dd61",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -3631,7 +3631,7 @@
 "hash": "28a065971789dd2c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -3653,7 +3653,7 @@
 "hash": "28bbdf468f5ca405",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -4918,7 +4918,7 @@
 "hash": "11d5b742f29e9cbb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -4942,7 +4942,7 @@
 "hash": "a45f01b67cc3f1a7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -4966,7 +4966,7 @@
 "hash": "514469afdff9fe96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -4994,7 +4994,7 @@
 "hash": "e235afe82813c0b7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -5018,7 +5018,7 @@
 "hash": "781335e7ccb32299",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -5417,7 +5417,7 @@
 "hash": "d9d6d025942f2aee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -5932,7 +5932,7 @@
 "hash": "3bba256fed70cba0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -5960,7 +5960,7 @@
 "hash": "13f1a54f45991418",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -5984,8 +5984,32 @@
 "hash": "bccf72c808c07872",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
+},
+{
+"id": "9d8220f84e18",
+"url": "https://www.enoes.com/formations/mastere-consolidation",
+"title": "Formation Mastère manager reporting et consolidation",
+"uni": "I4210105237",
+"uni_name": "ENOES",
+"country": "FR",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Formation répondant aux besoins des Directions Comptables et Financières. Mastère Manager Reporting et Consolidation, certifié niveau 7.",
+"facts": {},
+"hash": "0e9143ffe1a9f8db",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T09:40:42+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
+"last_changed": "2026-12-31T09:40:42+00:00"
 },
 {
 "id": "512dc9b7bb87",
@@ -7831,7 +7855,7 @@
 "hash": "bce6b759ed1d9a66",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -7857,7 +7881,7 @@
 "hash": "6e71cdb44c468730",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -7886,7 +7910,7 @@
 "hash": "f942234a30373b98",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -7915,7 +7939,7 @@
 "hash": "24129fd0503b287c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -7942,7 +7966,7 @@
 "hash": "db4cbf4b7c63ef1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -7968,7 +7992,7 @@
 "hash": "6f840d4e98ede882",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -9463,7 +9487,7 @@
 "hash": "6918e91756d09ea9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-25T06:24:51+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
@@ -9490,7 +9514,7 @@
 "hash": "f58728ee5321788a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-25T06:24:51+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
@@ -9517,7 +9541,7 @@
 "hash": "6918e91756d09ea9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-25T06:24:51+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
@@ -10712,7 +10736,7 @@
 "hash": "7604e28f6380d1f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -11311,7 +11335,7 @@
 "hash": "5e0bea077b32621c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -11348,7 +11372,7 @@
 "hash": "86ee7ca7306b679d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -11373,7 +11397,7 @@
 "hash": "d28bb976e4f5e601",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -11397,7 +11421,7 @@
 "hash": "151bd4c37e54a892",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -11560,7 +11584,7 @@
 "hash": "6faff2f97820d22e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -11589,7 +11613,7 @@
 "hash": "6981aec16ee1955b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -12200,7 +12224,7 @@
 "hash": "d76cd987d0f15aa0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -12229,7 +12253,7 @@
 "hash": "bca54eda0c7500b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -12254,7 +12278,7 @@
 "hash": "902e470107075e66",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
@@ -13021,7 +13045,7 @@
 "hash": "1b524ff0f6cbb068",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -13050,7 +13074,7 @@
 "hash": "d89e1840dcccad0e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -13075,7 +13099,7 @@
 "hash": "327e473d8813bd10",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -13097,7 +13121,7 @@
 "hash": "249a6059e87e2ea1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -13126,7 +13150,7 @@
 "hash": "dbde2b2ef313a4f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -13151,7 +13175,7 @@
 "hash": "ad20cf006ab07cea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -13182,7 +13206,7 @@
 "hash": "31d09393bc890843",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -13773,7 +13797,7 @@
 "hash": "926a4d7f6be169aa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
@@ -13799,7 +13823,7 @@
 "hash": "9e21af3fd48f870a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
@@ -13825,7 +13849,7 @@
 "hash": "378516c30190384b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
@@ -13853,7 +13877,7 @@
 "hash": "1eb6c32522b1a4a5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
@@ -13879,7 +13903,7 @@
 "hash": "1dbd994d8cc5ad53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
@@ -14825,11 +14849,11 @@
 ],
 "summary": "Ce vendredi 24 mai avait lieu la 𝗰𝗲́𝗿𝗲́𝗺𝗼𝗻𝗶𝗲 𝗱𝗲 𝗿𝗲𝗺𝗶𝘀𝗲 𝗱𝗲 𝗗𝗶𝗽𝗹𝗼̂𝗺𝗲𝘀 de nos 𝗲́𝘁𝘂𝗱𝗶𝗮𝗻𝘁(𝗲)𝘀 INSEEC MSc 2023.",
 "facts": {},
-"hash": "e13e9167971eae91",
+"hash": "19761569eeae8a24",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-27T19:10:12+00:00"
+"last_checked": "2026-12-31T09:43:58+00:00",
+"last_changed": "2026-12-31T09:43:58+00:00"
 },
 {
 "id": "e0f7a2b38d81",
@@ -14851,11 +14875,11 @@
 ],
 "summary": "Mercredi dernier, nos étudiants du MSc2 Communication, Marketing d’Influence & Relations Publiques ont brillamment...",
 "facts": {},
-"hash": "2be48b827178daf9",
+"hash": "c4801cdf93293f77",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-27T19:10:12+00:00"
+"last_checked": "2026-12-31T09:43:58+00:00",
+"last_changed": "2026-12-31T09:43:58+00:00"
 },
 {
 "id": "7a3dc19746b3",
@@ -14875,11 +14899,11 @@
 ],
 "summary": "La promotion 2021/2022 du MSc2 Gestion de Patrimoine et Marchés Immobiliers Inseec Chambéry a eu l’honneur d’accueillir Maître BALLALOUD-LEVANTI, notaire",
 "facts": {},
-"hash": "f3c2a0ee4c6c75cf",
+"hash": "0f5e760d621be870",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-27T19:10:12+00:00"
+"last_checked": "2026-12-31T09:43:58+00:00",
+"last_changed": "2026-12-31T09:43:58+00:00"
 },
 {
 "id": "772d4435153f",
@@ -14902,11 +14926,11 @@
 "funding": "Scholarships and tuitions reductions",
 "duration": "In France, work placements lasting more than two months must be remunerated at a minimum rate of €4.50 per hour, or €693 per month (2026 pay scale)."
 },
-"hash": "cdfd0f51b781f5ff",
+"hash": "e4fd9085d5f49520",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-27T19:10:12+00:00"
+"last_checked": "2026-12-31T09:43:58+00:00",
+"last_changed": "2026-12-31T09:43:58+00:00"
 },
 {
 "id": "b2b4b6a6de15",
@@ -14926,11 +14950,11 @@
 "snippets": [],
 "summary": "The class of 2021/2022 of the MSc2 Wealth Management and Real Estate Markets Inseec Chambéry had the honor to welcome Maître BALLALOUD-LEVANTI, notary in",
 "facts": {},
-"hash": "2c332ac858feed39",
+"hash": "02ff42573a14c6c9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-27T19:10:12+00:00"
+"last_checked": "2026-12-31T09:43:58+00:00",
+"last_changed": "2026-12-31T09:43:58+00:00"
 },
 {
 "id": "cb5c82c0740f",
@@ -14953,11 +14977,11 @@
 "facts": {
 "duration": "At 22 years old, the future ex-student reveals his career path and draws some perspectives."
 },
-"hash": "a128780011b8036c",
+"hash": "7e62ee150d914727",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-27T19:10:12+00:00"
+"last_checked": "2026-12-31T09:43:58+00:00",
+"last_changed": "2026-12-31T09:43:58+00:00"
 },
 {
 "id": "0f06cb332b0e",
@@ -14982,11 +15006,11 @@
 ],
 "summary": "L’INSEEC se distingue à l’international ! L’école figure parmi les 15 établissements français représentés dans le classement mondial QS 2027 des meilleurs L'INSEEC est classé dans le top 15 mondial des écoles françaises spécialisées en supply chain management dans le dernier classement QS.",
 "facts": {},
-"hash": "dc0e6434de7ad6aa",
+"hash": "309da6d9402b0393",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-27T19:10:12+00:00"
+"last_checked": "2026-12-31T09:43:58+00:00",
+"last_changed": "2026-12-31T09:43:58+00:00"
 },
 {
 "id": "442c90274bfd",
@@ -15011,11 +15035,11 @@
 ],
 "summary": "L'INSEEC, école leader de l'alternance en France, devient le seul fournisseur officiel du Toulouse Football Club dans le domaine de l'enseignement",
 "facts": {},
-"hash": "075822586e0f3d2d",
+"hash": "551ebad493cf77c8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T23:18:43+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
-"last_changed": "2026-12-27T19:10:12+00:00"
+"last_checked": "2026-12-31T09:43:58+00:00",
+"last_changed": "2026-12-31T09:43:58+00:00"
 },
 {
 "id": "a80c7d52a4d7",
@@ -15496,7 +15520,7 @@
 "hash": "d2e2d0c2b588d8c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -15525,7 +15549,7 @@
 "hash": "92839f6df52fa370",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -15554,7 +15578,7 @@
 "hash": "3b6cf143409abbd0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T06:13:13+00:00",
-"last_checked": "2026-12-27T19:10:12+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -15578,7 +15602,7 @@
 "hash": "1cb8246cea73dd8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-22T16:05:53+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
 "last_changed": "2026-12-22T16:05:53+00:00"
 },
 {
@@ -15995,7 +16019,7 @@
 "hash": "5c53fc3ff456b2b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -16019,7 +16043,7 @@
 "hash": "a958f24ac3ce36d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -16043,7 +16067,7 @@
 "hash": "157ba7494e3690c0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-27T19:05:59+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-27T19:05:59+00:00"
 },
 {
@@ -16067,7 +16091,7 @@
 "hash": "406337e53fe376b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -16089,7 +16113,7 @@
 "hash": "e0406e10d619eb9a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -16113,7 +16137,7 @@
 "hash": "b88540ee46d09d32",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -16135,7 +16159,7 @@
 "hash": "154a8f90d83360bc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
@@ -16159,8 +16183,32 @@
 "hash": "478fd452c8bdb1f0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-19T12:31:17+00:00",
-"last_checked": "2026-12-27T19:05:59+00:00",
+"last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-19T12:31:17+00:00"
+},
+{
+"id": "e2a5dc1640fc",
+"url": "https://www.lescrous.fr/le-reseau/bourses-et-aides-aux-etudiants",
+"title": "Bourses et aides aux étudiants – Site du réseau des Crous",
+"uni": "I4405261046",
+"uni_name": "Centre national des œuvres universitaires et scolaires",
+"country": "FR",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Le réseau des Crous gère l'ensemble des aides financières destinées aux étudiants : bourses sur critères sociaux, aides d'urgence, aides à la mobilité et",
+"facts": {
+"funding": "Bourses et aides aux étudiants"
+},
+"hash": "c7e6a414cbaa87af",
+"status": "unverified_discovery",
+"first_seen": "2026-12-31T09:40:42+00:00",
+"last_checked": "2026-12-31T09:40:42+00:00",
+"last_changed": "2026-12-31T09:40:42+00:00"
 },
 {
 "id": "64e856b6ecad",
