@@ -378,7 +378,7 @@
 "hash": "278eb7e5f46b4803",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -400,7 +400,7 @@
 "hash": "d00aa9d91facc56d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -429,12 +429,12 @@
 "hash": "f15ce32cd1d2808f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
-"id": "b4d28fe16efc",
-"url": "https://www.rug.nl/fse/education/admission-and-application/apply-msc/nl-diploma/msc-programmes/msc-ccs",
+"id": "6846c6b12aa1",
+"url": "https://www.rug.nl/fse/education/admission-and-application/apply-msc/nl-diploma/msc-programmes/msc-bme",
 "title": "Apply for a MSc Programme – Apply for a Master",
 "uni": "I169381384",
 "uni_name": "University of Groningen",
@@ -444,22 +444,25 @@
 "masters"
 ],
 "subjects": [
-"computer-science"
+"life-sciences",
+"engineering"
 ],
 "intake_2027": false,
 "snippets": [
-"The starting date for a Pre-master programme is 1 September.",
+"Life Science and Technology (University of Groningen, with a major Biomedical Engineering, old curriculum, start date prior to 2020)",
 "Start date (block)",
 "Application deadline",
 "The selective Master's programme Marine Biology has a different application deadline:"
 ],
-"summary": "Welcome to the application page for the Master's programme Computational Cognitive Sciences.",
-"facts": {},
-"hash": "d39ee4a87c770bc3",
+"summary": "Welcome to the application page for the Master's programme Biomedical Engineering!",
+"facts": {
+"duration": "We offer Pre-Master’s programmes of 30, 45 or 60 ECTS to access the Master’s programme Biomedical Engineering."
+},
+"hash": "44440227e27898b3",
 "status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
 },
 {
 "id": "6173c70f0dda",
@@ -485,12 +488,12 @@
 "hash": "06a6cd124fa0ee8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
-"id": "d786f7a05623",
-"url": "https://www.rug.nl/fse/education/admission-and-application/apply-msc/nl-diploma/msc-programmes/msc-iem",
+"id": "edcc1d8df515",
+"url": "https://www.rug.nl/fse/education/admission-and-application/apply-msc/nl-diploma/msc-programmes/msc-mps",
 "title": "Apply for a MSc Programme – Apply for a Master",
 "uni": "I169381384",
 "uni_name": "University of Groningen",
@@ -500,23 +503,25 @@
 "masters"
 ],
 "subjects": [
-"engineering",
-"business"
+"medicine",
+"life-sciences"
 ],
 "intake_2027": false,
 "snippets": [
+"Students with a background in Medical Pharmaceutical Sciences or related Bachelor’s programme from a Dutch university that are interested in pursuing a master’s degree programme in Medical Pharmaceutical Sciences are encouraged to apply by submitting an admission request.",
 "Start date (block)",
 "Application deadline",
-"The selective Master's programme Marine Biology has a different application deadline:",
-"The application deadline for the Pre-master's programmes and/or Fast-track programmes is:"
+"The selective Master's programme Marine Biology has a different application deadline:"
 ],
-"summary": "Welcome to the application page for the Master's programme Industrial Engineering and Management.",
-"facts": {},
-"hash": "c5135193cd3c9786",
+"summary": "Welcome to the application page for the Master's programme Medical Pharmaceutical Sciences.",
+"facts": {
+"duration": "We offer predetermined Pre-master’s programmes of 30 ECTS for access to the Master’s programme Medical Pharmaceutical Sciences."
+},
+"hash": "3308464078d6f9b7",
 "status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
 },
 {
 "id": "e8281d82fd70",
@@ -545,7 +550,7 @@
 "hash": "0ca139973759bfab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -1655,35 +1660,117 @@
 "last_changed": "2026-12-19T05:31:29+00:00"
 },
 {
-"id": "f15b83c0dffa",
-"url": "https://www.maastrichtuniversity.nl/esab-cohort-2026-2027",
-"title": "ESAB cohort 2026-2027",
+"id": "7c08f5856744",
+"url": "https://www.maastrichtuniversity.nl/research/phd/central-phd-candidates-platform",
+"title": "Central PhD Candidates Platform – Research",
 "uni": "I34352273",
 "uni_name": "Maastricht University",
 "country": "NL",
-"kind": "scholarship",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The Central PhD Candidates Platform (CPCP) is a UM-wide platform that discusses interfaculty and (inter)national issues that concern PhD candidates.",
+"facts": {},
+"hash": "f9ed0126de8d287d",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "f983bb5a3b1d",
+"url": "https://www.maastrichtuniversity.nl/research/phd/current-phds",
+"title": "Current PhDs – Research",
+"uni": "I34352273",
+"uni_name": "Maastricht University",
+"country": "NL",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "As a PhD candidate at Maastricht University, there are a number of educational opportunities and services available to support you in your research and in your life in Maastricht.",
+"facts": {},
+"hash": "d37d9ef890f29fa5",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "824550296455",
+"url": "https://www.maastrichtuniversity.nl/research/phd/externally-funded-phds",
+"title": "Externally funded PhDs – Research",
+"uni": "I34352273",
+"uni_name": "Maastricht University",
+"country": "NL",
+"kind": "research_position",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "If you would like to conduct PhD research mostly on your own terms and with independent funding, you might consider an externally funded PhD position.",
+"facts": {},
+"hash": "b76b273a83ded399",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "847fb0c3c7b8",
+"url": "https://www.maastrichtuniversity.nl/research/phd/paid-phd-positions",
+"title": "Paid PhD positions – Research",
+"uni": "I34352273",
+"uni_name": "Maastricht University",
+"country": "NL",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "But in the Netherlands, PhD candidates are traditionally researchers employed by a university to complete a dissertation or thesis.",
+"facts": {
+"duration": "Most candidates complete their PhD within four years."
+},
+"hash": "6b37c6c3603c44ab",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "82da6e4e3fd6",
+"url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/tuition-fees/additional-tuition-fee-regulations-eueea-students",
+"title": "Additional tuition fee regulations for EU/EEA students following two study programmes",
+"uni": "I34352273",
+"uni_name": "Maastricht University",
+"country": "NL",
+"kind": "admission",
 "degrees": [
 "masters"
 ],
-"subjects": [
-"business",
-"life-sciences",
-"social-sciences",
-"medicine"
-],
-"intake_2027": true,
-"snippets": [
-"We're pleased to introduce you to the EDLAB Student Advisory Board (ESAB) for 2026-2027!"
-],
-"summary": "We're pleased to introduce you to the EDLAB Student Advisory Board (ESAB) for 2026-2027!",
-"facts": {
-"duration": "I am 22 years old, freshly graduated from Biomedical Sciences and continuing in a master's in medicine and clinical research (A-KO) at the Faculty of Health, Medicine and Life Sciences."
-},
-"hash": "f17ea5084446d55f",
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "If you are a student from the EU/EEA and are following two study programmes simultaniously, you may be eligible for a reduced tuition fee.",
+"facts": {},
+"hash": "d512a7f8a05549dd",
 "status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
 },
 {
 "id": "4d40dbdd7614",
@@ -2067,6 +2154,60 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "f8b40a9ce4cc",
+"url": "https://www.wtmc.eu/wtmc-spring-workshop-march-2027",
+"title": "WTMC Spring Workshop 2027",
+"uni": "I4210111040",
+"uni_name": "Netherlands Graduate Research School of Science, Technology and Modern Culture",
+"country": "NL",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"WTMC Spring Workshop 2027",
+"15 – 17 March 2027",
+"The theme of the Spring Workshop 2027 is yet to be decided.",
+"WTMC Writeshop 15 January 2027"
+],
+"summary": "The 2027 WTMC Spring Workshop will take place in March 2027 at Study and Conference Centre Soeterbeeck.",
+"facts": {},
+"hash": "bb36477129a3293a",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "ee1b213bfe16",
+"url": "https://www.wtmc.eu/wtmc-writeshop-15-january-2027",
+"title": "WTMC Writeshop 15 January 2027",
+"uni": "I4210111040",
+"uni_name": "Netherlands Graduate Research School of Science, Technology and Modern Culture",
+"country": "NL",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"WTMC Writeshop 15 January 2027",
+"On Friday, January 15, 2027 WTMC will organize the next Writeshop at the VU in Amsterdam.",
+"WTMC Spring Workshop 2027",
+"WTMC Summer School 2027"
+],
+"summary": "WTMC Writeshop - 15 January 2027 at the Vrije Universiteit Amsterdam",
+"facts": {},
+"hash": "08ebd380a97f8e5e",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
 "id": "e53a8b9d938c",
 "url": "https://www.nti.nl/master/masters/master-finance-and-control",
 "title": "Master Finance and Control – Erkende Master",
@@ -2183,6 +2324,66 @@
 "last_changed": "2026-12-31T09:40:42+00:00"
 },
 {
+"id": "2c86da000e01",
+"url": "https://onderzoekschoolkunstgeschiedenis.nl/osk-phd-course-paradigms-in-art-history-2026-2027",
+"title": "OSK PhD course: Paradigms in Art History – 2026-2027",
+"uni": "I4210117909",
+"uni_name": "Dutch postgraduate School for Art History",
+"country": "NL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"You are here: Home1 / Education2 / OSK PhD course: Paradigms in Art History | 2026-2027",
+"Deadline: 18 October",
+"Ruby van Hooijdonk2026-07-13 13:46:152026-09-01 11:32:43OSK PhD course: Paradigms in Art History | 2026-2027"
+],
+"summary": "OSK PhD course: Paradigms in Art History | 2026-2027",
+"facts": {
+"language": "Instruction language: All discussions and presentations will be in English",
+"funding": "The second session is dedicated to “Art in Globalization” featuring new scholarship that tackles the globalization of modernism in the twentieth and twenty-first-centuries in tandem with narratives of economic integration, colonialism, and decolonization."
+},
+"hash": "0bfcbe28e6c00e8e",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "0191b29b739d",
+"url": "https://onderzoekschoolkunstgeschiedenis.nl/rkd-masterclasses-2026-2027",
+"title": "RKD Masterclasses – 2026-2027",
+"uni": "I4210117909",
+"uni_name": "Dutch postgraduate School for Art History",
+"country": "NL",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"You are here: Home1 / Education2 / RKD Masterclasses | 2026-2027",
+"Dates: 26 January 2027; 2, 9 and 16 February 2027",
+"Deadline: 18 October",
+"In January and February 2027, the RKD will offer four master classes for RMA students and PhD candidates."
+],
+"summary": "In these master classes, you will learn how the RKD’s physical and digital collections can contribute to art historical research.",
+"facts": {},
+"hash": "9a51c3c00f27f364",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
 "id": "30ba877ff548",
 "url": "https://tuu.nl/en/education/premaster",
 "title": "Premaster – Theologische Universiteit Utrecht",
@@ -2194,17 +2395,19 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 Theologische Universiteit Utrecht"
+],
 "summary": "You have a college degree in Theology under your belt and then want to further specialize at the academic level. Follow a Premaster Theology!",
 "facts": {
 "duration": "30 EC (for one-year masters) or 60 EC (for preaching masters, including 30 EC Bible languages) Plus for HBO students 10 EC Bachelor’s thesis to be combined with graduation work from your own institution"
 },
-"hash": "29f6dd3cca51e3e4",
+"hash": "90d39b2d0a25c8df",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
-"last_changed": "2026-12-20T05:22:17+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "886af01a64b3",
@@ -2228,7 +2431,7 @@
 "hash": "60b11cddd72ca476",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -2243,20 +2446,21 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [
-"There is no application deadline, but we recommend that you apply for the scholarship at least 4 months before you plan to go abroad."
+"There is no application deadline, but we recommend that you apply for the scholarship at least 4 months before you plan to go abroad.",
+"© 2027 Theologische Universiteit Utrecht"
 ],
 "summary": "Het NL Scholarship is een beurs van het ministerie van Onderwijs, Cultuur en Wetenschap én Nederlandse hogescholen en universiteiten.",
 "facts": {
 "funding": "Note: We cannot consider you for a scholarship if you have not yet entered the process of application for one of our programmes.",
 "duration": "You will use the scholarship for studying, doing research or an internship with a minimum duration of 7 weeks and a minimum of 10 ECTS."
 },
-"hash": "43e88b1cf82a81e1",
+"hash": "30e5c0be8b312577",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
-"last_changed": "2026-12-20T05:22:17+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "e116289d6e2e",
@@ -2270,9 +2474,10 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [
-"What Is the Application Deadline?"
+"What Is the Application Deadline?",
+"© 2027 Theologische Universiteit Utrecht"
 ],
 "summary": "PhD Research. TUU facilitates doctoral students in their doctoral studies. Theologische Universiteit Utrecht.",
 "facts": {
@@ -2281,11 +2486,11 @@
 "funding": "Most current and prospective PhD candidates fund their doctoral studies themselves, with or without a scholarship or other form of financial aid.",
 "tuition": "These fees total €725 per calendar year."
 },
-"hash": "3a902d43dbd3e864",
+"hash": "b3eb21c0e2fdb7ab",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
-"last_changed": "2026-12-20T05:22:17+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "dc157934f1ff",
@@ -2302,15 +2507,16 @@
 "intake_2027": true,
 "snippets": [
 "Ik meld me aan voor de open dag voor master en pre-master op 18 februari 2027",
-"Premaster studiegids 2026-2027"
+"Premaster studiegids 2026-2027",
+"© 2027 Theologische Universiteit Utrecht"
 ],
 "summary": "Je hebt een hbo-diploma Theologie op zak en wilt je vervolgens verder specialiseren op wetenschappelijk niveau. Volg een Premaster Theologie!",
 "facts": {},
-"hash": "1ea039b55f88b81b",
+"hash": "79a1f2a8839f26fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
-"last_changed": "2026-12-20T05:22:17+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "88e483deef6f",
@@ -2324,9 +2530,10 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [
-"What Is the Application Deadline?"
+"What Is the Application Deadline?",
+"© 2027 Theologische Universiteit Utrecht"
 ],
 "summary": "PhD Research. TUU facilitates doctoral students in their doctoral studies. Theologische Universiteit Utrecht.",
 "facts": {
@@ -2335,11 +2542,11 @@
 "funding": "Most current and prospective PhD candidates fund their doctoral studies themselves, with or without a scholarship or other form of financial aid.",
 "tuition": "These fees total €725 per calendar year."
 },
-"hash": "e1b0c6d7ccbf5427",
+"hash": "d6bcfbd849a361c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
-"last_changed": "2026-12-20T05:22:17+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "6deb6dc1ea82",
@@ -2476,6 +2683,230 @@
 "first_seen": "2026-12-19T05:31:29+00:00",
 "last_checked": "2026-12-31T01:19:19+00:00",
 "last_changed": "2026-12-19T05:31:29+00:00"
+},
+{
+"id": "9212ae0d7202",
+"url": "https://www.oslit.nl/call-for-papers-osl-phd-day",
+"title": "Call for Papers: OSL PhD Day",
+"uni": "I4210141401",
+"uni_name": "Netherlands Research School for Literary Studies",
+"country": "NL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Proposals for longer activities (courses and seminars) should be submitted before November 15th of the previous year.",
+"For instance, course/seminar proposals for 2026-2027 should be submitted by 15 November 2025.",
+"You are very welcome to submit proposals for 2026-2027."
+],
+"summary": "Registration for the OSL PhD Day opens on April 2nd, 9am VIA THIS LINK Dear OSL PhDs, We are excited to announce that the upcoming OSL PhD day will take place",
+"facts": {
+"funding": "A recipient of the 2016 DAAD Prize for Distinguished Scholarship in German and European Studies for her work to date, Yildiz is currently writing a book, co-authored with Michael Rothberg, on immigrant engagements with Holocaust memory in Germany.",
+"duration": "Proposals for shorter activities (workshops, conferences, masterclasses) should be submitted at least 8 months before the planned date."
+},
+"hash": "cee2fe15432d3b0a",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "738695feb562",
+"url": "https://www.oslit.nl/cfp-osl-phd-day-2023",
+"title": "CfP: OSL PhD Day 2023",
+"uni": "I4210141401",
+"uni_name": "Netherlands Research School for Literary Studies",
+"country": "NL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Proposals for longer activities (courses and seminars) should be submitted before November 15th of the previous year.",
+"For instance, course/seminar proposals for 2026-2027 should be submitted by 15 November 2025.",
+"You are very welcome to submit proposals for 2026-2027."
+],
+"summary": "Dear OSL PhDs, After the success of the previous editions in 2021 and 2022, we are excited to announce that the upcoming OSL PhD day will take place on Thursday 9 June 2023. The day’s theme will be “Literary Studies: Tools of the Trade.” The program will consist of a keynote lecture (speaker TBA) an",
+"facts": {
+"duration": "Proposals for shorter activities (workshops, conferences, masterclasses) should be submitted at least 8 months before the planned date.",
+"funding": "The KNIR offers courses for students in every subject area and at every level, and provides scholarships and accommodation in Rome for outstanding students and researchers in a range of disciplines."
+},
+"hash": "6203d48d34fa94ed",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "f6db61bf2024",
+"url": "https://www.oslit.nl/osl-academic-programme-2026-2027",
+"title": "OSL Academic Programme 2026-2027",
+"uni": "I4210141401",
+"uni_name": "Netherlands Research School for Literary Studies",
+"country": "NL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"humanities",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"The first overview of the OSL academic programme for 2026-2027 is now available!",
+"Ravenstein winter school ‘Songs and Stories of Social Change’ | Amsterdam, 20-22 January 2027 | Organizers: Dr Aafje de Roest (University of Amsterdam), Prof.",
+"OSL Seminar ‘Reading Cixous’ | Utrecht, 8 February – 16 April 2027 | Organizers: Christl de Kloe (University of Linköping) & Prof.",
+"OSL/NICA Symposium ‘Genres of Ageing: Literature, Film, and Other Art-forms’ | Amsterdam, 2 April 2027 | Organizers: Prof."
+],
+"summary": "PLEASE NOTE: The OSL office will be closed from 9 July - 19 August 2026 The first overview of the OSL academic programme for 2026-2027 is now available! For most",
+"facts": {
+"funding": "It introduces foundational texts and theories related to gender and sexuality and provides new and critical perspectives on queer scholarship and activism.",
+"duration": "In fact, poetic drama has flourished only rarely in the long history of literature, at long intervals and for exceptionally brief periods: golden ages in Athens and London lasting only as long as 50 years."
+},
+"hash": "5f6938d95e6363e5",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "4eeb33647ca1",
+"url": "https://www.oslit.nl/osl-awards-2026-2027-call-for-submissions",
+"title": "OSL Awards 2026-2027: Call for Submissions",
+"uni": "I4210141401",
+"uni_name": "Netherlands Research School for Literary Studies",
+"country": "NL",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"The call for the 2026-2027 OSL Awards is now open!",
+"The deadline for proposals for the 2026 OSL Awards is 13 November 2026, end of day.",
+"The winners of the OSL Awards will be announced in March 2027.",
+"Proposals for longer activities (courses and seminars) should be submitted before November 15th of the previous year."
+],
+"summary": "The deadline for proposals for the 2026 OSL Awards is 13 November 2026, end of day The call for the 2026-2027 OSL Awards is now open! This year, the awards",
+"facts": {
+"duration": "Proposals for shorter activities (workshops, conferences, masterclasses) should be submitted at least 8 months before the planned date.",
+"funding": "The KNIR offers courses for students in every subject area and at every level, and provides scholarships and accommodation in Rome for outstanding students and researchers in a range of disciplines."
+},
+"hash": "57773e038f22fe57",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "3ff4c3280391",
+"url": "https://www.oslit.nl/phd-projects",
+"title": "Dissertation Defences",
+"uni": "I4210141401",
+"uni_name": "Netherlands Research School for Literary Studies",
+"country": "NL",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Proposals for longer activities (courses and seminars) should be submitted before November 15th of the previous year.",
+"For instance, course/seminar proposals for 2026-2027 should be submitted by 15 November 2025.",
+"You are very welcome to submit proposals for 2026-2027."
+],
+"summary": "On Monday, June 22, 2026, at 10:30 sharp Sofía Forchieri will be defending her thesis “Discomfort Work: Reframings of Feminicide in Latin American Literature.” Summary of the dissertation: Since the early 1990s, and through the transnational efforts of Latin American feminist artists, academics, and",
+"facts": {
+"duration": "Proposals for shorter activities (workshops, conferences, masterclasses) should be submitted at least 8 months before the planned date.",
+"funding": "The KNIR offers courses for students in every subject area and at every level, and provides scholarships and accommodation in Rome for outstanding students and researchers in a range of disciplines."
+},
+"hash": "49076c355045d94e",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "7fa1430ef4c9",
+"url": "https://www.oslit.nl/ravenstein-winterschool-2027-songs-and-stories-of-social-change",
+"title": "Ravenstein Winterschool 2027: Songs and Stories of Social Change",
+"uni": "I4210141401",
+"uni_name": "Netherlands Research School for Literary Studies",
+"country": "NL",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Dates: 20-22 January 2027",
+"This winter school is organized by the Netherlands Research School for Literary Studies (OSL) in collaboration with the International Association for the Study of Popular Music (IASPM) Benelux branch and will take place in Amsterdam January 20-22, 2027. The winter school is open to everyone, with a ",
+"Proposals for longer activities (courses and seminars) should be submitted before November 15th of the previous year.",
+"For instance, course/seminar proposals for 2026-2027 should be submitted by 15 November 2025."
+],
+"summary": "20-22 January 2027 | University of Amsterdam This OSL winter school, organized in collaboration with IASPM Benelux, focuses on songs and popular music as narrative forms that articulate, sustain, and",
+"facts": {
+"duration": "Proposals for shorter activities (workshops, conferences, masterclasses) should be submitted at least 8 months before the planned date.",
+"funding": "The KNIR offers courses for students in every subject area and at every level, and provides scholarships and accommodation in Rome for outstanding students and researchers in a range of disciplines."
+},
+"hash": "906d596c50095326",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "29f79de9eedd",
+"url": "https://www.oslit.nl/research/phd-alumni",
+"title": "PhD Alumni",
+"uni": "I4210141401",
+"uni_name": "Netherlands Research School for Literary Studies",
+"country": "NL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": true,
+"snippets": [
+"Proposals for longer activities (courses and seminars) should be submitted before November 15th of the previous year.",
+"For instance, course/seminar proposals for 2026-2027 should be submitted by 15 November 2025.",
+"You are very welcome to submit proposals for 2026-2027."
+],
+"summary": "The Netherlands Research School for Literary Studies (OSL) is the national research network for literary theory, comparative and (trans)national literatures, and interdisciplinary approaches to literature in the Netherlands.",
+"facts": {
+"duration": "Proposals for shorter activities (workshops, conferences, masterclasses) should be submitted at least 8 months before the planned date.",
+"funding": "The KNIR offers courses for students in every subject area and at every level, and provides scholarships and accommodation in Rome for outstanding students and researchers in a range of disciplines."
+},
+"hash": "cb5379e056c42c52",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
 },
 {
 "id": "6809c4696899",
@@ -3098,6 +3529,28 @@
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
+"id": "86c7f2976015",
+"url": "https://vu.nl/nl/nieuws/2026/vsbfonds-2027",
+"title": "VSBfonds beurs voor een master in het buitenland",
+"uni": "I865915315",
+"uni_name": "Vrije Universiteit Amsterdam",
+"country": "NL",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Het VSBfonds stelt 7 studiebeurzen ter beschikking aan maatschappelijk betrokken VU-studenten.",
+"facts": {},
+"hash": "ffdbd2042b01c23e",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
 "id": "d41e1b88edd8",
 "url": "https://www.uva.nl/en/masters/masters-programmes/economics/tuition-fee/scholarships",
 "title": "Master's Economics",
@@ -3123,7 +3576,7 @@
 "hash": "af27ff9c3dc0d188",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -3152,7 +3605,7 @@
 "hash": "af27ff9c3dc0d188",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -3178,7 +3631,7 @@
 "hash": "a4ba5675257e540c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -3207,7 +3660,7 @@
 "hash": "dd9317b323e84cbc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -3544,7 +3997,7 @@
 "hash": "45960db31c5287ee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:15:42+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3574,7 +4027,7 @@
 "hash": "9e348908a212d480",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:15:42+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3599,7 +4052,7 @@
 "hash": "60510d35aee94bc5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:15:42+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3628,7 +4081,7 @@
 "hash": "3a318fef8d05158b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:15:42+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3654,7 +4107,7 @@
 "hash": "bce8f0c027e309a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:17:04+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3676,57 +4129,8 @@
 "hash": "583007fc1dfe0846",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:17:04+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "6c4d68c0c0af",
-"url": "https://www.eur.nl/onderwijs/masteropleidingen/master-open-dag",
-"title": "Master Open Dag",
-"uni": "I913958620",
-"uni_name": "Erasmus University Rotterdam",
-"country": "NL",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"zaterdag 20 mrt 2027, 10:00 - 16:00"
-],
-"summary": "Kom langs op de Master Open Dag en vind de opleiding die bij jou past!",
-"facts": {},
-"hash": "4fb067a1304a6952",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
-},
-{
-"id": "157398882c3f",
-"url": "https://www.eur.nl/onderwijs/masteropleidingen/pre-masters",
-"title": "Pre-masters",
-"uni": "I913958620",
-"uni_name": "Erasmus University Rotterdam",
-"country": "NL",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Als je niet direct voldoet aan de toelatingseisen voor een master, dan kun je in veel gevallen een pre-master volgen.",
-"facts": {},
-"hash": "0147058ad321a833",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "088aac2d5b9f",
@@ -3860,7 +4264,7 @@
 "hash": "f70d2256ca2c22d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]

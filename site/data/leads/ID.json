@@ -22,7 +22,7 @@
 "hash": "01847a9024f8f101",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -48,7 +48,7 @@
 "hash": "07c2135308893b11",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -74,7 +74,7 @@
 "hash": "5e92991eac701b78",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -100,7 +100,7 @@
 "hash": "07c2135308893b11",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -130,7 +130,7 @@
 "hash": "bd6ebb1e53e1c52f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -159,7 +159,7 @@
 "hash": "250d4aeff4f9ace5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -1949,17 +1949,18 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [
-"Application Deadline"
+"Application Deadline",
+"© 2027 Universitas Dharmawangsa."
 ],
 "summary": "If you would like to study in the university in the heart of the city that focus on chaning the world for better to morrow, you’re choosin the right place.",
 "facts": {},
-"hash": "92c33ef2b0d5df7d",
+"hash": "37d81efa11b968af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T00:18:31+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-26T00:18:31+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "29264daca1c9",
@@ -1975,17 +1976,19 @@
 "subjects": [
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 Universitas Dharmawangsa."
+],
 "summary": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university.",
 "facts": {
 "funding": "Kingster University offers a variety of scholarships and fellowships designed to help you and your family pay for university."
 },
-"hash": "41dad0cfb68e1255",
+"hash": "0688c8de2319128a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T00:18:31+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-26T00:18:31+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "bd1b25031b32",
@@ -2944,7 +2947,7 @@
 "hash": "94ca409fc94f4741",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -2973,7 +2976,7 @@
 "hash": "365c01b386796259",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
@@ -2999,7 +3002,7 @@
 "hash": "5837fcc1067bc6e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
@@ -3029,11 +3032,11 @@
 "duration": "3-4 Semesters (1.5 - 2 Years)",
 "funding": "Participants from 28 Provinces Take Part in Nusa Putra's 1000 Anak Negeri Scholarship Selection for Nine Categories"
 },
-"hash": "2f819f0b51448a09",
+"hash": "d9eeb6554536253b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-24T17:33:08+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "6b428d262dc7",
@@ -3410,7 +3413,7 @@
 "hash": "58acc6e77ee0f4ef",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
@@ -3574,7 +3577,7 @@
 "hash": "8eee1c62d50233ee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {

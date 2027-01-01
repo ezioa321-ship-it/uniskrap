@@ -103,6 +103,57 @@
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
+"id": "e2751f9e76d9",
+"url": "https://www.nus.edu.sg/admissions",
+"title": "Programmes",
+"uni": "I165932596",
+"uni_name": "National University of Singapore",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "National University of Singapore is ranked consistently as one of the world's top universities. We offer the most extensive college degree courses in Singapore.",
+"facts": {
+"funding": "special talents, we offer a range of scholarships and awards."
+},
+"hash": "6e910d436e20bc9b",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
+"id": "8b6ebced2a62",
+"url": "https://www.nus.edu.sg/registrar/administrative-policies-procedures/graduate/graduate-fees",
+"title": "Fees",
+"uni": "I165932596",
+"uni_name": "National University of Singapore",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [
+"The Office will send an email notification to students' NUS email accounts to view their Student Bill online at least two weeks before the scheduled deadline for fee payment."
+],
+"summary": "The University's fees are reviewed and adjusted periodically to reflect the approximate cost of providing education to students.",
+"facts": {
+"funding": "Financial Assistance (Scholarships/Financial Aid Schemes)"
+},
+"hash": "24846fc47866b802",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
 "id": "b8318df59286",
 "url": "https://www.ntu.edu.sg/admissions/graduate",
 "title": "NTU Singapore",
@@ -127,7 +178,7 @@
 "hash": "0f093795882cd0c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -154,7 +205,7 @@
 "hash": "7843064946ec1d08",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -188,7 +239,7 @@
 "hash": "74715f4954230839",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -212,7 +263,7 @@
 "hash": "7fd32c3d9b03ffdc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -234,7 +285,7 @@
 "hash": "2cb0f8044cd6977e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -267,7 +318,7 @@
 "hash": "f08e0a51c6daedfa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T08:46:29+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-14T08:46:29+00:00"
 },
 {
@@ -747,6 +798,59 @@
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
+"id": "c28051ddf55e",
+"url": "https://www.gla.ac.uk/postgraduate",
+"title": "Postgraduate study",
+"uni": "I4210158759",
+"uni_name": "University of Glasgow Singapore",
+"country": "SG",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Our next events are: online in March 2027 and on-campus in May 2027. Registration will be available soon."
+],
+"summary": "Find out more about studying a Postgraduate Taught degree at University of Glasgow. With over 300 courses, we are sure to have one to suit you",
+"facts": {
+"funding": "Search our scholarships database"
+},
+"hash": "de17c48ae2fe4d8b",
+"status": "unverified_discovery",
+"first_seen": "2026-12-23T11:44:39+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2026-12-23T11:44:39+00:00"
+},
+{
+"id": "24f364882733",
+"url": "https://www.gla.ac.uk/scholarships",
+"title": "Scholarships & funding",
+"uni": "I4210158759",
+"uni_name": "University of Glasgow Singapore",
+"country": "SG",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"There will be sufficient time after the system reopens to submit an application before the relevant scholarship deadline.",
+"A tuition fee discount for eligible self-funded alumni starting a postgraduate taught (PGT) Masters or postgraduate research (PGR) programme in the 2027/28 academic year."
+],
+"summary": "The website cannot function properly without these cookies, and can only be disabled by changing your browser preferences.",
+"facts": {
+"funding": "Scholarships & funding"
+},
+"hash": "d4fab6cac68d6e3e",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T07:12:50+00:00",
+"last_checked": "2027-01-01T07:12:50+00:00",
+"last_changed": "2027-01-01T07:12:50+00:00"
+},
+{
 "id": "c09a86d5e339",
 "url": "https://www.sim.edu.sg/degrees-diplomas/admissions/scholarships",
 "title": "Diplomas & Degrees Scholarship",
@@ -801,11 +905,11 @@
 "facts": {
 "duration": "16 months (full-time)"
 },
-"hash": "df9430badd77a779",
+"hash": "7e02e38327268ce8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "efb8aa0f4389",
@@ -833,11 +937,11 @@
 "duration": "Only test scores obtained in the last 2 years are valid.",
 "tuition": "All shortlisted applicants are required to pay a non-refundable evaluation fee of USD 60. Step 3: Results"
 },
-"hash": "dacf633f6c0ad6d9",
+"hash": "c1dfc79fac24b8c6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "e0b8ccab8bf9",
@@ -866,11 +970,11 @@
 "facts": {
 "duration": "Total Fees for 2 Years"
 },
-"hash": "457d83daa7a4da47",
+"hash": "bad81de84b497e80",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "bfa662677ba8",
@@ -894,11 +998,11 @@
 "funding": "Master of AI in Business: Scholarships",
 "duration": "The Best International MBAs: 1-Year Programs"
 },
-"hash": "9119cbc0b20a2027",
+"hash": "3dadd93ffcacbda8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "040ab87cecc1",
@@ -923,11 +1027,11 @@
 "facts": {
 "duration": "Only test scores obtained within the last two years are valid."
 },
-"hash": "56bc0bbc5f2442aa",
+"hash": "2c9795eb66723a14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "ffb50084a993",
@@ -950,11 +1054,11 @@
 "funding": "SP Jain scholarships are awarded on merit, based on the criteria applicable to each scholarship category.",
 "duration": "The Best International MBAs: 1-Year Programs"
 },
-"hash": "36661c6cce138b8b",
+"hash": "f056d36564dd7beb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
-"last_changed": "2026-12-17T19:15:41+00:00"
+"last_checked": "2027-01-01T07:16:26+00:00",
+"last_changed": "2027-01-01T07:16:26+00:00"
 },
 {
 "id": "f01b5437edbe",
@@ -1256,7 +1360,7 @@
 "hash": "2768d7c38a83d618",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
@@ -1286,7 +1390,7 @@
 "hash": "0ca7eff88115733b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
@@ -1310,7 +1414,7 @@
 "hash": "dba605b7bbdfab5f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
@@ -1340,7 +1444,7 @@
 "hash": "64414b3e31b5899a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T05:22:17+00:00",
-"last_checked": "2026-12-28T19:19:07+00:00",
+"last_checked": "2027-01-01T07:16:26+00:00",
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
@@ -3207,32 +3311,6 @@
 "first_seen": "2026-12-20T18:40:59+00:00",
 "last_checked": "2026-12-29T12:50:51+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
-},
-{
-"id": "c28051ddf55e",
-"url": "https://www.gla.ac.uk/postgraduate",
-"title": "Postgraduate study",
-"uni": "I7882870",
-"uni_name": "University of Glasgow",
-"country": "GB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Our next events are: online in March 2027 and on-campus in May 2027. Registration will be available soon."
-],
-"summary": "Find out more about studying a Postgraduate Taught degree at University of Glasgow. With over 300 courses, we are sure to have one to suit you",
-"facts": {
-"funding": "Search our scholarships database"
-},
-"hash": "de17c48ae2fe4d8b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T11:44:39+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-23T11:44:39+00:00"
 },
 {
 "id": "54dc99049528",
