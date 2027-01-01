@@ -432,7 +432,7 @@
 "hash": "bc2e00e57c7a97cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-29T03:12:41+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -461,7 +461,7 @@
 "hash": "4f2775b6e85c1e62",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-29T03:12:41+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -558,7 +558,7 @@
 "hash": "3f26738e3995bec9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -584,7 +584,7 @@
 "hash": "b3636b9149dad8b6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -1678,7 +1678,7 @@
 "hash": "f3c3edc92b8ce071",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-29T03:12:41+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -1960,7 +1960,7 @@
 "hash": "6ac85345b3a60d30",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T12:40:24+00:00",
-"last_checked": "2026-12-29T03:12:41+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T12:40:24+00:00"
 },
 {
@@ -2296,6 +2296,36 @@
 "last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
+"id": "6ea9222f8fc2",
+"url": "https://idm.uct.ac.za/articles/2018-07-24-fogarty-phd-fellowships-hiv-associated-tuberculosis",
+"title": "Fogarty PhD Fellowships in HIV-associated Tuberculosis",
+"uni": "I4405266898",
+"uni_name": "Institute of Infectious Disease and Molecular Medicine",
+"country": "ZA",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"epidemiology"
+],
+"intake_2027": false,
+"snippets": [
+"Successful candidates will be required to register for full time PhD study at the University of Cape Town starting in January or February 2019.",
+"The deadline for applications is 21st September 2018."
+],
+"summary": "The Fogarty HIV-associated Tuberculosis Training Program is calling for applications for two PhD fellowship opportunities in Basic and Clinical Science.",
+"facts": {
+"duration": "The Program is funded by a 5-year grant from the Fogarty International Center of the US National Institutes of Health.",
+"funding": "The funding will cover a stipend (R 250,000 per annum for 3 years, tax-free) and once-off project cost support (R 200,000)."
+},
+"hash": "5eeba3735da44256",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
 "id": "1874786ca5af",
 "url": "https://idm.uct.ac.za/articles/2018-09-14-fogarty-phd-fellowship-hiv-associated-tuberculosis-pharmacokinetics-and-pharmacogenomics-new",
 "title": "Fogarty PhD Fellowship in HIV-associated Tuberculosis: Pharmacokinetics and Pharmacogenomics of New Antiretroviral Drugs",
@@ -2322,7 +2352,7 @@
 "hash": "aa6caa6d5b739770",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2346,7 +2376,7 @@
 "hash": "9593b8aefe5c30b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2370,7 +2400,7 @@
 "hash": "e7c4796c093025fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2394,7 +2424,7 @@
 "hash": "41bb126b2e6314b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T00:18:31+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
@@ -2420,7 +2450,7 @@
 "hash": "890fccebe5baa038",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T00:18:31+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T00:18:31+00:00"
 },
 {

@@ -18,7 +18,7 @@
 "hash": "6521d933d900003a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -40,8 +40,30 @@
 "hash": "704485b1ef834cbd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "d2e8b70f05e5",
+"url": "https://www.uni-stuttgart.de/studium/bewerbung/international-degree/doppelmaster",
+"title": "Doppelmaster-Programme – Universität Stuttgart",
+"uni": "I100066346",
+"uni_name": "University of Stuttgart",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Sie wollen in einem unserer Doppelmaster-Programme studieren? Finden Sie Informationen zu den Voraussetzungen und dem Bewerbungsverfahren für eine erfolgreiche Bewerbung.",
+"facts": {},
+"hash": "9f2ec23deda90e95",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "0f4d62ab679a",
@@ -62,7 +84,7 @@
 "hash": "c78773f78783d3fe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -84,7 +106,7 @@
 "hash": "3fd90f9d4706b5dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -107,11 +129,11 @@
 "snippets": [],
 "summary": "Zulassungsordnung, Ergänzungsantrag, beizulegende Unterlagen und Auswahlgespräch: In dieser Liste finden Sie alles Wichtige für Ihre Bewerbung für einen Master-Studiengang.",
 "facts": {},
-"hash": "6fe3b6e46d87a525",
+"hash": "22708211137d3943",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
-"last_changed": "2026-12-29T03:16:08+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "d439afebefa0",
@@ -133,7 +155,7 @@
 "hash": "c8acf837fdb20c2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -157,7 +179,7 @@
 "hash": "d5a4f18d7c9f6db2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -181,7 +203,7 @@
 "hash": "72cdd1c5da09b24c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -435,80 +457,29 @@
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
-"id": "3dfa5e291d54",
-"url": "https://www.leuphana.de/kooperationen/foerdern-stiften/stipendien/deutschlandstipendium-foerdern/stipendiatinnen-stipendiaten/filip-raketic-recht-und-nachhaltigkeit-im-gleichschritt.html",
-"title": "Stipendiat im Portrait: Filip Raketic",
+"id": "838cf19cc09a",
+"url": "https://www.leuphana.de/graduate-school.html",
+"title": "Graduate School: Masterstudium & Promotion",
 "uni": "I113456305",
 "uni_name": "Leuphana University of Lüneburg",
 "country": "DE",
-"kind": "scholarship",
+"kind": "admission",
 "degrees": [
-"masters"
-],
-"subjects": [
-"environment"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Stipendiat Filip Raketic studiert nach dem ersten Staatsexamen Global Sustainability Science im Double-Degree-Programm mit Arizona State University.",
-"facts": {
-"funding": "Stipendiat im Portrait: Filip Raketic – Recht und Nachhaltigkeit im Gleichschritt"
-},
-"hash": "1203347700156123",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
-},
-{
-"id": "a76bedc40526",
-"url": "https://www.leuphana.de/kooperationen/foerdern-stiften/stipendien/deutschlandstipendium-foerdern/stipendiatinnen-stipendiaten/franziska-alpen-fuer-ein-gesundes-miteinander.html",
-"title": "Franziska Alpen – für ein gesundes Miteinander",
-"uni": "I113456305",
-"uni_name": "Leuphana University of Lüneburg",
-"country": "DE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"public-health"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Franziska Alpen forscht zur Optimierung des Medikamentenmanagements bei Menschen mit geistiger Behinderung und lehrt Kommunikation und palliative Pflege.",
-"facts": {
-"funding": "Stipendiatin im Portrait: Franziska Alpen – für ein gesundes Miteinander"
-},
-"hash": "4790d7f2250c2f2b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
-},
-{
-"id": "36677796a9f7",
-"url": "https://www.leuphana.de/kooperationen/foerdern-stiften/stipendien/deutschlandstipendium-foerdern/stipendiatinnen-stipendiaten/svenja-grossmann-verlaesst-die-comfort-zone.html",
-"title": "Svenja Grossmann – verlässt die Comfort Zone",
-"uni": "I113456305",
-"uni_name": "Leuphana University of Lüneburg",
-"country": "DE",
-"kind": "scholarship",
-"degrees": [
-"masters"
+"masters",
+"doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Svenja Großmann studiert Lehramt für Grundschulen mit den Fächern Englisch und Kunst und engagiert sich zugleich ehrenamtlich im Tierschutz.",
-"facts": {
-"funding": "Stipendiatin im Portrait: Svenja Grossmann - verlässt die Komfortzone und sattelt um auf Lehramt"
-},
-"hash": "a6df9472485fe141",
+"intake_2027": true,
+"snippets": [
+"Doctoral Days 18.1.-21.1.2027"
+],
+"summary": "Master und Promotion an der Leuphana Graduate School: 25 Masterprogramme, 20 Promotionskollegs und rund 2.500 Graduate Students in Lüneburg.",
+"facts": {},
+"hash": "ed47155eae7af60a",
 "status": "unverified_discovery",
-"first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "03afb6a1af4f",
@@ -842,7 +813,7 @@
 "hash": "75e635aa28c0c99c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -1695,7 +1666,7 @@
 "hash": "1c7963d5ee3e76fb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1722,7 +1693,7 @@
 "hash": "cb083b444bd225b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1748,7 +1719,7 @@
 "hash": "57191bae4e9923a2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1772,7 +1743,7 @@
 "hash": "9e5155c45e32b500",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1799,7 +1770,7 @@
 "hash": "1d85cd7f3a0bfa90",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1886,7 +1857,7 @@
 "hash": "2436fccdbbc65c5b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1912,7 +1883,7 @@
 "hash": "2436fccdbbc65c5b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1934,7 +1905,7 @@
 "hash": "d49060ea4eaf0b38",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1956,7 +1927,7 @@
 "hash": "d49060ea4eaf0b38",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1980,7 +1951,7 @@
 "hash": "5faf57e60549bfa8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2007,7 +1978,7 @@
 "hash": "1bf5d6827622b648",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2498,7 +2469,7 @@
 "hash": "0663b112338963f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2520,7 +2491,7 @@
 "hash": "d762b3547badf240",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2542,7 +2513,7 @@
 "hash": "8ae0fc383ebd3238",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2566,7 +2537,7 @@
 "hash": "d632eecfc3cc7b66",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2588,7 +2559,7 @@
 "hash": "3da4a20a049dcbb3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2610,7 +2581,7 @@
 "hash": "f6a4b20153d70a86",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2632,7 +2603,7 @@
 "hash": "6eec08b9315c963a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2654,7 +2625,7 @@
 "hash": "af2d33dc70cced04",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2702,7 +2673,7 @@
 "hash": "ff9cb850d18883b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2734,7 +2705,7 @@
 "hash": "31fabb2ffd0bc008",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2759,7 +2730,7 @@
 "hash": "55a3407f8b92e0ba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2791,7 +2762,7 @@
 "hash": "45b2dc741f0d1ba4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2815,7 +2786,7 @@
 "hash": "f781115ed9364214",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2839,7 +2810,7 @@
 "hash": "efbf3dc1f4704635",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2863,7 +2834,7 @@
 "hash": "9d9f3acd66d8b58b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2885,7 +2856,7 @@
 "hash": "c517548d1ded1fcd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2907,7 +2878,7 @@
 "hash": "261175eac741c924",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2929,7 +2900,7 @@
 "hash": "0f657b140c885a8e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2951,7 +2922,7 @@
 "hash": "ffff5fabf4dbe786",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2973,7 +2944,7 @@
 "hash": "aa9ba0c37dad01ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -2995,7 +2966,7 @@
 "hash": "851324d6653a129a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3017,7 +2988,7 @@
 "hash": "46f6d992c4419558",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3048,7 +3019,7 @@
 "hash": "03efcdfc7655aacb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3076,7 +3047,7 @@
 "hash": "fe02c04e9a52dafc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3102,7 +3073,7 @@
 "hash": "4dff194b2abd8bda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3127,7 +3098,7 @@
 "hash": "a3af5dae73bd7cf6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3467,9 +3438,43 @@
 "last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
-"id": "8ded3d2dd073",
-"url": "https://constructor.university/admission-aid/financing-graduate",
-"title": "Financing for graduates",
+"id": "4c0a5851de0d",
+"url": "https://info.constructor.university/admission-aid/financing-graduate",
+"title": "Constructor University – education leading to real-world change",
+"uni": "I193619901",
+"uni_name": "Constructor University",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Constructor University is now in the 376-400 band of universities worldwide in 2027 THE World University Rankings",
+"Friday, January 15, 2027 - 23:59",
+"Wednesday, January 20, 2027 - 17:00",
+"Saturday, January 30, 2027 - 23:00"
+],
+"summary": "A private, English-speaking campus university in Germany with the highest standards in research and teaching following an interdisciplinary concept.",
+"facts": {
+"duration": "Discover 25 Years",
+"funding": "Constructor University Scholarship Competition Romania"
+},
+"hash": "f557fb6d167f9eee",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "cf7a94a4c110",
+"url": "https://info.constructor.university/de/spenden/reisestipendium/master",
+"title": "Constructor University – education leading to real-world change",
 "uni": "I193619901",
 "uni_name": "Constructor University",
 "country": "DE",
@@ -3477,84 +3482,68 @@
 "degrees": [
 "masters"
 ],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Cost of attendance 2027 / 2028",
-"2027-CU_Fact_Sheet_Master_Cost_of_Attendance.pdf",
-"2027/2028 Cost of Attendance – Master"
-],
-"summary": "Discover all the information you need about our fees and financing options for Constructor graduate students here",
-"facts": {
-"duration": "Accommodation (12 months)",
-"funding": "These options can include scholarships and tuition deferrals."
-},
-"hash": "5b31f78708700ac2",
-"status": "unverified_discovery",
-"first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
-},
-{
-"id": "268267ce1e91",
-"url": "https://constructor.university/de/zulassungshilfe/master-bewerbung",
-"title": "Informationen zur Bewerbung für Master",
-"uni": "I193619901",
-"uni_name": "Constructor University",
-"country": "DE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
 "subjects": [
 "business",
-"engineering",
+"physical-sciences",
 "computer-science"
 ],
 "intake_2027": true,
 "snippets": [
-"Bewerber für das Fall-Semester 2027 müssen die folgenden Fristen beachten:",
-"Early Action: 1. Oktober 2026 – 1. Februar 2027",
-"Laufende Zulassung (mit und ohne Visum): 2. Februar 2027 – 31. Juli 2027"
+"Constructor University is now in the 376-400 band of universities worldwide in 2027 THE World University Rankings",
+"Friday, January 15, 2027 - 23:59",
+"Wednesday, January 20, 2027 - 17:00",
+"Saturday, January 30, 2027 - 23:00"
 ],
-"summary": "Informieren Sie sich über das Bewerbungsverfahren, die Fristen und die Voraussetzungen für die Master-Programme und den PhD-Studiengang der Constructor University.",
+"summary": "A private, English-speaking campus university in Germany with the highest standards in research and teaching following an interdisciplinary concept.",
 "facts": {
-"funding": "I consent to receive updates on scholarships, events, study programs, and marketing communications from Constructor University."
+"duration": "Discover 25 Years",
+"funding": "Constructor University Scholarship Competition Romania"
 },
-"hash": "ccfaafe773c7e0b7",
+"hash": "f557fb6d167f9eee",
 "status": "unverified_discovery",
-"first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
-"id": "1bf1947adcd9",
-"url": "https://constructor.university/de/zulassungshilfe/phd-bewerbung",
-"title": "Informationen zur Bewerbung für die PhD-Studie",
+"id": "4eed45a039f9",
+"url": "https://info.constructor.university/de/spenden/reisestipendium/phd",
+"title": "Constructor University – education leading to real-world change",
 "uni": "I193619901",
 "uni_name": "Constructor University",
 "country": "DE",
-"kind": "admission",
+"kind": "scholarship",
 "degrees": [
+"masters",
 "doctoral"
 ],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Informieren Sie sich über das Bewerbungsverfahren, die Fristen und die Voraussetzungen für die PhD-Studienprogramme der Constructor University.",
+"subjects": [
+"business",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Constructor University is now in the 376-400 band of universities worldwide in 2027 THE World University Rankings",
+"Friday, January 15, 2027 - 23:59",
+"Wednesday, January 20, 2027 - 17:00",
+"Saturday, January 30, 2027 - 23:00"
+],
+"summary": "A private, English-speaking campus university in Germany with the highest standards in research and teaching following an interdisciplinary concept.",
 "facts": {
-"funding": "Weitere Informationen finden Sie unter: Stipendiendatenbank – DAAD – Deutscher Akademischer Austauschdienst"
+"duration": "Discover 25 Years",
+"funding": "Constructor University Scholarship Competition Romania"
 },
-"hash": "6e0b591cf14e9ea4",
+"hash": "f557fb6d167f9eee",
 "status": "unverified_discovery",
-"first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
-"id": "9957f6747fe6",
-"url": "https://constructor.university/lp/campus-experience-day-2027",
-"title": "Campus Experience Day: spend a day at Constructor University",
+"id": "06952fad3ee3",
+"url": "https://info.constructor.university/de/zulassungshilfe/master-bewerbung",
+"title": "Constructor University – education leading to real-world change",
 "uni": "I193619901",
 "uni_name": "Constructor University",
 "country": "DE",
@@ -3564,25 +3553,163 @@
 ],
 "subjects": [
 "business",
-"computer-science",
-"engineering"
+"physical-sciences",
+"computer-science"
 ],
 "intake_2027": true,
 "snippets": [
-"Friday, February 19, 2027",
-"A free campus day for prospective students and their parents – Friday 15 January 2027, Bremen",
-"Preferred university starting date"
+"Constructor University is now in the 376-400 band of universities worldwide in 2027 THE World University Rankings",
+"Friday, January 15, 2027 - 23:59",
+"Wednesday, January 20, 2027 - 17:00",
+"Saturday, January 30, 2027 - 23:00"
 ],
-"summary": "Campus Experience Day: spend a day at Constructor University",
+"summary": "A private, English-speaking campus university in Germany with the highest standards in research and teaching following an interdisciplinary concept.",
 "facts": {
-"language": "Every program is taught in English, and you'll do real research from year one, with professors who know your name.",
-"funding": "I consent to receive updates on scholarships, events, study programs, and marketing communications from Constructor University."
+"duration": "Discover 25 Years",
+"funding": "Constructor University Scholarship Competition Romania"
 },
-"hash": "9d528bf3e7d414e4",
+"hash": "f557fb6d167f9eee",
 "status": "unverified_discovery",
-"first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-29T12:54:10+00:00"
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "719bf7c4367a",
+"url": "https://info.constructor.university/de/zulassungshilfe/phd-bewerbung",
+"title": "Constructor University – education leading to real-world change",
+"uni": "I193619901",
+"uni_name": "Constructor University",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Constructor University is now in the 376-400 band of universities worldwide in 2027 THE World University Rankings",
+"Friday, January 15, 2027 - 23:59",
+"Wednesday, January 20, 2027 - 17:00",
+"Saturday, January 30, 2027 - 23:00"
+],
+"summary": "A private, English-speaking campus university in Germany with the highest standards in research and teaching following an interdisciplinary concept.",
+"facts": {
+"duration": "Discover 25 Years",
+"funding": "Constructor University Scholarship Competition Romania"
+},
+"hash": "f557fb6d167f9eee",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "1f3f8ab053b9",
+"url": "https://info.constructor.university/lp/campus-experience-day-2027",
+"title": "Constructor University – education leading to real-world change",
+"uni": "I193619901",
+"uni_name": "Constructor University",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Constructor University is now in the 376-400 band of universities worldwide in 2027 THE World University Rankings",
+"Friday, January 15, 2027 - 23:59",
+"Wednesday, January 20, 2027 - 17:00",
+"Saturday, January 30, 2027 - 23:00"
+],
+"summary": "A private, English-speaking campus university in Germany with the highest standards in research and teaching following an interdisciplinary concept.",
+"facts": {
+"duration": "Discover 25 Years",
+"funding": "Constructor University Scholarship Competition Romania"
+},
+"hash": "f557fb6d167f9eee",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "9ce76b9077d7",
+"url": "https://info.constructor.university/student-life/academic-calendars/2026-2027",
+"title": "Constructor University – education leading to real-world change",
+"uni": "I193619901",
+"uni_name": "Constructor University",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Constructor University is now in the 376-400 band of universities worldwide in 2027 THE World University Rankings",
+"Friday, January 15, 2027 - 23:59",
+"Wednesday, January 20, 2027 - 17:00",
+"Saturday, January 30, 2027 - 23:00"
+],
+"summary": "A private, English-speaking campus university in Germany with the highest standards in research and teaching following an interdisciplinary concept.",
+"facts": {
+"duration": "Discover 25 Years",
+"funding": "Constructor University Scholarship Competition Romania"
+},
+"hash": "f557fb6d167f9eee",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "3a414560e8d3",
+"url": "https://info.constructor.university/student-life/academic-calendars/2027-2028",
+"title": "Constructor University – education leading to real-world change",
+"uni": "I193619901",
+"uni_name": "Constructor University",
+"country": "DE",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"computer-science"
+],
+"intake_2027": true,
+"snippets": [
+"Constructor University is now in the 376-400 band of universities worldwide in 2027 THE World University Rankings",
+"Friday, January 15, 2027 - 23:59",
+"Wednesday, January 20, 2027 - 17:00",
+"Saturday, January 30, 2027 - 23:00"
+],
+"summary": "A private, English-speaking campus university in Germany with the highest standards in research and teaching following an interdisciplinary concept.",
+"facts": {
+"duration": "Discover 25 Years",
+"funding": "Constructor University Scholarship Competition Romania"
+},
+"hash": "f557fb6d167f9eee",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "6e5a91f40822",
@@ -3606,7 +3733,7 @@
 "hash": "c2eaa6c4b0973694",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -3630,7 +3757,7 @@
 "hash": "14b0fdf3fa7941d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -3654,7 +3781,7 @@
 "hash": "7d0b3e1ef5364600",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -3680,7 +3807,7 @@
 "hash": "5084d1ff1e133db5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -3702,7 +3829,7 @@
 "hash": "c404d379830e3c85",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -3726,7 +3853,7 @@
 "hash": "272e5ff7a4e1f03a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -3972,30 +4099,6 @@
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
-"id": "94c6aa737be1",
-"url": "https://www.tu-dortmund.de/studierende/finanzierung/stipendien/stipendiaten/pia",
-"title": "Pia",
-"uni": "I200332995",
-"uni_name": "TU Dortmund University",
-"country": "DE",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Die Stiftung der deutschen Wirtschaft unterstützt Pia mit einem Stipendium.",
-"facts": {
-"funding": "Auf die Möglichkeit, mich für ein Stipendium zu bewerben, bin ich erst kurz vor Beginn des Studiums aufmerksam geworden."
-},
-"hash": "b586908090f25b2a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
 "id": "d74cb905a40c",
 "url": "https://www.tu-dortmund.de/studium/bewerben-einschreiben/master-studium",
 "title": "Master-Studium",
@@ -4014,7 +4117,7 @@
 "hash": "457e2550b20b0b2a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4037,7 +4140,7 @@
 "hash": "e11d71ab98e88785",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4062,7 +4165,7 @@
 "hash": "296794e4d7c112f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4087,7 +4190,7 @@
 "hash": "73b57776dbfaf6d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4111,7 +4214,7 @@
 "hash": "b27fa4cdf002a632",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4136,7 +4239,7 @@
 "hash": "a8307310a243a237",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4160,7 +4263,7 @@
 "hash": "a404a2fa1672313d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4184,7 +4287,7 @@
 "hash": "fea90614c3442102",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4206,7 +4309,7 @@
 "hash": "43c57befe35400ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4232,7 +4335,7 @@
 "hash": "c7bc11a29d5db3c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4254,30 +4357,8 @@
 "hash": "d69cf7fa1e0e4af0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "c96fb3aa4176",
-"url": "https://www.uni-bielefeld.de/studium/studieninteressierte/bewerbung/bewerbungsablauf/master-mit-nc",
-"title": "Bewerbung: Master mit NC – Universität Bielefeld",
-"uni": "I20121455",
-"uni_name": "Bielefeld University",
-"country": "DE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Infos zum Bewerbungsablauf Masterstudium mit NC an der Universität Bielefeld",
-"facts": {},
-"hash": "e76428d91eefadc1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-29T12:54:10+00:00"
 },
 {
 "id": "7e07503ae32f",
@@ -4435,7 +4516,7 @@
 "hash": "926543f5039ea202",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4466,7 +4547,7 @@
 "hash": "c9f0887bef2ac3ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4488,7 +4569,7 @@
 "hash": "bfc9ec93e82a764a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4514,7 +4595,7 @@
 "hash": "1d63590ca16ab27c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4544,7 +4625,7 @@
 "hash": "3a67330a81a7d61d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4575,7 +4656,7 @@
 "hash": "2364c1c4a559444d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4597,7 +4678,7 @@
 "hash": "5c515adc7a0e842b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4622,7 +4703,7 @@
 "hash": "d2609945a8b282ce",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -4644,7 +4725,7 @@
 "hash": "7099a70b7a8e2f00",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4672,7 +4753,7 @@
 "hash": "ce2af669f4013d44",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4697,7 +4778,7 @@
 "hash": "bc3401f4ea9dece7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -4721,7 +4802,7 @@
 "hash": "0e46d41d0fbe42fb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4745,7 +4826,7 @@
 "hash": "1fbbfa2b4941a7c7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -4853,7 +4934,7 @@
 "hash": "7548983e4114db83",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -4885,7 +4966,7 @@
 "hash": "98e6eaa923588f70",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T23:52:46+00:00"
 },
 {
@@ -4912,7 +4993,7 @@
 "hash": "6c7d31cb3ba6b8f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -4940,7 +5021,7 @@
 "hash": "5428d5a786f0b6cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T23:52:46+00:00"
 },
 {
@@ -5695,7 +5776,7 @@
 "hash": "567f7460b22cd3aa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -5717,7 +5798,7 @@
 "hash": "3e01fefcba0e0515",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -5739,7 +5820,7 @@
 "hash": "0bd17743eaa089db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -5764,7 +5845,7 @@
 "hash": "9bcae1850ea46bf4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -5896,7 +5977,7 @@
 "hash": "8e4755ad21267d94",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -5925,7 +6006,7 @@
 "hash": "e113e4c4236266a7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -6736,7 +6817,7 @@
 "hash": "129c7bdee4633362",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -6758,7 +6839,7 @@
 "hash": "4f69faf451ce170c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -6780,7 +6861,7 @@
 "hash": "ab1aac57e359bb56",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -6802,11 +6883,11 @@
 "snippets": [],
 "summary": "Mit Einführung eines neuen Campus-Management-Systems ist die Bewerbung zu jedem Semester online möglich. Alle Bewerbungsunterlagen können in",
 "facts": {},
-"hash": "5704da461b8f3f76",
+"hash": "92f76e1f3830638d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
-"last_changed": "2026-12-26T06:11:41+00:00"
+"last_checked": "2027-01-01T17:03:09+00:00",
+"last_changed": "2027-01-01T17:03:09+00:00"
 },
 {
 "id": "492597008c56",
@@ -6831,7 +6912,7 @@
 "hash": "bfac604d4ff2fc56",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -8294,7 +8375,7 @@
 "hash": "f831bf2453738892",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -8322,7 +8403,7 @@
 "hash": "2c00c012b5440a59",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -8344,7 +8425,7 @@
 "hash": "e61db382ac3192e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -8368,7 +8449,7 @@
 "hash": "b1117a6f82f0776f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -8394,7 +8475,7 @@
 "hash": "6ffe03ae6df3a4db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -8416,7 +8497,7 @@
 "hash": "aae7685cb8555c64",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -8438,13 +8519,13 @@
 "hash": "5c995f6c658dd413",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
-"id": "10a85543beda",
-"url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbung_master/artikel_details_de_en_181440.de.jsp",
-"title": "Autonome Systeme und Robotik – TU Darmstadt",
+"id": "5f3aa3c826f3",
+"url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbung_master/artikel_details_de_en_178944.de.jsp",
+"title": "Deutsch – Lehramt an beruflichen Schulen",
 "uni": "I31512782",
 "uni_name": "Technische Universität Darmstadt",
 "country": "DE",
@@ -8457,18 +8538,20 @@
 "snippets": [
 "Winterpause: die Hotline ist vom 21.12.2026 bis zum 03.01.2027 geschlossen."
 ],
-"summary": "In diesem forschungsorientierten Master-Studiengang erweitern die Studierenden ihre fachlichen und fachübergreifenden Kompetenzen aus einem vorangegangenen Bachelor-Studiengang.",
-"facts": {},
-"hash": "207a953f56599ad0",
+"summary": "Das Studium Lehramt an beruflichen Schulen an der TU Darmstadt setzt sich zusammen aus zwei miteinander verbundenen Studiengängen:",
+"facts": {
+"duration": "zuerst dem Studiengang Bachelor of Education (6 Semester; „Fachrichtung“ = berufliches Unterrichtsfach), und"
+},
+"hash": "8198163fbe8845a9",
 "status": "unverified_discovery",
-"first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
-"id": "aa9cc6967e87",
-"url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbung_master/artikel_details_de_en_183296.de.jsp",
-"title": "Mechanics – TU Darmstadt",
+"id": "dda205eee090",
+"url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbung_master/artikel_details_de_en_183616.de.jsp",
+"title": "Computational Engineering – TU Darmstadt",
 "uni": "I31512782",
 "uni_name": "Technische Universität Darmstadt",
 "country": "DE",
@@ -8476,18 +8559,46 @@
 "degrees": [
 "masters"
 ],
-"subjects": [],
+"subjects": [
+"engineering"
+],
 "intake_2027": true,
 "snippets": [
 "Winterpause: die Hotline ist vom 21.12.2026 bis zum 03.01.2027 geschlossen."
 ],
-"summary": "Vertiefung und Erweiterung der im Bachelor-Studium erlangten mathematischen und ingenieurwissenschaftlichen Kenntnisse und anwendungsorientierten Fähigkeiten;",
+"summary": "Computational Engineering (CE) ist die Modellierung und Simulation von technischen und physikalischen Systemen.",
 "facts": {},
-"hash": "d413e5b801e56ddb",
+"hash": "a81ed659a824f145",
 "status": "unverified_discovery",
-"first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "7ea8b0deb24f",
+"url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbung_master/artikel_details_de_en_184064.de.jsp",
+"title": "Information and Communication Engineering (iCE) – TU Darmstadt",
+"uni": "I31512782",
+"uni_name": "Technische Universität Darmstadt",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering"
+],
+"intake_2027": true,
+"snippets": [
+"Winterpause: die Hotline ist vom 21.12.2026 bis zum 03.01.2027 geschlossen."
+],
+"summary": "Information and Communication Engineering lehrt theoretische Grundlagen, Modelle und Anwendungen der Informationsübertragung und -verarbeitung.",
+"facts": {},
+"hash": "5cb68ffc85267a52",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "b5d1f6f3e7e4",
@@ -8514,13 +8625,13 @@
 "hash": "ed0c6bfcb0a2cc5d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
-"id": "5a0e8a0fc1d2",
-"url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbung_master/artikel_details_de_en_277056.de.jsp",
-"title": "Aerospace Engineering – TU Darmstadt",
+"id": "a3b03e461af6",
+"url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbung_master/artikel_details_de_en_255424.de.jsp",
+"title": "Logistics and Supply Chain Management – TU Darmstadt",
 "uni": "I31512782",
 "uni_name": "Technische Universität Darmstadt",
 "country": "DE",
@@ -8529,19 +8640,19 @@
 "masters"
 ],
 "subjects": [
-"engineering"
+"business"
 ],
 "intake_2027": true,
 "snippets": [
 "Winterpause: die Hotline ist vom 21.12.2026 bis zum 03.01.2027 geschlossen."
 ],
-"summary": "Die Luft- und Raumfahrt ist ein stetig wachsendes Feld und damit ein global extrem wichtiger ökonomischer Faktor.",
+"summary": "Logistics and Supply Chain Management ist vor allem für Absolvent*innen von wirtschaftswissenschaftlichen Bachelorstudiengängen attraktiv, die in ihrem weiteren Studienverlauf den Schwerpunkt auf Logistik und Supply Chain Management legen möchten.",
 "facts": {},
-"hash": "492ef8a333d6c4b4",
+"hash": "ca9d54e950eb5cc6",
 "status": "unverified_discovery",
-"first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "06edaf872f79",
@@ -8566,34 +8677,8 @@
 "hash": "d59a43c61bd78c34",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
-},
-{
-"id": "8a2ce3997939",
-"url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbung_master/artikel_details_de_en_381568.de.jsp",
-"title": "Molecular and Cellular Biology – TU Darmstadt",
-"uni": "I31512782",
-"uni_name": "Technische Universität Darmstadt",
-"country": "DE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"life-sciences"
-],
-"intake_2027": true,
-"snippets": [
-"Winterpause: die Hotline ist vom 21.12.2026 bis zum 03.01.2027 geschlossen."
-],
-"summary": "Der englischsprachige Masterstudiengang Molecular and Cellular Biology vermittelt ein vertieftes Verständnis biologischer Prozesse auf molekularer Ebene.",
-"facts": {},
-"hash": "6bea749da6ebb617",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
 "id": "d9911194976f",
@@ -8622,7 +8707,7 @@
 "hash": "5fa1eee95e2b1fe2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -8797,17 +8882,18 @@
 "snippets": [
 "The curriculum starts in the middle of October each year, the orientation weeks usually start around October 1st.",
 "Selection process 2027:",
-"The orientation week commences on the 4th October 2027 (Festive HBRS Opening Ceremony: October 11th)."
+"The orientation week commences on the 4th October 2027 (Festive HBRS Opening Ceremony: October 11th).",
+"© 2019 - 2027 Medizinische Hochschule Hannover"
 ],
 "summary": "The international MD/PhD program “Molecular Medicine“ was founded in 2000. It combines a broad spectrum of research in the fields of immunology, infection biology, oncology and stem cell biology/differentiation, cell biology and genetics. The main aim of the program is to bridge basic sciences with ",
 "facts": {
 "duration": "Fluency in English is a basic requirement and can be proven with tests (TOEFL, IELTS, LANGUAGECERT etc.), statement that you are a native speaker, had English for at least 7 years at school or studies done in English."
 },
-"hash": "1f9a751a5fb9cff1",
+"hash": "abb24b32e7696501",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "de829e7f2c13",
@@ -8823,15 +8909,17 @@
 "subjects": [
 "life-sciences"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2019 - 2027 Medizinische Hochschule Hannover"
+],
 "summary": "Ausführliche Informationen zum Bewerbungs- und Zulassungsverfahren für den Masterstudiengang Biomedizin an der MHH.",
 "facts": {},
-"hash": "8f5a571885c13602",
+"hash": "328a4df349ac0066",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "82cc60861ac8",
@@ -8849,17 +8937,18 @@
 "snippets": [
 "Im Jahr 2027 findet der Kenntnistest am Mo., 26. Juli statt.",
 "Für die Bewerbungsphase zum Wintersemester 2027/28 wird es im Mai 2027 eine Online-Informationsveranstaltung für alle Studieninteressierten geben, bei der der allgemeine Aufbau und die Inhalte des Studiengangs vermittelt, sowie das Bewerbungsverfahren näher gebracht wird.",
-"Diese Infoveranstaltung wird am Mitte/Ende Juli 2027 stattfinden."
+"Diese Infoveranstaltung wird am Mitte/Ende Juli 2027 stattfinden.",
+"© 2019 - 2027 Medizinische Hochschule Hannover"
 ],
 "summary": "Ausführliche Informationen zum Bewerbungs- und Zulassungsverfahren für den Masterstudiengang Biomedizin an der MHH.",
 "facts": {
 "funding": "Nachweise über zusätzliche, freiwillige (Labor-) Praktika, Workshops, Stipendien, längere Auslandsaufenthalte, sonstige praktische Erfahrungen etc."
 },
-"hash": "70e101f3830352f2",
+"hash": "5e5d61b0c0a9b0c6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "f33a40edad2c",
@@ -8882,7 +8971,7 @@
 "hash": "3dff88c97b2bc253",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -8904,7 +8993,7 @@
 "hash": "709601d85cac1057",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -8928,7 +9017,7 @@
 "hash": "d3f12607f8abc073",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -8952,7 +9041,7 @@
 "hash": "b01649b923851051",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -8981,7 +9070,7 @@
 "hash": "d6e245631f803ecb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9305,7 +9394,7 @@
 "hash": "be6cfa1721092e76",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9330,7 +9419,7 @@
 "hash": "81fcce0630feb990",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9353,7 +9442,7 @@
 "hash": "e57205549bc28b13",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9380,7 +9469,7 @@
 "hash": "89c4bb32701d1529",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -9402,7 +9491,7 @@
 "hash": "7ba94df4a7881ad0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9424,7 +9513,7 @@
 "hash": "210d4b1a893f40a4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -9448,7 +9537,7 @@
 "hash": "88492a81ba583baa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -10684,17 +10773,19 @@
 "subjects": [
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 accadis | International Students, All rights reserved."
+],
 "summary": "Are you interested in economics and finance and have a strong affinity for topics such as capital markets, financial instruments, corporate finance and investment strategies? Do you have analytical skills, and are you looking for an in-depth and practical education in finance? Do you not only w",
 "facts": {
 "funding": "Performance-based Partial Scholarships for Enrolled Graduate Students"
 },
-"hash": "7915c38b48a55c56",
+"hash": "648ddf9c2e5a2572",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
-"last_changed": "2026-12-20T18:40:59+00:00"
+"last_checked": "2027-01-01T17:03:09+00:00",
+"last_changed": "2027-01-01T17:03:09+00:00"
 },
 {
 "id": "f07e3b6e5275",
@@ -10708,20 +10799,21 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [
 "Invitations for online applications will be posted by accadis Students Services in the accadis Student Portal in mid-September with a deadline of 31 October.",
-"The results of the selection process by the panel are usually available within 4 weeks after the deadline, and applicants are informed of the outcome shortly thereafter."
+"The results of the selection process by the panel are usually available within 4 weeks after the deadline, and applicants are informed of the outcome shortly thereafter.",
+"© 2027 accadis | International Students, All rights reserved."
 ],
 "summary": "accadis is happy to recognize exceptional academic performance. We therefore provide international Graduate students with the opportunity to apply for a performance-based partial scholarship on completion of their first academic year at accadis in a Masters degree program.&nbsp; Students will b",
 "facts": {
 "funding": "Performance-based Partial Scholarships for Enrolled Graduate Students"
 },
-"hash": "1337030959cd40a0",
+"hash": "b322bcdd26bdc594",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
-"last_changed": "2026-12-20T18:40:59+00:00"
+"last_checked": "2027-01-01T17:03:09+00:00",
+"last_changed": "2027-01-01T17:03:09+00:00"
 },
 {
 "id": "e517235255a1",
@@ -10737,18 +10829,20 @@
 "subjects": [
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 accadis | International Students, All rights reserved."
+],
 "summary": "After accadis Hochschule had broadcast an online ceremony into the living rooms of its graduates last year, the Managing Partners, Gerda Meinl-Kexel and Prof. Dr. Christoph Kexel, were pleased to return to their tradition this year. During the Graduation Ceremony on Friday, 29 October 2021 in t",
 "facts": {
 "duration": "Five years later, Dr.",
 "funding": "Without hesitation, Gerda Meinl-Kexel offered the bright and eager 16-year-old a scholarship to the accadis International School Bad Homburg."
 },
-"hash": "1314ca20a7571313",
+"hash": "a89d872bc7b2e000",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
-"last_changed": "2026-12-20T18:40:59+00:00"
+"last_checked": "2027-01-01T17:03:09+00:00",
+"last_changed": "2027-01-01T17:03:09+00:00"
 },
 {
 "id": "2f1013616183",
@@ -10762,15 +10856,17 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 accadis | International Students, All rights reserved."
+],
 "summary": "Online application: you can submit your documents using our online application form below",
 "facts": {},
-"hash": "5b2dc328c072a81a",
+"hash": "d4c7246dfaee2360",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
-"last_changed": "2026-12-20T18:40:59+00:00"
+"last_checked": "2027-01-01T17:03:09+00:00",
+"last_changed": "2027-01-01T17:03:09+00:00"
 },
 {
 "id": "ba509b44588a",
@@ -11384,7 +11480,7 @@
 "hash": "87d468716758a4f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11410,7 +11506,7 @@
 "hash": "5daae2e032086e5d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11444,7 +11540,7 @@
 "hash": "69229294ba753224",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -11471,7 +11567,7 @@
 "hash": "627873b6aa8ca3a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11505,7 +11601,7 @@
 "hash": "4fc98e7f3dc34293",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11531,7 +11627,7 @@
 "hash": "c00b8604f5720456",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -11557,7 +11653,7 @@
 "hash": "330ad71cd18fb76e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -13802,7 +13898,7 @@
 "hash": "ed005f3456ba840f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -13824,7 +13920,7 @@
 "hash": "1c82007ff43caec1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -13848,7 +13944,7 @@
 "hash": "ee40ed4c4c90022a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -14091,7 +14187,7 @@
 "hash": "9b81df1e03cddb98",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -14139,7 +14235,7 @@
 "hash": "5229004ebfcef17d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -14165,7 +14261,7 @@
 "hash": "3420110d9dea57a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T23:52:46+00:00"
 },
 {
@@ -14191,7 +14287,7 @@
 "hash": "db0f93f876f57177",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -14215,7 +14311,7 @@
 "hash": "af7facf11e07a89d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -14241,7 +14337,7 @@
 "hash": "1adaadcfbebdf4fc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -14267,7 +14363,7 @@
 "hash": "a7cab693618b5a27",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -14289,7 +14385,7 @@
 "hash": "3e53fde856298a20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -17263,7 +17359,7 @@
 "hash": "c0138e1a795378be",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -17285,7 +17381,7 @@
 "hash": "268dab5901870e17",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -17310,7 +17406,7 @@
 "hash": "3b833453485ceec1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -17332,7 +17428,7 @@
 "hash": "5c55200107018824",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -17522,7 +17618,7 @@
 "hash": "aa037eea283a56d9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -17549,7 +17645,7 @@
 "hash": "e242613bebed2c43",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -17575,7 +17671,7 @@
 "hash": "2cf6d3e185dda1b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -17869,7 +17965,7 @@
 "hash": "804ea218522fc726",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -17897,7 +17993,7 @@
 "hash": "6d463d96e133af01",
 "status": "unverified_discovery",
 "first_seen": "2026-12-29T12:50:51+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
@@ -17928,7 +18024,7 @@
 "hash": "6ad817fe9d222c54",
 "status": "unverified_discovery",
 "first_seen": "2026-12-29T12:50:51+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
@@ -18330,7 +18426,7 @@
 "hash": "1a01c4ac3add0a0d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -18355,7 +18451,7 @@
 "hash": "605081900597107c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -18381,7 +18477,7 @@
 "hash": "3d4a0289627293e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -18408,7 +18504,7 @@
 "hash": "743725376aea37c0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -18434,7 +18530,7 @@
 "hash": "f51c9211248ab17b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -18540,7 +18636,7 @@
 "hash": "aea9f97f4981d295",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18562,7 +18658,7 @@
 "hash": "af9dccc4c1dffe26",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -18591,7 +18687,7 @@
 "hash": "b6252a6dfb6c8669",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18618,7 +18714,7 @@
 "hash": "9a42390601e02cf0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -18645,7 +18741,7 @@
 "hash": "12e5c77788fe4004",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -18669,7 +18765,7 @@
 "hash": "e5f728aaec55799d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -19562,7 +19658,7 @@
 "hash": "257854ea28d5072a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -20300,7 +20396,7 @@
 "hash": "b9a588da20fe91af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -20322,7 +20418,7 @@
 "hash": "e992bbc342fda788",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -20344,7 +20440,7 @@
 "hash": "11072fdbec25559f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -20366,7 +20462,7 @@
 "hash": "90dfd2d25fc03098",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -20562,7 +20658,7 @@
 "hash": "004cef30c9971325",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -20591,7 +20687,7 @@
 "hash": "58d18498434f3bc5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -20619,7 +20715,7 @@
 "hash": "b7a997fe34f5b0e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -20646,7 +20742,7 @@
 "hash": "d4902f3fa5fc33c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -20674,7 +20770,7 @@
 "hash": "24263bedf36cc6db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -20700,7 +20796,7 @@
 "hash": "92bdc53c5a839595",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -21621,7 +21717,7 @@
 "hash": "d2e84430ed694bcf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -21650,7 +21746,7 @@
 "hash": "298c383b02a7983b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -21682,7 +21778,7 @@
 "hash": "b31526cb34b344d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -21713,7 +21809,7 @@
 "hash": "a62cb096d626e33e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -21743,7 +21839,7 @@
 "hash": "6f097696d39b133d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -21770,7 +21866,7 @@
 "hash": "5f72b1761f70e4e6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -23004,7 +23100,7 @@
 "hash": "a47902491212a4f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -24060,7 +24156,7 @@
 "hash": "77b34d3ae27e2421",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -24083,7 +24179,7 @@
 "hash": "399da7738088ced4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -24105,7 +24201,7 @@
 "hash": "a0cbf325b7c24776",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -24134,7 +24230,7 @@
 "hash": "4901a12231d129c9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -24812,7 +24908,7 @@
 "hash": "00bcb1b17bc9bb92",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -25216,7 +25312,7 @@
 "hash": "034087e8ecd494d8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -25755,35 +25851,6 @@
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "ec65f4c64f31",
-"url": "https://www.uni-trier.de/studium/bewerbung/deutsche-bewerber",
-"title": "Deutsche Bewerber:innen",
-"uni": "I89864525",
-"uni_name": "Universität Trier",
-"country": "DE",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Geplant ist die Öffnung des Bewerbungsportals nun für Dienstag, 05.01.2027.",
-"alle Bewerber*innen: 05.01.2026 - 15.01.2027",
-"deutsche und EU - Bewerber*innen: 05.01.2026 - 15.03.2027",
-"Nicht-EU Bewerber*innen: 05.01.2026 - 31.01.2027"
-],
-"summary": "Info für deutsche Bewerber:innen zur Online-Bewerbung an der Uni Trier für ein Studium (Bachelor, Master, Staatsexamen).",
-"facts": {
-"language": "Masters taught in English"
-},
-"hash": "b2f60a7b8dc5a2c8",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
 "id": "e839b6e198a4",
 "url": "https://www.uni-trier.de/studium/bewerbung/deutsche-bewerber/liste-dokumente-bewerbung",
 "title": "Dokumentenliste zur Bewerbung",
@@ -25802,7 +25869,7 @@
 "hash": "84bb11ff7300c498",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -25829,7 +25896,7 @@
 "hash": "3d8db8d25d91fbc0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -25850,11 +25917,11 @@
 "facts": {
 "funding": "In der Promotion greifen vielfältige verschiedene Finanzierungsformen, von denen eine Möglichkeit ist, sich auf Stipendien und Förderprogramme zu bewerben."
 },
-"hash": "d392ffe7442026c3",
+"hash": "fb5c6519f9674e27",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "64ddbe0a33b8",
@@ -26345,6 +26412,28 @@
 "last_changed": "2026-12-17T06:13:13+00:00"
 },
 {
+"id": "2e3ba8d396cd",
+"url": "https://www.uni-saarland.de/studium/bewerbung/master.html",
+"title": "Bewerbung für Masterstudiengänge – Universität des Saarlandes",
+"uni": "I91712215",
+"uni_name": "Saarland University",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Die Bewerbung in ein erstes oder ein höheres Fachsemester eines Masterstudiengangs erfolgt an der Universität des Saarlandes auf zwei Arten:",
+"facts": {},
+"hash": "c6dc8de8409f6298",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
 "id": "efb01cd2a96c",
 "url": "https://www2.uni-luebeck.de/forschen/promotion/fuer-promotionsinteressierte/finanzierung-einer-promotion",
 "title": "Finanzierung einer Promotion – Universität zu Lübeck",
@@ -26363,11 +26452,11 @@
 "funding": "Viele Promovierende finanzieren sich über eine Beschäftigung an der Universität oder über ein Stipendium.",
 "duration": "6 Jahre an der Universität beschäftigt werden können."
 },
-"hash": "ef10846bc2dfd8dc",
+"hash": "7d0f790ca4326fae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "45b63e6f5be2",
@@ -26387,11 +26476,11 @@
 "facts": {
 "funding": "Durch das CDSL werden Stipendien für Promotionen in der Sektion Medizin und in den MINT-Sektionen vergeben."
 },
-"hash": "c7240757bb7c84ca",
+"hash": "3a29216ff0a0a48b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "47ad094a7ef8",
@@ -26412,7 +26501,7 @@
 "hash": "8170f3538d423ff9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -26436,7 +26525,7 @@
 "hash": "cce22b65526bee84",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -26459,7 +26548,7 @@
 "hash": "5987a02a4099de2f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {

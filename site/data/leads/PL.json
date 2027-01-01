@@ -732,15 +732,17 @@
 "subjects": [
 "medicine"
 ],
-"intake_2027": false,
-"snippets": [],
-"summary": "The HEART of MEDICINE Beats Here Creating the future of medicine. Discover our latest research and join the journey into health science. News From Research to Society View All News Erasmus+ Program at Wroclaw Medical University ⋅ May 28, 2026 How can we recognize false health information? Why does m",
+"intake_2027": true,
+"snippets": [
+"according to THE WUR 2027."
+],
+"summary": "The HEART of MEDICINE Beats Here Creating the future of medicine. Discover our latest research and join the journey into health science. News From Research to Society View All News We now publish four scientific journals We now publish four scientific journals ⋅ December 28, 2026 How is artificial i",
 "facts": {},
-"hash": "45797f964e5eb545",
+"hash": "d6582d91d985a404",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-29T12:54:10+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "e45397495267",
@@ -1054,7 +1056,7 @@
 "hash": "19f29992e44f83aa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-29T03:16:08+00:00"
 },
 {
@@ -1530,7 +1532,7 @@
 "hash": "abfbd69ee0cdc662",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1555,11 +1557,11 @@
 "funding": "scholarship support for international doctoral candidates and those preparing their doctoral dissertations under the joint supervision of two universities (cotutelle);",
 "duration": "The “PhD@UW” project will beginon 1st January 2027 and run for three years."
 },
-"hash": "73340fcf321170fa",
+"hash": "a49e6c23ab6d0e49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-29T12:54:10+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "25e06f74be91",
@@ -1584,8 +1586,157 @@
 "hash": "7145b0ced11e379d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "d21b279f226f",
+"url": "https://amu.edu.pl/doktoranci/doktoranci-archiwum/przewodnik-doktoranta/rekrutacja/recruitment-20212022/additional-recruitment-to-doctoral-schools",
+"title": "Additional recruitment to doctoral schools – Uniwersytet im. Adama Mickiewicza w Poznaniu",
+"uni": "I59411706",
+"uni_name": "Adam Mickiewicz University in Poznań",
+"country": "PL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Uniwersytet im. Adama Mickiewicza w Poznaniu (UAM) – jeden z najlepszych polskich uniwersytetów, oferujący studia I, II i III stopnia oraz studia podyplomowe.",
+"facts": {},
+"hash": "4cd25a89a60c3d6d",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "00da93e7b3b6",
+"url": "https://amu.edu.pl/doktoranci/doktoranci-archiwum/przewodnik-doktoranta/rekrutacja/recruitment-20212022/admission-rules",
+"title": "Admission rules – Uniwersytet im. Adama Mickiewicza w Poznaniu",
+"uni": "I59411706",
+"uni_name": "Adam Mickiewicz University in Poznań",
+"country": "PL",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Uniwersytet im. Adama Mickiewicza w Poznaniu (UAM) – jeden z najlepszych polskich uniwersytetów, oferujący studia I, II i III stopnia oraz studia podyplomowe.",
+"facts": {
+"duration": "the grade awarded to the candidate upon completion of the second cycle studies or single cycle five year master’s studies (entered into the candidate’s diploma), maximum 10 points;"
+},
+"hash": "423999cacae8a8eb",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "d3f40a282e21",
+"url": "https://amu.edu.pl/doktoranci/doktoranci-archiwum/przewodnik-doktoranta/rekrutacja/recruitment-20212022/limit-of-places-to-doctoral-schools",
+"title": "Limit of places to doctoral schools – Uniwersytet im. Adama Mickiewicza w Poznaniu",
+"uni": "I59411706",
+"uni_name": "Adam Mickiewicz University in Poznań",
+"country": "PL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Uniwersytet im. Adama Mickiewicza w Poznaniu (UAM) – jeden z najlepszych polskich uniwersytetów, oferujący studia I, II i III stopnia oraz studia podyplomowe.",
+"facts": {},
+"hash": "e7845d184ea52ea6",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "26865860e551",
+"url": "https://amu.edu.pl/doktoranci/doktoranci-archiwum/przewodnik-doktoranta/rekrutacja/recruitment-20212022/mode-and-timetable-of-admission-to-particular-doctoral-schools",
+"title": "Mode and timetable of admission to particular doctoral schools – Uniwersytet im. Adama Mickiewicza w Poznaniu",
+"uni": "I59411706",
+"uni_name": "Adam Mickiewicz University in Poznań",
+"country": "PL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Uniwersytet im. Adama Mickiewicza w Poznaniu (UAM) – jeden z najlepszych polskich uniwersytetów, oferujący studia I, II i III stopnia oraz studia podyplomowe.",
+"facts": {},
+"hash": "30a26c8d1d8b35f0",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "9a443b376585",
+"url": "https://amu.edu.pl/doktoranci/doktoranci-archiwum/przewodnik-doktoranta/rekrutacja/recruitment-20212022/scholarships",
+"title": "Uniwersytet im. Adama Mickiewicza w Poznaniu",
+"uni": "I59411706",
+"uni_name": "Adam Mickiewicz University in Poznań",
+"country": "PL",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Uniwersytet im. Adama Mickiewicza w Poznaniu (UAM) – jeden z najlepszych polskich uniwersytetów, oferujący studia I, II i III stopnia oraz studia podyplomowe.",
+"facts": {
+"duration": "During four years of studies, each doctoral student receives a scholarship in the amount of PLN 2371,70 for the first two years of studies (before the mid-term evaluation) and PLN 3653,70 in the following two years after the mid-term evaluation.",
+"funding": "During four years of studies, each doctoral student receives a scholarship in the amount of PLN 2371,70 for the first two years of studies (before the mid-term evaluation) and PLN 3653,70 in the following two years after the mid-term evaluation."
+},
+"hash": "26e676f97b73fe88",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "7e235b5203c4",
+"url": "https://amu.edu.pl/doktoranci/doktoranci-archiwum/przewodnik-doktoranta/rekrutacja/recruitment-20212022/the-membership-of-the-admission-committee-in-the-academic-year-20212022",
+"title": "The membership of the admission committee in the academic year 2021/2022 – Uniwersytet im. Adama Mickiewicza w Poznaniu",
+"uni": "I59411706",
+"uni_name": "Adam Mickiewicz University in Poznań",
+"country": "PL",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Uniwersytet im. Adama Mickiewicza w Poznaniu (UAM) – jeden z najlepszych polskich uniwersytetów, oferujący studia I, II i III stopnia oraz studia podyplomowe.",
+"facts": {},
+"hash": "537ef9c3cc795c28",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "ee866a6345c7",

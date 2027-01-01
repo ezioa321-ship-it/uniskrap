@@ -128,6 +128,30 @@
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
+"id": "880f0cab9918",
+"url": "https://edoctorado.ucm.es/",
+"title": "UCM-Escuela de Doctorado",
+"uni": "I121748325",
+"uni_name": "Universidad Complutense de Madrid",
+"country": "ES",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Admisión a estudios de Doctorado 2026-2027"
+],
+"summary": "Universidad Complutense de Madrid. Educación Universitaria. Grados, máster, doctorados.",
+"facts": {},
+"hash": "6e1768e71133f846",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
 "id": "d72fe8bcecde",
 "url": "https://edoctorado.ucm.es/matriculadoctorado",
 "title": "Matrícula de Doctorado – Escuela de Doctorado",
@@ -148,31 +172,7 @@
 "hash": "2be7b22b601d4e39",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "20e353a4c159",
-"url": "https://www.ucm.es/master-1",
-"title": "Máster",
-"uni": "I121748325",
-"uni_name": "Universidad Complutense de Madrid",
-"country": "ES",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "La mayor universidad presencial de España, con la mejor oferta educativa. En Madrid, rodeada de zonas verdes y con una intensa vida cultural y deportiva.",
-"facts": {
-"funding": "BECAS Y AYUDAS AL ESTUDIO CONVOCADAS POR LA UCM"
-},
-"hash": "e25821c22939d6d0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -395,11 +395,11 @@
 ],
 "summary": "Una tesis de la ULL desarrolla nuevas estrategias químicas para tratar de forma selectiva el cáncer de colon",
 "facts": {},
-"hash": "a6510e224c64ea4a",
+"hash": "2b8a63264d176638",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "c7af99347c8f",
@@ -421,11 +421,11 @@
 ],
 "summary": "OFERTA DE MÁSTERES Y POSGRADOS UNIVERSITARIOS CURSO 2026-2027 Másteres Universitarios NOTIFICACIONES. NUEVA OFERTA DE PLAZAS VACANTES SOLICITUD DE ADMISIÓN EXTRAORDINARIA CONSULTAR LAS LISTAS DE ADJUDICACIÓN MATRÍCULA Listado de Másteres Criterios de acceso y admisión Solicitud de admisión Matrícula",
 "facts": {},
-"hash": "c7b703bd5bdd0ac4",
+"hash": "0ff41b5ed4b9318e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "ac56927da31e",
@@ -453,8 +453,41 @@
 "hash": "bb5a4533a1e65a22",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "0b649b625a9e",
+"url": "https://www.uv.es/uvmasters",
+"title": "Màsters",
+"uni": "I16097986",
+"uni_name": "Universitat de València",
+"country": "ES",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"social-sciences",
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Termini de presentació de sol·licituds: del 15 de gener al 15 de març de 2027.",
+"Candidates must hold this qualification before the start date of the Master’s Degree.",
+"Candidates must have obtained a university degree in Psychology, or a similar degree that, in the opinion of the Admission Commission, meets similar levels (at least 70 ECTS credits in Psychology and 30 ECTS in Research Methods and Statistics), prior to the start date of the Master’s Degree."
+],
+"summary": "La UV, fundada en 1499, és una de les universitats més antigues d'Espanya. És una universitat pública, moderna i innovadora orientada a la docència i a la investigació en quasi tots els àmbits del saber",
+"facts": {
+"duration": "La comissió acadèmica del màster indicarà per a cada estudiant quines assignatures (corresponents als futurs graus o actuals llicenciatures/enginyeries) haurà de cursar com a mòduls d’anivellació fins a un màxim de 12 ECTS.",
+"funding": "Beca Colaboració: 0,5"
+},
+"hash": "4dcd8b7b0eece5f5",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "e358c323c237",
@@ -476,11 +509,11 @@
 ],
 "summary": "Convocatoria de ayudas para la atracción de talento a másteres universitarios de la EHU (2026/2027)",
 "facts": {},
-"hash": "b98e45f227f765ca",
+"hash": "28cb0a39066196bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-23T19:15:13+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "d3c332a60cf9",
@@ -504,7 +537,7 @@
 "hash": "93adfd6c0a0bffc9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -526,7 +559,7 @@
 "hash": "5eef7b95590a7b70",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -548,7 +581,7 @@
 "hash": "11a7869448564f74",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -570,7 +603,7 @@
 "hash": "2dae71489ebeb2b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -602,7 +635,7 @@
 "hash": "71e7bffbcc102fae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -624,7 +657,7 @@
 "hash": "48678633e60f082f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -654,7 +687,7 @@
 "hash": "4b7c2be9a48ce979",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -678,7 +711,7 @@
 "hash": "43baa0054e098b34",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1092,7 +1125,7 @@
 "hash": "59e24b68dc5f36ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -1116,7 +1149,7 @@
 "hash": "7f7c6ba61ec4ad37",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -1138,7 +1171,7 @@
 "hash": "a64aa418952912eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1160,7 +1193,7 @@
 "hash": "a64aa418952912eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1184,7 +1217,7 @@
 "hash": "a6f10bb97202f622",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1208,7 +1241,7 @@
 "hash": "22547a0b3ecd8fee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3045,7 +3078,7 @@
 "hash": "3cd93395cafae99c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -3072,7 +3105,7 @@
 "hash": "2b086207fb47a244",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -3098,11 +3131,11 @@
 ],
 "summary": "For the 2027-2028 academic year, IRB Barcelona is offering up to 16 PhD fellowships for young scientists from the national and international community who wish to undertake a...",
 "facts": {},
-"hash": "984b2ace009f97bb",
+"hash": "86fe85155aaf12c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
-"last_changed": "2026-12-26T06:15:06+00:00"
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "830b568df0bb",
@@ -3133,7 +3166,7 @@
 "hash": "8f5c404a0a654703",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -3155,7 +3188,7 @@
 "hash": "20e22916d587c5e8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -7109,7 +7142,7 @@
 "hash": "b13a3de91e405959",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7133,7 +7166,7 @@
 "hash": "b13a3de91e405959",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7224,7 +7257,7 @@
 "hash": "0bfc9f06825ec263",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7247,7 +7280,7 @@
 "hash": "6169345b1e932ad4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7271,7 +7304,7 @@
 "hash": "24188679a7602ff0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7297,7 +7330,7 @@
 "hash": "e230e2e724122a77",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7326,7 +7359,7 @@
 "hash": "e8ae39b1e5b75d17",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7619,7 +7652,7 @@
 "hash": "b2c5ea1c80dc8d81",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7648,7 +7681,7 @@
 "hash": "7b61cd99c1d6d3a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -7670,7 +7703,7 @@
 "hash": "422afb2aa5ce5628",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7694,7 +7727,7 @@
 "hash": "3d82efc1fe725e07",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -7718,7 +7751,7 @@
 "hash": "1325e8e83518db26",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -7746,8 +7779,38 @@
 "hash": "cbb270cac6e350b4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
+},
+{
+"id": "3b1e0466ee14",
+"url": "https://www.unav.edu/investigacion/escuela-de-doctorado",
+"title": "Escuela de Doctorado. Universidad de Navarra",
+"uni": "I88155538",
+"uni_name": "Universidad de Navarra",
+"country": "ES",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"El plazo de solicitud de admisión para el curso académico 2026-2027(1 septiembre 2026 a 31 agosto 2027) está abierto hasta el 31 de enero de 2027. Algunos programas de doctorado como el de Enfermería, Medicina Aplicada y Biomedicina, Educación y Psicología, Gobierno y Cultura de las Org.",
+"Convocatoria de ayudas para estudios de doctorado 2026-2027 || Estado: CERRADA",
+"Asociación Española contra el Cáncer - Ayuda : Talento Predoctoral AECC 2027 || Estado: CERRADA",
+"Programa de ayudas estrategia 25/30. Curso 2026-2027 || Estado: CERRADA"
+],
+"summary": "La Escuela de Doctorado coordina, planifica y hace seguimiento de los programas de doctorado de la Universidad.",
+"facts": {
+"duration": "Dedicación a tiempo parcial: dispondrá de un plazo de 5 años, prorrogable por dos años y excepcionalmente un tercer año con el informe favorable de la Comisión académica y Junta directiva responsable.",
+"funding": "Fundación La Caixa - Becas de posgrado en el Extranjero."
+},
+"hash": "2be32ee3813a57ad",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "b8b4ffc7f1f5",
@@ -8066,7 +8129,7 @@
 "hash": "cdda42ec6e3f379e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {

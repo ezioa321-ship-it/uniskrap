@@ -540,7 +540,7 @@
 "hash": "794a6d054c9a9044",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -562,7 +562,7 @@
 "hash": "9ffa8ccc7d1411eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-23T19:15:13+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-23T19:15:13+00:00"
 },
 {
@@ -589,7 +589,7 @@
 "hash": "61df6a4192ba6c53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -611,7 +611,7 @@
 "hash": "f1fa09cc227b234b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -945,7 +945,7 @@
 "hash": "1530fe7cefa91151",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -967,7 +967,7 @@
 "hash": "779c3d70ea5a83ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T00:18:31+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
@@ -994,7 +994,7 @@
 "hash": "66ebfca010a3b11a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T00:18:31+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T00:18:31+00:00"
 },
 {
@@ -1024,8 +1024,64 @@
 "hash": "631d6f8b6851d4cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "0a32b60c10ea",
+"url": "https://www.sharjah.ac.ae/Admissions/Doctoral-PhD-Degree",
+"title": "Doctoral (PhD) Degree",
+"uni": "I29891158",
+"uni_name": "University of Sharjah",
+"country": "AE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities",
+"medicine",
+"law",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [
+"Students must submit their scholarship applications directly to the sponsoring entity during the specified application period.",
+"Applicants nominated for admission are required to reserve their seat by paying AED 12,000 within the specified deadline.",
+"Pay any remaining tuition fees within the specified deadline and in accordance with the University's financial regulations and payment instructions."
+],
+"summary": "Explore the available Doctoral programs across our colleges and select a college to view the programs and specializations offered.",
+"facts": {
+"funding": "04Explore Scholarships and Benefits",
+"language": "Applicants to Doctoral programs taught in English must obtain one of the following minimum scores:"
+},
+"hash": "ea6c726c09db4f42",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
+},
+{
+"id": "507084dd84ca",
+"url": "https://www.sharjah.ac.ae/ar/Admissions/Doctoral-PhD-Degree",
+"title": "درجة الدكتوراه",
+"uni": "I29891158",
+"uni_name": "University of Sharjah",
+"country": "AE",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "تعرّف على برامج الدكتوراه المقدمة في مختلف الكليات، واختر الكلية لاستعراض البرامج والتخصصات المتاحة.",
+"facts": {},
+"hash": "44f1bf751de7c92f",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T16:58:35+00:00",
+"last_checked": "2027-01-01T16:58:35+00:00",
+"last_changed": "2027-01-01T16:58:35+00:00"
 },
 {
 "id": "553f177428e7",
@@ -1675,7 +1731,7 @@
 "hash": "b0fd8fe87947f6f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1707,7 +1763,7 @@
 "hash": "461ad7340c6f4bb1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1728,20 +1784,20 @@
 ],
 "intake_2027": true,
 "snippets": [
+"MAIB: September 2027 Fee Structure",
 "September 2027 Intake",
 "Year 1 (2027-28)",
-"March 2027 Intake",
-"January 15, 2027"
+"March 2027 Intake"
 ],
 "summary": "Find 2027 fee details for the Master of AI in Business at SP Jain Global, including tuition, insurance, visa fees and payment deadlines in Dubai or Sydney.",
 "facts": {
 "duration": "Total Fees for 2 Years"
 },
-"hash": "09124dd86c123d2c",
+"hash": "718ff8c18e2c0628",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
-"last_changed": "2026-12-18T05:41:42+00:00"
+"last_checked": "2027-01-01T17:03:09+00:00",
+"last_changed": "2027-01-01T17:03:09+00:00"
 },
 {
 "id": "5bacb71a7ef8",
@@ -1768,7 +1824,7 @@
 "hash": "cadccbd17e733363",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1797,7 +1853,7 @@
 "hash": "b096df848167aa4f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1824,7 +1880,7 @@
 "hash": "8974dcc78fe46dba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1848,7 +1904,7 @@
 "hash": "c2797782b87581f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -1876,7 +1932,7 @@
 "hash": "4b081fb95e84cfb4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -1902,7 +1958,7 @@
 "hash": "6204569ca3c583fe",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -1927,7 +1983,7 @@
 "hash": "4757b35e1134df05",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T06:11:41+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-26T06:11:41+00:00"
 },
 {
@@ -1957,7 +2013,7 @@
 "hash": "1cb095153a3b61a7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -1987,7 +2043,7 @@
 "hash": "9c349ddb3ef1b74e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
@@ -2017,7 +2073,7 @@
 "hash": "e7268ae51d611777",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-23T19:18:42+00:00"
 },
 {
