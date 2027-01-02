@@ -1,5 +1,106 @@
 [
 {
+"id": "8c0e08fe7c4f",
+"url": "https://admissions.ucc.edu.gh/how-to-apply",
+"title": "How to Apply",
+"uni": "I133771110",
+"uni_name": "University of Cape Coast",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Applications for 2026/2027 are closed.",
+"For 2026/2027 a voucher cost GHS 220 to GHS 450, by admission.",
+"See the 2026/2027 notices"
+],
+"summary": "How to apply to the University of Cape Coast in four steps: choose a programme, buy a voucher, fill in the form online and check your admission status.",
+"facts": {},
+"hash": "1e21ed3c51701dd5",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "4fc2b3cf5de7",
+"url": "https://admissions.ucc.edu.gh/programmes/doctorate",
+"title": "Doctorate programmes",
+"uni": "I133771110",
+"uni_name": "University of Cape Coast",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"agriculture",
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Doctoral programmes at the University of Cape Coast: PhD study by department, with entry requirements, supervision and duration.",
+"facts": {
+"duration": "Doctorate · 3 years · Regular"
+},
+"hash": "fd2c67cd9d26a24d",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "b5567020da5a",
+"url": "https://admissions.ucc.edu.gh/programmes/masters",
+"title": "Masters programmes",
+"uni": "I133771110",
+"uni_name": "University of Cape Coast",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Master's programmes at the University of Cape Coast — taught and research routes, entry requirements, duration and study mode.",
+"facts": {},
+"hash": "10edca440a475fbf",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "2a0b722b6f1b",
+"url": "https://admissions.ucc.edu.gh/programmes/postgraduate",
+"title": "Postgraduate programmes",
+"uni": "I133771110",
+"uni_name": "University of Cape Coast",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [],
+"summary": "Postgraduate study at the University of Cape Coast: master's, MPhil and doctoral programmes, with entry requirements and how to apply.",
+"facts": {},
+"hash": "f6d5128c6e10586b",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
 "id": "6b9131052769",
 "url": "https://www.ug.edu.gh/academics/graduate-study",
 "title": "The School of Graduate Studies",
@@ -2069,7 +2170,7 @@
 "hash": "adc648363711455f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -2094,7 +2195,7 @@
 "hash": "ad99ce46600e0a75",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -4044,7 +4145,7 @@
 "hash": "32e7fe592ed53ab9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4068,7 +4169,7 @@
 "hash": "c67e73c091562d17",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4141,15 +4242,17 @@
 "humanitarian",
 "agriculture"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 University for Development Studies"
+],
 "summary": "How to Apply - University for Development Studies (UDS)",
 "facts": {},
-"hash": "890e2289303332a8",
+"hash": "bc8be9f4cb4e47d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "7416f1032def",
@@ -4166,15 +4269,17 @@
 "medicine",
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 University for Development Studies"
+],
 "summary": "Admissions Cut-Off Points - University for Development Studies (UDS)",
 "facts": {},
-"hash": "d7d78762e52cc04d",
+"hash": "0a404503e5143c96",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "5586494c59d6",
@@ -4193,15 +4298,17 @@
 "physical-sciences",
 "humanitarian"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 University for Development Studies"
+],
 "summary": "General Entry Requirements - University for Development Studies (UDS)",
 "facts": {},
-"hash": "383618ae92fa7ea1",
+"hash": "a646d6019b4d21dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "698e927cda1c",
@@ -4231,11 +4338,11 @@
 "facts": {
 "duration": "16 months (i.e., one academic year, one trimester), MPhil."
 },
-"hash": "430d0e4187487219",
+"hash": "0fb82bce32ec6f4a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-26T19:11:36+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "08e976ba9684",
@@ -4255,17 +4362,18 @@
 ],
 "intake_2027": true,
 "snippets": [
-"2026/2027 Level 100 Health Screening and Procedure"
+"2026/2027 Level 100 Health Screening and Procedure",
+"© 2027 University for Development Studies"
 ],
 "summary": "University News and Bulletin - University for Development Studies",
 "facts": {
 "funding": "UDS and Indian High Commissioner Discuss Scholarships and Joint Research"
 },
-"hash": "5b48547183817249",
+"hash": "7d59d44079a97e67",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-26T19:11:36+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "360093f468ba",
@@ -4284,17 +4392,19 @@
 "medicine",
 "humanitarian"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 University for Development Studies"
+],
 "summary": "University News and Bulletin - University for Development Studies",
 "facts": {
 "funding": "UDS and Indian High Commissioner Discuss Scholarships and Joint Research"
 },
-"hash": "5f0347f889e87802",
+"hash": "c76b205277641b4e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-26T19:11:36+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "21e468e3671b",
@@ -4311,15 +4421,17 @@
 "medicine",
 "humanitarian"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 University for Development Studies"
+],
 "summary": "International applicants seeking admission to the University for Development Studies may submit their applications through the University’s online admissions portal.",
 "facts": {},
-"hash": "c2f8377a6f38745d",
+"hash": "d6481abf4cc75bbf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "644f204200cc",

@@ -212,7 +212,7 @@
 "hash": "22b10cc299da37ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -956,7 +956,7 @@
 "hash": "a54d45ceb8402c8b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -982,7 +982,7 @@
 "hash": "a689abadf76ba07c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -1592,7 +1592,7 @@
 "hash": "9db810d87c3816f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1625,7 +1625,7 @@
 "hash": "f288b262d6a176e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T12:09:50+00:00"
 },
 {
@@ -1654,7 +1654,7 @@
 "hash": "7d537ff5c1182c87",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -1683,8 +1683,37 @@
 "hash": "63138c7be6483bc1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
+},
+{
+"id": "a73e6fc2a759",
+"url": "https://www.xmu.edu.my/postgraduate-programmes",
+"title": "Postgraduate Programmes",
+"uni": "I4210134189",
+"uni_name": "Xiamen University Malaysia",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"engineering",
+"business",
+"physical-sciences",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "At Xiamen University Malaysia (XMUM), students can advance their academic and professional journey through a wide range of thoughtfully designed postgraduate programmes, including Master’s and PhD degrees across a broad range of disciplines.",
+"facts": {
+"funding": "Scholarship & Grant Form (if applicable)"
+},
+"hash": "b8d98cd89af45750",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "24083efee061",
@@ -2592,7 +2621,7 @@
 "hash": "b388aa843cc4fb7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
@@ -2622,7 +2651,7 @@
 "hash": "d280133acae7a157",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
 },
 {
@@ -2652,38 +2681,8 @@
 "hash": "f504a3f72382cd0c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "560b679a8dac",
-"url": "https://mila.edu.my/mila-foon-yew-excellence-scholarship",
-"title": "MILA Foon Yew Excellence Scholarship",
-"uni": "I4403386478",
-"uni_name": "MILA University",
-"country": "MY",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"engineering",
-"computer-science",
-"biotechnology"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Honouring Excellence. Empowering Future Leaders.",
-"facts": {
-"funding": "MILA Foon Yew Excellence Scholarship",
-"duration": "Our 1-year Foundation equips students with essential academic knowledge and hands-on skills, laying a strong groundwork for high-demand degrees in Business, Engineering, and Biotechnology."
-},
-"hash": "9be8807aa590e03f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
-"last_changed": "2026-12-25T14:13:37+00:00"
 },
 {
 "id": "15b383f0985b",
@@ -2712,7 +2711,7 @@
 "hash": "1023a9b71485151b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T23:53:25+00:00",
-"last_checked": "2026-12-29T03:16:08+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-29T03:16:08+00:00"
 },
 {
@@ -2728,9 +2727,9 @@
 ],
 "subjects": [
 "business",
-"humanities",
 "computer-science",
-"social-sciences"
+"humanities",
+"engineering"
 ],
 "intake_2027": true,
 "snippets": [
@@ -2741,11 +2740,11 @@
 "duration": "Full Time: 2 – 4 years",
 "funding": "Postgraduate students are not eligible for AIU scholarships"
 },
-"hash": "b72a0e47201e8f29",
+"hash": "0e1f3a5055db6762",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-30T02:58:09+00:00"
+"last_checked": "2027-01-02T06:51:08+00:00",
+"last_changed": "2027-01-02T06:51:08+00:00"
 },
 {
 "id": "0a00c9061cee",
@@ -3286,7 +3285,7 @@
 "hash": "16d8969f7992f062",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -3636,7 +3635,7 @@
 "hash": "ee8a7019a64f6bf4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -4692,7 +4691,7 @@
 "hash": "3831a2f17f46d31d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4720,7 +4719,7 @@
 "hash": "1142537da6d9fc79",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4749,7 +4748,7 @@
 "hash": "911dff71f76fd7e5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4779,7 +4778,7 @@
 "hash": "a730a14e92a1de87",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4806,7 +4805,7 @@
 "hash": "4359f3e7738b3453",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4833,7 +4832,7 @@
 "hash": "b62660bf541e61c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -4860,7 +4859,7 @@
 "hash": "3dbfd5100eab28cd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -5161,7 +5160,7 @@
 "hash": "1058aedbe9bc629f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -5186,7 +5185,7 @@
 "hash": "3670785c707995db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -5210,7 +5209,7 @@
 "hash": "3670785c707995db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -5234,7 +5233,7 @@
 "hash": "3670785c707995db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -5258,7 +5257,7 @@
 "hash": "3670785c707995db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -5282,7 +5281,7 @@
 "hash": "3670785c707995db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -5306,11 +5305,11 @@
 "snippets": [],
 "summary": "Home Dive into your postgrade journey online, right here! For details & application, CLICK your prefered programme below: Master & PhD Programmes Master (Coursework) Master of Business Administration Master of Business Administration (Entrepreneurship) Master of Public Health Master of Science in Pu",
 "facts": {},
-"hash": "eafd5763e018596f",
+"hash": "93512a7ed750fbe8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "ac83fb83df66",
@@ -5386,7 +5385,7 @@
 "hash": "bc325e7c114186f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -5408,7 +5407,7 @@
 "hash": "22c5129cebbc253b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -5430,7 +5429,7 @@
 "hash": "612e08734b22f096",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -5457,7 +5456,7 @@
 "hash": "a491e2b816974e18",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5484,7 +5483,7 @@
 "hash": "d93e01b707b91377",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5511,7 +5510,7 @@
 "hash": "24ef4a0a31e27721",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5539,7 +5538,7 @@
 "hash": "46f5470c6a62ccfb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5569,7 +5568,7 @@
 "hash": "73759cab2bceb6eb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5597,7 +5596,7 @@
 "hash": "a7b5c988008db564",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5626,7 +5625,7 @@
 "hash": "ec102a6f4ca018e3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -5653,7 +5652,7 @@
 "hash": "c328198dbd74ebbd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {

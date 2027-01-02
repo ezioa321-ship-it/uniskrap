@@ -25,7 +25,7 @@
 "hash": "09d32860599e3dbf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -47,8 +47,35 @@
 "hash": "fdcda9d6437968ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
+},
+{
+"id": "b06af03fac53",
+"url": "https://usj.edu.lb/e-doors/masters",
+"title": "homepage – e-doors master",
+"uni": "I184679254",
+"uni_name": "Saint Joseph University",
+"country": "LB",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"computer-science"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Master en relations islamo-chrétiennes (Arabe) - الماستر في العلاقات الإسلاميّة -المسيحيّة",
+"facts": {
+"funding": "Aides financières et bourses"
+},
+"hash": "0aae136637a5553c",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "d4419f8e1495",
@@ -69,7 +96,7 @@
 "hash": "e8b7e8dd7c822d07",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -91,34 +118,7 @@
 "hash": "8148008bd0ab93a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "140bb59d67f0",
-"url": "https://usj.edu.lb/fr/e-doors/masters",
-"title": "homepage – e-doors master",
-"uni": "I184679254",
-"uni_name": "Saint Joseph University",
-"country": "LB",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business",
-"computer-science"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Master en relations islamo-chrétiennes (Arabe) - الماستر في العلاقات الإسلاميّة -المسيحيّة",
-"facts": {
-"funding": "Aides financières et bourses"
-},
-"hash": "0aae136637a5553c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -141,7 +141,7 @@
 "hash": "034b5827657dcba0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -544,7 +544,7 @@
 "hash": "74b7e31fecef636d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -570,7 +570,7 @@
 "hash": "0bf9fbbf47d5a534",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -594,7 +594,7 @@
 "hash": "0b99a568a1733701",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -619,7 +619,7 @@
 "hash": "0339223fb8fa4503",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -646,7 +646,7 @@
 "hash": "5bb91b10a40b63a8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -672,7 +672,7 @@
 "hash": "0f4e490fed580e3b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T19:06:29+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-26T19:06:29+00:00"
 },
 {
@@ -694,7 +694,7 @@
 "hash": "cb6075a0d3fe9f17",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T19:06:29+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-26T19:06:29+00:00"
 },
 {

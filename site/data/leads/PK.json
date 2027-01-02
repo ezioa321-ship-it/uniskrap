@@ -364,7 +364,7 @@
 "hash": "53e3480a5bad6ed1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T12:09:50+00:00"
 },
 {
@@ -946,7 +946,7 @@
 "hash": "d02bdb5fa541326f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2001,15 +2001,16 @@
 ],
 "intake_2027": true,
 "snippets": [
+"Iqra University Convocation 2026•Registration extended until 06 January 2027✕",
 "Admission Open Spring 2027"
 ],
 "summary": "Advance your career with our Graduate Programs — combining advanced theory, real-world application, and global perspectives to help you lead innovation and make a lasting impact in your field.",
 "facts": {},
-"hash": "9c158e262aab6636",
+"hash": "dd2e2f20b3c39c03",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "d2b28dc37244",
@@ -2027,10 +2028,11 @@
 "business",
 "medicine",
 "physical-sciences",
-"computer-science"
+"engineering"
 ],
 "intake_2027": true,
 "snippets": [
+"Iqra University Convocation 2026•Registration extended until 06 January 2027✕",
 "Admission Open Spring 2027",
 "The following documents must be submitted before enrollment:",
 "A credit transfer form must be submitted by students detailing course work completed."
@@ -2038,13 +2040,13 @@
 "summary": "Apply onlineSeven steps on admissions.iqra.edu.pk, start to admit card.How to apply →",
 "facts": {
 "funding": "ScholarshipsMerit and need-based support for eligible students.View scholarships →",
-"duration": "Four-Year Bachelor’s Programs (BBA-H / BS Accounting & Finance / BS Finance & Technology / Bs Aviation )"
+"duration": "Four-Year Bachelor’s Programs"
 },
-"hash": "bb7783a3a034a483",
+"hash": "51fee51d41aea059",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "4685c1274f4d",
@@ -2058,15 +2060,115 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"Iqra University Convocation 2026•Registration extended until 06 January 2027✕"
+],
 "summary": "IQRA University Alumni Fellowship Dinner was an evening to remember, where luminaries from various fields, including our distinguished alumni graced us with their presence.",
 "facts": {},
-"hash": "eaf4e8e2f78f7a58",
+"hash": "edb779ecf0c97796",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "f904848c9c59",
+"url": "https://iqra.edu.pk/degree/graduate-program",
+"title": "Graduate Program",
+"uni": "I188771183",
+"uni_name": "Iqra University",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Iqra University Convocation 2026•Registration extended until 06 January 2027✕"
+],
+"summary": "Iqra University offers a prestigious array of graduate programs designed to elevate expertise and drive career advancement.",
+"facts": {},
+"hash": "290aa7cc61e7d78b",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "407614fbb87d",
+"url": "https://iqra.edu.pk/degree/post-graduate-program",
+"title": "Post Graduate Program",
+"uni": "I188771183",
+"uni_name": "Iqra University",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Iqra University Convocation 2026•Registration extended until 06 January 2027✕"
+],
+"summary": "At Iqra University, we understand the importance of staying ahead in a rapidly changing world.",
+"facts": {},
+"hash": "54732c61396ded3c",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "4d9fb7246971",
+"url": "https://iqra.edu.pk/degree/under-graduate-program",
+"title": "Under Graduate Program",
+"uni": "I188771183",
+"uni_name": "Iqra University",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Iqra University Convocation 2026•Registration extended until 06 January 2027✕"
+],
+"summary": "At Iqra University, we offer a wide array of dynamic undergraduate programs tailored to meet the evolving needs of the modern workforce.",
+"facts": {},
+"hash": "5cfe684dfe57ef6c",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "d229b7af216f",
+"url": "https://iqra.edu.pk/graduate-launchpad-2",
+"title": "Graduate Launchpad",
+"uni": "I188771183",
+"uni_name": "Iqra University",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Iqra University Convocation 2026•Registration extended until 06 January 2027✕"
+],
+"summary": "The Graduate Launchpad event provided an excellent networking opportunity to our upcoming graduates to broaden their practical world horizon and to find a head start into their dream careers.",
+"facts": {},
+"hash": "30e18ed9b3f2b497",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "b916e49a94e2",
@@ -2080,17 +2182,19 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"Iqra University Convocation 2026•Registration extended until 06 January 2027✕"
+],
 "summary": "Iqra University is immensely proud of its awardees who acquired The IU Scholarship Award 2023 through their diligence and determination.",
 "facts": {
 "funding": "Iqra University is immensely proud of its awardees who acquired The IU Scholarship Award 2023 through their diligence and determination."
 },
-"hash": "f53c4749fd354123",
+"hash": "645a423ea84097e2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "8d80fb88a653",
@@ -2176,7 +2280,7 @@
 "hash": "316404e68427f3e6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2203,7 +2307,7 @@
 "hash": "63a051f1e9b8a8fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2229,7 +2333,7 @@
 "hash": "04ef1bd87af1cb21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2255,7 +2359,7 @@
 "hash": "4a398286765ee649",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -2280,7 +2384,7 @@
 "hash": "e743f03c10465f5c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2431,7 +2535,7 @@
 "hash": "4fff8ad201abc6a9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2457,11 +2561,11 @@
 ],
 "summary": "Find the most up-to-date merit lists for all degree programs offered by our Riphah International University",
 "facts": {},
-"hash": "355c8106f4669c3e",
+"hash": "758e89b9dffbf9b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "b30821ed54af",
@@ -2576,7 +2680,7 @@
 "hash": "e69aed45eea56b38",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2611,7 +2715,7 @@
 "hash": "37a0c800e61a265b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2642,7 +2746,7 @@
 "hash": "54e586caf7230cff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2664,7 +2768,7 @@
 "hash": "1eb687219bf54234",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -2689,7 +2793,7 @@
 "hash": "0c09299a63205d23",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2715,13 +2819,41 @@
 "hash": "e65e693b63c33b63",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
-"id": "5b21005d140c",
-"url": "https://www.nu.edu.pk/Program/PhD(CV)",
-"title": "PhD(CV) – Program Details",
+"id": "7549f5571076",
+"url": "https://www.nu.edu.pk/Program/PhD(MS)",
+"title": "PhD(MS) – Program Details",
+"uni": "I201384688",
+"uni_name": "National University of Computer and Emerging Sciences",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"business",
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "The PhD program provides high quality management education to business scholars i.e.",
+"facts": {
+"funding": "scholarship which is intellectually rigorous, morally intensive, socially integrative, culturally relevant and",
+"duration": "A Master’s degree in a relevant subject, earned from a recognized university after a minimum of 18 years of"
+},
+"hash": "38ce1abcf5c9b73d",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "119e84c3d195",
+"url": "https://www.nu.edu.pk/Program/PhD(SE)",
+"title": "PhD(SE) – Program Details",
 "uni": "I201384688",
 "uni_name": "National University of Computer and Emerging Sciences",
 "country": "PK",
@@ -2736,35 +2868,11 @@
 "facts": {
 "duration": "a minimum CGPA of 3.0. This exam must be passed within two years of admission, failing which the"
 },
-"hash": "eb69eb2434e30503",
+"hash": "3a73cdf7a3378389",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "f7c598646abf",
-"url": "https://www.nu.edu.pk/Program/PhD(EE)",
-"title": "PhD(EE) – Program Details",
-"uni": "I201384688",
-"uni_name": "National University of Computer and Emerging Sciences",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "The PhD program requires candidates to undertake a number of graduate level courses, pass a qualifying",
-"facts": {
-"duration": "a minimum CGPA of 3.0. This exam must be passed within two years of admission, failing which the"
-},
-"hash": "984eb656a19fb6b3",
-"status": "unverified_discovery",
-"first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "47f91b416d57",
@@ -2849,34 +2957,6 @@
 "last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
-"id": "873518e93ebc",
-"url": "https://admission.lums.edu.pk/",
-"title": "Welcome to Admission",
-"uni": "I207789805",
-"uni_name": "Lahore University of Management Sciences",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"business",
-"physical-sciences",
-"engineering",
-"social-sciences"
-],
-"intake_2027": true,
-"snippets": [],
-"summary": "LUMS is committed to actively seeking out and developing brilliant students from diverse socio-economic backgrounds.",
-"facts": {},
-"hash": "4e77ca529aac7d08",
-"status": "unverified_discovery",
-"first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
-},
-{
 "id": "87dbbef7c5fd",
 "url": "https://admission.lums.edu.pk/admission-faqs",
 "title": "Admission Faqs",
@@ -2896,21 +2976,21 @@
 ],
 "intake_2027": true,
 "snippets": [
+"Is it possible to apply after the deadline?",
+"Applications cannot be submitted after the deadline.",
 "Yes, an applicant can apply for admission if (s)he has sat the November 2026 retakes, for the 2027 admission cycle.",
-"All applicants applying to the Syed Babar Ali School of Science and Engineering (SBASSE) undergraduate programmes are required to take the following one (1) admission test in order to be considered for Fall 2027 admission:",
-"I am planning to take SAT in March 2027, when should I apply?",
-"The application submission deadline for all UG applicants for the admission of Fall 2027 is January 27, 2027, 5:00 pm (Pakistan Standard Time)."
+"All applicants applying to the Syed Babar Ali School of Science and Engineering (SBASSE) undergraduate programmes are required to take the following one (1) admission test in order to be considered for Fall 2027 admission:"
 ],
 "summary": "Please consider this page as the first resource for answers to queries about applying to the LUMS Undergraduate and Graduate Programmes",
 "facts": {
-"duration": "It is a requirement set by the Honorable Supreme Court of Pakistan for admission to the five-years LL.B Programme.",
+"duration": "No, applicants who have created their accounts with the LUMS Online Admission portal within the last two years, do not need to create a new account this year.",
 "funding": "LUMS provides funding to PhD students in terms of scholarship and research assistantship."
 },
-"hash": "79c2cbd8373577fe",
+"hash": "eb75daac049ad85e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "19d7a9dad7c2",
@@ -2939,7 +3019,7 @@
 "hash": "7b3440325b7cc645",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -2969,7 +3049,7 @@
 "hash": "c1516be74d00c49b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -3252,16 +3332,16 @@
 "intake_2027": true,
 "snippets": [
 "MBA and PhD Degree Programs Spring Semester 2027",
-"Last Date: 01 January 2027",
+"Last Date: 04 January 2027",
 "Spring Semester 2027"
 ],
 "summary": "",
 "facts": {},
-"hash": "e299853b268752db",
+"hash": "63598ce6b130696b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "2d5e2a39ca9b",
@@ -3284,7 +3364,7 @@
 "hash": "9bedc2719f390da3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -3305,11 +3385,11 @@
 ],
 "summary": "",
 "facts": {},
-"hash": "bd51c5a1bcbdf91b",
+"hash": "db109c462e3ec0dc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "cd23448f624a",
@@ -3323,19 +3403,17 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": true,
-"snippets": [
-"2. KP Education Foundation Scholarship Scheme 2026-2027"
-],
+"intake_2027": false,
+"snippets": [],
 "summary": "",
 "facts": {
 "funding": "Current Scholarships"
 },
-"hash": "4963225a38d04138",
+"hash": "f306c3e024d89c13",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "2c78c323726e",
@@ -3356,7 +3434,7 @@
 "hash": "9c7c91fe9a061cbd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -3456,6 +3534,39 @@
 "first_seen": "2026-12-17T06:13:13+00:00",
 "last_checked": "2026-12-31T18:07:50+00:00",
 "last_changed": "2026-12-17T06:13:13+00:00"
+},
+{
+"id": "0b6d7b54a79f",
+"url": "https://admissions.hu.edu.pk/",
+"title": "Your future begins at Hazara University",
+"uni": "I263208278",
+"uni_name": "Hazara University",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"medicine",
+"business",
+"law"
+],
+"intake_2027": true,
+"snippets": [
+"Admissions Open — Spring Semester 2027",
+"Submit your application before the announced deadline.",
+"Submit your application on the admission portal before the closing date.",
+"20 – 21 Jan 2027"
+],
+"summary": "Join one of Pakistan's leading public universities. Choose from 100+ accredited programs across four faculties, with generous scholarships and a campus built fo...",
+"facts": {
+"funding": "Choose from 100+ accredited programs across four faculties, with generous scholarships and a campus built for learning."
+},
+"hash": "f0a4e8895c22108e",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "f69023d0aafc",
@@ -4124,7 +4235,7 @@
 "hash": "c0b6b7701ee73f70",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -4150,7 +4261,7 @@
 "hash": "bffbd4cd334feb38",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -5207,21 +5318,21 @@
 "subjects": [
 "engineering"
 ],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [
 "Missing a deadline could disqualify you.",
-"Admissions open · apply by 30 Dec 2026"
+"Admissions open · apply by 08 Jan 2027"
 ],
 "summary": "In order to facilitate the talented and needy student, the university offers substantial number of scholarships and financial assistants so that the future leaders do not discontinue their studies because of financial constraints. To ensure transpare...",
 "facts": {
 "funding": "In order to facilitate the talented and needy student, the university offers substantial number of scholarships and financial assistants so that the future leaders do not discontinue their studies because of financial constraints.",
 "duration": "\"The Merit Scholarship is awarded to two top performing students in each batch/session of Bachelor's and Master's program (16-years) based on SGPA obtained in the result of previous semester and subject to the following conditions:\""
 },
-"hash": "31492b38d94bcd3b",
+"hash": "87536d0bec2001f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "9fbc10a6808b",
@@ -5235,17 +5346,17 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
+"intake_2027": true,
 "snippets": [
-"Admissions open · apply by 30 Dec 2026"
+"Admissions open · apply by 08 Jan 2027"
 ],
 "summary": "Explore programs, discover opportunities and begin your journey at KFUEIT, Rahim Yar Khan.",
 "facts": {},
-"hash": "7d8468556154f783",
+"hash": "53f6cd5055ab067e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "ccfe95bdb43a",
@@ -8308,17 +8419,19 @@
 "engineering",
 "computer-science"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© Copyright 2027 by IBADAT International University Islamabad"
+],
 "summary": "Admissions will be opened twice a year under the semester system, or as stated otherwise for specific programs.",
 "facts": {
 "duration": "Civil Engineering - 4 Years"
 },
-"hash": "2e98200ed032d066",
+"hash": "9cfc3b4a070d8c1a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2027-01-02T06:51:08+00:00",
+"last_changed": "2027-01-02T06:51:08+00:00"
 },
 {
 "id": "2df55ab68fe6",
@@ -8332,15 +8445,17 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© Copyright 2027 by IBADAT International University Islamabad"
+],
 "summary": "",
 "facts": {},
-"hash": "5b872367c2480005",
+"hash": "4790f455a03dbb9d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-18T13:05:09+00:00"
+"last_checked": "2027-01-02T06:51:08+00:00",
+"last_changed": "2027-01-02T06:51:08+00:00"
 },
 {
 "id": "968f1158ed97",
@@ -8784,7 +8899,7 @@
 "hash": "50d76bc80511a867",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T19:06:29+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-26T19:06:29+00:00"
 },
 {
@@ -8808,7 +8923,7 @@
 "hash": "d4298aef5c4b3126",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -9109,6 +9224,127 @@
 "first_seen": "2026-12-16T15:37:50+00:00",
 "last_checked": "2026-12-31T01:19:19+00:00",
 "last_changed": "2026-12-27T13:41:10+00:00"
+},
+{
+"id": "8c232b5f0528",
+"url": "https://ue.edu.pk/admissions/2022",
+"title": "Fall Admission 2022",
+"uni": "I5100685",
+"uni_name": "University of Education",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "University of Education Lahore, Admissions Fall 2022, Fall 2022 Admissions, UE Admissions",
+"facts": {
+"duration": "Special Instruction for the applicants applying for BS 4-Years Program"
+},
+"hash": "a4d116e166b9b81f",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "04c4ddd72173",
+"url": "https://ue.edu.pk/admissions/2022/instructions.php",
+"title": "Admission 2022",
+"uni": "I5100685",
+"uni_name": "University of Education",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "less than 45% aggregate marks under annual system or less than 2.00 CGPA under semester system or less than 60% marks under semester system (where CGPA is not available/mentioned)) in the terminal degree are not eligible for admission in any program.",
+"facts": {
+"duration": "1st year passed students of FA / FSc or equivalent are eligible to apply for admission in BS (4 years) programs."
+},
+"hash": "73f538facfb15ea6",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "80de1cf553de",
+"url": "https://ue.edu.pk/admissions/2022/testinstructions.php",
+"title": "Admission 2022",
+"uni": "I5100685",
+"uni_name": "University of Education",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "The applicant has to appear for a test at the Campus where he/she has applied for",
+"facts": {},
+"hash": "f5c35f9fe7aee9ff",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "5927bac46f8d",
+"url": "https://ue.edu.pk/fao/scholarships.php",
+"title": "Financial Aid Office",
+"uni": "I5100685",
+"uni_name": "University of Education",
+"country": "PK",
+"kind": "scholarship",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Due to COVID-19, many students are unable to pay their educational expenditures.",
+"facts": {
+"funding": "List of Scholarships"
+},
+"hash": "fa28cec67e214a50",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "1892bebc5ae2",
+"url": "https://www.ue.edu.pk/admissions/2022",
+"title": "Fall Admission 2022",
+"uni": "I5100685",
+"uni_name": "University of Education",
+"country": "PK",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "University of Education Lahore, Admissions Fall 2022, Fall 2022 Admissions, UE Admissions",
+"facts": {
+"duration": "Special Instruction for the applicants applying for BS 4-Years Program"
+},
+"hash": "a4d116e166b9b81f",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "58cb898f2bef",
@@ -9565,20 +9801,24 @@
 "subjects": [
 "business",
 "humanities",
-"engineering"
+"computer-science"
 ],
 "intake_2027": false,
-"snippets": [],
+"snippets": [
+"(a) Candidate’s age must be 22 years or younger on the closing date of the scholarship advertisement.",
+"(e) Candidates must have acquired required academic qualifications on or before the closing date of the advertisement.",
+"(d) Maximum age at the closing date of application:"
+],
 "summary": "Air University aspires to be recognized globally in innovative research, transformative education, and sustainable development.",
 "facts": {
 "funding": "Scholarships & Financial Aid",
-"duration": "The Financial Aid Office processes merit scholarship cases within two months of final semester result declaration."
+"duration": "Students must secure admission in the approved discipline (Artificial Intelligence & Cyber Security) at the participating institution as per admission policy and be enrolled in an Undergraduate (4-year or 5-year) program or Diploma program."
 },
-"hash": "7b25e709ce466013",
+"hash": "bc78ec6e160b5696",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "e97b4d0a55b8",
@@ -9607,7 +9847,7 @@
 "hash": "1a7aff95c97e77cf",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T12:09:50+00:00"
 },
 {
@@ -9637,7 +9877,7 @@
 "hash": "c094e809384c10bb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T12:09:50+00:00"
 },
 {
@@ -9666,7 +9906,7 @@
 "hash": "dcfa761db34d1cb0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T12:09:50+00:00"
 },
 {
@@ -9688,7 +9928,7 @@
 "hash": "792d04cc0756c725",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9710,7 +9950,7 @@
 "hash": "ea8e9f30450c347f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9732,7 +9972,7 @@
 "hash": "b1a4a2a34e1760b8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -9982,182 +10222,5 @@
 "first_seen": "2026-12-14T09:14:20+00:00",
 "last_checked": "2027-01-01T16:58:35+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "e89c199ee2e2",
-"url": "https://uog.edu.pk/admission/sample-test",
-"title": "Get to Know!",
-"uni": "I99165933",
-"uni_name": "University of Gujrat",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "According to General Cunningham and Captain H Mackenzie, the construction of present walled city of Gujrat on the ruins of Udanagri is attributed to Ali Khan, a Gujjar, whose name is strangely like that of Alahana",
-"facts": {},
-"hash": "e343d447ef25490d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "f916b163e798",
-"url": "https://uog.edu.pk/admissionfall2026",
-"title": "Admission FALL 2026 -University of Gujrat",
-"uni": "I99165933",
-"uni_name": "University of Gujrat",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"engineering",
-"business",
-"physical-sciences",
-"social-sciences"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "The mission of UOG is to equip the youth in the areas of economy, social policy and research, so as to enable them to compete at the international level; achieve excellence in research and teaching in all disciplines; and develop a world class centre of excellence in the industrial triangle of Gujra",
-"facts": {
-"duration": "Bachelor of Business Administration 4 Year"
-},
-"hash": "376ae68c81c7fd66",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "95410bd6c116",
-"url": "https://uog.edu.pk/en/admission/admission-help",
-"title": "Get to Know!",
-"uni": "I99165933",
-"uni_name": "University of Gujrat",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [
-"engineering",
-"physical-sciences",
-"humanities",
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "According to General Cunningham and Captain H Mackenzie, the construction of present walled city of Gujrat on the ruins of Udanagri is attributed to Ali Khan, a Gujjar, whose name is strangely like that of Alahana",
-"facts": {
-"funding": "Undergraduate Scholarship Policy Fall-2026"
-},
-"hash": "9694fc615206eb53",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "7db578bb1d63",
-"url": "https://uog.edu.pk/en/admission/admission-policy",
-"title": "Get to Know!",
-"uni": "I99165933",
-"uni_name": "University of Gujrat",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "According to General Cunningham and Captain H Mackenzie, the construction of present walled city of Gujrat on the ruins of Udanagri is attributed to Ali Khan, a Gujjar, whose name is strangely like that of Alahana",
-"facts": {},
-"hash": "7a67d29189a3f28a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
-},
-{
-"id": "318fd5a89a52",
-"url": "https://uog.edu.pk/en/admission/admission-schedule",
-"title": "Get to Know!",
-"uni": "I99165933",
-"uni_name": "University of Gujrat",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [
-"Deadline for the submission of Online application Forms",
-"Deadline for Fee submission for first merit list",
-"Deadline for Fee submission for second merit list"
-],
-"summary": "According to General Cunningham and Captain H Mackenzie, the construction of present walled city of Gujrat on the ruins of Udanagri is attributed to Ali Khan, a Gujjar, whose name is strangely like that of Alahana",
-"facts": {},
-"hash": "e5724b550ca0d979",
-"status": "unverified_discovery",
-"first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
-},
-{
-"id": "28478c5252fa",
-"url": "https://uog.edu.pk/en/admission/migration",
-"title": "Get to Know!",
-"uni": "I99165933",
-"uni_name": "University of Gujrat",
-"country": "PK",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "According to General Cunningham and Captain H Mackenzie, the construction of present walled city of Gujrat on the ruins of Udanagri is attributed to Ali Khan, a Gujjar, whose name is strangely like that of Alahana",
-"facts": {},
-"hash": "2d279c392a002fcb",
-"status": "unverified_discovery",
-"first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
-},
-{
-"id": "3ed17d5852da",
-"url": "https://uog.edu.pk/scholarships",
-"title": "Scholarships -University of Gujrat",
-"uni": "I99165933",
-"uni_name": "University of Gujrat",
-"country": "PK",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "The mission of UOG is to equip the youth in the areas of economy, social policy and research, so as to enable them to compete at the international level; achieve excellence in research and teaching in all disciplines; and develop a world class centre of excellence in the industrial triangle of Gujra",
-"facts": {
-"funding": "HEC Need Based Scholarships"
-},
-"hash": "06336cfffeb38f6a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
 }
 ]

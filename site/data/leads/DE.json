@@ -1426,7 +1426,7 @@
 "hash": "eb5fe838fff05dca",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1450,7 +1450,7 @@
 "hash": "65a47f29dd569594",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1474,7 +1474,7 @@
 "hash": "4f4c3f3a5400a911",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -1498,7 +1498,7 @@
 "hash": "4dea863d2650cecc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -3313,11 +3313,11 @@
 "funding": "Die Böttcher-Stiftung vergibt auch in diesem Jahr wieder ein Stipendium an einen zivilen Studieninteressierten, der ein Master-Studium in einem ingenieurwissenschaftlichen Studiengang an der HSU absolvieren möchte.",
 "tuition": "Das JMB-Stipendium umfasst die Übernahme der gesamten Studiengebühren in Höhe von 17.500 Euro"
 },
-"hash": "69eee9dfa0e7b19d",
+"hash": "e245466618d8d7ac",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-30T02:58:09+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "640f7249e201",
@@ -3337,11 +3337,11 @@
 "facts": {
 "funding": "Pro Exzellenzia ist hochschul-übergreifend und richtet sich mit seinen Qualifizierungsmaßnahmen (mit Ausnahme der Stipendien) an Hamburger Hochschulabsolventinnen aus den Bereichen MINT, Kunst, Musik, Architektur und Geisteswissenschaften."
 },
-"hash": "9c0ca6d07009ecd2",
+"hash": "244f3c463e20ce80",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-30T02:58:09+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "4c0a5851de0d",
@@ -4001,7 +4001,7 @@
 "hash": "c817a67a09d29de4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -4368,32 +4368,80 @@
 "last_changed": "2026-12-16T23:18:43+00:00"
 },
 {
-"id": "fa3ab0310ad9",
-"url": "https://www.uni-erfurt.de/forschungszentrum-gotha/stipendien/stipendiatinnen/alumni-und-alumnae",
-"title": "Alumni und Alumnae des Forschungszentrums Gotha",
+"id": "b6172023f6e8",
+"url": "https://www.uni-erfurt.de/en/research/information-for/doctoral-candidates-prospective-doctoral-candidates",
+"title": "Doctoral candidates & prospective doctoral candidates",
 "uni": "I20431382",
 "uni_name": "University of Erfurt",
 "country": "DE",
-"kind": "scholarship",
+"kind": "research_position",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"law",
+"business"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Are you interested in doing a PhD at the University of Erfurt, or are you already on your way to doing one?",
+"facts": {},
+"hash": "901cfa0a3833d742",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "e21b4e48bc70",
+"url": "https://www.uni-erfurt.de/en/research/research-profile/university-internal-graduate-centres",
+"title": "University Internal Graduate Centres",
+"uni": "I20431382",
+"uni_name": "University of Erfurt",
+"country": "DE",
+"kind": "research_position",
 "degrees": [
 "masters",
 "doctoral"
 ],
 "subjects": [
 "humanities",
-"medicine"
+"business",
+"social-sciences"
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": "Liste aller Jahrgänge der Stipendienprogramme am Forschungszentrum und der Forschungsbibliothek Gotha und ihrer Projekte, von 2004 bis heute.",
+"summary": "The university's internal Graduate Centres are a specific feature at the University of Erfurt: they are the supporting pillars of the structured promotion for early-career researches at the university.",
 "facts": {
-"funding": "Stipendiat*innen"
+"funding": "Finally, the aspect of intersectorality ensures that scholarship does not take place in an \"ivory tower\" but instead responds to societal challenges, interacts with societal actors, and makes research findings available to society."
 },
-"hash": "1d2e66ea6702a97d",
+"hash": "17246ce957a751a2",
 "status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
+"id": "188cf936138e",
+"url": "https://www.uni-erfurt.de/en/studies/before-studies/application-admission-enrolment",
+"title": "Application, admission, enrolment",
+"uni": "I20431382",
+"uni_name": "University of Erfurt",
+"country": "DE",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "13 EU-DSGVO on the collection, processing and use of personal data in the context of admission and enrolment procedures and in studies",
+"facts": {},
+"hash": "8370147ebda30d22",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "4a47d9c76b14",
@@ -4758,7 +4806,7 @@
 "hash": "f6efcd5fa69fdef5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -4786,7 +4834,7 @@
 "hash": "b324019a344b1327",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -4812,7 +4860,7 @@
 "hash": "f192b93ed2251ddb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
@@ -9499,7 +9547,7 @@
 "hash": "5e576dcfb74ef415",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -10440,11 +10488,11 @@
 "facts": {
 "funding": "International students can apply to numerous organisations for grants or scholarships, such as DAAD, political foundations, religious organisations, or business and industry organisations in your country or internationally."
 },
-"hash": "6748dde229b9a19c",
+"hash": "47c8947201f005e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
-"last_changed": "2026-12-30T02:55:12+00:00"
+"last_checked": "2027-01-02T06:51:08+00:00",
+"last_changed": "2027-01-02T06:51:08+00:00"
 },
 {
 "id": "77cf4538c4ce",
@@ -10472,7 +10520,7 @@
 "hash": "e90ec058d9b2bcd9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -10497,7 +10545,7 @@
 "hash": "02f7325fad953b31",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -11240,7 +11288,7 @@
 "hash": "63ef474bd1cdd1af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -11270,7 +11318,7 @@
 "hash": "9aa4c680ee46414f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -12955,7 +13003,7 @@
 "hash": "883169f9a88cc4ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -13959,7 +14007,7 @@
 "hash": "41b202cd4aa2e9ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -13989,7 +14037,7 @@
 "hash": "af1aba0331bb7d6a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -14013,7 +14061,7 @@
 "hash": "29506868120445cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -14039,7 +14087,7 @@
 "hash": "dc43fcb8ccbbaeaa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -14066,7 +14114,7 @@
 "hash": "b8303b008bde024b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -14614,7 +14662,7 @@
 "hash": "f7e7746531464f1a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -14638,7 +14686,7 @@
 "hash": "b87a933023cdf09b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T17:41:00+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T17:41:00+00:00"
 },
 {
@@ -16258,7 +16306,7 @@
 "hash": "e93b4121aa101a2a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -16286,7 +16334,7 @@
 "hash": "6e97d0e78c82d0b9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -16310,7 +16358,7 @@
 "hash": "5a521db0ebe2be0a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -16341,7 +16389,7 @@
 "hash": "90b6ebc65de0de66",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -16366,7 +16414,7 @@
 "hash": "d6f95746a659ea49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -16391,7 +16439,7 @@
 "hash": "78362d1fef57413d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -16416,7 +16464,7 @@
 "hash": "634be1365d0c6b9b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -16441,7 +16489,7 @@
 "hash": "ad382f4faadaea3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -16464,7 +16512,7 @@
 "hash": "bf14c75d29e49393",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {
@@ -17386,7 +17434,7 @@
 "hash": "5769859a9d849bf3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -17819,7 +17867,7 @@
 "hash": "ba8e089754aba84b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -17845,7 +17893,7 @@
 "hash": "3ccb01cb9cc4c40c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -18697,7 +18745,7 @@
 "hash": "69299d4d6b6f84ea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-30T12:06:33+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {
@@ -18723,7 +18771,7 @@
 "hash": "00800d3ef7f01141",
 "status": "unverified_discovery",
 "first_seen": "2026-12-30T12:06:33+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {
@@ -18745,7 +18793,7 @@
 "hash": "8b38c2feefe0370d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-30T12:06:33+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {
@@ -18773,7 +18821,7 @@
 "hash": "f7032dfbd38a6b5e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-30T12:06:33+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {
@@ -19124,7 +19172,7 @@
 "hash": "95f7048130ab2f92",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {
@@ -19149,11 +19197,11 @@
 "language": "Taught in German, partly in English",
 "funding": "BAföG is available in the full-time model; in addition there are KfW student loans, scholarships, payment in instalments and BFD funding from the Bundeswehr."
 },
-"hash": "f81a2a3c1b7140eb",
+"hash": "3d91bcae066fd12d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
-"last_changed": "2026-12-30T12:06:33+00:00"
+"last_checked": "2027-01-02T06:51:08+00:00",
+"last_changed": "2027-01-02T06:51:08+00:00"
 },
 {
 "id": "edde116a785d",
@@ -19179,11 +19227,11 @@
 "language": "Language of instruction German",
 "funding": "BAföG is available in the full-time model; in addition there are KfW student loans, scholarships, payment in instalments and BFD funding from the Bundeswehr."
 },
-"hash": "0f7be1d6d991fe3c",
+"hash": "b1d85c37c31c921e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
-"last_changed": "2026-12-30T12:06:33+00:00"
+"last_checked": "2027-01-02T06:51:08+00:00",
+"last_changed": "2027-01-02T06:51:08+00:00"
 },
 {
 "id": "4fd86f739024",
@@ -19208,7 +19256,7 @@
 "hash": "16a5bc2ec60a9d38",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -19432,7 +19480,7 @@
 "hash": "6ff8cf393e227f39",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -20159,7 +20207,7 @@
 "hash": "ab01cbb53e1449e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -20184,7 +20232,7 @@
 "hash": "374f4783acd50e67",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -20209,7 +20257,7 @@
 "hash": "f59000ac69c3622b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -20231,7 +20279,7 @@
 "hash": "1ca68f9861217776",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -20255,7 +20303,7 @@
 "hash": "862bb53f8df7f18c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -20282,7 +20330,7 @@
 "hash": "3ec6e7df476cc4f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -20871,7 +20919,7 @@
 "hash": "b8b3f2f7cc650858",
 "status": "unverified_discovery",
 "first_seen": "2026-12-30T02:55:12+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T02:55:12+00:00"
 },
 {
@@ -20896,7 +20944,7 @@
 "hash": "7bb897bf69317077",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -20920,7 +20968,7 @@
 "hash": "77f503630c4fec3c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -20942,7 +20990,7 @@
 "hash": "a909c85fbf3c4479",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -20964,7 +21012,7 @@
 "hash": "a046070d3f93c929",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-24T09:13:35+00:00"
 },
 {
@@ -21570,7 +21618,7 @@
 "hash": "186927a8d4a4ac46",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -21598,7 +21646,7 @@
 "hash": "5db12257569a207e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -22374,7 +22422,7 @@
 "hash": "cdc37ff8137f2980",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-24T17:33:08+00:00"
 },
 {
@@ -22400,7 +22448,7 @@
 "hash": "026d41572d37137f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -22431,7 +22479,7 @@
 "hash": "da3ee529b26467db",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {
@@ -22465,7 +22513,7 @@
 "hash": "16c37655d48e2cc8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {
@@ -22499,7 +22547,7 @@
 "hash": "ff5b4df0089235e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {
@@ -22533,7 +22581,7 @@
 "hash": "0fd185d1f36a440f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {
@@ -22567,7 +22615,7 @@
 "hash": "4a79ae7880ea2ff3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {
@@ -23231,7 +23279,7 @@
 "hash": "9d9181262b3bf865",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -23262,7 +23310,7 @@
 "hash": "ade79456c8a438c8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -23292,7 +23340,7 @@
 "hash": "0b90ad70bf567440",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -23321,7 +23369,7 @@
 "hash": "014255624bf227f2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -23350,7 +23398,7 @@
 "hash": "fecb25749657fe6b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -23769,7 +23817,7 @@
 "hash": "e0223cac0eb1bd86",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T15:44:25+00:00"
 },
 {
@@ -24343,7 +24391,7 @@
 "hash": "457bf28e85cfe92b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T19:06:29+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-26T19:06:29+00:00"
 },
 {
@@ -24367,7 +24415,7 @@
 "hash": "f203855e9cb61591",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -24394,7 +24442,7 @@
 "hash": "1deb1dd8bfdf0019",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -24425,7 +24473,7 @@
 "hash": "0ba0fc8727c2388d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -24447,7 +24495,7 @@
 "hash": "a049e5c65ebf35d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -24477,7 +24525,7 @@
 "hash": "82c0f5bb99f421b1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -24506,7 +24554,7 @@
 "hash": "5c186d19742e1594",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -24535,7 +24583,7 @@
 "hash": "20c16aea82188aee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -24844,7 +24892,7 @@
 "hash": "9add2b9a0c4da367",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -24866,7 +24914,7 @@
 "hash": "2159e42137675b49",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -25917,7 +25965,7 @@
 "hash": "35041582b81eb49c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
@@ -25949,11 +25997,11 @@
 "tuition": "Studiengebühren gesamt: 36.960 Euro (für 4 Semester)",
 "funding": "Schauen Sie sich dazu die Möglichkeiten der Stipendien und Studienfinanzierung an."
 },
-"hash": "75b636fc1fb09f66",
+"hash": "c706fd0ec276d4c3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-30T02:58:09+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "847b1a6078c7",
@@ -25982,11 +26030,11 @@
 "tuition": "Studiengebühren gesamt: 42.180 Euro (für 4 Semester)",
 "funding": "Schauen Sie sich dazu die Möglichkeiten der Stipendien und Studienfinanzierung an."
 },
-"hash": "215b2e0ace33dc21",
+"hash": "66869166a3563e3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-30T02:58:09+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "1a8d71361789",
@@ -26015,11 +26063,11 @@
 "tuition": "Studiengebühren gesamt: 36.960 Euro (für 4 Semester)",
 "funding": "Schauen Sie sich dazu die Möglichkeiten der Stipendien und Studienfinanzierung an."
 },
-"hash": "1e544bb79c18bbf6",
+"hash": "6f22f91e3bf74100",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-30T02:58:09+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "108de3657755",
@@ -26048,11 +26096,11 @@
 "tuition": "Studiengebühren gesamt: 36.960 Euro (für 4 Semester)",
 "funding": "Schauen Sie sich dazu die Möglichkeiten der Stipendien und Studienfinanzierung an."
 },
-"hash": "7d28cb1f8ac1ab18",
+"hash": "13bf2baa17c974d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-30T02:58:09+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "c23c91968873",
@@ -26083,7 +26131,7 @@
 "hash": "802e0fc6910abed0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
@@ -26111,7 +26159,7 @@
 "hash": "5da6711e92a5e451",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
@@ -26135,7 +26183,7 @@
 "hash": "0374926b4e6237ae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {

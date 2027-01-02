@@ -1,5 +1,32 @@
 [
 {
+"id": "992c71422053",
+"url": "https://ciu.edu.tr/en/programs/postgraduate/architecture-phd",
+"title": "Architecture (PhD)",
+"uni": "I16197041",
+"uni_name": "Cyprus International University",
+"country": "CY",
+"kind": "admission",
+"degrees": [
+"doctoral"
+],
+"subjects": [
+"humanities"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Find information about the education opportunities, curriculum, and career areas of the Architecture PhD.",
+"facts": {
+"funding": "Fees & Scholarships",
+"duration": "Valid ALES result in document (must not exceed 5 years),"
+},
+"hash": "c15a2790e1a0d185",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
+},
+{
 "id": "9cbbf6f347ac",
 "url": "https://ciu.edu.tr/en/programs/postgraduate/data-science-msc",
 "title": "Data Science (MSc)",
@@ -25,7 +52,7 @@
 "hash": "124144c1cb358e65",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -52,7 +79,7 @@
 "hash": "99844670d83cd2a3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -79,7 +106,7 @@
 "hash": "3f1708cc29853572",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -109,34 +136,7 @@
 "hash": "309a786f98a21db7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "1454243c6301",
-"url": "https://ciu.edu.tr/en/programs/postgraduate/orthodontics-phd",
-"title": "Orthodontics (PhD)",
-"uni": "I16197041",
-"uni_name": "Cyprus International University",
-"country": "CY",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [
-"humanities"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "Find information about the education opportunities, curriculum, and career areas of the Orthodontics (PhD).",
-"facts": {
-"funding": "Fees & Scholarships",
-"duration": "Surgery prospective students agree that she/he shall accept to comply with a two-semester (9 months) rotation duty in a full-fledged hospital."
-},
-"hash": "7d7d189ae7d176b9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -326,7 +326,7 @@
 "hash": "cb74e423f1597e01",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
@@ -348,8 +348,41 @@
 "hash": "18ff8257a2d9a636",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T02:58:09+00:00"
+},
+{
+"id": "c52fd2783bf2",
+"url": "https://euc.ac.cy/en/admissions/how-to-apply/graduate",
+"title": "Postgraduate",
+"uni": "I201118511",
+"uni_name": "European University Cyprus",
+"country": "CY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"medicine",
+"humanities",
+"business"
+],
+"intake_2027": false,
+"snippets": [
+"The application deadline for the Fall semester is 15 September and for the Spring semester 15 January."
+],
+"summary": "The general admission requirement for postgraduate programs is the successful completion of a bachelor’s degree from an accredited institution, or an equivalent qualification (including relevant professional qualifications).",
+"facts": {
+"funding": "Scholarships and Financial Aid",
+"tuition": "A completed online application form together with a non-refundable fee of €80 or €200 when applicable.",
+"duration": "Copy of a valid passport (minimum 2 years to expiry-international applicants only) or copy of valid ID for EU citizens.",
+"language": "A secondary (high) school leaving certificate from an institution where English is the language of instruction."
+},
+"hash": "bd1b2c4c9ae5cb18",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T06:47:23+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "d3827d420b3c",
@@ -384,7 +417,7 @@
 "hash": "b703d0eaf886e8cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
@@ -417,7 +450,7 @@
 "hash": "e53c407e393bb310",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
@@ -1474,7 +1507,7 @@
 "hash": "05d5a3fd8de56561",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T15:44:25+00:00",
-"last_checked": "2026-12-30T12:06:33+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-30T12:06:33+00:00"
 },
 {

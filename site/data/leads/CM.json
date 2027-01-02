@@ -253,7 +253,7 @@
 "hash": "e01c3fbf05fa7ca6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -280,7 +280,7 @@
 "hash": "b8350335d0ca0b28",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -307,7 +307,7 @@
 "hash": "5a9230ee886670fa",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -333,7 +333,7 @@
 "hash": "5686e03ed7805bd4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:47:23+00:00",
 "last_changed": "2026-12-24T09:10:14+00:00"
 },
 {
@@ -357,11 +357,11 @@
 "facts": {
 "funding": "Fees & Scholarships"
 },
-"hash": "ce058bc37051c31e",
+"hash": "8b8df71762c39dae",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T09:10:14+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-24T09:10:14+00:00"
+"last_checked": "2027-01-02T06:47:23+00:00",
+"last_changed": "2027-01-02T06:47:23+00:00"
 },
 {
 "id": "ec188a3bbe17",
@@ -458,15 +458,17 @@
 "subjects": [
 "social-sciences"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 Catholic University of Cameroon, Bamenda."
+],
 "summary": "A career-focused programme designed to form competent, ethical professionals.",
 "facts": {},
-"hash": "6c8234a5826f5932",
+"hash": "5aa05bd818858141",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-18T18:14:08+00:00"
+"last_checked": "2027-01-02T06:51:08+00:00",
+"last_changed": "2027-01-02T06:51:08+00:00"
 },
 {
 "id": "5ba9688de631",
@@ -482,15 +484,17 @@
 "subjects": [
 "humanities"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 Catholic University of Cameroon, Bamenda."
+],
 "summary": "A career-focused programme designed to form competent, ethical professionals.",
 "facts": {},
-"hash": "346b0b2908b5b6ae",
+"hash": "475878515e376c9f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-18T18:14:08+00:00"
+"last_checked": "2027-01-02T06:51:08+00:00",
+"last_changed": "2027-01-02T06:51:08+00:00"
 },
 {
 "id": "799b967f475d",
@@ -506,15 +510,17 @@
 "subjects": [
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 Catholic University of Cameroon, Bamenda."
+],
 "summary": "A career-focused programme designed to form competent, ethical professionals.",
 "facts": {},
-"hash": "858259f6603e3bcd",
+"hash": "07310c49c49a7d6e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-18T18:14:08+00:00"
+"last_checked": "2027-01-02T06:51:08+00:00",
+"last_changed": "2027-01-02T06:51:08+00:00"
 },
 {
 "id": "fa364afcfcb1",
@@ -538,7 +544,7 @@
 "hash": "0d85ac077c1c5a72",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T18:14:08+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-18T18:14:08+00:00"
 },
 {
@@ -774,7 +780,7 @@
 "hash": "1a096250b80d76ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -798,7 +804,7 @@
 "hash": "22cea38bed783f8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -826,7 +832,7 @@
 "hash": "882981989d6f6403",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -853,7 +859,7 @@
 "hash": "d11a0543108d3c1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -880,7 +886,7 @@
 "hash": "245ad4efd4ab769e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -904,7 +910,7 @@
 "hash": "be3861151d0bd769",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -928,7 +934,7 @@
 "hash": "cfe1ceb30ed880f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
@@ -953,7 +959,7 @@
 "hash": "eebc1df839e16b0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T05:57:41+00:00",
-"last_checked": "2026-12-30T02:55:12+00:00",
+"last_checked": "2027-01-02T06:51:08+00:00",
 "last_changed": "2026-12-21T05:57:41+00:00"
 },
 {
