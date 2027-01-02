@@ -525,7 +525,7 @@
 "hash": "90db9fea64a2bc82",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -552,12 +552,12 @@
 "hash": "5fb5a79632b6c4f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
-"id": "f89c07149747",
-"url": "https://www.uhas.edu.gh/uhas/index.php/admission",
+"id": "b15cb1a45a03",
+"url": "https://www.uhas.edu.gh/uhas/admission",
 "title": "UHAS NEW",
 "uni": "I254651091",
 "uni_name": "University of Health and Allied Sciences",
@@ -575,9 +575,9 @@
 "facts": {},
 "hash": "a8297096cc356fb5",
 "status": "unverified_discovery",
-"first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-24T17:29:40+00:00"
+"first_seen": "2027-01-02T15:35:45+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2027-01-02T15:35:45+00:00"
 },
 {
 "id": "3c2150da3097",
@@ -654,6 +654,102 @@
 "first_seen": "2026-12-25T06:24:51+00:00",
 "last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-25T06:24:51+00:00"
+},
+{
+"id": "00fe6f0592f7",
+"url": "https://mountcrestuniversity.edu.gh/admissions",
+"title": "Admissions",
+"uni": "I2802211179",
+"uni_name": "Mountcrest University College",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences",
+"law",
+"public-health"
+],
+"intake_2027": true,
+"snippets": [
+"The next intake is February/March 2027."
+],
+"summary": "How to apply to MountCrest University College: entry requirements by programme, documents, intake dates, international applicants and what happens after you apply.",
+"facts": {
+"duration": "Bachelor of Laws (LL.B), 4-year",
+"tuition": "Fees: USD 8,750 a year, which covers every other fee except SRC dues.",
+"funding": "Are scholarships available?"
+},
+"hash": "e151b4c22e86ac9c",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T15:35:45+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2027-01-02T15:35:45+00:00"
+},
+{
+"id": "01ea6eea6691",
+"url": "https://mountcrestuniversity.edu.gh/programmes/msc-health-services-management",
+"title": "MSc Health Services Management",
+"uni": "I2802211179",
+"uni_name": "Mountcrest University College",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"public-health",
+"medicine"
+],
+"intake_2027": true,
+"snippets": [
+"Next intakeFebruary/March 2027 (2027/2028 academic year)"
+],
+"summary": "MSc Health Services Management at MountCrest University College, Accra: two years, with a dissertation and field attachment. Courses, entry requirements, fees and how to apply.",
+"facts": {
+"duration": "A two-year master’s degree in leading and managing health services, from finance and strategy to quality and operations, with a dissertation and field attachment.",
+"funding": "Other fees, payment plans and scholarships are on the Fees & Funding page."
+},
+"hash": "ba16ae7c423b7fde",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T15:35:45+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2027-01-02T15:35:45+00:00"
+},
+{
+"id": "e4b877fa459b",
+"url": "https://mountcrestuniversity.edu.gh/programmes/msc-public-health",
+"title": "Master of Public Health (MPH)",
+"uni": "I2802211179",
+"uni_name": "Mountcrest University College",
+"country": "GH",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"public-health",
+"business",
+"epidemiology",
+"nutrition"
+],
+"intake_2027": true,
+"snippets": [
+"Next intakeFebruary/March 2027 (2027/2028 academic year)"
+],
+"summary": "Master of Public Health (MPH) at MountCrest University College, Accra: two years, with a dissertation and field attachment. Courses, entry requirements, fees and how to apply.",
+"facts": {
+"duration": "A two-year master’s degree in public health practice, disease control, epidemiology and research, with a dissertation and field attachment.",
+"funding": "Other fees, payment plans and scholarships are on the Fees & Funding page."
+},
+"hash": "bec6b3c2ccb0ac83",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T15:35:45+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2027-01-02T15:35:45+00:00"
 },
 {
 "id": "f7a8503d1a0f",
@@ -1219,7 +1315,7 @@
 "hash": "e1504bb17c38ecf9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1243,7 +1339,7 @@
 "hash": "d6cd2064864b8f8d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1268,7 +1364,7 @@
 "hash": "cda008f2962e0468",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1294,7 +1390,7 @@
 "hash": "faa38d2db314f7a1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -1320,7 +1416,7 @@
 "hash": "c09fb54492e0d6b2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {

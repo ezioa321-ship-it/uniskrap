@@ -1468,7 +1468,7 @@
 "hash": "6cbb9580437ae2f6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T23:11:26+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
@@ -1490,7 +1490,7 @@
 "hash": "2fb5f591d5cdaa43",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T23:11:26+00:00",
-"last_checked": "2026-12-28T19:23:38+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-24T23:11:26+00:00"
 },
 {
@@ -1517,7 +1517,7 @@
 "hash": "a6b8d396b72c60d7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1545,7 +1545,7 @@
 "hash": "ae8e9a226fd1d86b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -1569,7 +1569,7 @@
 "hash": "e9905f520aeeef8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-26T00:22:01+00:00"
 },
 {
@@ -4514,7 +4514,7 @@
 "hash": "9f8ca28622c57fa8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -4541,7 +4541,7 @@
 "hash": "35119cee8db667c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -4563,7 +4563,7 @@
 "hash": "8d221faa5dda1063",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -4586,7 +4586,7 @@
 "hash": "21687ff212e33069",
 "status": "unverified_discovery",
 "first_seen": "2026-12-17T19:15:41+00:00",
-"last_checked": "2026-12-28T07:01:40+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
 },
 {
@@ -4840,7 +4840,7 @@
 "hash": "2a0878237bae5f64",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -4863,7 +4863,7 @@
 "hash": "94bd470e89cded56",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T23:53:47+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-26T23:53:47+00:00"
 },
 {
@@ -5001,7 +5001,7 @@
 "hash": "23426a5086fbae53",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T23:53:47+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-26T23:53:47+00:00"
 },
 {
@@ -6521,75 +6521,6 @@
 "last_changed": "2026-12-19T12:31:17+00:00"
 },
 {
-"id": "eec205d7b862",
-"url": "https://www.kyu-dent.ac.jp/admissions/gs",
-"title": "大学院入試（修士・博士課程） – 公立大学法人 九州歯科大学",
-"uni": "I200314755",
-"uni_name": "Kyushu Dental University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "歯学に関する応用研究を行い、教育・研究を指導する能力を養います。 九州歯科大学の大学院は、１９６６年４月の設立以来、他大学出身者や留学生を含む８００名以上の大学院生を受け入れています。その長い歴史のなかでは、研究面での目 […]",
-"facts": {},
-"hash": "66c7226e93c955f1",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "6f442a0a2eb6",
-"url": "https://www.kyu-dent.ac.jp/admissions/gs/research",
-"title": "大学院での研究テーマ – 公立大学法人 九州歯科大学",
-"uni": "I200314755",
-"uni_name": "Kyushu Dental University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "大学院での研究テーマについてお知らせします。 ポリシー 目的 大学院は、歯学に関する学術の理論及び応用を教授研究し、歯学医療及び文化の進展に寄与することを目的とする。 研究分野及び主な研究内容 博士課程（歯学専攻） 研究 […]",
-"facts": {},
-"hash": "9a5df047c3bd53c9",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
-"id": "0a58f0a1546e",
-"url": "https://www.kyu-dent.ac.jp/admissions/gs/status",
-"title": "これまでの入学状況 – 公立大学法人 九州歯科大学",
-"uni": "I200314755",
-"uni_name": "Kyushu Dental University",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "九州歯科大学大学院がこれまでに実施した入学者選抜試験について、年度別入学志願者・入学者数および卒業者の進路などを紹介します。 年度別入学志願者数と入学者数 歯学研究科 歯学専攻（博士課程） スクロールできます 入学年度 […]",
-"facts": {},
-"hash": "d40c3a90342cf892",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T15:37:50+00:00"
-},
-{
 "id": "8f344ff82bce",
 "url": "https://www.soken.ac.jp/en/admission/mextscholarship",
 "title": "The Application Process of Japanese Government(MEXT) Scholarship Students",
@@ -6738,6 +6669,190 @@
 "first_seen": "2026-12-16T23:18:43+00:00",
 "last_checked": "2026-12-31T09:43:58+00:00",
 "last_changed": "2026-12-16T23:18:43+00:00"
+},
+{
+"id": "87bc488d57c4",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_2027-2",
+"title": "令和９年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I200684654",
+"uni_name": "Ishikawa Prefectural University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "577e8a2fef5cab72",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "5f980f6c855e",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2020",
+"title": "令和2年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I200684654",
+"uni_name": "Ishikawa Prefectural University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "4d01b4846463d2fd",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "15c5f4f49e6a",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2021",
+"title": "令和3年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I200684654",
+"uni_name": "Ishikawa Prefectural University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "c1701c802c407334",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "b708697a84bf",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2022",
+"title": "令和4年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I200684654",
+"uni_name": "Ishikawa Prefectural University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "40c6d2f65e1961a0",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "ea393a28d1e0",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2023",
+"title": "令和５年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I200684654",
+"uni_name": "Ishikawa Prefectural University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "a70b254bce615399",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "9def7232c34a",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2024",
+"title": "令和６年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I200684654",
+"uni_name": "Ishikawa Prefectural University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "d2dfea089020f7c4",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "2c307b5b8962",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2025",
+"title": "令和７年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I200684654",
+"uni_name": "Ishikawa Prefectural University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "58c51024b504960d",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
+},
+{
+"id": "2679d7d88fc7",
+"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2026",
+"title": "令和８年度 大学院入試情報 – 入試情報｜石川県立大学",
+"uni": "I200684654",
+"uni_name": "Ishikawa Prefectural University",
+"country": "JP",
+"kind": "admission",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "",
+"facts": {},
+"hash": "9210d2c0c6f0e032",
+"status": "unverified_discovery",
+"first_seen": "2026-12-16T03:57:48+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "a3aac4ab819a",
@@ -7858,7 +7973,7 @@
 "hash": "3099aa31e0138487",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -10772,7 +10887,7 @@
 "hash": "eb075288bc005691",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -11546,7 +11661,7 @@
 "hash": "f64d48dfb9b4f704",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -11569,7 +11684,7 @@
 "hash": "1d68b150016bb19b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T15:37:50+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-16T15:37:50+00:00"
 },
 {
@@ -11999,51 +12114,6 @@
 "first_seen": "2026-12-17T23:53:25+00:00",
 "last_checked": "2027-01-01T17:03:09+00:00",
 "last_changed": "2026-12-17T23:53:25+00:00"
-},
-{
-"id": "b6fcf76ee47c",
-"url": "https://www.fukuyama-u.ac.jp/campuslife/student-affairs/scholarship",
-"title": "福山大学 – 奨学金（福山大学奨学制度、日本学生支援機構奨学金制度、その他の奨学金制度）",
-"uni": "I41661162",
-"uni_name": "Fukuyama University",
-"country": "JP",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "58b4ff77b42f6691",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "3140e6415f20",
-"url": "https://www.fukuyama-u.ac.jp/entrance/scholarship",
-"title": "福山大学 – 奨学金",
-"uni": "I41661162",
-"uni_name": "Fukuyama University",
-"country": "JP",
-"kind": "scholarship",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "9a647db9d34f270a",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
 "id": "8d3653edd4b1",
@@ -12591,7 +12661,7 @@
 "hash": "8e9c6762adbee943",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -12613,7 +12683,7 @@
 "hash": "0c01d35db096a688",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12635,7 +12705,7 @@
 "hash": "15f4a5bba8628446",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12657,7 +12727,7 @@
 "hash": "5e6a04c8a501d436",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-23T11:48:23+00:00"
 },
 {
@@ -12679,7 +12749,7 @@
 "hash": "c89dc69a9a09994f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T23:53:47+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-26T23:53:47+00:00"
 },
 {
@@ -12701,7 +12771,7 @@
 "hash": "0d43bd9f6093ceb5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12723,7 +12793,7 @@
 "hash": "9ca38badf8bd4888",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -12745,7 +12815,7 @@
 "hash": "8da48d0a82d8fe3e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-20T12:45:32+00:00"
 },
 {
@@ -13003,7 +13073,7 @@
 "hash": "beeb783888e2c188",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -13026,7 +13096,7 @@
 "hash": "431431a2d87041b8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -14291,7 +14361,7 @@
 "hash": "6e0834fa16ab9921",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -14313,7 +14383,7 @@
 "hash": "fb546471d8f2b50a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -15931,7 +16001,7 @@
 "hash": "88a8c392dd31eabd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -15953,7 +16023,7 @@
 "hash": "8a946b1c95f46b90",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -15975,7 +16045,7 @@
 "hash": "8a946b1c95f46b90",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T17:29:40+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -16713,190 +16783,6 @@
 "last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
-"id": "87bc488d57c4",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_2027-2",
-"title": "令和９年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I4405287648",
-"uni_name": "Ishikawa Public University Corporation",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "577e8a2fef5cab72",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "5f980f6c855e",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2020",
-"title": "令和2年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I4405287648",
-"uni_name": "Ishikawa Public University Corporation",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "4d01b4846463d2fd",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "15c5f4f49e6a",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2021",
-"title": "令和3年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I4405287648",
-"uni_name": "Ishikawa Public University Corporation",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "c1701c802c407334",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "b708697a84bf",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2022",
-"title": "令和4年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I4405287648",
-"uni_name": "Ishikawa Public University Corporation",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "40c6d2f65e1961a0",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "ea393a28d1e0",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2023",
-"title": "令和５年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I4405287648",
-"uni_name": "Ishikawa Public University Corporation",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "a70b254bce615399",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "9def7232c34a",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2024",
-"title": "令和６年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I4405287648",
-"uni_name": "Ishikawa Public University Corporation",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "d2dfea089020f7c4",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "2c307b5b8962",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2025",
-"title": "令和７年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I4405287648",
-"uni_name": "Ishikawa Public University Corporation",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "58c51024b504960d",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
-"id": "2679d7d88fc7",
-"url": "https://www.ishikawa-pu.ac.jp/admission/graduate_admission/graduate_admission_archives/graduate_2026",
-"title": "令和８年度 大学院入試情報 – 入試情報｜石川県立大学",
-"uni": "I4405287648",
-"uni_name": "Ishikawa Public University Corporation",
-"country": "JP",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "",
-"facts": {},
-"hash": "9210d2c0c6f0e032",
-"status": "unverified_discovery",
-"first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
-"last_changed": "2026-12-16T03:57:48+00:00"
-},
-{
 "id": "17fe9ae4a928",
 "url": "https://www.univ.gakushuin.ac.jp/admissions/result",
 "title": "合格発表｜学習院大学",
@@ -17525,7 +17411,7 @@
 "hash": "5c3154fe702bf250",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -17592,7 +17478,7 @@
 "hash": "2fbee454efabf2e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T23:53:47+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-26T23:53:47+00:00"
 },
 {
@@ -17748,7 +17634,7 @@
 "hash": "69f36f8fff02f484",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
@@ -18514,7 +18400,7 @@
 "hash": "63d6ed0a853984bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
 },
 {
@@ -19156,7 +19042,7 @@
 "hash": "4200b42be065f08e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -19178,7 +19064,7 @@
 "hash": "854c4a426a311325",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -19200,7 +19086,7 @@
 "hash": "c932c7669c74c671",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {
@@ -20420,7 +20306,7 @@
 "hash": "f125707dc63ac1f3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-24T17:29:40+00:00"
 },
 {
@@ -20444,7 +20330,7 @@
 "hash": "6e02c5edd5cfa8e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-16T03:57:48+00:00",
-"last_checked": "2026-12-31T00:12:25+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
 "last_changed": "2026-12-16T03:57:48+00:00"
 },
 {

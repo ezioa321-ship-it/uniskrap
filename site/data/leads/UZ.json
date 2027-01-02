@@ -500,6 +500,74 @@
 "last_changed": "2026-12-25T06:24:51+00:00"
 },
 {
+"id": "620c8a62b5fd",
+"url": "https://sdtu.uz/admission-requirements",
+"title": "Qabul talablari",
+"uni": "I4210114747",
+"uni_name": "Samarkand State Technical University",
+"country": "UZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Kirish imtihonlari (2026/2027 qabul tartibi)"
+],
+"summary": "Kirish imtihonlari tuzilishi hamda universitet qabul e’lon qilgan bakalavriat yo‘nalishlari va magistratura mutaxassisliklarining rasmiy ro‘yxati.",
+"facts": {},
+"hash": "c964f193844ad42a",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T15:35:45+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2027-01-02T15:35:45+00:00"
+},
+{
+"id": "ee49a3fc19cc",
+"url": "https://sdtu.uz/ru/admission-requirements",
+"title": "Требования к поступлению",
+"uni": "I4210114747",
+"uni_name": "Samarkand State Technical University",
+"country": "UZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Структура вступительных экзаменов и официальный перечень направлений бакалавриата и специальностей магистратуры университета.",
+"facts": {},
+"hash": "742c6ce241adfe2e",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T15:35:45+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2027-01-02T15:35:45+00:00"
+},
+{
+"id": "21113ed2f8a5",
+"url": "https://sdtu.uz/zh/admission-requirements",
+"title": "录取要求",
+"uni": "I4210114747",
+"uni_name": "Samarkand State Technical University",
+"country": "UZ",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "专业科目（依专业方向而定）：第一科目 30 题，每题 3.1 分；第二科目 30 题，每题 2.1 分——共 156 分。考试时间为三小时；持有外语证书者在两小时内完成必考部分和一门专业科目。",
+"facts": {},
+"hash": "071d1178db1c9429",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T15:35:45+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2027-01-02T15:35:45+00:00"
+},
+{
 "id": "d2aa8b25d406",
 "url": "https://samdchti.uz/site/admissions/50",
 "title": "A quota for the Master's program for 2020-2021 academic year",
@@ -859,7 +927,7 @@
 "hash": "7b7e00610df87a94",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-31T00:09:05+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-24T23:15:10+00:00"
 },
 {
@@ -883,7 +951,7 @@
 "hash": "d4fdae63f4deba6d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-31T00:09:05+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
 },
 {
@@ -1102,11 +1170,11 @@
 "facts": {
 "funding": "Biz davlat stipendiyasiga sazovor bo‘ldik!"
 },
-"hash": "40352c5cedd1788b",
+"hash": "a0f7d694ac0c14b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T15:40:30+00:00",
+"last_changed": "2027-01-02T15:40:30+00:00"
 },
 {
 "id": "f7b4c8a99f3e",
@@ -1126,11 +1194,11 @@
 "facts": {
 "funding": "DAVLAT STIPENDIYALARI SOHIBALARI"
 },
-"hash": "5c96a392798ee6ba",
+"hash": "946429b75a67845e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T15:40:30+00:00",
+"last_changed": "2027-01-02T15:40:30+00:00"
 },
 {
 "id": "a506a942d99a",
@@ -1150,11 +1218,11 @@
 "facts": {
 "funding": "GERMANIYA | XALQARO PARLAMENT STIPENDIYASI"
 },
-"hash": "634e83d51d83a991",
+"hash": "0c735265062c53d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T15:40:30+00:00",
+"last_changed": "2027-01-02T15:40:30+00:00"
 },
 {
 "id": "048dfce3d23a",
@@ -1174,11 +1242,11 @@
 "facts": {
 "funding": "GRANT VA STIPENDIYALAR BO'YICHA OCHIQ MULOQOT"
 },
-"hash": "22e648c79a466655",
+"hash": "fc41e30de61548b7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T15:40:30+00:00",
+"last_changed": "2027-01-02T15:40:30+00:00"
 },
 {
 "id": "296e1ca6d929",
@@ -1198,11 +1266,11 @@
 "facts": {
 "funding": "GRANTLAR VA STIPENDIYALAR BO'YICHA OCHIQ MULOQOT"
 },
-"hash": "0acd340bbada7e7d",
+"hash": "029785bbfb84047e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T15:40:30+00:00",
+"last_changed": "2027-01-02T15:40:30+00:00"
 },
 {
 "id": "75c02c7af2a1",
@@ -1222,11 +1290,11 @@
 "facts": {
 "funding": "KLUB RAHBARI STIPENDIYA SOVRINDORI BO‘LDI"
 },
-"hash": "180b99dcfa1264db",
+"hash": "9463ba0376262773",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T15:40:30+00:00",
+"last_changed": "2027-01-02T15:40:30+00:00"
 },
 {
 "id": "ac3e1d1fc69d",
@@ -1246,11 +1314,11 @@
 "facts": {
 "funding": "KLUB RAHBARLARIGA FARG‘ONIY IZDOSHI STIPENDIYASI BERILADI"
 },
-"hash": "d09cfd541ae9531b",
+"hash": "c051ee2938a00c8f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T15:40:30+00:00",
+"last_changed": "2027-01-02T15:40:30+00:00"
 },
 {
 "id": "ff222e91f0e4",
@@ -1400,11 +1468,11 @@
 ],
 "summary": "#2026_2027AcademicYear Preparing for the 2026/2027 academic year: key dates and tasks set Order No. 356 of the Minister of Higher Education, Science and Innovation dated August 21, 2026 set out …",
 "facts": {},
-"hash": "987836edc5764aba",
+"hash": "1a49547725d1acec",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T15:40:30+00:00",
+"last_changed": "2027-01-02T15:40:30+00:00"
 },
 {
 "id": "6814cedc3b05",
@@ -1425,11 +1493,11 @@
 ],
 "summary": "2027 Doctoral Admission — Bukhara State Pedagogical Institute",
 "facts": {},
-"hash": "676009188bf6a787",
+"hash": "7dd527ba29b99311",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T23:53:47+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T15:40:30+00:00",
+"last_changed": "2027-01-02T15:40:30+00:00"
 },
 {
 "id": "e267c829629c",
@@ -1457,11 +1525,11 @@
 "facts": {
 "funding": "Applications open for the Presidential and named state scholarships!"
 },
-"hash": "c8aca57bf2150ff4",
+"hash": "d2efcd0cace58679",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
-"last_changed": "2026-12-30T12:09:50+00:00"
+"last_checked": "2027-01-02T15:40:30+00:00",
+"last_changed": "2027-01-02T15:40:30+00:00"
 },
 {
 "id": "67b24342b17f",
@@ -1932,8 +2000,35 @@
 "hash": "ffab10bc081457d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-21T23:15:57+00:00",
-"last_checked": "2026-12-31T00:09:05+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-21T23:15:57+00:00"
+},
+{
+"id": "75e913755d78",
+"url": "https://tsdi.uz/sahifalar%5Cstipendiya",
+"title": "Toshkent Davlat Stomatologiya Instituti",
+"uni": "I4405293498",
+"uni_name": "Toshkent Davlat Stomatologiya Instituti",
+"country": "UZ",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [
+"medicine"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Information on granting preferential scholarships to students at the Tashkent State Institute of Dentistry",
+"facts": {
+"funding": "Scholarship award"
+},
+"hash": "1791e308d8282d80",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T15:35:45+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2027-01-02T15:35:45+00:00"
 },
 {
 "id": "3350b20aee58",

@@ -28,6 +28,62 @@
 "last_changed": "2026-12-20T05:22:17+00:00"
 },
 {
+"id": "00a2ecb7767c",
+"url": "https://northrise.edu.zm/admission/admission-requirements",
+"title": "Admission Requirements",
+"uni": "I3130391927",
+"uni_name": "Northrise University",
+"country": "ZM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business",
+"physical-sciences"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Checking whether you qualify for admission into any of our programs is an important step in the enrollment process.",
+"facts": {
+"duration": "A Diploma in Teaching Methodology requires a 3-year Diploma or a Bachelor’s Degree from an accredited college or university."
+},
+"hash": "67676905cb869fe7",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T15:35:45+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2027-01-02T15:35:45+00:00"
+},
+{
+"id": "1c73991227ff",
+"url": "https://northrise.edu.zm/admission/apply-online",
+"title": "Apply Online",
+"uni": "I3130391927",
+"uni_name": "Northrise University",
+"country": "ZM",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"Please speak to your Admission Counselor to get the Financial Aid (FA) Application Deadline.",
+"Please note Applications for FA submitted after the deadline will not be processed.",
+"2027 S1 Application Deadlines",
+"Local Students: 15th January 2027"
+],
+"summary": "The Admission team is excited that you have considered having Northrise University come alongside you in your academic pursuit.",
+"facts": {},
+"hash": "d7b18f74bb45e57e",
+"status": "unverified_discovery",
+"first_seen": "2027-01-02T15:35:45+00:00",
+"last_checked": "2027-01-02T15:35:45+00:00",
+"last_changed": "2027-01-02T15:35:45+00:00"
+},
+{
 "id": "55f89bcf1dcf",
 "url": "https://www.mu.ac.zm/apply-now",
 "title": "Apply Now",
@@ -207,7 +263,7 @@
 "hash": "e3865619d19bc6bd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T19:08:32+00:00",
-"last_checked": "2026-12-30T12:09:50+00:00",
+"last_checked": "2027-01-02T15:40:30+00:00",
 "last_changed": "2026-12-18T19:08:32+00:00"
 },
 {
