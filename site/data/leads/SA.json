@@ -328,15 +328,17 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"جميع الحقوق محفوظة لجامعة الأمير سطام بن عبد العزيز © 2027"
+],
 "summary": "تعلن جامعة الأمير سطام عن فتح القبول في برامج الدراسات العليا للعام الجامعي 1448هـ، وتشمل 44 برنامجًا للماجستير وبرنامجين للدكتوراه.",
 "facts": {},
-"hash": "725691413ecd4b0f",
+"hash": "0c9672163725520a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-24T00:41:05+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "03f8537f23ad",
@@ -350,15 +352,17 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"All rights reserved to Prince Sattam bin Abdulaziz University © 2027"
+],
 "summary": "The Deanship of Research and Graduate Studies announces admission to graduate programs for the second semester of 1447 AH.",
 "facts": {},
-"hash": "572a7ac94bce39bd",
+"hash": "17c90c84ce2d187d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-24T00:41:05+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "8cbd4701d6ca",
@@ -372,15 +376,17 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"All rights reserved to Prince Sattam bin Abdulaziz University © 2027"
+],
 "summary": "PSAU opens admission to its graduate programs for the second semester of 1448 AH. Apply through the Admission Portal from December 22 to 31, 2026.",
 "facts": {},
-"hash": "8984180c0931c5a1",
+"hash": "81d03548f3c24fcb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-24T00:41:05+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "9ae34104be51",
@@ -394,15 +400,17 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"All rights reserved to Prince Sattam bin Abdulaziz University © 2027"
+],
 "summary": "The Deanship of Research and Graduate Studies announces admission to master’s and doctoral programs for 1448 AH via the unified portal.",
 "facts": {},
-"hash": "34848d47bfba6099",
+"hash": "4b32bcf2478c261f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-24T00:41:05+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "10f7c1972cf0",
@@ -608,6 +616,72 @@
 "first_seen": "2026-12-17T19:15:41+00:00",
 "last_checked": "2026-12-31T23:52:32+00:00",
 "last_changed": "2026-12-17T19:15:41+00:00"
+},
+{
+"id": "b43ca0a3ccc5",
+"url": "https://www.uj.edu.sa/en/graduate-admissions-portal",
+"title": "Graduate Admissions Portal",
+"uni": "I4210099699",
+"uni_name": "University of Jeddah",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "It is a system for receiving admission applications from applicants who wish to pursue their graduate studies at the university. It covers all stages of the admissions process, including application submission, screening, and nomination.",
+"facts": {},
+"hash": "8c58ff190beaaa57",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
+},
+{
+"id": "35b8e324fc17",
+"url": "https://www.uj.edu.sa/en/graduate-admissions-portal-administration",
+"title": "Graduate Admissions Portal Administration",
+"uni": "I4210099699",
+"uni_name": "University of Jeddah",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "It is a system dedicated to managing screening and evaluation procedures and administering the university’s graduate admissions portal.",
+"facts": {},
+"hash": "c82bfa9fdf94d855",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
+},
+{
+"id": "bc623d3e944e",
+"url": "https://www.uj.edu.sa/en/graduate-verification-system",
+"title": "Graduate Verification System",
+"uni": "I4210099699",
+"uni_name": "University of Jeddah",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [],
+"summary": "It is a service that enables undergraduate and diploma students to view and print their academic transcript (electronic copy) without the need to visit the university.",
+"facts": {},
+"hash": "b8eae3e84e3b8dea",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "c1deb0593b20",
@@ -1197,7 +1271,7 @@
 "hash": "1647533d4ea87817",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -1218,11 +1292,38 @@
 "facts": {
 "funding": "Scholarship Administration - King Khalid University"
 },
-"hash": "421445f79a72685d",
+"hash": "d63a3c7f85bf1323",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-29T21:29:59+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
+},
+{
+"id": "437f21733156",
+"url": "https://www.kku.edu.sa/en/portfolio/vice-president-for-graduate-studies-and-scientific-research",
+"title": "Graduate Studies",
+"uni": "I82952536",
+"uni_name": "King Khalid University",
+"country": "SA",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"physical-sciences",
+"engineering"
+],
+"intake_2027": false,
+"snippets": [],
+"summary": "Graduate Studies,About,Vice President for Graduate Studies and Scientific Research,Affiliated Administrations,Organizational Structure,Contact Guide,C...",
+"facts": {
+"funding": "Chairman – Standing Committee for Scholarships"
+},
+"hash": "6d824093d1c52d23",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "1a0fc82e9191",
@@ -1245,32 +1346,8 @@
 "hash": "6f2f56bef550c1b8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:28:51+00:00"
-},
-{
-"id": "708123a46b02",
-"url": "https://www.kku.edu.sa/es/portfolio/vice-president-for-graduate-studies-and-scientific-research",
-"title": "Estudios de posgrado",
-"uni": "I82952536",
-"uni_name": "King Khalid University",
-"country": "SA",
-"kind": "scholarship",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Estudios de posgrado,Acerca de,Vicepresidente de Estudios de Posgrado e Investigación Científica,Administraciones afiliadas,Estructura organizativa,Di...",
-"facts": {
-"funding": "Presidente del Comité Permanente de Becas"
-},
-"hash": "8da7c3d0b3730481",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-29T21:29:59+00:00"
 },
 {
 "id": "95470e050a13",
@@ -1293,32 +1370,8 @@
 "hash": "b1bd2d71bbefe704",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
-},
-{
-"id": "1770284a88b5",
-"url": "https://www.kku.edu.sa/fr/portfolio/vice-president-for-graduate-studies-and-scientific-research",
-"title": "Études supérieures",
-"uni": "I82952536",
-"uni_name": "King Khalid University",
-"country": "SA",
-"kind": "scholarship",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "Études supérieures,À propos,Vice-président aux études supérieures et à la recherche scientifique,Administrations affiliées,Structure organisationnelle...",
-"facts": {
-"funding": "Président – Comité permanent des bourses"
-},
-"hash": "c6109699060c87ec",
-"status": "unverified_discovery",
-"first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "31e0af941099",
@@ -1342,7 +1395,29 @@
 "hash": "b5bb468e8b5b95b0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
+},
+{
+"id": "195102614188",
+"url": "https://www.kku.edu.sa/zh/portfolio/vice-president-for-graduate-studies-and-scientific-research",
+"title": "研究生教育 哈立德国王大学",
+"uni": "I82952536",
+"uni_name": "King Khalid University",
+"country": "SA",
+"kind": "scholarship",
+"degrees": [
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "研究生教育,关于,研究生和科学研究副校长,下属管理机构,组织结构,员工名录,联系我们",
+"facts": {},
+"hash": "af550ed61b359cbc",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 }
 ]

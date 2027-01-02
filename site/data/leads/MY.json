@@ -20,7 +20,7 @@
 "hash": "4f2bd36f487ce619",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-29T21:29:59+00:00"
 },
 {
@@ -35,15 +35,17 @@
 "masters"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"Friday, 01 January 2027"
+],
 "summary": "",
 "facts": {},
-"hash": "0bc56053d015375a",
+"hash": "9c5aed9f7780da4b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-29T21:29:59+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "1e8f325689ba",
@@ -399,20 +401,19 @@
 "hash": "eccb5036139684e8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-29T21:29:59+00:00"
 },
 {
 "id": "98e5d19eedbe",
 "url": "https://www.utp.edu.my/admissions/postgraduate",
-"title": "Overview",
+"title": "Postgraduate Overview",
 "uni": "I203899302",
 "uni_name": "Universiti Teknologi Petronas",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [
 "engineering",
@@ -420,21 +421,21 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": "Postgraduate – Overview The University provides excellent research facilities and services for postgraduate students. This includes an experienced pool of academic not only from UTP, but also visiting lecturers from UTP partners and industry experts. In addition, students have access to industry dat",
+"summary": "Postgraduate Overview The University provides excellent research facilities and services for postgraduate students. This includes a pool of experienced academics, not only from UTP, but also visiting lecturers from UTP partners and industry experts. In addition, students have access to industry data",
 "facts": {
 "duration": "Minimum – 12 months ; Maximum – 36 months",
 "funding": "GA recipients will receive a stipend allowance of RM 3,000.00 (Ringgit Malaysia Three Thousand Only) per month, effective January 2026.​"
 },
-"hash": "567450bb09a9e7c3",
+"hash": "121357611bbd564b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-29T21:29:59+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "db6576f4d9be",
 "url": "https://www.utp.edu.my/admissions/postgraduate/international/how-to-apply",
-"title": "International – How to Apply",
+"title": "How to Apply: International Postgraduate Students",
 "uni": "I203899302",
 "uni_name": "Universiti Teknologi Petronas",
 "country": "MY",
@@ -445,48 +446,46 @@
 "subjects": [],
 "intake_2027": true,
 "snippets": [
-"Application Open",
-"Application Deadline",
+"IntakeApplication OpenApplication Deadline",
 "28 February 2027"
 ],
-"summary": "International – How to Apply Step 1: Before You Apply Please ensure you have scanned copies of the following documents ready (in PDF format) to upload during the application process: Copy of Passport (main page). Passport-size Photo – white background, JPEG/GIF format, front-facing. Size: 45mm (heig",
+"summary": "How to Apply: International Postgraduate Students Apply Now Step 1: Before You Apply Please ensure you have scanned copies of the following documents ready (in PDF format) to upload during the application process: Copy of Passport (main page). Passport-size Photo – white background, JPEG/GIF format,",
 "facts": {},
-"hash": "4e5e50ef817bf4b6",
+"hash": "80c30ded53844ca2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-29T21:29:59+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "724dab14c66a",
 "url": "https://www.utp.edu.my/admissions/postgraduate/local/faq",
-"title": "Local",
+"title": "Postgraduate FAQ for Malaysian Students",
 "uni": "I203899302",
 "uni_name": "Universiti Teknologi Petronas",
 "country": "MY",
 "kind": "admission",
 "degrees": [
-"masters",
-"doctoral"
+"masters"
 ],
 "subjects": [],
 "intake_2027": false,
 "snippets": [],
-"summary": "Local – FAQ ​What are the entry qualifications for admission into Universiti Teknologi PETRONAS? Requirements Master By Research Requirements Engineering: BSc Degree with minimum CGPA 2.50/4.00, 62.5% or equivalent in relevant field. Science / Management / Social Science & Humanities: BSc Degree wit",
+"summary": "Postgraduate FAQ for Malaysian Students ​What are the entry qualifications for admission into Universiti Teknologi PETRONAS? Requirements Master By Research Requirements Engineering: BSc Degree with minimum CGPA 2.50/4.00, 62.5% or equivalent in relevant field. Science / Management / Social Science ",
 "facts": {
 "duration": "Minimum – 12 months ; Maximum – 36 months",
 "funding": "GA recipients will receive a stipend allowance of RM 3,000.00 (Ringgit Malaysia Three Thousand Only) per month, effective January 2026.​"
 },
-"hash": "e660c535691139ad",
+"hash": "3bce35a9598ff69e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-29T21:29:59+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "8b55dfbd88ef",
 "url": "https://www.utp.edu.my/admissions/postgraduate/local/how-to-apply",
-"title": "Local – How to Apply",
+"title": "How to Apply: Malaysian Postgraduate Students",
 "uni": "I203899302",
 "uni_name": "Universiti Teknologi Petronas",
 "country": "MY",
@@ -500,13 +499,13 @@
 "Applied AI (ODL) only: 5 January 2027",
 "1 September 2027"
 ],
-"summary": "Local – How to Apply Step 1: Before You Apply Please prepare scanned copies of the following documents in PDF format for upload during the online application process: Identity Card (MyKad) for Malaysian applicants (for MyKad, please provide a crossed copy marked “For UTP Use Only”). Recent passport-",
+"summary": "How to Apply: Malaysian Postgraduate Students Step 1: Before You Apply Please prepare scanned copies of the following documents in PDF format for upload during the online application process: Identity Card (MyKad) for Malaysian applicants (for MyKad, please provide a crossed copy marked “For UTP Use",
 "facts": {},
-"hash": "4e076a168bb6ee2e",
+"hash": "a2f0330a5073c92a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-29T21:29:59+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "43006e9ebb04",
@@ -1005,33 +1004,7 @@
 "hash": "2192b5526a7924e9",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-24T00:41:05+00:00"
-},
-{
-"id": "46751c44ffa9",
-"url": "https://www.iium.edu.my/admissions",
-"title": "Admissions – International Islamic University Malaysia",
-"uni": "I4164984",
-"uni_name": "International Islamic University Malaysia",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": false,
-"snippets": [],
-"summary": "The IIUM Foundation Programme is a programme offered to SPM graduates, to educate students to qualify for further studies at the Bachelor’s level at IIUM.",
-"facts": {
-"duration": "The period of programme may range between 3 to 5 years."
-},
-"hash": "65d994bbf97b672c",
-"status": "unverified_discovery",
-"first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-24T00:41:05+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -1972,18 +1945,19 @@
 ],
 "intake_2027": true,
 "snippets": [
-"Programme Information for 2027"
+"Programme Information for 2027",
+"Copyright © 2027 Taylor’s University Sdn."
 ],
 "summary": "Be a master of science research at Taylor's. Explore diverse research areas and develop impactful scientific discoveries that help the industry and humanity.",
 "facts": {
 "duration": "2 to 4-year (full time)",
 "funding": "To support your journey, you can also explore the scholarships offered here."
 },
-"hash": "3b789e8a3e355512",
+"hash": "e230837471dfda03",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "0b55470f501d",
@@ -2002,18 +1976,19 @@
 ],
 "intake_2027": true,
 "snippets": [
-"Programme Information for 2027"
+"Programme Information for 2027",
+"Copyright © 2027 Taylor’s University Sdn."
 ],
 "summary": "This flexible programme combines Arts & Sciences to promote Business & Technology, whereby design researchers collaborate with organisations for their research.",
 "facts": {
 "duration": "2 to 4-year (Full Time)",
 "funding": "To support your journey, you can also explore the scholarships offered here."
 },
-"hash": "6dd44c6f29eb1db2",
+"hash": "deb46f1b515e8ec8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "a4dee49a753e",
@@ -2031,18 +2006,19 @@
 ],
 "intake_2027": true,
 "snippets": [
-"Programme Information for 2027"
+"Programme Information for 2027",
+"Copyright © 2027 Taylor’s University Sdn."
 ],
 "summary": "Explore a research-oriented master's in education programme, tailored for those passionate about educational practice, leadership, administration and policy.",
 "facts": {
 "duration": "2 to 4-year (Full Time)",
 "funding": "To support your journey, you can also explore the scholarships offered here."
 },
-"hash": "80169d2cdea96edc",
+"hash": "4493b72bae5594d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-22T16:08:46+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "f07a37ce459f",
@@ -2062,18 +2038,19 @@
 ],
 "intake_2027": true,
 "snippets": [
-"Explore a university ranked #272 in the QS World University Rankings 2027, with a 100% graduate employment rate (2025 MOHE Graduate Tracer Study) and over RM60 million in scholarships and bursaries."
+"Explore a university ranked #272 in the QS World University Rankings 2027, with a 100% graduate employment rate (2025 MOHE Graduate Tracer Study) and over RM60 million in scholarships and bursaries.",
+"Copyright © 2027 Taylor’s University Sdn."
 ],
 "summary": "Learn how to apply for postgraduate studies in Malaysia at Taylor’s University. Explore requirements, application steps, and study modes.",
 "facts": {
 "funding": "Explore a university ranked #272 in the QS World University Rankings 2027, with a 100% graduate employment rate (2025 MOHE Graduate Tracer Study) and over RM60 million in scholarships and bursaries.",
 "language": "Students must include supporting evidence of English proficiency if the first language is not English, or if the undergraduate degree was not taught entirely in the English language."
 },
-"hash": "36fd6bb9236af07c",
+"hash": "2b39601ec00c9c6d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "37e3608909f4",
@@ -2103,11 +2080,11 @@
 "facts": {
 "funding": "Explore a university ranked #272 in the QS World University Rankings 2027, with a 100% graduate employment rate (2025 MOHE Graduate Tracer Study) and over RM60 million in scholarships and bursaries."
 },
-"hash": "8bfe2e32563926dd",
+"hash": "08a6be8759bffa5b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "2d31db1ff731",
@@ -2127,18 +2104,19 @@
 "intake_2027": true,
 "snippets": [
 "Application Deadline",
-"Application Deadline:"
+"Application Deadline:",
+"Copyright © 2027 Taylor’s University Sdn."
 ],
 "summary": "We want to support students involved with our postgraduate research financially so that they can become effective researchers and contribute to our community.",
 "facts": {
 "funding": "We offer various research-related postgraduate scholarships for students enrolled in our masters and doctoral programmes at Taylor’s University.",
 "duration": "100% for a maximum of 36 months (Full-time study)"
 },
-"hash": "8519326007f1069e",
+"hash": "71de916ae2db8a4a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-18T18:07:46+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "df55ab5e9779",
@@ -2482,7 +2460,7 @@
 "hash": "befdbb74a86dbf12",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
@@ -2508,7 +2486,7 @@
 "hash": "6499a86b2db37bd2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
@@ -2535,7 +2513,7 @@
 "hash": "7833e8272a5cf2bc",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
@@ -2561,7 +2539,7 @@
 "hash": "994b390e843b8e0b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
@@ -2587,7 +2565,7 @@
 "hash": "ddc4831579ea8fee",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-29T12:50:51+00:00"
 },
 {
@@ -3041,7 +3019,7 @@
 "hash": "772c9bf4ab0d952a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -3063,7 +3041,7 @@
 "hash": "69d3ea18f0125747",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -3736,7 +3714,7 @@
 "hash": "2025baac088e0312",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3764,7 +3742,7 @@
 "hash": "3ad082f63fd22ff4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3788,7 +3766,7 @@
 "hash": "f36ce6696f5a7de7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3807,16 +3785,16 @@
 ],
 "intake_2027": false,
 "snippets": [],
-"summary": "Yayasan Sultan Iskandar Johor Scholarship for Malaysians Seeking Enrolment into the MIT-Malaysia Master of Science in Supply Chain Management program – MISI University",
+"summary": "MISI is honoured to have received a full scholarship award for the MIT-Malaysia Master of Science in Supply Chain Management (MSCM) program from Yayasan Sultan…",
 "facts": {
-"funding": "Yayasan Sultan Iskandar Johor Scholarship for Malaysians Seeking Enrolment into the MIT-Malaysia Master of Science in Supply Chain Management program – MISI University",
+"funding": "Yayasan Sultan Iskandar Johor Scholarship for Malaysians Seeking Enrolment into the MIT-Malaysia Master of Science in Supply Chain Management program - MISI University",
 "duration": "There is no service contract with the YSIJ but the student, upon graduation, must work in Malaysia for a period of 5 years."
 },
-"hash": "00dd6c236a3abcee",
+"hash": "97b68f4a7e1698d4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-25T14:13:37+00:00"
+"last_checked": "2027-01-02T00:00:59+00:00",
+"last_changed": "2027-01-02T00:00:59+00:00"
 },
 {
 "id": "900fa041fb9a",
@@ -3869,7 +3847,7 @@
 "hash": "d827b379325a7ec3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -3897,7 +3875,7 @@
 "hash": "5c77a52abac14f1c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -3925,7 +3903,7 @@
 "hash": "e02c62ad5b4da71d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -5701,7 +5679,7 @@
 "hash": "3ca5fe70281259d5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5727,7 +5705,7 @@
 "hash": "a6eb44b8ce5d895f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5761,7 +5739,7 @@
 "hash": "dd49afb8f1f1ff1b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5787,7 +5765,7 @@
 "hash": "5bf62ad6737024c1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5821,7 +5799,7 @@
 "hash": "a9271c994e6c66d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5853,7 +5831,7 @@
 "hash": "ef91e4129e619230",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5886,7 +5864,7 @@
 "hash": "0c084b4a96a77dd0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5918,7 +5896,7 @@
 "hash": "da4eed1864906a20",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5951,7 +5929,7 @@
 "hash": "fcd5d5f9e3a9fda6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -5985,7 +5963,7 @@
 "hash": "c6592b9db6244b64",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6021,7 +5999,7 @@
 "hash": "cfff359c96caf37d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6057,39 +6035,8 @@
 "hash": "cc991e6aca57e5cb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "74ad3d574506",
-"url": "http://www.uniten.edu.my/admission",
-"title": "Admission | UNITEN",
-"uni": "I79156528",
-"uni_name": "Universiti Tenaga Nasional",
-"country": "MY",
-"kind": "admission",
-"degrees": [
-"masters"
-],
-"subjects": [
-"business"
-],
-"intake_2027": true,
-"snippets": [
-"January 2027 Intake",
-"Application Open",
-"Application Close",
-"14 December 2026 – 10 January 2027"
-],
-"summary": "UNITEN drives innovation in sustainable energy, engineering, and technology, preparing students to become industry leaders and experts in the energy sector.",
-"facts": {
-"duration": "The deadline to pay for tuition fees is at least one month before final examinations or online assessments."
-},
-"hash": "d5eab67296ede8f3",
-"status": "unverified_discovery",
-"first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
 "id": "27827d0b8712",
@@ -6112,8 +6059,39 @@
 "hash": "bf9588c861c3669d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-22T16:08:46+00:00"
+},
+{
+"id": "6cf7ae466754",
+"url": "https://www.uniten.edu.my/admission",
+"title": "Admission | UNITEN",
+"uni": "I79156528",
+"uni_name": "Universiti Tenaga Nasional",
+"country": "MY",
+"kind": "admission",
+"degrees": [
+"masters"
+],
+"subjects": [
+"business"
+],
+"intake_2027": true,
+"snippets": [
+"January 2027 Intake",
+"Application Open",
+"Application Close",
+"14 December 2026 – 10 January 2027"
+],
+"summary": "UNITEN drives innovation in sustainable energy, engineering, and technology, preparing students to become industry leaders and experts in the energy sector.",
+"facts": {
+"duration": "The deadline to pay for tuition fees is at least one month before final examinations or online assessments."
+},
+"hash": "6420d124872bd626",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "7d299d65033c",
@@ -6136,7 +6114,7 @@
 "hash": "c3219c5fa47f4ecb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -6162,7 +6140,7 @@
 "hash": "9cd97d003d7b6c10",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -6186,7 +6164,7 @@
 "hash": "c92db17e83337c1e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -6214,7 +6192,7 @@
 "hash": "870af6cb628d0ddb",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -6245,7 +6223,7 @@
 "hash": "072f4d968202dfe1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -6273,7 +6251,7 @@
 "hash": "b1e9cbf39ccb1462",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -6300,7 +6278,7 @@
 "hash": "9428ed71fdd235f5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -6330,7 +6308,7 @@
 "hash": "86217320fa1018ad",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -6409,7 +6387,7 @@
 "hash": "391c5fc8c55869d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6435,7 +6413,7 @@
 "hash": "99d6a44c6ed4e2a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6462,7 +6440,7 @@
 "hash": "2e9a0a85e0a101d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6486,7 +6464,7 @@
 "hash": "391c5fc8c55869d0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6512,7 +6490,7 @@
 "hash": "99d6a44c6ed4e2a0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -6536,7 +6514,7 @@
 "hash": "2e63374e27da3a88",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 }
 ]

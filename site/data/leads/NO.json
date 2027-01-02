@@ -203,7 +203,7 @@
 "hash": "ce9e714e7d7b48b3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -313,7 +313,7 @@
 "hash": "f8a2a6d1cccf0319",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -337,7 +337,7 @@
 "hash": "d25f8f9fcba9c8c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -652,7 +652,7 @@
 "hash": "2bc3802d1c6f3305",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -888,7 +888,7 @@
 "hash": "7bb92b52baf91031",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -912,7 +912,7 @@
 "hash": "2f872a4dd2a9eea6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1270,7 +1270,7 @@
 "hash": "a69c1e57d32b493a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1302,7 +1302,7 @@
 "hash": "cd1cc8447c395221",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1349,20 +1349,20 @@
 ],
 "intake_2027": true,
 "snippets": [
-"The information on this page is currently being updated and will be available before the application portal opens on 1 January 2027.",
 "From the autumn semester of 2027, NHH offers two master’s programmes taught in English:",
 "The deadline for presenting a valid test result is 15 February.",
-"You may change the order of priority before the application deadline, but not after."
+"You may change the order of priority before the application deadline, but not after.",
+"The deadline to accept will be stated in the email confirming the admission offer."
 ],
 "summary": "Please read the following information carefully before applying for admission.",
 "facts": {
 "language": "From the autumn semester of 2027, NHH offers two master’s programmes taught in English:"
 },
-"hash": "76b44a41ec7f0221",
+"hash": "2a0456214839a8ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "c6999d9cf94d",
@@ -1378,12 +1378,12 @@
 "subjects": [
 "business"
 ],
-"intake_2027": true,
+"intake_2027": false,
 "snippets": [
-"The information on this page is currently being updated and will be available before the application portal opens on 1 January 2027.",
 "Within the application deadline, you must have completed the following two steps:",
 "Test scores must be no more than five years old at the time of the application deadline.",
-"Test scores must be no more than two years old at the time of the application deadline."
+"Test scores must be no more than two years old at the time of the application deadline.",
+"You are responsible for uploading all required documentation within the application deadline."
 ],
 "summary": "You must upload scanned copies of your supporting documents to NHH’s online application system.",
 "facts": {
@@ -1391,11 +1391,11 @@
 "language": "If the level and teaching language is not documented on the transcript, you must provide separate, university-issued documentation of this.",
 "funding": "A letter confirming you are eligible for a scholarship/student loan from your home country"
 },
-"hash": "5c98e9d0d9099770",
+"hash": "2533ffd7aa741227",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "3837aa7c76ed",
@@ -1420,7 +1420,7 @@
 "hash": "fa151f5029ba3048",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 }
 ]

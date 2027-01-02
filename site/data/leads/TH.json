@@ -20,7 +20,7 @@
 "hash": "ee9dc1c50733c4d2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -223,7 +223,7 @@
 "hash": "09370b2ba59bdcbd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -248,7 +248,7 @@
 "hash": "b8d1975c967bc927",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -277,7 +277,7 @@
 "hash": "04636817070f25af",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -306,7 +306,7 @@
 "hash": "e3a993ac64710868",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -334,7 +334,7 @@
 "hash": "7d7dc2e28e0cfa7f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -362,7 +362,7 @@
 "hash": "681ba326e8eccf8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -390,7 +390,7 @@
 "hash": "72e45c01e714cd26",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -417,7 +417,7 @@
 "hash": "caab013833ef2d2d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T13:26:53+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-26T13:26:53+00:00"
 },
 {
@@ -693,90 +693,6 @@
 "last_changed": "2026-12-30T02:58:09+00:00"
 },
 {
-"id": "60721a41147e",
-"url": "https://en.mfu.ac.th/admission/admission-guide.html",
-"title": "Online Application",
-"uni": "I34002243",
-"uni_name": "Mae Fah Luang University",
-"country": "TH",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"Application Period",
-"This means that available seats for certain programme may be filled prior to the application deadline.",
-"If the application deadline of the last round has passed, all programmes will be closed for applications, even if some seats may still be available.",
-"31 March - 7 April 2027"
-],
-"summary": "MFU follows the aspiration of Her Royal Highness Princess Srinagarindra to restore forests and develop people, and striving to developing people; cultivating knowledge; instilling quality; upholding virtues; and conserving the environment.",
-"facts": {
-"funding": "Applicants who are unable to pay their fees on time because they are waiting for scholarship results must submit proof of their scholarship application via email: interadmission@mfu.ac.th before the registration deadline."
-},
-"hash": "af6c89f6af7a1dd6",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "7aed32ca1ccf",
-"url": "https://en.mfu.ac.th/admission/faqs/admission-faqs.html",
-"title": "Admission FAQs",
-"uni": "I34002243",
-"uni_name": "Mae Fah Luang University",
-"country": "TH",
-"kind": "admission",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": true,
-"snippets": [
-"The 1/2027 academic year application schedule for bachelor's degree programmes",
-"Round 3: 1 – 31 January 2027",
-"Round 4: 1 – 28 February 2027",
-"Round 5: 1 – 31 March 2027"
-],
-"summary": "MFU follows the aspiration of Her Royal Highness Princess Srinagarindra to restore forests and develop people, and striving to developing people; cultivating knowledge; instilling quality; upholding virtues; and conserving the environment.",
-"facts": {
-"funding": "Scholarship FAQs"
-},
-"hash": "3f4e92f178cecedb",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
-"id": "a80c92f94993",
-"url": "https://en.mfu.ac.th/scholarships-funding/for-prospective-international-students.html",
-"title": "For Prospective International Students",
-"uni": "I34002243",
-"uni_name": "Mae Fah Luang University",
-"country": "TH",
-"kind": "scholarship",
-"degrees": [
-"masters"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "MFU follows the aspiration of Her Royal Highness Princess Srinagarindra to restore forests and develop people, and striving to developing people; cultivating knowledge; instilling quality; upholding virtues; and conserving the environment.",
-"facts": {
-"funding": "MFU Scholarship Results Announcement"
-},
-"hash": "31b44d2dd17d571f",
-"status": "unverified_discovery",
-"first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
-},
-{
 "id": "83bfd99b8c09",
 "url": "https://sru.ac.th/2019/04/05/admissions-master62",
 "title": "บัณฑิตวิทยาลัยมหาวิทยาลัยราชภัฏสุราษฎร์ธานีรับสมัครนักศึกษาใหม่ระดับปริญญาโท (ภาคพิเศษ) ประจำปี 2562 – มหาวิทยาลัยราชภัฏสุราษฎร์ธานี",
@@ -795,7 +711,7 @@
 "hash": "82bbd1b44ae9a164",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-25T20:11:44+00:00"
 },
 {
@@ -916,7 +832,7 @@
 "hash": "7027c1c58925df79",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -945,7 +861,7 @@
 "hash": "d6799e81ad1fb9f1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -967,7 +883,7 @@
 "hash": "d653cac9cb82636e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -996,7 +912,7 @@
 "hash": "87a37082c98c9354",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -1025,7 +941,7 @@
 "hash": "02252c0ffcd412ba",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -1054,7 +970,7 @@
 "hash": "394ddd82371456f4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -1332,55 +1248,6 @@
 "last_changed": "2026-12-22T21:42:43+00:00"
 },
 {
-"id": "d7558c886cc7",
-"url": "https://iadmission.kmutt.ac.th/",
-"title": "Admissions and Recruitment Office",
-"uni": "I60837268",
-"uni_name": "King Mongkut's University of Technology Thonburi",
-"country": "TH",
-"kind": "admission",
-"degrees": [
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "KMUTT International Students. International Admission. Are you looking for a great education in vibrant city with a friendly attitude? International Programs.",
-"facts": {
-"funding": "Petchra Pra Jom Klao Doctoral Scholarship"
-},
-"hash": "9c952a962d8b0c67",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
-"id": "c5e626ea3bad",
-"url": "https://www.kmutt.ac.th/sfa/list-scholarships",
-"title": "ทุนการศึกษา",
-"uni": "I60837268",
-"uni_name": "King Mongkut's University of Technology Thonburi",
-"country": "TH",
-"kind": "scholarship",
-"degrees": [
-"masters",
-"doctoral"
-],
-"subjects": [],
-"intake_2027": false,
-"snippets": [],
-"summary": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี และสถาบันวิจัย Forschungszentrum Jülich (Jülich) โดย Institute of Bio – and Geosciences Plant Sciences (IBG-2) สหพันธ์สาธารณรัฐเยอรมนี ร่วมดำเนินการให้ทุนแก่นักศึกษาในระดับบัณฑิตศึกษา โดยได้รับพระราชทานชื่อ “ทุนรุกขพิทยพัฒน์” จากสมเด็จพระกนิษฐาธิราชเจ้า กรมสมเด็",
-"facts": {
-"funding": "Scholarships for international students"
-},
-"hash": "995d54abec900f0b",
-"status": "unverified_discovery",
-"first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
-"last_changed": "2026-12-14T09:14:20+00:00"
-},
-{
 "id": "5cdd359bed0b",
 "url": "https://www.admission.graduate.nu.ac.th/",
 "title": "รับสมัครเข้าศึกษาต่อระดับบัณฑิตศึกษา มหาวิทยาลัยนเรศวร – NUGS Admission",
@@ -1431,7 +1298,7 @@
 "hash": "1f759df2f6c1850e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-30T02:58:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 }
 ]

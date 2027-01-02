@@ -92,7 +92,7 @@
 "hash": "a47d6e5188d0611a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -118,7 +118,7 @@
 "hash": "68b638a3cf2f4a4c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -142,7 +142,7 @@
 "hash": "71ba1b63ef639e8a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -166,7 +166,7 @@
 "hash": "21e30f617cc8611a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -191,7 +191,7 @@
 "hash": "a47d6e5188d0611a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -216,7 +216,7 @@
 "hash": "a47d6e5188d0611a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -241,7 +241,7 @@
 "hash": "e2765a479ccc0bea",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -715,11 +715,11 @@
 "facts": {
 "funding": "Grants and Scholarships"
 },
-"hash": "aa874cab3416ab9b",
+"hash": "32276395be6b5655",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "537fd9eb9c32",
@@ -733,18 +733,20 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 American University of Sharjah."
+],
 "summary": "Our doctoral programs are one of the best investments you can make in your future. Doctoral Tuition Fees 2019–2020* Program Tuition/Hour (AED) Total Courses Minimum Credit Hours Total Tuition Cost (AED) Doctor of Philosophy in Engineering–Engineering Systems Management** AED 4,750 8 48 228,000 *Tuit",
 "facts": {
 "funding": "Grants and Scholarships",
 "duration": "** A minimum 24 credits will be on dissertation"
 },
-"hash": "6b94985a9c590cc9",
+"hash": "7ae90c4bf71067c6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "49b0c095ebdd",
@@ -766,18 +768,19 @@
 ],
 "intake_2027": true,
 "snippets": [
-"Doctoral Tuition Fees 2026–2027*"
+"Doctoral Tuition Fees 2026–2027*",
+"© 2027 American University of Sharjah."
 ],
 "summary": "Our doctoral programs are one of the best investments you can make in your future.",
 "facts": {
 "funding": "Grants and Scholarships",
 "duration": "**Minimum of 24 credits of coursework and a minimum of 30 credits will be on the dissertation"
 },
-"hash": "d033aa0d8350545c",
+"hash": "67b9456fc2f86ba5",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "687821e7350f",
@@ -792,17 +795,19 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 American University of Sharjah."
+],
 "summary": "As a leading university in the Gulf, American University of Sharjah provides world-class, American-style liberal arts education for students from around the world",
 "facts": {
 "funding": "Grants and Scholarships"
 },
-"hash": "988b3e948eafbd7a",
+"hash": "ae57280e1b66f889",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "7e90e9d6380e",
@@ -828,11 +833,11 @@
 "facts": {
 "funding": "Grants and Scholarships"
 },
-"hash": "45cf7c800e4b7399",
+"hash": "9b210a5aa9546dda",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "b809186ed2fe",
@@ -847,17 +852,19 @@
 "doctoral"
 ],
 "subjects": [],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 American University of Sharjah."
+],
 "summary": "Whether you intend to pursue a career in business, academia or industry, our range of graduate programs will be tailored around your needs. Our graduate prospectus provides you with information about life on our multicultural campus, the courses and programs we offer and details about the applicatio",
 "facts": {
 "funding": "Grants and Scholarships"
 },
-"hash": "89e468e8a2678d7f",
+"hash": "a75b91bb210ab4ed",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "5b8bf32c64eb",
@@ -879,17 +886,18 @@
 "intake_2027": true,
 "snippets": [
 "Graduate Tuition Fees 2026-2027*",
-"Residential Halls Fees Academic Year 2026–2027*"
+"Residential Halls Fees Academic Year 2026–2027*",
+"© 2027 American University of Sharjah."
 ],
 "summary": "Our graduate programs are one of the best investments you can make in your future!",
 "facts": {
 "funding": "Grants and Scholarships"
 },
-"hash": "06d7b006eea3aa2d",
+"hash": "782f5fedd74a0319",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "a4feafce32ab",
@@ -906,17 +914,19 @@
 "subjects": [
 "business"
 ],
-"intake_2027": false,
-"snippets": [],
+"intake_2027": true,
+"snippets": [
+"© 2027 American University of Sharjah."
+],
 "summary": "Our graduate programs are one of the best investments you can make in your future!",
 "facts": {
 "funding": "Grants and Scholarships"
 },
-"hash": "19e9738239758aa5",
+"hash": "224244e60cb10723",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-15T07:55:36+00:00"
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "77fdcf632591",
@@ -2095,7 +2105,7 @@
 "hash": "34ed011548e25234",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2121,7 +2131,7 @@
 "hash": "0a8202f0bf23587c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2143,7 +2153,7 @@
 "hash": "03d5ed2e7719ae47",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -2165,7 +2175,7 @@
 "hash": "b05eb0d097954c00",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {

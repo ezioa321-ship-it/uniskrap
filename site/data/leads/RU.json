@@ -673,7 +673,7 @@
 "hash": "3b293b10ec3f6174",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -706,7 +706,7 @@
 "hash": "f94aa02cf21c0da8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -739,7 +739,7 @@
 "hash": "6bdaacb5d9b23af1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -772,7 +772,7 @@
 "hash": "458c2c693126159e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -804,7 +804,7 @@
 "hash": "c00fa42a677d60c4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -838,7 +838,7 @@
 "hash": "2a2dc194db97e91b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -867,7 +867,7 @@
 "hash": "2d615aea5cb29e43",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-15T07:55:36+00:00"
 },
 {
@@ -893,7 +893,7 @@
 "hash": "0019bef09c8dfecd",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -1079,6 +1079,177 @@
 "last_changed": "2026-12-31T23:52:32+00:00"
 },
 {
+"id": "00cb2a441a29",
+"url": "https://urfu.ru/ru/students/study/scholarships/imennye-stipendii/personalnye-imennye-stipendii",
+"title": "Персональные именные стипендии",
+"uni": "I130823665",
+"uni_name": "Ural Federal University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Именная стипендия для коренных малочисленных народов Севера, Сибири и Дальнего Востока Российской Федерации",
+"facts": {},
+"hash": "cde323d89913ff0b",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
+},
+{
+"id": "b39310878cfa",
+"url": "https://urfu.ru/ru/students/study/scholarships/imennye-stipendii/personalnye-imennye-stipendii/gaidar",
+"title": "Стипендия имени Е. Т. Гайдара",
+"uni": "I130823665",
+"uni_name": "Ural Federal University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "К участию в конкурсе допускаются студенты, обучающиеся по очной форме обучения на втором и последующих курсах по программам бакалавриата / специалитета, а также на первом и последующих курсах по программам магистратуры, имеющие значительные достижения в области экономики.",
+"facts": {
+"funding": "Документы и материалы необходимо присылать на электронную почту stipendia@urfu.ru в срок до 05 мая 2026 г."
+},
+"hash": "d79ce0a19e60765a",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
+},
+{
+"id": "c82eb1b8cc17",
+"url": "https://urfu.ru/ru/students/study/scholarships/imennye-stipendii/personalnye-imennye-stipendii/sobchak",
+"title": "Стипендия имени Анатолия Александровича Собчака",
+"uni": "I130823665",
+"uni_name": "Ural Federal University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "К участию в конкурсе допускаются студенты, обучающиеся по очной форме обучения на втором и последующих курсах по программам бакалавриата / специалитета, а также на первом и последующих курсах по программам магистратуры, имеющие значительные достижения в области юриспруденции.",
+"facts": {
+"funding": "Документы и материалы необходимо присылать на электронную почту stipendia@urfu.ru в срок до 05 мая 2026 г."
+},
+"hash": "409d149b06389db9",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
+},
+{
+"id": "edc49a7fd170",
+"url": "https://urfu.ru/ru/students/study/scholarships/imennye-stipendii/personalnye-imennye-stipendii/valieva",
+"title": "Стипендия имени Камиля Ахметовича Валиева",
+"uni": "I130823665",
+"uni_name": "Ural Federal University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Валиева 2026/2027»."
+],
+"summary": "Валиева могут претендовать студенты образовательных организаций высшего образования, обучающиеся по очной форме обучения по имеющим государственную аккредитацию образовательным программам высшего образования — программам бакалавриата, программам специалитета, программам магистратуры, имеющих значите",
+"facts": {
+"funding": "на почту: stipendia@urfu.ru с темой письма: «Стипендия имени К.А."
+},
+"hash": "5a542e932972bc89",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
+},
+{
+"id": "5e3aad305c53",
+"url": "https://urfu.ru/ru/students/study/scholarships/imennye-stipendii/stipendialnaja-programma-vyshe-mechty",
+"title": "Стипендиальная программа – Выше мечты",
+"uni": "I130823665",
+"uni_name": "Ural Federal University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Именная стипендия для коренных малочисленных народов Севера, Сибири и Дальнего Востока Российской Федерации",
+"facts": {},
+"hash": "8614af2b21661386",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
+},
+{
+"id": "c97dddc8a23e",
+"url": "https://urfu.ru/ru/students/study/scholarships/imennye-stipendii/stipendii-prezidentskogo-fonda-prirody",
+"title": "Стипендии Президентского фонда природы",
+"uni": "I130823665",
+"uni_name": "Ural Federal University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": true,
+"snippets": [
+"Ежемесячно с ноября 2026 по август 2027 года стипендиаты будут получать по 30 тыс."
+],
+"summary": "Именная стипендия для коренных малочисленных народов Севера, Сибири и Дальнего Востока Российской Федерации",
+"facts": {},
+"hash": "ce6016ad062c26b5",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
+},
+{
+"id": "2906f4bd1322",
+"url": "https://urfu.ru/ru/students/study/scholarships/imennye-stipendii/stipendija-ooo-carskaja-privilegija",
+"title": "Стипендиальная программа ООО – Царская привилегия",
+"uni": "I130823665",
+"uni_name": "Ural Federal University",
+"country": "RU",
+"kind": "scholarship",
+"degrees": [
+"masters",
+"doctoral"
+],
+"subjects": [],
+"intake_2027": false,
+"snippets": [],
+"summary": "Именная стипендия для коренных малочисленных народов Севера, Сибири и Дальнего Востока Российской Федерации",
+"facts": {},
+"hash": "ba0833cbd8e1ee02",
+"status": "unverified_discovery",
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
+},
+{
 "id": "bb1912b360e5",
 "url": "https://stgau.ru/en/employees/contests-and-vacancies",
 "title": "Объявления о конкурсах и вакансии",
@@ -1110,7 +1281,7 @@
 "hash": "4a137777b780fc9a",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -1560,7 +1731,7 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1582,7 +1753,7 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -1604,7 +1775,7 @@
 "hash": "e3b0c44298fc1c14",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -1626,7 +1797,7 @@
 "hash": "fce32219c2fd98ff",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -1648,7 +1819,7 @@
 "hash": "f35b379eaaa14f41",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -2196,7 +2367,7 @@
 "hash": "58d0db9554221d3f",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -2382,7 +2553,7 @@
 "hash": "91cdba1f6f14e466",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -2404,7 +2575,7 @@
 "hash": "6ff0c2f4c1576168",
 "status": "unverified_discovery",
 "first_seen": "2026-12-15T07:55:36+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:07:46+00:00"
 },
 {
@@ -3676,7 +3847,7 @@
 "hash": "78f7c85fd141ab21",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -3701,7 +3872,7 @@
 "hash": "a4f7559fa0a3a83e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -3727,7 +3898,7 @@
 "hash": "d6788a018c837900",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -3895,11 +4066,11 @@
 "facts": {
 "duration": "The academic year consists of two semesters which begin in September and February respectively."
 },
-"hash": "b63ade327981f075",
+"hash": "93252b8bbf9ef07b",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
-"last_changed": "2026-12-29T21:27:05+00:00"
+"last_checked": "2027-01-02T00:00:59+00:00",
+"last_changed": "2027-01-02T00:00:59+00:00"
 },
 {
 "id": "5eae97e044d2",
@@ -3921,11 +4092,11 @@
 "facts": {
 "funding": "http://a2ascholarships.iccr.gov.in/home/scheme - Indian Council for Cultural Relations Scholarship Schemes"
 },
-"hash": "627b756554741042",
+"hash": "017ad11f7fb2a5b0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
-"last_changed": "2026-12-29T21:27:05+00:00"
+"last_checked": "2027-01-02T00:00:59+00:00",
+"last_changed": "2027-01-02T00:00:59+00:00"
 },
 {
 "id": "9cb4e8a006a8",
@@ -4163,7 +4334,7 @@
 "hash": "70aea51d5d81f69c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T18:40:59+00:00",
-"last_checked": "2026-12-29T12:50:51+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T18:40:59+00:00"
 },
 {
@@ -4344,7 +4515,7 @@
 "hash": "8426c8d64bf39cc6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T13:26:53+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-26T13:26:53+00:00"
 },
 {
@@ -4366,7 +4537,7 @@
 "hash": "8426c8d64bf39cc6",
 "status": "unverified_discovery",
 "first_seen": "2026-12-26T13:26:53+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-26T13:26:53+00:00"
 },
 {

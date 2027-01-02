@@ -499,7 +499,7 @@
 "hash": "04600108874e7fd4",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -524,7 +524,7 @@
 "hash": "ed6c7e907594411c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T05:41:42+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T05:41:42+00:00"
 },
 {
@@ -577,7 +577,7 @@
 "hash": "33a6782751b3e0f8",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-18T13:05:09+00:00"
 },
 {
@@ -753,7 +753,7 @@
 "hash": "54433bf2477802e0",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-14T09:14:20+00:00"
 },
 {
@@ -785,7 +785,7 @@
 "hash": "7e06561cfbe1276e",
 "status": "unverified_discovery",
 "first_seen": "2026-12-14T09:14:20+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-18T18:28:51+00:00"
 },
 {
@@ -819,7 +819,7 @@
 "hash": "6b9976a324f7b00d",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
@@ -852,13 +852,13 @@
 "hash": "af4a3bf254c969d3",
 "status": "unverified_discovery",
 "first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
 "last_changed": "2026-12-24T00:41:05+00:00"
 },
 {
-"id": "a2913f6dc081",
-"url": "https://www.knust.edu.gh/index.php/admissions/prospective/applying",
-"title": "How to apply",
+"id": "2dfd2ee9bc4f",
+"url": "https://www.knust.edu.gh/announcements/general/call-admission-graduate-entry-veterinary-medicine-programme",
+"title": "Call for Admission: Graduate Entry Veterinary Medicine Programme",
 "uni": "I28046988",
 "uni_name": "Kwame Nkrumah University of Science and Technology",
 "country": "GH",
@@ -866,20 +866,27 @@
 "degrees": [
 "masters"
 ],
-"subjects": [],
+"subjects": [
+"medicine",
+"life-sciences"
+],
 "intake_2027": true,
 "snippets": [
-"It is announced for the information of prospective applicants and the general public that application e-vouchers to Undergraduate Degree/Top-Up programmes of study at the University for the 2026/2027 Academic Year are closed.",
-"Applications for admission to Postgraduate degree programmes of the University through Regular and Distance Learning Mode (Institute of Distance Learning) (MSc/MEd/MArch/MFA/MA/MComm/MBA/MPA/MPH/LLM/MPhil/ PhD/EdD) for the 2026/2027 Academic Year are closed.",
-"The Institute of Distance Learning (IDL), KNUST wishes to inform prospective applicants and the general public that Application Forms for Admission to Undergraduate (Top-Up) and Diploma Programmes of the University through the Distance Learning Mode for the 2026/2027 Academic Year are on sale."
+"Kwame Nkrumah University of Science and Technology, School of Veterinary Medicine (KNUST-SVM) invites applications for the Graduate Entry Veterinary Medicine Programme for the 2027/2028 Academic Year.",
+"Application Deadline: February 08, 2027.",
+"Dates for Graduate Entry Veterinary Medicine Programme, 2027/2028 Academic Year:",
+"Application Period: December 10, 2026, to February 08, 2027."
 ],
-"summary": "It is announced for the information of prospective applicants and the general public that application e-vouchers to Undergraduate Degree/Top-Up programmes of study at the University for the 2026/2027 Academic Year are closed.",
-"facts": {},
-"hash": "54433bf2477802e0",
+"summary": "Kwame Nkrumah University of Science and Technology, School of Veterinary Medicine (KNUST-SVM) invites applications for the Graduate Entry Veterinary Medicine Programme for the 2027/2028 Academic Year.",
+"facts": {
+"duration": "It will last for (Two 2 years).",
+"funding": "Call for Applications for Scholarships - PhD Opportunities in Climate Change, Health and Policy"
+},
+"hash": "dede32c77950ff1a",
 "status": "unverified_discovery",
-"first_seen": "2026-12-24T00:41:05+00:00",
-"last_checked": "2026-12-29T21:29:59+00:00",
-"last_changed": "2026-12-24T00:41:05+00:00"
+"first_seen": "2027-01-01T23:57:09+00:00",
+"last_checked": "2027-01-01T23:57:09+00:00",
+"last_changed": "2027-01-01T23:57:09+00:00"
 },
 {
 "id": "bc1a4f494df6",
@@ -1980,7 +1987,7 @@
 "hash": "f2f561db048a4e68",
 "status": "unverified_discovery",
 "first_seen": "2026-12-18T13:05:09+00:00",
-"last_checked": "2026-12-29T12:54:10+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-29T12:54:10+00:00"
 },
 {
@@ -3199,7 +3206,7 @@
 "hash": "12b2d8bec81a82d1",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-20T23:49:36+00:00"
 },
 {
@@ -3675,7 +3682,7 @@
 "hash": "c358a934972ca5c2",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-24T00:44:52+00:00"
 },
 {
@@ -3706,7 +3713,7 @@
 "hash": "cdf1fee0d0c46bf7",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
@@ -3741,7 +3748,7 @@
 "hash": "4ffcb621a5b3452c",
 "status": "unverified_discovery",
 "first_seen": "2026-12-20T23:49:36+00:00",
-"last_checked": "2026-12-29T21:27:05+00:00",
+"last_checked": "2027-01-02T00:00:59+00:00",
 "last_changed": "2026-12-26T19:11:36+00:00"
 },
 {
